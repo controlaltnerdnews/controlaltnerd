@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdSlot from "@/components/AdSlot";
 import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
+import PodcastEmbed from "@/components/PodcastEmbed";
 import ShareButtons from "@/components/ShareButtons";
-import { SITE_NAME, SITE_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
+import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
 export async function generateStaticParams() {
@@ -82,6 +83,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </figcaption>
         )}
       </figure>
+
+      {article.categories.some((c) => c.slug === "podcast") && (
+        <section aria-label="Ouça o episódio" className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p className="text-xs font-black uppercase tracking-widest text-brand">Ouça agora</p>
+              <h2 className="mt-1 font-display text-2xl uppercase sm:text-3xl">Player do episódio</h2>
+            </div>
+            <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="rounded-full bg-brand px-5 py-2.5 text-sm font-black uppercase text-ink hover:bg-brand-light">
+              Abrir no Spotify
+            </a>
+          </div>
+          <PodcastEmbed />
+        </section>
+      )}
 
       <div className="article-body" dangerouslySetInnerHTML={{ __html: article.contentHtml }} />
 
