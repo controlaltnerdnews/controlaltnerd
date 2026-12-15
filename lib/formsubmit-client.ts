@@ -23,6 +23,7 @@ export async function submitToFormSubmit(
   try {
     const res = await fetch(`https://formsubmit.co/ajax/${DESTINATION}`, {
       method: "POST",
+      signal: AbortSignal.timeout(20000),
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify({
         ...fields,
@@ -42,6 +43,9 @@ export async function submitToFormSubmit(
     }
     return { ok: true, message: "" };
   } catch {
-    return { ok: false, message: "Falha de conexão. Tente novamente." };
+    return {
+      ok: false,
+      message: "O envio demorou demais e foi cancelado. Se você é da equipe, confira o e-mail de ativação do formulário e tente de novo.",
+    };
   }
 }
