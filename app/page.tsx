@@ -4,6 +4,7 @@ import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
 import NewsletterForm from "@/components/NewsletterForm";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import SectionHeading from "@/components/SectionHeading";
+import WeeklyPoll from "@/components/WeeklyPoll";
 import { CATEGORIES, SITE_NAME, SITE_SLOGAN, SITE_URL, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
@@ -50,6 +51,8 @@ export default async function HomePage() {
           </div>
         </section>
       )}
+
+      <WeeklyPoll />
 
       <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME} />
 
