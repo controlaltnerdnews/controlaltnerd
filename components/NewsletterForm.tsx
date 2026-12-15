@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { submitToFormSubmit } from "@/lib/formsubmit-client";
+import { submitForm } from "@/lib/formsubmit-client";
 
 type State = { status: "idle" | "sending" | "ok" | "error"; message?: string };
 
@@ -23,7 +23,7 @@ export default function NewsletterForm() {
       return;
     }
     setState({ status: "sending" });
-    const result = await submitToFormSubmit(
+    const result = await submitForm(
       { type: "newsletter", email, _replyto: email },
       "Nova inscrição na newsletter — CTRL+ALT+NERD",
     );

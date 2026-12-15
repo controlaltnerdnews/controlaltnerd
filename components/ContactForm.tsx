@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { submitToFormSubmit } from "@/lib/formsubmit-client";
+import { submitForm } from "@/lib/formsubmit-client";
 
 type State = { status: "idle" | "sending" | "ok" | "error"; message?: string };
 
@@ -28,7 +28,7 @@ export default function ContactForm() {
       return;
     }
     setState({ status: "sending" });
-    const result = await submitToFormSubmit(
+    const result = await submitForm(
       {
         type: "contato",
         name: payload.name,
