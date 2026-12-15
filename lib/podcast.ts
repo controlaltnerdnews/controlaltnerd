@@ -82,7 +82,7 @@ export async function getPodcastEpisodes(): Promise<Episode[]> {
         if (!title) return null;
         const numberMatch = title.match(/^(\d{1,4})\s*[-–—:.]/) || title.match(/ep(?:is[oó]dio)?\.?\s*(\d{1,4})/i);
         const itunesEpisode = tag(item, "itunes:episode");
-        const number = itunesEpisode || (numberMatch ? numberMatch[1].padStart(3, "0") : undefined);
+        const number = numberMatch ? numberMatch[1].padStart(3, "0") : itunesEpisode || undefined;
         const description = stripHtml(tag(item, "itunes:summary") || tag(item, "description") || tag(item, "content:encoded"));
         const pubDate = tag(item, "pubDate");
         const parsedDate = pubDate ? new Date(pubDate) : null;
