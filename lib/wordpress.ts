@@ -1,4 +1,5 @@
-import { DEMO_LAUNCHES, LOCAL_EPISODES } from "./demo-data";
+import { DEMO_LAUNCHES } from "./demo-data";
+import { getPodcastEpisodes } from "./podcast";
 import { LOCAL_ARTICLES } from "./local-articles";
 import { CATEGORIES, stripHtml } from "./site";
 import type { Article, Category, Episode, Launch } from "./types";
@@ -124,22 +125,63 @@ export async function getArticlesByCategory(slug: string): Promise<Article[]> {
   return LOCAL_ARTICLES.filter((a) => a.categories.some((c) => c.slug === slug));
 }
 
+export function normalizeSearchText(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function searchScore(article: Article, terms: string[]): number {
+  const fields: Array<[string, number]> = [
+    [article.title, 10],
+    [article.subtitle || "", 6],
+    [article.categories.map((c) => c.name).join(" "), 5],
+    [article.tags.join(" "), 5],
+    [article.excerpt, 3],
+    [stripHtml(article.contentHtml), 1],
+  ];
+  let score = 0;
+  for (const term of terms) {
+    let matched = false;
+    for (const [text, weight] of fields) {
+      if (normalizeSearchText(text).includes(term)) {
+        score += weight;
+        matched = true;
+      }
+    }
+    if (!matched) return 0; // todos os termos precisam aparecer em algum campo
+  }
+  return score;
+}
+
 export async function searchArticles(query: string): Promise<Article[]> {
-  const q = query.trim();
+  const q = query.trim().slice(0, 120);
   if (!q) return [];
   const posts = await wpFetch<WpPost[]>(
     `/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=24&_embed=1`,
   );
-  if (posts) return posts.map(mapPost);
-  const lower = q.toLowerCase();
-  return LOCAL_ARTICLES.filter(
-    (a) =>
-      a.title.toLowerCase().includes(lower) ||
-      a.subtitle?.toLowerCase().includes(lower) ||
-      a.excerpt.toLowerCase().includes(lower) ||
-      a.tags.some((tag) => tag.toLowerCase().includes(lower)) ||
-      a.categories.some((c) => c.name.toLowerCase().includes(lower)),
-  );
+  const pool = posts ? posts.map(mapPost) : LOCAL_ARTICLES;
+  const terms = normalizeSearchText(q).split(" ").filter(Boolean);
+  if (!terms.length) return [];
+  return pool
+    .map((article) => ({ article, score: searchScore(article, terms) }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || b.article.publishedAt.localeCompare(a.article.publishedAt))
+    .map((item) => item.article);
+}
+
+/** Termos sugeridos na busca: categorias + tags mais frequentes das matérias. */
+export async function getSearchSuggestions(limit = 8): Promise<string[]> {
+  const articles = await getArticles(50);
+  const counts = new Map<string, number>();
+  for (const article of articles) {
+    for (const tag of article.tags) counts.set(tag, (counts.get(tag) || 0) + 1);
+  }
+  const topTags = [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([tag]) => tag.replace(/-/g, " "));
+  return [...new Set([...CATEGORIES.map((c) => c.name), ...topTags])].slice(0, limit);
 }
 
 export async function getRelatedArticles(article: Article, limit = 3): Promise<Article[]> {
@@ -175,17 +217,20 @@ export async function getLaunches(): Promise<Launch[]> {
 
 export async function getEpisodes(): Promise<Episode[]> {
   const items = await wpFetch<WpPost[]>(`/wp/v2/episodios?per_page=50&_embed=1`);
-  if (!items?.length) return LOCAL_EPISODES;
-  return items.map((item) => ({
-    id: item.id,
-    slug: item.slug,
-    title: stripHtml(item.title.rendered),
-    number: metaString(item.meta, "can_numero"),
-    description: stripHtml(item.excerpt.rendered) || stripHtml(item.content.rendered),
-    imageUrl: item._embedded?.["wp:featuredmedia"]?.[0]?.source_url,
-    participants: metaString(item.meta, "can_participantes"),
-    spotifyUrl: metaString(item.meta, "can_spotify_url"),
-    youtubeUrl: metaString(item.meta, "can_youtube_url"),
-    publishedAt: metaString(item.meta, "can_data_publicacao") || item.date,
-  }));
+  if (items?.length) {
+    return items.map((item) => ({
+      id: item.id,
+      slug: item.slug,
+      title: stripHtml(item.title.rendered),
+      number: metaString(item.meta, "can_numero"),
+      description: stripHtml(item.excerpt.rendered) || stripHtml(item.content.rendered),
+      imageUrl: item._embedded?.["wp:featuredmedia"]?.[0]?.source_url,
+      participants: metaString(item.meta, "can_participantes"),
+      spotifyUrl: metaString(item.meta, "can_spotify_url"),
+      youtubeUrl: metaString(item.meta, "can_youtube_url"),
+      publishedAt: metaString(item.meta, "can_data_publicacao") || item.date,
+    }));
+  }
+  // Sem WordPress: lista completa e atualizada pelo RSS público do podcast.
+  return getPodcastEpisodes();
 }

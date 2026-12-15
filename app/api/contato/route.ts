@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { forwardForm, isValidEmail } from "@/lib/forms";
+import { forwardForm, isRateLimited, isValidEmail, looksLikeBotTiming } from "@/lib/forms";
 
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
@@ -8,7 +8,10 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json({ message: "Requisição inválida." }, { status: 400 });
   }
-  if (typeof body.website === "string" && body.website.trim()) {
+  if (isRateLimited(request)) {
+    return NextResponse.json({ message: "Muitas tentativas. Aguarde alguns minutos e tente de novo." }, { status: 429 });
+  }
+  if ((typeof body.website === "string" && body.website.trim()) || looksLikeBotTiming(body.startedAt)) {
     return NextResponse.json({ message: "Mensagem enviada. Obrigado!" });
   }
   const name = typeof body.name === "string" ? body.name.trim() : "";
@@ -23,7 +26,8 @@ export async function POST(request: Request) {
   }
   return forwardForm(
     process.env.CONTACT_WEBHOOK_URL,
-    { type: "contato", name, email, subject, message },
+    { type: "contato", name, email, subject, message, _replyto: email },
     "Mensagem enviada. Obrigado pelo contato!",
+    `[Portal] ${subject} — ${name}`,
   );
 }

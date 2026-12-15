@@ -58,6 +58,8 @@ export interface Episode {
   participants?: string;
   spotifyUrl?: string;
   youtubeUrl?: string;
+  audioUrl?: string;
+  duration?: string;
   publishedAt?: string;
   isDemo?: boolean;
 }

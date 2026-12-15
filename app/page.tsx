@@ -6,12 +6,13 @@ import PodcastEmbed from "@/components/PodcastEmbed";
 import SectionHeading from "@/components/SectionHeading";
 import { CATEGORIES, SITE_NAME, SITE_SLOGAN, SITE_URL, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
+import { getPopularArticles } from "@/lib/views";
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
   const [hero, ...rest] = articles;
   const latest = rest.slice(0, 6);
-  const popular = articles.slice(0, 5);
+  const popular = await getPopularArticles(articles, 5);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -64,12 +65,15 @@ export default async function HomePage() {
           <section aria-label="Mais populares" className="rounded-3xl bg-smoke p-5">
             <SectionHeading title="Mais populares" />
             <ol className="space-y-4">
-              {popular.map((a, i) => (
+              {popular.map(({ article: a, views }, i) => (
                 <li key={a.slug} className="flex gap-3">
                   <span className="font-display text-3xl leading-none text-brand-dark">{i + 1}</span>
                   <div>
                     <Link href={`/noticia/${a.slug}`} className="font-black leading-snug hover:underline">{a.title}</Link>
-                    <p className="mt-1 text-xs uppercase text-zinc-500">{a.categories[0]?.name}{a.isDemo ? " · Demonstração" : ""}</p>
+                    <p className="mt-1 text-xs uppercase text-zinc-500">
+                      {a.categories[0]?.name}{a.isDemo ? " · Demonstração" : ""}
+                      {views > 0 ? ` · ${views.toLocaleString("pt-BR")} visualizaç${views === 1 ? "ão" : "ões"}` : ""}
+                    </p>
                   </div>
                 </li>
               ))}

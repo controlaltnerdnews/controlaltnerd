@@ -1,11 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { submitToFormSubmit } from "@/lib/formsubmit-client";
 
 type State = { status: "idle" | "sending" | "ok" | "error"; message?: string };
 
 export default function NewsletterForm() {
   const [state, setState] = useState<State>({ status: "idle" });
+  const startedAt = useRef(Date.now());
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -15,19 +17,18 @@ export default function NewsletterForm() {
       setState({ status: "error", message: "Digite um e-mail válido." });
       return;
     }
-    setState({ status: "sending" });
-    try {
-      const res = await fetch("/api/newsletter", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, website: String(form.get("website") || "") }),
-      });
-      const data = (await res.json().catch(() => ({}))) as { message?: string };
-      if (res.ok) setState({ status: "ok", message: data.message || "Inscrição registrada. Bem-vindo(a)!" });
-      else setState({ status: "error", message: data.message || "Não foi possível concluir agora." });
-    } catch {
-      setState({ status: "error", message: "Falha de conexão. Tente novamente." });
+    // Honeypot + tempo mínimo: robôs veem sucesso, mas nada é enviado.
+    if (String(form.get("website") || "").trim() || Date.now() - startedAt.current < 2000) {
+      setState({ status: "ok", message: "Inscrição registrada. Bem-vindo(a)!" });
+      return;
     }
+    setState({ status: "sending" });
+    const result = await submitToFormSubmit(
+      { type: "newsletter", email, _replyto: email },
+      "Nova inscrição na newsletter — CTRL+ALT+NERD",
+    );
+    if (result.ok) setState({ status: "ok", message: "Inscrição registrada. Bem-vindo(a) ao CTRL+ALT+NERD!" });
+    else setState({ status: "error", message: result.message });
   }
 
   return (
@@ -39,7 +40,7 @@ export default function NewsletterForm() {
           name="email"
           type="email"
           required
-          placeholder="Seu melhor e-mail"
+          placeholder="Seu melhor e-mail" autoComplete="email" aria-describedby={state.message ? "newsletter-feedback" : undefined}
           className="w-full rounded-full border-2 border-ink px-4 py-3 text-ink outline-none"
         />
         {/* Honeypot anti-spam: campo invisível para humanos */}
@@ -49,7 +50,7 @@ export default function NewsletterForm() {
         </button>
       </div>
       {state.message && (
-        <p role="status" className={`mt-3 text-sm font-bold ${state.status === "ok" ? "text-green-800" : "text-red-700"}`}>
+        <p id="newsletter-feedback" role="status" aria-live="polite" className={`mt-3 text-sm font-bold ${state.status === "ok" ? "text-green-800" : "text-red-700"}`}>
           {state.message}
         </p>
       )}

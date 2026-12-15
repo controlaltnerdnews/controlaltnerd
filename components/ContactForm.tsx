@@ -1,11 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { submitToFormSubmit } from "@/lib/formsubmit-client";
 
 type State = { status: "idle" | "sending" | "ok" | "error"; message?: string };
 
 export default function ContactForm() {
   const [state, setState] = useState<State>({ status: "idle" });
+  const startedAt = useRef(Date.now());
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -21,22 +23,27 @@ export default function ContactForm() {
       setState({ status: "error", message: "Preencha nome, um e-mail válido e uma mensagem com pelo menos 10 caracteres." });
       return;
     }
+    if (payload.website.trim() || Date.now() - startedAt.current < 2000) {
+      setState({ status: "ok", message: "Mensagem enviada. Obrigado!" });
+      return;
+    }
     setState({ status: "sending" });
-    try {
-      const res = await fetch("/api/contato", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const data = (await res.json().catch(() => ({}))) as { message?: string };
-      if (res.ok) {
-        setState({ status: "ok", message: data.message || "Mensagem enviada. Obrigado!" });
-        e.currentTarget.reset();
-      } else {
-        setState({ status: "error", message: data.message || "Não foi possível enviar agora." });
-      }
-    } catch {
-      setState({ status: "error", message: "Falha de conexão. Tente novamente." });
+    const result = await submitToFormSubmit(
+      {
+        type: "contato",
+        name: payload.name,
+        email: payload.email,
+        subject: payload.subject,
+        message: payload.message,
+        _replyto: payload.email,
+      },
+      `[Portal] ${payload.subject} — ${payload.name}`,
+    );
+    if (result.ok) {
+      setState({ status: "ok", message: "Mensagem enviada. Obrigado pelo contato!" });
+      e.currentTarget.reset();
+    } else {
+      setState({ status: "error", message: result.message });
     }
   }
 
@@ -72,7 +79,7 @@ export default function ContactForm() {
         {state.status === "sending" ? "Enviando..." : "Enviar mensagem"}
       </button>
       {state.message && (
-        <p role="status" className={`text-sm font-bold ${state.status === "ok" ? "text-green-700" : "text-red-700"}`}>{state.message}</p>
+        <p role="status" aria-live="polite" className={`text-sm font-bold ${state.status === "ok" ? "text-green-700" : "text-red-700"}`}>{state.message}</p>
       )}
     </form>
   );

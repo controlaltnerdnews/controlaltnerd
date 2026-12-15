@@ -5,6 +5,7 @@ import AdSlot from "@/components/AdSlot";
 import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import ShareButtons from "@/components/ShareButtons";
+import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
@@ -56,6 +57,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   return (
     <article className="mx-auto max-w-4xl py-8">
+      <ViewTracker slug={article.slug} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="flex flex-wrap items-center gap-2 text-xs font-black uppercase">
         {article.categories.map((c) => (

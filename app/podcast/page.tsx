@@ -19,6 +19,7 @@ export default async function PodcastPage() {
     description: "Podcast de cultura pop: filmes, séries, games, quadrinhos, animes e tecnologia.",
     url: `${SITE_URL}/podcast`,
     webFeed: SPOTIFY_SHOW_URL,
+    numberOfEpisodes: episodes.length,
     inLanguage: "pt-BR",
   };
   return (
@@ -40,7 +41,7 @@ export default async function PodcastPage() {
       </header>
 
       <section aria-label="Episódios" className="mt-12">
-        <h2 className="mb-5 border-b-4 border-ink pb-2 font-display text-3xl uppercase">Episódios</h2>
+        <h2 className="mb-5 border-b-4 border-ink pb-2 font-display text-3xl uppercase">Episódios ({episodes.length})</h2>
         <div className="grid gap-6 md:grid-cols-2">
           {episodes.map((ep) => (
             <article key={ep.slug} className="flex gap-4 rounded-2xl border-2 border-ink bg-white p-5 shadow-hard">
@@ -50,10 +51,11 @@ export default async function PodcastPage() {
                 <h3 className="mt-1 font-black leading-snug">{ep.title}</h3>
                 <p className="mt-2 line-clamp-3 text-sm text-zinc-600">{ep.description}</p>
                 <p className="mt-2 text-xs text-zinc-500">
-                  {[ep.participants, ep.publishedAt ? formatDate(ep.publishedAt) : ""].filter(Boolean).join(" · ")}
+                  {[ep.participants, ep.publishedAt ? formatDate(ep.publishedAt) : "", ep.duration ? `Duração: ${ep.duration}` : ""].filter(Boolean).join(" · ")}
                 </p>
                 <p className="mt-3 flex flex-wrap gap-3 text-sm font-black uppercase">
-                  {ep.spotifyUrl && <a className="text-amber-700 hover:underline" href={ep.spotifyUrl} target="_blank" rel="noopener noreferrer">Spotify →</a>}
+                  {ep.audioUrl && <a className="text-amber-700 hover:underline" href={ep.audioUrl} target="_blank" rel="noopener noreferrer">Ouvir episódio →</a>}
+                  <a className="text-amber-700 hover:underline" href={ep.spotifyUrl || SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer">Spotify →</a>
                   {ep.youtubeUrl && <a className="text-amber-700 hover:underline" href={ep.youtubeUrl} target="_blank" rel="noopener noreferrer">YouTube →</a>}
                 </p>
               </div>
@@ -61,7 +63,7 @@ export default async function PodcastPage() {
           ))}
         </div>
         <p className="mt-6 text-sm text-zinc-600">
-          Novos episódios cadastrados no painel do WordPress aparecem aqui automaticamente. O acervo completo está no Spotify.
+          A lista é atualizada automaticamente a partir do feed público do podcast. O acervo completo também está no Spotify.
         </p>
       </section>
     </div>

@@ -4,7 +4,7 @@ import type { Episode, Launch } from "./types";
  * Fallbacks locais enquanto o WordPress não está conectado.
  * As matérias aprovadas ficam em lib/local-articles.ts.
  * Os lançamentos abaixo são reais e ligados às matérias aprovadas;
- * o episódio 071 é conteúdo real do podcast.
+ * os episódios 071 e 072 são conteúdo real do podcast (fallback se o RSS falhar).
  */
 
 export const DEMO_LAUNCHES: Launch[] = [
@@ -129,5 +129,15 @@ export const LOCAL_EPISODES: Episode[] = [
     participants: "Lufe, Bruno e Dani",
     spotifyUrl: "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h",
     publishedAt: "2026-12-04T12:00:00-03:00",
+  },
+  {
+    id: "ep-072",
+    slug: "072-marvel-ccxp-26",
+    title: "072 - Marvel na CCXP 26: Tudo Sobre o Painel de Vingadores: Doutor Destino!",
+    number: "072",
+    description:
+      "Episódio do podcast CTRL+ALT+NERD sobre o painel da Marvel na CCXP 26 e Vingadores: Doutor Destino. Ouça no Spotify pelo player acima.",
+    spotifyUrl: "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h",
+    publishedAt: "2026-12-11T12:00:00-03:00",
   },
 ];
