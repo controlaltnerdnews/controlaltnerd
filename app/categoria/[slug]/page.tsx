@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ArticleCard from "@/components/ArticleCard";
 import PodcastEmbed from "@/components/PodcastEmbed";
+import Quiz from "@/components/Quiz";
 import { CATEGORIES, SPOTIFY_SHOW_URL, categoryBySlug } from "@/lib/site";
 import { getArticlesByCategory } from "@/lib/wordpress";
 
@@ -42,7 +43,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           <PodcastEmbed />
         </div>
       )}
-      {articles.length ? (
+      {slug === "quiz" && <Quiz />}
+      {slug === "quiz" ? null : articles.length ? (
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {articles.map((a) => <ArticleCard key={a.slug} article={a} />)}
         </div>

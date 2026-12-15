@@ -15,6 +15,7 @@ export const CATEGORIES: Category[] = [
   { id: "terror", name: "Terror", slug: "terror", description: "O lado sombrio da cultura pop: filmes, séries e livros de horror." },
   { id: "tecnologia", name: "Tecnologia", slug: "tecnologia", description: "Gadgets, plataformas e tecnologia que muda o entretenimento." },
   { id: "podcast", name: "Podcast", slug: "podcast", description: "Episódios e bastidores do podcast CTRL+ALT+NERD." },
+  { id: "quiz", name: "Quiz", slug: "quiz", description: "Testes nerds para descobrir quem você é na cultura pop. Quiz novo a cada 3 dias!" },
 ];
 
 export function categoryBySlug(slug: string): Category | undefined {
