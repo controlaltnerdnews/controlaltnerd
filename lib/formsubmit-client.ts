@@ -16,7 +16,9 @@
  * Só enviamos os campos do formulário — nenhum dado extra do visitante.
  */
 
-const WEB3FORMS_ACCESS_KEY = (process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "").trim();
+const WEB3FORMS_ACCESS_KEY = (
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "5394b039-237e-492d-9cbc-89afb06faea6"
+).trim();
 const FORMSUBMIT_DESTINATION = (process.env.NEXT_PUBLIC_FORMSUBMIT_ENDPOINT || "controlaltnerd@gmail.com").trim();
 const TIMEOUT_MS = 15000;
 
