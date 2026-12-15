@@ -28,6 +28,57 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
+    "slug": "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america",
+    "categorySlug": "curiosidades",
+    "title": "10 fatos que você não sabia sobre o Capitão América",
+    "subtitle": "Escudo triangular, aniversário em 4 de julho e uma fase como Nômade: o Sentinela da Liberdade tem mais história do que parece",
+    "excerpt": "Da estreia socando Hitler em 1941 ao escudo que quase foi outro, reunimos dez curiosidades sobre Steve Rogers, o primeiro Vingador.",
+    "paragraphs": [
+      "Ele é o símbolo mais patriótico da Marvel, mas a trajetória do Capitão América tem reviravoltas que muita gente desconhece. Para estrear a categoria Curiosidades do CTRL+ALT+NERD, separamos dez fatos sobre Steve Rogers — dos quadrinhos dos anos 1940 aos filmes.",
+      "1. Ele nasceu socando Hitler. Criado por Joe Simon e Jack Kirby, o Capitão América estreou em Captain America Comics nº 1, com capa datada de março de 1941 (nas bancas em dezembro de 1940), já desferindo um soco em Adolf Hitler — antes mesmo de os Estados Unidos entrarem na Segunda Guerra Mundial. A edição vendeu quase um milhão de cópias.",
+      "2. O primeiro escudo era triangular. Na estreia, o escudo tinha formato de brasão. A editora rival MLJ reclamou que ele lembrava demais o símbolo do seu herói The Shield, e a Timely Comics trocou o desenho pelo disco redondo já na edição nº 2 — que virou o ícone definitivo.",
+      "3. Steve Rogers faz aniversário em 4 de julho. O herói mais patriótico dos quadrinhos nasceu justamente no Dia da Independência dos Estados Unidos, em 1918 — data que aparece inclusive na ficha de alistamento dele no filme Capitão América: O Primeiro Vingador.",
+      "4. Ele foi o primeiro herói da Marvel fora dos quadrinhos. Em 1944, o Capitão América ganhou um seriado de cinema da Republic Pictures, tornando-se o primeiro personagem da editora a aparecer em outra mídia.",
+      "5. Stan Lee começou escrevendo sobre ele. Um dos primeiros trabalhos de Stan Lee nos quadrinhos foi uma história em prosa do Capitão América publicada em 1941, na edição nº 3 da revista — décadas antes de ele revolucionar a Marvel nos anos 1960.",
+      "6. O escudo é feito de um metal que não dá para replicar. Nos quadrinhos, o metalúrgico Myron MacLain tentava criar uma blindagem indestrutível quando vibranium se fundiu a uma liga experimental de aço, gerando o material único do escudo — que ele nunca conseguiu reproduzir. Nos filmes, a versão é de vibranium puro, forjada por Howard Stark.",
+      "7. Ele passou décadas congelado. No fim da Segunda Guerra, Steve caiu no Atlântico Norte e sobreviveu em animação suspensa dentro do gelo. Só foi encontrado e revivido pelos Vingadores em The Avengers nº 4, de 1964 — e logo virou líder da equipe.",
+      "8. Ele já abandonou o manto e virou o Nômade. Em 1974, numa história inspirada pelo escândalo de Watergate, Steve descobriu uma conspiração que chegava à presidência dos Estados Unidos, largou o uniforme e assumiu a identidade de Nômade, 'o homem sem país'. A fase durou poucas edições — e ficou famosa também pelo tropeço dele na própria capa.",
+      "9. O soro não deu superpoderes, deu perfeição humana. Steve Rogers era um jovem franzino rejeitado pelo exército. O Soro do Supersoldado elevou o corpo dele ao auge da capacidade humana — força, velocidade e reflexos no limite do possível, sem passar disso. O que faz dele um herói é justamente o caráter que ele já tinha antes do soro.",
+      "10. O escudo já mudou de mãos. Tanto nos quadrinhos quanto no cinema, Steve escolheu Sam Wilson, o Falcão, como sucessor. Em Vingadores: Ultimato (2019), é para Sam que ele entrega o escudo e o título de Capitão América — legado que continua na série Falcão e o Soldado Invernal e no filme Capitão América: Admirável Mundo Novo.",
+      "E aí, quantos desses você já sabia? Conta pra gente e sugere nos comentários qual personagem merece a próxima lista da categoria Curiosidades."
+    ],
+    "tags": [
+      "Capitão América",
+      "Steve Rogers",
+      "Marvel",
+      "curiosidades",
+      "quadrinhos",
+      "Vingadores"
+    ],
+    "sources": [
+      {
+        "nome": "Britannica — história do Capitão América",
+        "url": "https://www.britannica.com/topic/Captain-America"
+      },
+      {
+        "nome": "GamesRadar — a origem e a história do escudo",
+        "url": "https://www.gamesradar.com/captain-america-shield-marvel-mcu-history/"
+      },
+      {
+        "nome": "Polygon — a fase Nômade e as crises de identidade do herói",
+        "url": "https://www.polygon.com/2018/4/12/17208184/avengers-infinity-war-captain-america-civil-war-who-is-nomad"
+      },
+      {
+        "nome": "Screen Rant — idade e aniversário de Steve Rogers",
+        "url": "https://screenrant.com/captain-america-age-super-soldier-explainer/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america",
+    "imageAlt": "Chris Evans como Capitão América segurando o escudo em imagem de divulgação da Marvel",
+    "publishedAt": "2026-12-15T20:51:59-03:00"
+  },
+  {
     "slug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
     "categorySlug": "filmes",
     "title": "Vingadores: Doutor Destino tem quantas cenas pós-créditos? Depende da sala",

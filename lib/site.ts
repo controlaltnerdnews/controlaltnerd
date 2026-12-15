@@ -16,6 +16,7 @@ export const CATEGORIES: Category[] = [
   { id: "tecnologia", name: "Tecnologia", slug: "tecnologia", description: "Gadgets, plataformas e tecnologia que muda o entretenimento." },
   { id: "podcast", name: "Podcast", slug: "podcast", description: "Episódios e bastidores do podcast CTRL+ALT+NERD." },
   { id: "quiz", name: "Quiz", slug: "quiz", description: "Testes nerds para descobrir quem você é na cultura pop. Quiz novo a cada 3 dias!" },
+  { id: "curiosidades", name: "Curiosidades", slug: "curiosidades", description: "Listas, fatos e segredos dos bastidores da cultura pop que você provavelmente não sabia." },
 ];
 
 export function categoryBySlug(slug: string): Category | undefined {

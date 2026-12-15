@@ -63,4 +63,5 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "crystal-lake-renovada-2-temporada-peacock": { credit: "Imagem: divulgação/Peacock e A24", alt: "Arte oficial de Crystal Lake com Pam Voorhees e o logo da série do Peacock" },
   "winamp-beta-novo-player-deezer-sem-algoritmo": { credit: "Imagem: divulgação/Winamp", alt: "Telas do novo aplicativo do Winamp em celulares, com playlists e rádios" },
   "apple-podcasts-video-app-apple-tv": { credit: "Imagem: divulgação/Apple", alt: "Episódio em vídeo do Apple Podcasts exibido em tablet e celulares" },
+  "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america": { credit: "Imagem: divulgação/Marvel Studios", alt: "Chris Evans como Capitão América segurando o escudo em imagem de divulgação da Marvel" },
 };
