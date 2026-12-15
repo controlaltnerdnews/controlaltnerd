@@ -72,8 +72,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <ShareButtons title={article.title} url={url} />
       </div>
 
-      <figure className="mt-6 aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
-        <CoverArt article={article} large />
+      <figure className="mt-6">
+        <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
+          <CoverArt article={article} large />
+        </div>
+        {article.imageCredit && (
+          <figcaption className="mt-2 text-right text-xs font-bold uppercase tracking-wide text-zinc-500">
+            {article.imageCredit}
+          </figcaption>
+        )}
       </figure>
 
       <div className="article-body" dangerouslySetInnerHTML={{ __html: article.contentHtml }} />
@@ -87,7 +94,27 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
 
       <footer className="space-y-4 border-t-2 border-zinc-200 pt-6">
-        {article.source && <p className="text-sm text-zinc-600"><strong>Fonte:</strong> {article.source}</p>}
+        {article.sources?.length ? (
+          <div className="text-sm text-zinc-600">
+            <strong>{article.sources.length > 1 ? "Fontes:" : "Fonte:"}</strong>
+            <ul className="mt-1 list-disc space-y-1 pl-5">
+              {article.sources.map((source) => (
+                <li key={source.url}>
+                  <a
+                    href={source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-amber-700 underline decoration-2 underline-offset-2 hover:text-ink"
+                  >
+                    {source.nome}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          article.source && <p className="text-sm text-zinc-600"><strong>Fonte:</strong> {article.source}</p>
+        )}
         {article.tags.length > 0 && (
           <p className="flex flex-wrap gap-2">
             {article.tags.map((t) => <span key={t} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold">#{t}</span>)}

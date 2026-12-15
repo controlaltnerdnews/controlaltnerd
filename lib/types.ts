@@ -6,6 +6,11 @@ export interface Category {
   count?: number;
 }
 
+export interface ArticleSource {
+  nome: string;
+  url: string;
+}
+
 export interface Article {
   id: number | string;
   slug: string;
@@ -15,12 +20,14 @@ export interface Article {
   contentHtml: string;
   imageUrl?: string;
   imageAlt?: string;
+  imageCredit?: string;
   author: string;
   categories: Category[];
   tags: string[];
   publishedAt: string;
   updatedAt?: string;
   source?: string;
+  sources?: ArticleSource[];
   isRumor?: boolean;
   youtubeUrl?: string;
   relatedSlugs?: string[];

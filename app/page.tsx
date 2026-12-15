@@ -5,7 +5,7 @@ import NewsletterForm from "@/components/NewsletterForm";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import SectionHeading from "@/components/SectionHeading";
 import { CATEGORIES, SITE_NAME, SITE_SLOGAN, SITE_URL, formatDate } from "@/lib/site";
-import { getArticles, getEpisodes, getLaunches, isWordPressConfigured } from "@/lib/wordpress";
+import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
@@ -29,13 +29,6 @@ export default async function HomePage() {
   return (
     <div className="py-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-
-      {!isWordPressConfigured && (
-        <p className="mb-6 rounded-2xl border-2 border-ink bg-brand px-4 py-3 text-sm font-bold">
-          Modo demonstração: o WordPress ainda não está conectado, então as matérias abaixo são exemplos de layout
-          claramente rotulados. Ao conectar o painel, as notícias reais substituem os exemplos automaticamente.
-        </p>
-      )}
 
       {hero && (
         <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
@@ -88,7 +81,10 @@ export default async function HomePage() {
             <ul className="space-y-4">
               {launches.slice(0, 4).map((l) => (
                 <li key={l.slug} className="border-b border-zinc-200 pb-3 last:border-0">
-                  <p className="font-black leading-snug">{l.title}</p>
+                  <p className="flex flex-wrap items-center gap-2 font-black leading-snug">
+                    <span>{l.title}</span>
+                    {l.isDemo && <DemoBadge />}
+                  </p>
                   <p className="mt-1 text-xs uppercase text-zinc-500">
                     {[l.type, l.platform, l.date ? formatDate(l.date) : "Data a confirmar"].filter(Boolean).join(" · ")}
                   </p>

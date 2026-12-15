@@ -1,12 +1,14 @@
-import { DEMO_ARTICLES, DEMO_EPISODES, DEMO_LAUNCHES } from "./demo-data";
+import { DEMO_LAUNCHES, LOCAL_EPISODES } from "./demo-data";
+import { LOCAL_ARTICLES } from "./local-articles";
 import { CATEGORIES, stripHtml } from "./site";
 import type { Article, Category, Episode, Launch } from "./types";
 
 /**
  * Integração com o WordPress headless via REST API.
  * Configure NEXT_PUBLIC_WORDPRESS_API_URL, ex.: https://cms.seudominio.com.br/wp-json
- * Sem configuração (ou se a API falhar), o portal usa o conteúdo de
- * demonstração claramente rotulado — o build nunca quebra por isso.
+ * Sem configuração (ou se a API falhar/não tiver posts), as matérias usam
+ * o fallback local aprovado em lib/local-articles.ts. Quando a API retorna
+ * posts, eles prevalecem. Lançamentos sem API continuam exemplos rotulados.
  */
 
 const API = (process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "").replace(/\/$/, "");
@@ -96,14 +98,17 @@ function mapPost(post: WpPost): Article {
 
 export async function getArticles(limit = 24): Promise<Article[]> {
   const posts = await wpFetch<WpPost[]>(`/wp/v2/posts?per_page=${limit}&_embed=1`);
-  if (!posts?.length) return DEMO_ARTICLES;
+  if (!posts?.length) return LOCAL_ARTICLES;
   return posts.map(mapPost);
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
   const posts = await wpFetch<WpPost[]>(`/wp/v2/posts?slug=${encodeURIComponent(slug)}&_embed=1`);
   if (posts?.length) return mapPost(posts[0]);
-  return DEMO_ARTICLES.find((a) => a.slug === slug) ?? null;
+  // Se a API respondeu (mesmo vazia), ela é a fonte da verdade para o slug.
+  // O fallback local entra apenas sem WordPress configurado ou com falha da API.
+  if (posts) return null;
+  return LOCAL_ARTICLES.find((a) => a.slug === slug) ?? null;
 }
 
 export async function getArticlesByCategory(slug: string): Promise<Article[]> {
@@ -116,7 +121,7 @@ export async function getArticlesByCategory(slug: string): Promise<Article[]> {
       if (posts) return posts.map(mapPost);
     }
   }
-  return DEMO_ARTICLES.filter((a) => a.categories.some((c) => c.slug === slug));
+  return LOCAL_ARTICLES.filter((a) => a.categories.some((c) => c.slug === slug));
 }
 
 export async function searchArticles(query: string): Promise<Article[]> {
@@ -127,10 +132,12 @@ export async function searchArticles(query: string): Promise<Article[]> {
   );
   if (posts) return posts.map(mapPost);
   const lower = q.toLowerCase();
-  return DEMO_ARTICLES.filter(
+  return LOCAL_ARTICLES.filter(
     (a) =>
       a.title.toLowerCase().includes(lower) ||
+      a.subtitle?.toLowerCase().includes(lower) ||
       a.excerpt.toLowerCase().includes(lower) ||
+      a.tags.some((tag) => tag.toLowerCase().includes(lower)) ||
       a.categories.some((c) => c.name.toLowerCase().includes(lower)),
   );
 }
@@ -168,7 +175,7 @@ export async function getLaunches(): Promise<Launch[]> {
 
 export async function getEpisodes(): Promise<Episode[]> {
   const items = await wpFetch<WpPost[]>(`/wp/v2/episodios?per_page=50&_embed=1`);
-  if (!items?.length) return DEMO_EPISODES;
+  if (!items?.length) return LOCAL_EPISODES;
   return items.map((item) => ({
     id: item.id,
     slug: item.slug,
