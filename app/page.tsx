@@ -11,9 +11,33 @@ import { getPopularArticles } from "@/lib/views";
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
-  const [hero, ...rest] = articles;
-  const latest = rest.slice(0, 6);
-  const popular = await getPopularArticles(articles, 5);
+  // Regra editorial (Lufe, 2026-12-15): Curiosidades (e Quiz) nunca são o
+  // destaque da home. O hero e o topo das "Últimas notícias" priorizam as
+  // notícias quentes do dia — mais visualizadas primeiro, depois as mais
+  // recentes — e as curiosidades vêm depois das notícias do dia, seguindo
+  // normalmente nas listagens.
+  const evergreenSlugs = new Set(["curiosidades", "quiz"]);
+  const isEvergreen = (a: (typeof articles)[number]) =>
+    a.categories.some((c) => evergreenSlugs.has(c.slug));
+  const byRecency = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const withViews = await getPopularArticles(articles, articles.length);
+  const viewsBySlug = new Map(withViews.map(({ article, views }) => [article.slug, views]));
+  const popular = withViews.slice(0, 5);
+  const hero = byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
+  const heroDay = hero?.publishedAt.slice(0, 10);
+  const rest = byRecency.filter((a) => a.slug !== hero?.slug);
+  const hotToday = rest
+    .filter((a) => !isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay)
+    .sort(
+      (a, b) =>
+        (viewsBySlug.get(b.slug) ?? 0) - (viewsBySlug.get(a.slug) ?? 0) ||
+        b.publishedAt.localeCompare(a.publishedAt),
+    );
+  const evergreenToday = rest.filter(
+    (a) => isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay,
+  );
+  const older = rest.filter((a) => a.publishedAt.slice(0, 10) !== heroDay);
+  const latest = [...hotToday, ...evergreenToday, ...older].slice(0, 6);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
