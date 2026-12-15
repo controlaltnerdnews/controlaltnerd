@@ -28,9 +28,9 @@ export default function AboutPage() {
 
       <section className="mt-10 grid gap-6 md:grid-cols-3" aria-label="Equipe">
         {[
-          { name: "Bruno", role: "Apresentador do podcast e redação do Instagram." },
-          { name: "Dani", role: "Fundador e participante do podcast." },
-          { name: "Lufe", role: "Fundador, participante do podcast e editor-chefe do portal." },
+          { name: "Bruno", role: "Cofundador, apresentador do podcast e redação do Instagram." },
+          { name: "Dani", role: "Cofundador e participante do podcast." },
+          { name: "Lufe", role: "Cofundador, participante do podcast e editor-chefe do portal." },
         ].map((person) => (
           <article key={person.name} className="rounded-2xl border-2 border-ink bg-brand p-6 shadow-hard">
             <h2 className="font-display text-3xl uppercase">{person.name}</h2>
