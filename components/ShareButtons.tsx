@@ -145,7 +145,7 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
           {l.name}
         </a>
       ))}
-      <button type="button" className={buttonClass} onClick={shareStory} aria-label="Compartilhar nos stories do Instagram">
+      <button type="button" className={buttonClass} onClick={shareStory} aria-label="Compartilhar no Instagram">
         Stories
       </button>
       <button type="button" className={buttonClass} onClick={copyLink} aria-live="polite">
