@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     images: [{ url: "/images/logo.jpg", alt: "Logo CTRL+ALT+NERD" }],
   },
   twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_SLOGAN, images: ["/images/logo.jpg"] },
+  icons: { icon: "/icon.png?v=20261215", apple: "/apple-icon.png?v=20261215" },
   robots: { index: true, follow: true },
   verification: { google: "WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA" },
 };
