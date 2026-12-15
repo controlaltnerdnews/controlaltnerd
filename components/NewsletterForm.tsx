@@ -1,38 +1,22 @@
-"use client";
-
-import { useRef, useState } from "react";
-import { submitForm } from "@/lib/formsubmit-client";
-
-type State = { status: "idle" | "sending" | "ok" | "error"; message?: string };
-
+/**
+ * Newsletter via Buttondown (conta ctrl_alt_nerd).
+ *
+ * Usa o form HTML padrão documentado pelo Buttondown
+ * (POST https://buttondown.com/api/emails/embed-subscribe/ctrl_alt_nerd,
+ * campo `email` + hidden `embed=1`), sem fetch: o CAPTCHA e a página de
+ * confirmação do Buttondown precisam seguir a resposta do serviço.
+ * A confirmação abre em nova aba para a pessoa não sair do portal;
+ * o Buttondown pode ainda enviar um e-mail de confirmação (double opt-in).
+ */
 export default function NewsletterForm() {
-  const [state, setState] = useState<State>({ status: "idle" });
-  const startedAt = useRef(Date.now());
-
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const form = new FormData(e.currentTarget);
-    const email = String(form.get("email") || "").trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      setState({ status: "error", message: "Digite um e-mail válido." });
-      return;
-    }
-    // Honeypot + tempo mínimo: robôs veem sucesso, mas nada é enviado.
-    if (String(form.get("website") || "").trim() || Date.now() - startedAt.current < 2000) {
-      setState({ status: "ok", message: "Inscrição registrada. Bem-vindo(a)!" });
-      return;
-    }
-    setState({ status: "sending" });
-    const result = await submitForm(
-      { type: "newsletter", email, _replyto: email },
-      "Nova inscrição na newsletter — CTRL+ALT+NERD",
-    );
-    if (result.ok) setState({ status: "ok", message: "Inscrição registrada. Bem-vindo(a) ao CTRL+ALT+NERD!" });
-    else setState({ status: "error", message: result.message });
-  }
-
   return (
-    <form onSubmit={onSubmit} className="mt-4" noValidate>
+    <form
+      action="https://buttondown.com/api/emails/embed-subscribe/ctrl_alt_nerd"
+      method="post"
+      target="_blank"
+      rel="noopener"
+      className="mt-4"
+    >
       <div className="flex flex-col gap-2 sm:flex-row">
         <label htmlFor="newsletter-email" className="sr-only">Seu e-mail</label>
         <input
@@ -40,20 +24,22 @@ export default function NewsletterForm() {
           name="email"
           type="email"
           required
-          placeholder="Seu melhor e-mail" autoComplete="email" aria-describedby={state.message ? "newsletter-feedback" : undefined}
+          placeholder="Seu melhor e-mail"
+          autoComplete="email"
+          aria-describedby="newsletter-feedback"
           className="w-full rounded-full border-2 border-ink px-4 py-3 text-ink outline-none"
         />
-        {/* Honeypot anti-spam: campo invisível para humanos */}
-        <input name="website" type="text" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-        <button type="submit" disabled={state.status === "sending"} className="whitespace-nowrap rounded-full bg-ink px-6 py-3 font-black uppercase text-brand disabled:opacity-60">
-          {state.status === "sending" ? "Enviando..." : "Assinar grátis"}
+        <input type="hidden" name="embed" value="1" />
+        <button
+          type="submit"
+          className="whitespace-nowrap rounded-full bg-ink px-6 py-3 font-black uppercase text-brand"
+        >
+          Assinar grátis
         </button>
       </div>
-      {state.message && (
-        <p id="newsletter-feedback" role="status" aria-live="polite" className={`mt-3 text-sm font-bold ${state.status === "ok" ? "text-green-800" : "text-red-700"}`}>
-          {state.message}
-        </p>
-      )}
+      <p id="newsletter-feedback" className="mt-3 text-sm font-bold text-ink/80">
+        A confirmação abre em uma nova aba e pode chegar um e-mail para você confirmar a inscrição.
+      </p>
     </form>
   );
 }
