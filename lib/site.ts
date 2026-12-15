@@ -2,7 +2,7 @@ import type { Category } from "./types";
 
 export const SITE_NAME = "CTRL+ALT+NERD";
 export const SITE_SLOGAN = "Cultura pop sem precisar reiniciar";
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://ctrlaltnerd.vercel.app").replace(/\/$/, "");
 export const SPOTIFY_SHOW_URL = "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h";
 export const SPOTIFY_EMBED_URL = "https://open.spotify.com/embed/show/7b6c82H9hRwRsrf5YpxS7h?utm_source=generator&theme=0";
 
