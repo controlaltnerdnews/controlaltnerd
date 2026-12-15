@@ -47,4 +47,12 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "copias-piratas-youtube-podcasts-megaphone-denuncia": { credit: "Imagem: divulgação Megaphone/Spotify", alt: "Logo do Megaphone by Spotify sobre fundo roxo" },
   "publicidade-audio-online-cresce-2027-warc": { credit: "Imagem: Podnews/WARC", alt: "Foto aérea de estrada com a palavra SLOW, ilustrando previsão da WARC para publicidade" },
   "rupert-grint-narra-ilha-do-tesouro-podcast-noiser": { credit: "Imagem: divulgação Noiser via Podnews", alt: "Rupert Grint usando fones de ouvido em estúdio de gravação" },
+  "narnia-sobrinho-do-mago-novo-trailer-netflix-estreia-cinemas": { credit: "Imagem: divulgação/Netflix", alt: "Aslan de juba colorida em paisagem de Nárnia em cena do novo trailer oficial" },
+  "the-sticks-netflix-trailer-estreia-fevereiro-2027": { credit: "Imagem: divulgação/Netflix", alt: "Michelle Monaghan como Harper Sullivan em foto de divulgação de The Sticks" },
+  "divinity-larian-gameplay-pax-east-2027": { credit: "Imagem: divulgação/Larian Studios", alt: "Arte oficial de Divinity com o logo do jogo e Swen Vincke de armadura" },
+  "absolute-flash-25-dc-marco-wally-west": { credit: "Imagem: divulgação/DC Comics, arte de Dexter Soy", alt: "Wally West correndo cercado de raios amarelos na capa variante de Absolute Flash #25" },
+  "digimon-crest-azul-anuncio-trailer-estreia-abril-2027": { credit: "Imagem: divulgação/© Akiyoshi Hongo, Fuji TV, Toei Animation", alt: "Visual principal de Digimon Crest Azul com Aochika, Doppelmon e alunos da Academia Tsukuyomi" },
+  "crystal-lake-renovada-2-temporada-peacock": { credit: "Imagem: divulgação/Peacock e A24", alt: "Arte oficial de Crystal Lake com Pam Voorhees e o logo da série do Peacock" },
+  "winamp-beta-novo-player-deezer-sem-algoritmo": { credit: "Imagem: divulgação/Winamp", alt: "Telas do novo aplicativo do Winamp em celulares, com playlists e rádios" },
+  "apple-podcasts-video-app-apple-tv": { credit: "Imagem: divulgação/Apple", alt: "Episódio em vídeo do Apple Podcasts exibido em tablet e celulares" },
 };

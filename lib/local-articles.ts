@@ -28,6 +28,327 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
+    "slug": "narnia-sobrinho-do-mago-novo-trailer-netflix-estreia-cinemas",
+    "categorySlug": "filmes",
+    "title": "Nárnia: O Sobrinho do Mago ganha novo trailer com Aslan de Meryl Streep e data nos cinemas do Brasil",
+    "subtitle": "Filme de Greta Gerwig estreia nos cinemas brasileiros em 11 de fevereiro de 2027 e só chega à Netflix em 2 de abril",
+    "excerpt": "O novo trailer oficial de Nárnia: O Sobrinho do Mago mostra o nascimento do mundo criado por Aslan, a voz de Meryl Streep e confirma a janela exclusiva nos cinemas antes da Netflix.",
+    "paragraphs": [
+      "A Netflix divulgou nesta terça-feira (15) o novo trailer oficial de Nárnia: O Sobrinho do Mago, adaptação dirigida e roteirizada por Greta Gerwig, de Barbie. O vídeo, publicado no canal Netflix Brasil, é o material mais completo do filme até agora e mostra o momento em que Aslan canta Nárnia à existência, com montanhas, prados e o famoso poste de luz surgindo diante dos protagonistas. É também a primeira vez que ouvimos a voz de Meryl Streep como o leão.",
+      "O filme adapta o livro de C. S. Lewis publicado em 1955, a história de origem da saga, anterior a O Leão, a Feiticeira e o Guarda-Roupa — e é a primeira vez que esse volume ganha uma adaptação para as telas. David McKenna vive Digory Kirke e Beatrice Campbell é Polly Plummer, as duas crianças que, por causa dos experimentos do tio André (Daniel Craig), atravessam mundos com anéis mágicos, despertam Jadis (Emma Mackey), a futura Feiticeira Branca, e testemunham a criação de Nárnia. Carey Mulligan interpreta a mãe de Digory, e Ciarán Hinds narra a história como o Digory mais velho.",
+      "O trailer aposta numa versão coral de You Can't Always Get What You Want, dos Rolling Stones, e mistura a Londres dos anos 1950 — Gerwig deslocou a ação do livro, originalmente ambientado em 1900 — com o Bosque Entre os Mundos e o mundo moribundo de Charn. Jadis aparece de armadura espelhada e já em visual azul-gelo, antecipando a transformação na Feiticeira Branca, e o fechamento traz animais falantes na neve e o voo sobre Nárnia nas costas de Fledge, o cavalo alado.",
+      "O lançamento foge do padrão da Netflix: o filme terá janela exclusiva de cinema de pelo menos 49 dias, algo inédito para a plataforma. No Brasil, a estreia acontece em 11 de fevereiro de 2027, com distribuição da Sony Pictures, incluindo salas IMAX, após sessões antecipadas em IMAX a partir de 10 de fevereiro. Só depois, em 2 de abril de 2027, Nárnia: O Sobrinho do Mago entra no catálogo da Netflix. Ou seja: quem quiser ver a criação de Nárnia na tela grande vai precisar ir ao cinema primeiro."
+    ],
+    "tags": [
+      "Nárnia",
+      "Netflix",
+      "Greta Gerwig",
+      "Meryl Streep",
+      "trailer",
+      "cinema"
+    ],
+    "sources": [
+      {
+        "nome": "Omelete — novo trailer e estreia brasileira",
+        "url": "https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
+      },
+      {
+        "nome": "O Vício — pôster oficial e datas",
+        "url": "https://ovicio.com.br/narnia-o-sobrinho-do-mago-ganha-novo-trailer-magico-com-aslan-de-meryl-streep-assista/"
+      },
+      {
+        "nome": "What's on Netflix — trailer, elenco e datas por território",
+        "url": "https://www.whats-on-netflix.com/news/narnia-the-magicians-nephew-gets-full-trailer-ahead-of-february-2027-theatrical-release/"
+      },
+      {
+        "nome": "People — sinopse oficial e voz de Meryl Streep",
+        "url": "https://people.com/meryl-streep-narnia-the-magicians-nephew-trailer-12381908"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "narnia-sobrinho-do-mago-novo-trailer-netflix-estreia-cinemas",
+    "imageAlt": "Aslan de juba colorida em paisagem de Nárnia em cena do novo trailer oficial",
+    "publishedAt": "2026-12-15T15:52:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3nLsQ3cWthU"
+  },
+  {
+    "slug": "the-sticks-netflix-trailer-estreia-fevereiro-2027",
+    "categorySlug": "series",
+    "title": "The Sticks: Netflix lança trailer da série de hóquei com Michelle Monaghan e produção de Shawn Levy",
+    "subtitle": "Drama esportivo em 8 episódios estreia em 4 de fevereiro de 2027, com todos os capítulos de uma vez",
+    "excerpt": "A Netflix divulgou o primeiro trailer oficial de The Sticks, série em que Michelle Monaghan assume o time de hóquei do marido após uma tragédia, com produção executiva de Shawn Levy, de Stranger Things.",
+    "paragraphs": [
+      "A Netflix lançou nesta terça-feira (15) o primeiro trailer oficial de The Sticks, nova série dramática ambientada numa cidadezinha de Minnesota obcecada por hóquei. Junto com o vídeo, a plataforma confirmou a data de estreia: 4 de fevereiro de 2027, com os 8 episódios liberados de uma só vez. O título brasileiro ainda não foi divulgado.",
+      "Na trama, uma tragédia abala o time colegial Grizzlies e mata seu treinador. A viúva dele, Harper Sullivan (Michelle Monaghan), decide assumir o comando da equipe que o marido construiu e guia um grupo de jovens atletas por uma temporada marcada por luto, amor e rivalidade. O trailer mostra o memorial improvisado à beira da estrada, a decisão de Harper e pitadas de segredos e romance entre os jogadores.",
+      "A série foi criada por Nick Naveda e tem produção executiva de Shawn Levy, Dan Levine e Robert Atwood, da 21 Laps Entertainment — a mesma de Stranger Things. Bridget Bedard é a showrunner, e Trey Edward Shults dirige metade dos episódios. O elenco traz ainda Émilie Bierre, Logan Marshall-Green como o treinador falecido e Scott Bakula como o treinador Brody Hansen.",
+      "Naveda contou ao Tudum, blog da Netflix, que a história nasce da própria experiência de crescer numa cidade pequena dominada pelo esporte e de perder o pai no primeiro ano do ensino médio, citando Friday Night Lights como referência. Levy, por sua vez, afirmou não estar tão envolvido emocionalmente com uma série da 21 Laps desde Stranger Things — um bom sinal para quem procura o próximo drama para maratonar em fevereiro."
+    ],
+    "tags": [
+      "The Sticks",
+      "Netflix",
+      "Michelle Monaghan",
+      "Shawn Levy",
+      "série",
+      "trailer"
+    ],
+    "sources": [
+      {
+        "nome": "Teen Vogue — trailer, estreia e elenco",
+        "url": "https://www.teenvogue.com/story/netflix-the-sticks-everything-you-need-to-know"
+      },
+      {
+        "nome": "The Futon Critic — release oficial da Netflix",
+        "url": "http://thefutoncritic.com/video/2026/12/15/video-the-sticks-official-trailer-netflix-326515/20261215netflix05/"
+      },
+      {
+        "nome": "A.V. Club — leitura do trailer",
+        "url": "https://www.avclub.com/the-sticks-netflix-trailer-premiere-date"
+      },
+      {
+        "nome": "Vital Thrills — data, produção e fotos oficiais",
+        "url": "https://www.vitalthrills.com/the-sticks-premiere-date-and-trailer-revealed/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "the-sticks-netflix-trailer-estreia-fevereiro-2027",
+    "imageAlt": "Michelle Monaghan como Harper Sullivan em foto de divulgação de The Sticks",
+    "publishedAt": "2026-12-15T15:51:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=pD9SPUJ-kWk"
+  },
+  {
+    "slug": "divinity-larian-gameplay-pax-east-2027",
+    "categorySlug": "games",
+    "title": "Divinity, novo RPG da Larian, terá primeira gameplay ao vivo na PAX East 2027",
+    "subtitle": "Sessão de 90 minutos sem edição acontece em 22 de abril de 2027, em Boston, com transmissão online",
+    "excerpt": "A Larian Studios anunciou que a primeira apresentação de gameplay de Divinity, seu próximo RPG depois de Baldur's Gate 3, será ao vivo e sem cortes na PAX East 2027.",
+    "paragraphs": [
+      "A Larian Studios anunciou na segunda-feira (14), no vídeo Divinity – Community Update #1, que a primeira apresentação de gameplay de Divinity acontecerá na PAX East, em Boston, no dia 22 de abril de 2027. A feira vai de 22 a 25 de abril, e a sessão do estúdio será transmitida online para quem não estiver por lá.",
+      "O formato é ousado: serão 90 minutos de jogo ao vivo, sem edição. Nas palavras do fundador e diretor Swen Vincke, nada de trailers ou truques — o público presente ainda poderá influenciar as decisões tomadas durante a partida. No estande da Larian, visitantes verão a portas fechadas versões alternativas da mesma gameplay, mostrando como escolhas diferentes mudam o desenrolar da história.",
+      "Vincke também elevou a expectativa ao afirmar que Divinity deve eclipsar Baldur's Gate 3 em praticamente todos os aspectos, com uma quantidade de escolhas e consequências que faz o jogo anterior parecer linear. Para isso, o estúdio passou de 600 pessoas, ganhou um novo estúdio de captura de performance, uma nova engine e equipes dedicadas de RPG de mesa e narrativa.",
+      "Divinity é o próximo RPG da criadora de Baldur's Gate 3 e Divinity: Original Sin 2, ambientado em Rivellon e com combate por turnos, revelado com um teaser cinematográfico no The Game Awards 2025. Por enquanto, não há data de lançamento, plataformas nem preço anunciados — a gameplay de abril deve ser o primeiro passo para responder essas perguntas."
+    ],
+    "tags": [
+      "Divinity",
+      "Larian Studios",
+      "PAX East",
+      "RPG",
+      "Baldur's Gate 3"
+    ],
+    "sources": [
+      {
+        "nome": "Polygon — anúncio da gameplay na PAX East",
+        "url": "https://www.polygon.com/divinity-larian-studios-pax-east-2027-reveal/"
+      },
+      {
+        "nome": "GameSpot — promessas de Swen Vincke",
+        "url": "https://www.gamespot.com/articles/after-ai-controversy-divinity-dev-promises-a-big-gameplay-reveal-and-so-many-new-ideas/"
+      },
+      {
+        "nome": "Capsule Computers — release da Larian na íntegra",
+        "url": "https://www.capsulecomputers.com.au/2026/12/larian-studios-announces-divinity-gameplay-reveal-for-pax-east-2027/"
+      },
+      {
+        "nome": "RPG Site — detalhes do anúncio",
+        "url": "https://www.rpgsite.net/news/21947-divinity-gameplay-showcase-new-larian-studios-game-pax-east"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "divinity-larian-gameplay-pax-east-2027",
+    "imageAlt": "Arte oficial de Divinity com o logo do jogo e Swen Vincke de armadura",
+    "publishedAt": "2026-12-15T15:50:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=auLNxjs8-ME"
+  },
+  {
+    "slug": "absolute-flash-25-dc-marco-wally-west",
+    "categorySlug": "quadrinhos",
+    "title": "DC anuncia Absolute Flash #25, edição-marco que pode transformar Wally West em monstro",
+    "subtitle": "Número especial de 40 páginas chega às comic shops em 17 de março de 2027, com Jeff Lemire e Nick Robles",
+    "excerpt": "A DC detalhou Absolute Flash #25, edição de aniversário em que Wally West desce ao Still Point e enfrenta o pesadelo do que pode se tornar.",
+    "paragraphs": [
+      "A DC anunciou nesta terça-feira (15) os detalhes de Absolute Flash #25, a edição-marco do velocista do Universo Absolute, que chega às comic shops norte-americanas em 17 de março de 2027. A equipe criativa segue a mesma do título: roteiro de Jeff Lemire, arte de Nick Robles, cores de Adriano Lucas e letras de Tom Napolitano.",
+      "Na sinopse oficial, Wally West desce às profundezas do Still Point e enfrenta os momentos mais sombrios da própria vida, perseguido pelo pesadelo do que pode se tornar. Num futuro potencial, ele precisa responder à pergunta central da edição: será o herói que sempre sonhou ser ou o monstro responsável pela destruição do mundo?",
+      "Lemire afirmou, no comunicado da DC, que considera o número 25 a melhor edição de Absolute Flash até agora. Segundo o roteirista, a história amarra os fios das 24 primeiras edições, entrega o clímax emocional da jornada de Wally desde a estreia e ainda prepara o futuro do título com grandes revelações e viradas.",
+      "A edição especial terá 40 páginas e custará US$ 5,99 nos Estados Unidos, com variantes em card stock, uma versão glow-in-the-dark e uma capa Showcase foil wraparound de Dexter Soy, além de artes de Francis Manapul, Javi Fernández e uma variante conectada de Dan Mora que pareia com Absolute Green Lantern #25. Os títulos da trindade inicial da linha Absolute já passaram pela edição 25, e em abril de 2027 a minissérie Absolute Justice reúne os heróis desse universo. Ainda não há anúncio de publicação no Brasil."
+    ],
+    "tags": [
+      "Absolute Flash",
+      "DC Comics",
+      "Wally West",
+      "Jeff Lemire",
+      "quadrinhos"
+    ],
+    "sources": [
+      {
+        "nome": "ComicsBeat — anúncio e capas da edição 25",
+        "url": "https://www.comicsbeat.com/absolute-flash-25-announced/"
+      },
+      {
+        "nome": "Comic Book Club — release da DC e fala de Lemire",
+        "url": "https://comicbookclublive.com/2026/12/15/absolute-flash-25-first-look-writer-jeff-lemire-teases-our-best-issue/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "absolute-flash-25-dc-marco-wally-west",
+    "imageAlt": "Wally West correndo cercado de raios amarelos na capa variante de Absolute Flash #25",
+    "publishedAt": "2026-12-15T15:49:00-03:00"
+  },
+  {
+    "slug": "digimon-crest-azul-anuncio-trailer-estreia-abril-2027",
+    "categorySlug": "animes",
+    "title": "Digimon Crest Azul é anunciado com trailer: nova série estreia em abril de 2027",
+    "subtitle": "11ª série de TV da franquia celebra 30 anos e, pela primeira vez, se passa numa escola de Tamers",
+    "excerpt": "A Toei Animation anunciou Digimon Crest Azul com trailer, visual principal, elenco e equipe; a estreia está marcada para 4 de abril de 2027 no Japão.",
+    "paragraphs": [
+      "A Toei Animation anunciou nesta terça-feira (15) Digimon Crest Azul, nova série de TV da franquia, com primeiro trailer, visual principal, elenco de voz e equipe revelados de uma vez. É a 11ª série televisiva de Digimon e marca os 30 anos da marca, criada em 1997. A estreia está marcada para 4 de abril de 2027, aos domingos de manhã na Fuji TV e outras emissoras japonesas.",
+      "Pela primeira vez, uma série de Digimon se passa numa escola: a Academia Privada de Tamers Tsukuyomi, fundada pelas Quatro Grandes Casas Nobres, cujas linhagens carregam Brasões capazes de evoluir Digimon. O protagonista é Aochika Utsugi, aluno transferido com um misterioso quinto Brasão, ao lado do parceiro Doppelmon. Eles entram no dormitório mais fraco, o dos Cavaleiros, e miram o posto de aluno número 1, a Primeira Estrela.",
+      "O elenco anunciado traz Reiji Kawashima como Aochika, Marina Inoue como Doppelmon, Shion Wakayama como Kasumi Shidare — colega que não consegue evoluir o próprio parceiro — e Saori Hayami como Tobinemon. A direção é de Toshinori Watanabe, de Tokyo Ghoul:re, com composição de série de Toshiaki Sato, design de personagens de Aki Minamino e música de Taro Umebayashi. A produção reúne Fuji TV, Yomiko Advertising e Toei Animation.",
+      "A revelação encerrou uma campanha misteriosa: um teaser divulgado no dia 12 escondia em código binário a informação de que a série se passaria numa escola. Digimon Crest Azul sucede Digimon Beatbreak, encerrada em setembro de 2026 após 49 episódios. A Toei Animation Brasil divulgou o teaser por aqui, mas ainda não há confirmação de streaming, dublagem ou número de episódios para o público brasileiro."
+    ],
+    "tags": [
+      "Digimon",
+      "Digimon Crest Azul",
+      "Toei Animation",
+      "anime",
+      "trailer"
+    ],
+    "sources": [
+      {
+        "nome": "Anime Corner — trailer, visual, equipe e elenco",
+        "url": "https://animecorner.me/new-digimon-anime-reveals-first-trailer-visual-staff-and-cast-ahead-of-april-2027-premiere/"
+      },
+      {
+        "nome": "O Vício — anúncio para abril de 2027",
+        "url": "https://ovicio.com.br/digimon-crest-azul-novo-anime-da-franquia-e-anunciado-para-abril-de-2027/"
+      },
+      {
+        "nome": "JBox — novo anime anunciado",
+        "url": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "digimon-crest-azul-anuncio-trailer-estreia-abril-2027",
+    "imageAlt": "Visual principal de Digimon Crest Azul com Aochika, Doppelmon e alunos da Academia Tsukuyomi",
+    "publishedAt": "2026-12-15T15:48:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4"
+  },
+  {
+    "slug": "crystal-lake-renovada-2-temporada-peacock",
+    "categorySlug": "terror",
+    "title": "Crystal Lake é renovada: prelúdio de Sexta-Feira 13 ganha 2ª temporada no Peacock",
+    "subtitle": "Série da A24 com Linda Cardellini somou 2,2 bilhões de minutos assistidos e volta com teaser de renovação",
+    "excerpt": "O Peacock renovou Crystal Lake, série prelúdio de Sexta-Feira 13 produzida pela A24, para a segunda temporada, cerca de dois meses após a estreia.",
+    "paragraphs": [
+      "O Peacock renovou Crystal Lake para a segunda temporada. O anúncio, feito na segunda-feira (14) com um teaser oficial de renovação, chega cerca de dois meses depois da estreia da série prelúdio de Sexta-Feira 13, produzida pela A24. No vídeo, Pam Voorhees ri e avisa: estas florestas são nossas agora, com uma figura misteriosa ao fundo.",
+      "A primeira temporada estreou em 15 de outubro de 2026 com 8 episódios, trazendo Linda Cardellini como Pamela Voorhees, a mãe de Jason, sob o comando do criador e showrunner Brad Caleb Kane. Segundo o Peacock, a série acumulou 2,2 bilhões de minutos assistidos, sendo 1,3 bilhão só nos primeiros 11 dias — a quarta série original roteirizada mais vista da história da plataforma.",
+      "Lisa Katz, presidente de conteúdo roteirizado da NBC e do Peacock, elogiou o equilíbrio da produção entre slasher, drama de personagem e mistério. Kane já havia dito, em entrevista anterior à estreia, que uma eventual segunda temporada seria consideravelmente mais brutal e exploraria outros cantos de Nova Jersey em meados dos anos 1970, aprofundando coadjuvantes como Ralph, Levon e Dorf — intenção do showrunner, ainda não sinopse oficial.",
+      "Por enquanto, o Peacock não divulgou data de estreia, número de episódios nem elenco completo da nova temporada, e a exibição no Brasil também não foi confirmada. Para os fãs de Jason, fica a certeza de que o acampamento Crystal Lake reabre — e de que Pam Voorhees ainda tem muita história para contar antes da máscara de hóquei entrar em cena."
+    ],
+    "tags": [
+      "Crystal Lake",
+      "Sexta-Feira 13",
+      "Peacock",
+      "A24",
+      "terror",
+      "Linda Cardellini"
+    ],
+    "sources": [
+      {
+        "nome": "Entertainment Weekly — renovação e planos do showrunner",
+        "url": "https://ew.com/crystal-lake-season-2-considerably-more-brutal-12223753"
+      },
+      {
+        "nome": "Polygon — confirmação oficial da 2ª temporada",
+        "url": "https://www.polygon.com/crystal-lake-season-2-officially-confirmed/"
+      },
+      {
+        "nome": "Bleeding Cool — anúncio do Peacock",
+        "url": "https://bleedingcool.com/tv/crystal-lake-season-2-set-peacock-renews-friday-the-13th-prequel/"
+      },
+      {
+        "nome": "Estação Nerd — renovação em português",
+        "url": "https://estacaonerd.com/crystal-lake-2-temporada-renovada/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "crystal-lake-renovada-2-temporada-peacock",
+    "imageAlt": "Arte oficial de Crystal Lake com Pam Voorhees e o logo da série do Peacock",
+    "publishedAt": "2026-12-15T15:47:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Za1_PDrnS_Y"
+  },
+  {
+    "slug": "winamp-beta-novo-player-deezer-sem-algoritmo",
+    "categorySlug": "tecnologia",
+    "title": "Winamp está de volta: beta do novo player abre com skins clássicas, streaming da Deezer e zero algoritmo",
+    "subtitle": "Primeira leva tem 4.000 vagas em Windows, macOS, Linux, iOS e Android; beta aberto chega no 1º trimestre de 2027",
+    "excerpt": "O Winamp abriu o beta privado do novo player, com visual clássico de skins, catálogo da Deezer via Winamp Music e a promessa de não empurrar recomendações por algoritmo.",
+    "paragraphs": [
+      "Ele voltou de verdade. O Winamp abriu nesta terça-feira (15) o beta privado do novo Winamp Player, como havia anunciado em novembro. A primeira leva tem 4.000 vagas, diante da forte demanda da comunidade, e os testadores selecionados recebem um link pessoal para baixar o player em Windows, macOS, Linux, iOS e Android.",
+      "Quem entrou no beta já tem acesso ao Winamp Music, serviço de assinatura desenvolvido com a Deezer, que abre o catálogo musical global completo da parceira. Planos e preços ainda não foram divulgados e só serão apresentados no lançamento oficial, com a promessa de um modelo diferente dos do mercado. A estreia do serviço deve acontecer em cerca de 10 países e depois passar de 30 — a lista ainda não foi nomeada, então a disponibilidade no Brasil segue sem confirmação.",
+      "O apelo é pura nostalgia com propósito: o usuário escolhe entre a interface contemporânea e o visual clássico com as skins que fizeram o Winamp lendário desde 1997. E o manifesto é claro — o player não empurra recomendações e não usa algoritmos; quem decide o que ouvir é você. O app ainda reúne num só lugar arquivos locais, rádio, podcasts e streaming.",
+      "Novas levas de convites serão enviadas nas próximas semanas, as inscrições seguem abertas no site do beta e a versão aberta para todo mundo está prevista para o primeiro trimestre de 2027. O Winamp clássico, usado por quase 40 milhões de pessoas por mês, continua disponível e também receberá as novidades numa atualização futura. Para quem montava playlist na mão e trocava skin toda semana, é um retorno com gosto de casa."
+    ],
+    "tags": [
+      "Winamp",
+      "Deezer",
+      "streaming",
+      "música",
+      "beta",
+      "nostalgia"
+    ],
+    "sources": [
+      {
+        "nome": "Business Wire — comunicado oficial da abertura do beta",
+        "url": "https://www.businesswire.com/news/home/20261215243549/en/Winamp-Opens-the-Beta-of-Its-New-Player-as-Planned-and-Unveils-Winamp-Music-Its-Subscription-Service"
+      },
+      {
+        "nome": "Winamp Group — anúncio do player e do Winamp Music",
+        "url": "https://winamp-group.com/news/winamp-unveils-the-new-winamp-player-and-launches-winamp-music-its-streaming-offer"
+      },
+      {
+        "nome": "Digital Music News — cobertura do retorno com a Deezer",
+        "url": "https://www.digitalmusicnews.com/2026/11/30/winamp-gets-a-new-lease-on-life-with-deezer/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "winamp-beta-novo-player-deezer-sem-algoritmo",
+    "imageAlt": "Telas do novo aplicativo do Winamp em celulares, com playlists e rádios",
+    "publishedAt": "2026-12-15T15:46:00-03:00"
+  },
+  {
+    "slug": "apple-podcasts-video-app-apple-tv",
+    "categorySlug": "podcast",
+    "title": "Podcast na TV: episódios em vídeo do Apple Podcasts chegam ao app Apple TV",
+    "subtitle": "Atualizações 27.3 liberam o recurso em Apple TV 4K, iPhone, iPad, Mac e CarPlay; ranking de vídeo ainda não inclui o Brasil",
+    "excerpt": "Com as atualizações de software 27.3, dá para descobrir e assistir aos episódios em vídeo do Apple Podcasts dentro do app Apple TV, levando o formato para a tela grande da sala.",
+    "paragraphs": [
+      "O podcast em vídeo ganhou a tela grande da sala. Com as atualizações de software 27.3, lançadas gratuitamente na segunda-feira (14), os episódios em vídeo do Apple Podcasts passaram a poder ser descobertos e assistidos dentro do app Apple TV — em Apple TV 4K, iPhone, iPad, Mac e até em veículos com CarPlay, segundo a Apple Newsroom.",
+      "É mais um movimento da guerra do podcast em vídeo entre YouTube, Spotify e Apple. Ao levar os episódios filmados para o app de TV, a Apple coloca os programas lado a lado com séries e filmes, no lugar onde o público já está acostumado a assistir. Em 2027, o recurso também deve chegar a dispositivos de terceiros compatíveis, como smart TVs.",
+      "A novidade vem acompanhada de um ranking Top Video Shows no Apple Podcasts, para destacar o que está popular em vídeo. Por enquanto, ele está disponível apenas em Austrália, Canadá, França, Irlanda, Nova Zelândia, Reino Unido e Estados Unidos — o Brasil ficou fora da lista inicial, o que limita a descoberta de programas em vídeo por aqui neste primeiro momento.",
+      "Para criadores, o recado é claro: gravar em vídeo deixou de ser diferencial e virou requisito de distribuição. Quem produz podcast — incluindo a gente, aqui do CTRL+ALT+NERD — precisa pensar cada episódio também como programa de TV, com cenário, enquadramento e cortes que funcionem na tela grande. A disputa pela atenção do ouvinte agora acontece no sofá."
+    ],
+    "tags": [
+      "Apple Podcasts",
+      "Apple TV",
+      "podcast em vídeo",
+      "Apple",
+      "streaming"
+    ],
+    "sources": [
+      {
+        "nome": "Apple Newsroom — atualizações 27.3 e vídeo no app Apple TV",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+      },
+      {
+        "nome": "Podnews — histórico do vídeo no Apple Podcasts",
+        "url": "https://podnews.net/article/video-apple-podcasts-details"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "apple-podcasts-video-app-apple-tv",
+    "imageAlt": "Episódio em vídeo do Apple Podcasts exibido em tablet e celulares",
+    "publishedAt": "2026-12-15T15:45:00-03:00"
+  },
+  {
     "slug": "dunesday-chegou-duna-parte-tres-e-vingadores-doutor-destino-disputam-a-mesma-semana",
     "categorySlug": "filmes",
     "title": "Dunesday chegou: Duna: Parte Três e Vingadores: Doutor Destino disputam a mesma semana",
