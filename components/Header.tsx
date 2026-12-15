@@ -5,7 +5,7 @@ import { CATEGORIES, SITE_SLOGAN } from "@/lib/site";
 export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-ink text-white shadow-lg">
-      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3">
         <Link href="/" className="flex items-center gap-3" aria-label="CTRL+ALT+NERD — página inicial">
           <Image src="/images/logo.jpg" alt="Logo CTRL+ALT+NERD" width={52} height={52} className="rounded-xl" priority />
           <span className="leading-none">
@@ -13,7 +13,7 @@ export default function Header() {
             <span className="mt-1 hidden text-xs text-zinc-300 sm:block">{SITE_SLOGAN}</span>
           </span>
         </Link>
-        <form action="/busca" method="get" className="ml-auto flex w-full max-w-xs items-center" role="search">
+        <form action="/busca" method="get" className="order-3 flex w-full items-center sm:order-none sm:ml-auto sm:w-auto sm:max-w-xs sm:flex-1" role="search">
           <label htmlFor="busca-topo" className="sr-only">Buscar notícias</label>
           <input
             id="busca-topo"

@@ -18,7 +18,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <h1 className="font-display text-4xl uppercase">Busca</h1>
       <form action="/busca" method="get" role="search" className="mt-6 flex max-w-2xl">
         <label htmlFor="busca-pagina" className="sr-only">Termo de busca</label>
-        <input id="busca-pagina" name="q" type="search" defaultValue={query} placeholder="Filme, série, game, episódio..." className="w-full rounded-l-full border-2 border-ink px-5 py-3 outline-none focus:border-brand-dark" />
+        <input id="busca-pagina" name="q" type="search" defaultValue={query} placeholder="Filme, série, game, episódio..." className="min-w-0 flex-1 rounded-l-full border-2 border-ink px-5 py-3 outline-none focus:border-brand-dark" />
         <button type="submit" className="rounded-r-full bg-ink px-6 py-3 font-black uppercase text-brand">Buscar</button>
       </form>
 

@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-body { background: #fff; color: #0a0a0a; }
+body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 
 .article-body { font-size: 1.125rem; line-height: 1.8; color: #27272a; }
 .article-body p { margin: 1.25rem 0; }
@@ -16,3 +16,6 @@ body { background: #fff; color: #0a0a0a; }
 .article-body ol { list-style: decimal; }
 .article-body blockquote { border-left: 6px solid #ffd400; padding-left: 1rem; font-style: italic; margin: 1.5rem 0; }
 .article-body iframe { max-width: 100%; border-radius: 1rem; }
+
+.article-body { overflow-wrap: break-word; }
+.article-body iframe { width: 100%; }

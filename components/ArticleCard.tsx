@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SafeImage from "@/components/SafeImage";
 import Link from "next/link";
 import { formatDate } from "@/lib/site";
 import type { Article } from "@/lib/types";
@@ -6,12 +6,13 @@ import type { Article } from "@/lib/types";
 export function CoverArt({ article, large = false }: { article: Article; large?: boolean }) {
   if (article.imageUrl) {
     return (
-      <Image
+      <SafeImage
         src={article.imageUrl}
         alt={article.imageAlt || article.title}
         width={large ? 1200 : 640}
         height={large ? 675 : 360}
         className="h-full w-full object-cover"
+        sizes={large ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
       />
     );
   }

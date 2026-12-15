@@ -22,7 +22,7 @@ export default function AboutPage() {
       </header>
 
       <figure className="mt-8 overflow-hidden rounded-3xl border-2 border-ink shadow-hard">
-        <Image src="/images/equipe.jpg" alt="Equipe do CTRL+ALT+NERD em ilustração" width={1600} height={900} className="w-full object-cover" priority />
+        <Image src="/images/equipe.jpg" alt="Equipe do CTRL+ALT+NERD em ilustração" width={1600} height={900} className="aspect-video w-full object-cover" sizes="(max-width: 1280px) 100vw, 1280px" priority />
         <figcaption className="bg-ink px-5 py-3 text-sm text-zinc-300">A equipe do CTRL+ALT+NERD: Lufe, Gil e Dani.</figcaption>
       </figure>
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import SafeImage from "@/components/SafeImage";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import { SITE_URL, SPOTIFY_SHOW_URL, formatDate } from "@/lib/site";
 import { getEpisodes } from "@/lib/wordpress";
@@ -45,8 +45,8 @@ export default async function PodcastPage() {
         <div className="grid gap-6 md:grid-cols-2">
           {episodes.map((ep) => (
             <article key={ep.slug} className="flex gap-4 rounded-2xl border-2 border-ink bg-white p-5 shadow-hard">
-              <Image src={ep.imageUrl || "/images/logo.jpg"} alt={`Capa do episódio ${ep.number || ""}`} width={112} height={112} className="h-28 w-28 shrink-0 rounded-2xl object-cover" />
-              <div>
+              <SafeImage src={ep.imageUrl || "/images/logo.jpg"} alt={`Capa do episódio ${ep.number || ""}`} width={112} height={112} className="h-20 w-20 shrink-0 rounded-2xl object-cover sm:h-28 sm:w-28" sizes="112px" />
+              <div className="min-w-0">
                 {ep.number && <p className="text-xs font-black uppercase text-amber-700">Episódio {ep.number}</p>}
                 <h3 className="mt-1 font-black leading-snug">{ep.title}</h3>
                 <p className="mt-2 line-clamp-3 text-sm text-zinc-600">{ep.description}</p>

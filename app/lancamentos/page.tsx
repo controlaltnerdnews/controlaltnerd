@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import SafeImage from "@/components/SafeImage";
 import { DemoBadge } from "@/components/ArticleCard";
 import { formatDate } from "@/lib/site";
 import { getLaunches } from "@/lib/wordpress";
@@ -23,9 +23,9 @@ export default async function LaunchesPage() {
         {launches.map((l) => (
           <article key={l.slug} className="overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard">
             {l.imageUrl ? (
-              <Image src={l.imageUrl} alt={l.title} width={640} height={400} className="aspect-[16/10] w-full object-cover" />
+              <SafeImage src={l.imageUrl} alt={l.title} width={640} height={360} className="aspect-video w-full object-cover" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
             ) : (
-              <div className="flex aspect-[16/10] items-end bg-[linear-gradient(135deg,#0A0A0A,#3F3F46)] p-5">
+              <div className="flex aspect-video items-end bg-[linear-gradient(135deg,#0A0A0A,#3F3F46)] p-5">
                 <span className="font-display text-3xl uppercase text-brand">{l.type || "Lançamento"}</span>
               </div>
             )}
