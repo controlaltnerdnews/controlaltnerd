@@ -76,7 +76,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "isRumor": false,
     "imageSlug": "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america",
     "imageAlt": "Chris Evans como Capitão América segurando o escudo em imagem de divulgação da Marvel",
-    "publishedAt": "2026-12-15T20:51:59-03:00"
+    "publishedAt": "2026-12-15T20:14:00-03:00"
   },
   {
     "slug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
@@ -110,7 +110,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "isRumor": false,
     "imageSlug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
     "imageAlt": "Doutor Destino de capuz e máscara de metal em imagem de divulgação de Vingadores: Doutor Destino",
-    "publishedAt": "2026-12-15T20:14:00-03:00"
+    "publishedAt": "2026-12-15T20:51:59-03:00"
   },
   {
     "slug": "mayor-of-kingstown-temporada-final-trailer-paramount-plus",
