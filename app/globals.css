@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: #fff; color: #0a0a0a; }
+
+.article-body { font-size: 1.125rem; line-height: 1.8; color: #27272a; }
+.article-body p { margin: 1.25rem 0; }
+.article-body h2 { font-size: 1.75rem; font-weight: 900; line-height: 1.25; margin: 2rem 0 0.75rem; color: #0a0a0a; }
+.article-body h3 { font-size: 1.375rem; font-weight: 900; margin: 1.75rem 0 0.5rem; color: #0a0a0a; }
+.article-body a { color: #92400e; font-weight: 700; text-decoration: underline; }
+.article-body img { border-radius: 1rem; margin: 1.5rem auto; max-width: 100%; height: auto; }
+.article-body ul, .article-body ol { margin: 1rem 0 1rem 1.5rem; }
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body blockquote { border-left: 6px solid #ffd400; padding-left: 1rem; font-style: italic; margin: 1.5rem 0; }
+.article-body iframe { max-width: 100%; border-radius: 1rem; }

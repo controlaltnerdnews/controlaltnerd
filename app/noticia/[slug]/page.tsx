@@ -1,0 +1,109 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import AdSlot from "@/components/AdSlot";
+import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
+import ShareButtons from "@/components/ShareButtons";
+import { SITE_NAME, SITE_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
+import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
+
+export async function generateStaticParams() {
+  const articles = await getArticles(50);
+  return articles.map((a) => ({ slug: a.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const article = await getArticleBySlug(slug);
+  if (!article) return { title: "Matéria não encontrada" };
+  const description = article.subtitle || article.excerpt;
+  return {
+    title: article.title,
+    description,
+    openGraph: {
+      type: "article",
+      title: article.title,
+      description,
+      publishedTime: article.publishedAt,
+      modifiedTime: article.updatedAt,
+      authors: [article.author],
+      images: article.imageUrl ? [{ url: article.imageUrl, alt: article.imageAlt || article.title }] : [{ url: "/images/logo.jpg" }],
+    },
+    twitter: { card: "summary_large_image", title: article.title, description },
+  };
+}
+
+export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const article = await getArticleBySlug(slug);
+  if (!article) notFound();
+  const related = await getRelatedArticles(article);
+  const embed = youtubeEmbedUrl(article.youtubeUrl);
+  const url = `${SITE_URL}/noticia/${article.slug}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: article.title,
+    description: article.subtitle || article.excerpt,
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt || article.publishedAt,
+    author: { "@type": "Person", name: article.author },
+    publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logo.jpg` } },
+    mainEntityOfPage: url,
+    image: article.imageUrl ? [article.imageUrl] : [`${SITE_URL}/images/logo.jpg`],
+  };
+
+  return (
+    <article className="mx-auto max-w-4xl py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <div className="flex flex-wrap items-center gap-2 text-xs font-black uppercase">
+        {article.categories.map((c) => (
+          <Link key={c.slug} href={`/categoria/${c.slug}`} className="rounded bg-brand px-2 py-1 text-ink">{c.name}</Link>
+        ))}
+        {article.isRumor && <span className="rounded bg-red-600 px-2 py-1 text-white">Rumor — não confirmado</span>}
+        {article.isDemo && <DemoBadge />}
+      </div>
+      <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">{article.title}</h1>
+      {article.subtitle && <p className="mt-4 text-xl text-zinc-600">{article.subtitle}</p>}
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y-2 border-zinc-200 py-4 text-sm text-zinc-600">
+        <p>Por <strong className="text-ink">{article.author}</strong> · {formatDate(article.publishedAt)}
+          {article.updatedAt && article.updatedAt !== article.publishedAt ? ` · Atualizado em ${formatDate(article.updatedAt)}` : ""}
+        </p>
+        <ShareButtons title={article.title} url={url} />
+      </div>
+
+      <figure className="mt-6 aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
+        <CoverArt article={article} large />
+      </figure>
+
+      <div className="article-body" dangerouslySetInnerHTML={{ __html: article.contentHtml }} />
+
+      {embed && (
+        <div className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">
+          <iframe title="Vídeo relacionado à matéria" src={embed} className="h-full w-full" loading="lazy" allowFullScreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
+        </div>
+      )}
+
+      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
+
+      <footer className="space-y-4 border-t-2 border-zinc-200 pt-6">
+        {article.source && <p className="text-sm text-zinc-600"><strong>Fonte:</strong> {article.source}</p>}
+        {article.tags.length > 0 && (
+          <p className="flex flex-wrap gap-2">
+            {article.tags.map((t) => <span key={t} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold">#{t}</span>)}
+          </p>
+        )}
+        <ShareButtons title={article.title} url={url} />
+      </footer>
+
+      {related.length > 0 && (
+        <section aria-label="Matérias relacionadas" className="mt-12">
+          <h2 className="mb-5 border-b-4 border-ink pb-2 font-display text-2xl uppercase">Leia também</h2>
+          <div className="grid gap-6 sm:grid-cols-3">
+            {related.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          </div>
+        </section>
+      )}
+    </article>
+  );
+}

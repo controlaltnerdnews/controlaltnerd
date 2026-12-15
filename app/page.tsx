@@ -1,0 +1,146 @@
+import Link from "next/link";
+import AdSlot from "@/components/AdSlot";
+import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
+import NewsletterForm from "@/components/NewsletterForm";
+import PodcastEmbed from "@/components/PodcastEmbed";
+import SectionHeading from "@/components/SectionHeading";
+import { CATEGORIES, SITE_NAME, SITE_SLOGAN, SITE_URL, formatDate } from "@/lib/site";
+import { getArticles, getEpisodes, getLaunches, isWordPressConfigured } from "@/lib/wordpress";
+
+export default async function HomePage() {
+  const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
+  const [hero, ...rest] = articles;
+  const latest = rest.slice(0, 6);
+  const popular = articles.slice(0, 5);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    slogan: SITE_SLOGAN,
+    url: SITE_URL,
+    inLanguage: "pt-BR",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${SITE_URL}/busca?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  };
+
+  return (
+    <div className="py-6">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      {!isWordPressConfigured && (
+        <p className="mb-6 rounded-2xl border-2 border-ink bg-brand px-4 py-3 text-sm font-bold">
+          Modo demonstração: o WordPress ainda não está conectado, então as matérias abaixo são exemplos de layout
+          claramente rotulados. Ao conectar o painel, as notícias reais substituem os exemplos automaticamente.
+        </p>
+      )}
+
+      {hero && (
+        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
+          <Link href={`/noticia/${hero.slug}`} className="block min-h-64 lg:min-h-full">
+            <CoverArt article={hero} large />
+          </Link>
+          <div className="flex flex-col justify-center p-6 sm:p-10">
+            <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
+              <span className="rounded bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
+              {hero.isRumor && <span className="rounded bg-red-600 px-2 py-1">Rumor</span>}
+              {hero.isDemo && <DemoBadge />}
+            </div>
+            <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">
+              <Link href={`/noticia/${hero.slug}`} className="hover:text-brand">{hero.title}</Link>
+            </h1>
+            <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
+            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)}</p>
+          </div>
+        </section>
+      )}
+
+      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME} />
+
+      <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
+        <section aria-label="Últimas notícias">
+          <SectionHeading title="Últimas notícias" />
+          <div className="grid gap-6 sm:grid-cols-2">
+            {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          </div>
+        </section>
+
+        <aside className="space-y-10">
+          <section aria-label="Mais populares" className="rounded-3xl bg-smoke p-5">
+            <SectionHeading title="Mais populares" />
+            <ol className="space-y-4">
+              {popular.map((a, i) => (
+                <li key={a.slug} className="flex gap-3">
+                  <span className="font-display text-3xl leading-none text-brand-dark">{i + 1}</span>
+                  <div>
+                    <Link href={`/noticia/${a.slug}`} className="font-black leading-snug hover:underline">{a.title}</Link>
+                    <p className="mt-1 text-xs uppercase text-zinc-500">{a.categories[0]?.name}{a.isDemo ? " · Demonstração" : ""}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <section aria-label="Próximos lançamentos" className="rounded-3xl border-2 border-ink p-5">
+            <SectionHeading title="Lançamentos" href="/lancamentos" />
+            <ul className="space-y-4">
+              {launches.slice(0, 4).map((l) => (
+                <li key={l.slug} className="border-b border-zinc-200 pb-3 last:border-0">
+                  <p className="font-black leading-snug">{l.title}</p>
+                  <p className="mt-1 text-xs uppercase text-zinc-500">
+                    {[l.type, l.platform, l.date ? formatDate(l.date) : "Data a confirmar"].filter(Boolean).join(" · ")}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </aside>
+      </div>
+
+      <section aria-label="Categorias" className="mt-14">
+        <SectionHeading title="Navegue por categoria" />
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+          {CATEGORIES.map((c) => (
+            <Link key={c.slug} href={`/categoria/${c.slug}`} className="rounded-2xl border-2 border-ink bg-brand p-5 shadow-hard transition hover:-translate-y-0.5 hover:bg-ink hover:text-brand">
+              <span className="font-display text-xl uppercase">{c.name}</span>
+              <span className="mt-2 block text-sm opacity-80">{c.description}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section aria-label="Podcast" className="mt-14 grid gap-8 rounded-3xl bg-ink p-6 text-white sm:p-10 lg:grid-cols-2">
+        <div>
+          <p className="text-xs font-black uppercase tracking-widest text-brand">Podcast</p>
+          <h2 className="mt-2 font-display text-3xl uppercase sm:text-4xl">Ouça o CTRL+ALT+NERD</h2>
+          <p className="mt-3 text-zinc-300">
+            Cultura pop em áudio, com Lufe e convidados. Dê o play aqui mesmo ou abra o acervo completo no Spotify.
+          </p>
+          {episodes[0] && (
+            <div className="mt-6 rounded-2xl bg-zinc-900 p-4">
+              <p className="text-xs font-black uppercase text-brand">Episódio em destaque</p>
+              <p className="mt-1 font-black">{episodes[0].title}</p>
+              <p className="mt-1 text-sm text-zinc-400">
+                {[episodes[0].participants, episodes[0].publishedAt ? formatDate(episodes[0].publishedAt) : ""].filter(Boolean).join(" · ")}
+              </p>
+            </div>
+          )}
+          <Link href="/podcast" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
+            Ver todos os episódios
+          </Link>
+        </div>
+        <PodcastEmbed />
+      </section>
+
+      <section aria-label="Newsletter" className="mt-14 rounded-3xl border-2 border-ink bg-brand p-6 shadow-hard sm:p-10">
+        <h2 className="font-display text-3xl uppercase">Receba o melhor da cultura pop</h2>
+        <p className="mt-2 max-w-2xl font-medium">
+          Assine a newsletter do CTRL+ALT+NERD e receba as principais notícias e episódios sem precisar reiniciar a caixa de entrada.
+        </p>
+        <div className="max-w-xl"><NewsletterForm /></div>
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,55 @@
+export interface Category {
+  id: number | string;
+  name: string;
+  slug: string;
+  description?: string;
+  count?: number;
+}
+
+export interface Article {
+  id: number | string;
+  slug: string;
+  title: string;
+  subtitle?: string;
+  excerpt: string;
+  contentHtml: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  author: string;
+  categories: Category[];
+  tags: string[];
+  publishedAt: string;
+  updatedAt?: string;
+  source?: string;
+  isRumor?: boolean;
+  youtubeUrl?: string;
+  relatedSlugs?: string[];
+  isDemo?: boolean;
+}
+
+export interface Launch {
+  id: number | string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  imageUrl?: string;
+  date?: string;
+  type?: string;
+  platform?: string;
+  category?: string;
+  isDemo?: boolean;
+}
+
+export interface Episode {
+  id: number | string;
+  slug: string;
+  title: string;
+  number?: string;
+  description: string;
+  imageUrl?: string;
+  participants?: string;
+  spotifyUrl?: string;
+  youtubeUrl?: string;
+  publishedAt?: string;
+  isDemo?: boolean;
+}
