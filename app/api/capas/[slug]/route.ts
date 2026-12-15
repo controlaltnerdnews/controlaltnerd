@@ -1,7 +1,13 @@
 import { COVER_IMAGES_BASE64 } from "@/lib/cover-images";
+import { COVER_IMAGES_1 } from "@/lib/cover-images-1";
+import { COVER_IMAGES_2 } from "@/lib/cover-images-2";
+import { COVER_IMAGES_3 } from "@/lib/cover-images-3";
+import { COVER_IMAGES_4 } from "@/lib/cover-images-4";
+
+const ALL_COVER_IMAGES = { ...COVER_IMAGES_BASE64, ...COVER_IMAGES_1, ...COVER_IMAGES_2, ...COVER_IMAGES_3, ...COVER_IMAGES_4 };
 
 export function generateStaticParams() {
-  return Object.keys(COVER_IMAGES_BASE64).map((slug) => ({ slug }));
+  return Object.keys(ALL_COVER_IMAGES).map((slug) => ({ slug }));
 }
 
 export async function GET(
@@ -9,7 +15,7 @@ export async function GET(
   { params }: { params: Promise<{ slug: string }> },
 ) {
   const { slug } = await params;
-  const base64 = COVER_IMAGES_BASE64[slug];
+  const base64 = ALL_COVER_IMAGES[slug];
   if (!base64) return new Response("Capa não encontrada", { status: 404 });
   return new Response(Buffer.from(base64, "base64"), {
     headers: {
