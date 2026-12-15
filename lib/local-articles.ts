@@ -28,6 +28,297 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
+    "slug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
+    "categorySlug": "filmes",
+    "title": "Vingadores: Doutor Destino tem quantas cenas pós-créditos? Depende da sala",
+    "subtitle": "Aviso de spoiler leve: salas Infinity Vision exibem uma cena a mais que as sessões comuns",
+    "excerpt": "Sem revelar o conteúdo: Vingadores: Doutor Destino tem um momento antes dos créditos do elenco em todas as sessões e uma cena final exclusiva das salas Infinity Vision.",
+    "paragraphs": [
+      "Aviso de spoiler leve: esta matéria fala apenas da quantidade e da posição das cenas ligadas aos créditos de Vingadores: Doutor Destino, sem descrever o que acontece nelas. Com as primeiras sessões brasileiras marcadas para a madrugada de quarta-feira (16), a dúvida clássica dos filmes da Marvel ganhou uma resposta um pouco diferente do habitual.",
+      "Segundo o Omelete, que afirma ter recebido a confirmação da Disney, o filme traz um primeiro momento logo após o encerramento da história, antes mesmo de os nomes do elenco subirem na tela. Essa sequência aparece em todas as exibições, inclusive nas salas comuns — ou seja, nada de levantar da poltrona assim que a tela escurecer.",
+      "A diferença está no fim de tudo: quem assistir numa sala com o selo Infinity Vision verá ainda uma segunda cena, exibida depois de todos os créditos. Nas sessões convencionais, esse momento final não é mostrado. O Critical Hits também noticiou a cena extra exclusiva do formato, reforçando a mesma contagem: dois momentos nas salas Infinity Vision, um nas demais.",
+      "O Infinity Vision é o selo de qualidade de imagem e som criado para o lançamento, num cenário em que as salas IMAX ficaram com Duna: Parte Três. Na prática, a escolha da sala muda a experiência: para ver tudo o que a Marvel preparou, confira se a sua sessão tem o selo — e fique até o último nome dos créditos. Vingadores: Doutor Destino, dirigido por Anthony e Joe Russo e com Robert Downey Jr. como o vilão, estreia nos cinemas brasileiros em 16 de dezembro."
+    ],
+    "tags": [
+      "Vingadores: Doutor Destino",
+      "Marvel",
+      "cenas pós-créditos",
+      "Infinity Vision",
+      "cinema"
+    ],
+    "sources": [
+      {
+        "nome": "Omelete — quantas cenas e confirmação da Disney",
+        "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-quantas-cenas-pos-creditos-infinity-vision"
+      },
+      {
+        "nome": "Critical Hits — cena extra exclusiva em salas Infinity Vision",
+        "url": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-cena-extra-exclusiva-em-salas-infinity-vision/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
+    "imageAlt": "Doutor Destino de capuz e máscara de metal em imagem de divulgação de Vingadores: Doutor Destino",
+    "publishedAt": "2026-12-15T20:14:00-03:00"
+  },
+  {
+    "slug": "mayor-of-kingstown-temporada-final-trailer-paramount-plus",
+    "categorySlug": "series",
+    "title": "Mayor of Kingstown ganha trailer da temporada final e estreia em janeiro no Paramount+",
+    "subtitle": "Quinta e última temporada terá oito episódios a partir de 15 de janeiro de 2027",
+    "excerpt": "A Paramount+ divulgou o trailer oficial da temporada final de Mayor of Kingstown, com Jeremy Renner de volta como Mike McLusky e estreia marcada para 15 de janeiro de 2027.",
+    "paragraphs": [
+      "A Paramount+ divulgou nesta terça-feira (15) o trailer oficial e a arte principal da quinta e última temporada de Mayor of Kingstown. A despedida da série de Taylor Sheridan e Hugh Dillon estreia em 15 de janeiro de 2027, exclusivamente no Paramount+, com oito episódios.",
+      "Jeremy Renner retorna como Mike McLusky, o homem que mantém o equilíbrio precário entre polícia, gangues e o sistema prisional da cidade. A nova temporada parte das consequências da morte de Tracy e da busca de Mike e Kyle por vingança contra Merle Callahan — enquanto o agente do FBI Russell Hardy, vivido por David Morse, chega a Kingstown atrás de Callahan e ameaça expor os segredos de Mike.",
+      "O elenco final reúne ainda Edie Falco, Laura Benanti, Hugh Dillon, Taylor Handley, Tobi Bamtefa e Derek Webster, com os retornos de Necar Zadegan, Nichole Galicia e Lennie James. Dave Erickson segue como showrunner da produção.",
+      "Para quem acompanha a série desde 2021, o trailer promete fechar o arco de Mike do jeito que Kingstown sempre tratou seus personagens: sem saída limpa. Resta saber se o prefeito sem cargo da cidade mais violenta da TV sobrevive à própria despedida."
+    ],
+    "tags": [
+      "Mayor of Kingstown",
+      "Paramount+",
+      "Jeremy Renner",
+      "Taylor Sheridan",
+      "série",
+      "trailer"
+    ],
+    "sources": [
+      {
+        "nome": "People — trailer e estreia da temporada final",
+        "url": "https://people.com/jeremy-renner-mayor-of-kingstown-final-season-trailer-12382192"
+      },
+      {
+        "nome": "BroadwayWorld — anúncio da Paramount+",
+        "url": "https://www.broadwayworld.com/bwwtv/article/MAYOR-OF-KINGSTOWN-Final-Season-Trailer-Released-by-Paramount-20261215"
+      },
+      {
+        "nome": "JoBlo — trailer da 5ª temporada",
+        "url": "https://www.joblo.com/mayor-of-kingstown-season-5-trailer/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "mayor-of-kingstown-temporada-final-trailer-paramount-plus",
+    "imageAlt": "Jeremy Renner como Mike McLusky em imagem do trailer oficial da temporada final de Mayor of Kingstown",
+    "publishedAt": "2026-12-15T20:13:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DH3KVpOz_tw"
+  },
+  {
+    "slug": "demon-slayer-mobile-kengeki-anuncio-2027",
+    "categorySlug": "games",
+    "title": "Demon Slayer anuncia seu primeiro jogo mobile original, com batalhas 4 contra 1",
+    "subtitle": "Kengeki chega a iOS e Android na primavera de 2027 no hemisfério norte, com pré-registro já aberto",
+    "excerpt": "A Aniplex anunciou Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, RPG de ação gratuito em que quatro caçadores enfrentam um jogador no papel de demônio.",
+    "paragraphs": [
+      "A Aniplex anunciou nesta terça-feira (15) Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, o primeiro jogo mobile original da franquia. O lançamento mundial está previsto para a primavera de 2027 no hemisfério norte, para iOS e Android, com desenvolvimento e operação da GungHo Online Entertainment.",
+      "Kengeki será um RPG de ação free-to-play, com compras opcionais dentro do aplicativo. O modo principal coloca quatro caçadores de demônios contra um jogador controlando um demônio, num formato assimétrico que combina com a dinâmica da obra. Também haverá missões cooperativas para até quatro jogadores.",
+      "Entre uma batalha e outra, os jogadores poderão circular por uma área social chamada Town, com avatar personalizável e os Demon Slayer Pals, versões em boneco de corda dos personagens. O pré-registro já está aberto na App Store e no Google Play, e um teste fechado de rede acontece no Japão de 14 a 17 de janeiro de 2027.",
+      "O anúncio encerra uma longa espera: o projeto retoma o jogo revelado originalmente em 2020 como Keppuu Kengeki Royale, adiado e esquecido por anos. Datas exibidas em algumas lojas devem ser tratadas como provisórias — por enquanto, a janela oficial é a primavera de 2027."
+    ],
+    "tags": [
+      "Demon Slayer",
+      "Kimetsu no Yaiba",
+      "mobile",
+      "Aniplex",
+      "GungHo",
+      "jogo"
+    ],
+    "sources": [
+      {
+        "nome": "Anime News Network — anúncio e janela de lançamento",
+        "url": "https://www.animenewsnetwork.com/news/2026-12-15/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-launches-on-ios-android-in-spring-2027/.244812"
+      },
+      {
+        "nome": "Gematsu — detalhes do jogo",
+        "url": "https://www.gematsu.com/2026/12/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-launches-in-spring-2027"
+      },
+      {
+        "nome": "Game Rant — anúncio do jogo mobile",
+        "url": "https://gamerant.com/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-2027/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "demon-slayer-mobile-kengeki-anuncio-2027",
+    "imageAlt": "Arte do trailer de anúncio de Demon Slayer Mobile: Kengeki com caçadores em batalha",
+    "publishedAt": "2026-12-15T20:12:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=moQ9pXDx3Oo"
+  },
+  {
+    "slug": "demolidor-700-homenagem-frank-miller-peach-momoko",
+    "categorySlug": "quadrinhos",
+    "title": "Demolidor #700 terá homenagem a Frank Miller e história inédita com Peach Momoko",
+    "subtitle": "Edição especial chega às comic shops em 17 de março de 2027 e republica a estreia de Elektra",
+    "excerpt": "A Marvel detalhou Daredevil #700, edição-marco com virada para Elektra, tributo a Frank Miller e a republicação de Daredevil #168.",
+    "paragraphs": [
+      "A Marvel detalhou nesta terça-feira (15) Daredevil #700, edição especial maior que o normal que celebra o marco do Homem sem Medo e chega às comic shops norte-americanas em 17 de março de 2027. A história principal, de Stephanie Phillips e Lee Garbett, traz uma virada para Elektra: ela assume um novo papel no Universo Marvel, abrindo uma cisão que muda para sempre sua relação com Matt Murdock.",
+      "O coração da edição é a homenagem a Frank Miller, o criador mais associado ao Demolidor, morto recentemente. Miller volta em uma história com arte de Peach Momoko, repetindo a parceria de Amazing Spider-Man #1000. Momoko contou que conheceu Miller há apenas um ano e que ele lhe confiou histórias que ainda queria contar — e que ela se sente na obrigação de desenhá-las direito.",
+      "A edição ainda traz um tributo ao legado de Miller e a republicação de Daredevil (1964) #168, a primeira edição que ele escreveu e desenhou e que apresentou Elektra ao mundo. Completam o time Genndy Tartakovsky, de Samurai Jack, e Ann Nocenti ao lado de Phillips e Klaus Janson, numa história que traz de volta uma figura-chave da mitologia do herói.",
+      "As capas incluem a arte panorâmica de Garbett e variantes de Mark Chiarello, David Mack, Bill Sienkiewicz, John Romita Jr. e Paul Smith. Ainda não há anúncio de publicação no Brasil, mas, pelo peso do material, é questão de tempo até a edição aparecer por aqui."
+    ],
+    "tags": [
+      "Demolidor",
+      "Daredevil",
+      "Frank Miller",
+      "Peach Momoko",
+      "Marvel",
+      "quadrinhos"
+    ],
+    "sources": [
+      {
+        "nome": "Marvel — anúncio oficial de Daredevil #700",
+        "url": "https://www.marvel.com/articles/comics/daredevil-700-milestone-issue-variant-covers"
+      },
+      {
+        "nome": "ComicsBeat — tributo a Frank Miller e capas",
+        "url": "https://www.comicsbeat.com/daredevil-700-frank-miller-tribute/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "demolidor-700-homenagem-frank-miller-peach-momoko",
+    "imageAlt": "Capa panorâmica de Lee Garbett para Daredevil #700 com Demolidor e Elektra",
+    "publishedAt": "2026-12-15T20:11:00-03:00"
+  },
+  {
+    "slug": "spring-storm-and-monster-anime-2027-teaser",
+    "categorySlug": "animes",
+    "title": "Spring Storm and Monster: mangá shoujo de sucesso ganha anime para 2027 com primeiro teaser",
+    "subtitle": "Adaptação da Seven Arcs traz Reina Ueda e Koki Uchiyama nos papéis principais",
+    "excerpt": "Haru no Arashi to Monster, de Miyuki Mitsubachi, vai virar anime de TV em 2027; o ultra teaser já está no ar no canal oficial da KADOKAWA.",
+    "paragraphs": [
+      "O mangá Haru no Arashi to Monster, de Miyuki Mitsubachi, publicado na revista Hana to Yume, da Hakusensha, vai ganhar adaptação em anime de TV em 2027, com o título internacional Spring Storm and Monster. O anúncio veio acompanhado de um ultra teaser e do visual principal da produção.",
+      "A animação fica com o estúdio Seven Arcs, com direção de Kosaku Taniguchi, roteiro e composição de série de Yukie Sugawara e design de personagens de Nozomi Kawano. Reina Ueda dubla a protagonista Ranko Haruno, e Koki Uchiyama vive Kaya Amamine, retornando ao papel que já interpretou no drama em áudio da obra.",
+      "A trama acompanha Ranko, uma colegial que só quer passar despercebida, cuja vida vira de cabeça para baixo quando Kaya, filho do novo marido da mãe, entra para a família. O mangá soma 12 volumes e mais de 4,8 milhões de cópias em circulação, um dos sucessos recentes do shoujo.",
+      "Por enquanto, não há temporada exata, canal, número de episódios nem confirmação de streaming ou dublagem para o Brasil. O teaser oficial, publicado no canal da KADOKAWA no YouTube, já dá o tom da adaptação — e você confere aqui na matéria."
+    ],
+    "tags": [
+      "Spring Storm and Monster",
+      "anime",
+      "shoujo",
+      "Seven Arcs",
+      "teaser"
+    ],
+    "sources": [
+      {
+        "nome": "ORICON News — anúncio do anime",
+        "url": "https://us.oricon-group.com/news/9636/"
+      },
+      {
+        "nome": "FuranSu Japon — estreia, equipe e elenco",
+        "url": "https://furansujapon.com/pt/spring-storm-and-monster-anime-data-de-estreia/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "spring-storm-and-monster-anime-2027-teaser",
+    "imageAlt": "Visual principal de Spring Storm and Monster com Kaya Amamine em primeiro plano",
+    "publishedAt": "2026-12-15T20:10:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-j59bOzNeuU"
+  },
+  {
+    "slug": "catch-a-killer-trailer-serial-killer-classicos-terror",
+    "categorySlug": "terror",
+    "title": "Catch a Killer: fã de terror caça serial killer que recria mortes dos clássicos",
+    "subtitle": "Filme de Teddy Grennan estreia no MovieSphere+ em 22 de dezembro, nos Estados Unidos",
+    "excerpt": "No trailer oficial de Catch a Killer, um especialista em limpeza de cenas de crime usa o repertório de filmes de terror para prever o próximo alvo de um assassino.",
+    "paragraphs": [
+      "E se o seu conhecimento de filmes de terror fosse a única forma de parar um serial killer? É a premissa de Catch a Killer, novo horror de Teddy Grennan, de Ravage, que ganhou trailer oficial e estreia no streaming MovieSphere+ em 22 de dezembro de 2026, nos Estados Unidos, após uma passagem discreta pelo lançamento digital no outono norte-americano.",
+      "Na trama, Otto, vivido por Sam Brooks, é um ex-aspirante a detetive que virou especialista em limpeza de cenas de crime. Ao perceber que um assassino está recriando mortes inspiradas em clássicos do terror, ele tenta prever o próximo alvo ao lado da namorada grávida, Lex, interpretada por Tu Morrow.",
+      "O elenco traz ainda Joshua Leonard, de A Bruxa de Blair, como o detetive do caso — e o trailer brinca com isso: Otto cita o filme, e o personagem responde que nunca viu. O longa tem 82 minutos, classificação R nos Estados Unidos e passou por festivais como Salem Horror Fest e FilmQuest, vencendo o prêmio do público no Nashville Film Festival.",
+      "Por enquanto, não há distribuidora nem data anunciadas para o Brasil. Para os fãs de terror meta, daqueles que reconhecem cada referência, fica o trailer oficial no canal da Lionsgate aqui na matéria."
+    ],
+    "tags": [
+      "Catch a Killer",
+      "terror",
+      "trailer",
+      "MovieSphere+",
+      "serial killer"
+    ],
+    "sources": [
+      {
+        "nome": "Bloody Disgusting — trailer e estreia",
+        "url": "https://bloody-disgusting.com/movie/3978399/catch-a-killer-trailer/"
+      },
+      {
+        "nome": "Horror Society — ficha técnica e lançamento",
+        "url": "https://www.horrorsociety.com/2026/12/15/trailer-for-catch-a-killer-streaming-on-moviesphere-on-prime-video-december-22nd/"
+      },
+      {
+        "nome": "OutLoud! Culture — premissa do filme",
+        "url": "https://outloudculture.com/2026/12/15/trailer-catch-a-killer-what-if-your-horror-movie-obsession-was-the-only-thing-that-could-stop-a-serial-killer/"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "catch-a-killer-trailer-serial-killer-classicos-terror",
+    "imageAlt": "Cena do trailer oficial de Catch a Killer em clima de suspense",
+    "publishedAt": "2026-12-15T20:09:00-03:00",
+    "youtubeUrl": "https://www.youtube.com/watch?v=vskksYVXFHs"
+  },
+  {
+    "slug": "biblioteca-nacional-ia-brasileira-portugues-acervo",
+    "categorySlug": "tecnologia",
+    "title": "Biblioteca Nacional vai alimentar IA brasileira em português com mais de 3 milhões de documentos",
+    "subtitle": "Protocolo entre FBN, ABIN e LNCC aposta em soberania digital, mas ainda sem prazo de lançamento",
+    "excerpt": "A Fundação Biblioteca Nacional, a ABIN e o LNCC assinaram protocolo para criar uma inteligência artificial em língua portuguesa a partir do acervo público brasileiro.",
+    "paragraphs": [
+      "A Fundação Biblioteca Nacional, a ABIN e o Laboratório Nacional de Computação Científica assinaram um protocolo de intenções para criar uma inteligência artificial brasileira em língua portuguesa. O anúncio oficial foi publicado nesta terça-feira (15), um dia depois da assinatura na sede da ABIN, em Brasília.",
+      "A matéria-prima é o acervo da Biblioteca Nacional: mais de 3 milhões de documentos de livre acesso, incluindo mais de 8 mil títulos de periódicos digitalizados, dentro de um acervo total com mais de 10 milhões de itens. A divisão de tarefas prevê a Biblioteca entrando com o conteúdo, enquanto LNCC e ABIN desenvolvem em conjunto a tecnologia de software e hardware para os modelos de linguagem.",
+      "A ministra da Cultura, Margareth Menezes, e o diretor-geral da ABIN, Luiz Fernando Corrêa, enquadram o projeto como um passo de soberania digital: modelos treinados com dados representativos do português e da cultura brasileira, em vez de depender apenas de sistemas estrangeiros. O presidente da Fundação, Marco Lucchesi, participou da assinatura.",
+      "Vale o pé no chão: por ora, é um protocolo de intenções, e o acordo de cooperação técnica ainda está sendo elaborado. Não há prazo de lançamento, custo, tamanho do modelo nem regras de seleção e licenciamento do acervo anunciados. É um anúncio de direção — promissor para quem se importa com o português na era da IA, mas ainda longe de virar produto."
+    ],
+    "tags": [
+      "inteligência artificial",
+      "Biblioteca Nacional",
+      "IA brasileira",
+      "soberania digital",
+      "tecnologia"
+    ],
+    "sources": [
+      {
+        "nome": "Gov.br / Fundação Biblioteca Nacional — anúncio oficial",
+        "url": "https://www.gov.br/bn/pt-br/central-de-conteudos/noticias/acervo-da-biblioteca-nacional-sera-usado-na-criacao-de-uma-ia-brasileira"
+      },
+      {
+        "nome": "Gov.br / ABIN — assinatura do protocolo",
+        "url": "https://www.gov.br/abin/pt-br/centrais-de-conteudo/noticias/diretor-geral-da-abin-recebe-presidente-da-biblioteca-nacional"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "biblioteca-nacional-ia-brasileira-portugues-acervo",
+    "imageAlt": "Luiz Fernando Corrêa, diretor-geral da ABIN, e Marco Lucchesi, presidente da Biblioteca Nacional, em foto oficial do encontro",
+    "publishedAt": "2026-12-15T20:08:00-03:00"
+  },
+  {
+    "slug": "melhores-podcasts-2026-podcast-review-lista",
+    "categorySlug": "podcast",
+    "title": "Os 10 melhores podcasts de 2026, segundo a Podcast Review: Kubrick, entretenimento e um manifesto no topo",
+    "subtitle": "Lista anual da publicação, feita desde 2018, mistura true crime, cultura pop e bastidores da TV",
+    "excerpt": "A Podcast Review divulgou sua lista dos 10 melhores podcasts de 2026, com Dan Taberski's Manifesto no topo e uma temporada sobre Stanley Kubrick fechando o ranking.",
+    "paragraphs": [
+      "A Podcast Review divulgou nesta terça-feira (15) sua lista anual dos 10 melhores podcasts de 2026, compilada pela redatora Chloe Walker com a colaboradora e romancista Wendy J. Fox. A publicação faz suas listas de fim de ano desde 2018, e esta é a oitava edição do ranking.",
+      "O topo ficou com Dan Taberski's Manifesto, produção da Audible Originals em seis episódios que percorre manifestos que marcaram a cultura e a história — de Occupy Wall Street e Anonymous à Apple — enquanto o próprio Taberski tenta escrever o seu. Na sequência vêm Love Trapped, Where The River Took Us e Creation Myth.",
+      "Para o público nerd, dois destaques chamam atenção: em quinto lugar, The Rest Is Entertainment, com Richard Osman e Marina Hyde destrinchando os bastidores da TV e do mercado editorial; e, fechando a lista em décimo, a sétima temporada de The Plot Thickens, do TCM com a Criterion, dedicada a Stanley Kubrick em 11 episódios apresentados por Ben Mankiewicz.",
+      "A própria Podcast Review ressalva que a lista é colaborativa e imperfeita, deixando de fora nomes que também marcaram o ano. Ou seja: não é um ranking oficial definitivo, e sim um ótimo mapa para descobrir o que ouvir nas férias — do manifesto ao Kubrick."
+    ],
+    "tags": [
+      "podcast",
+      "Podcast Review",
+      "melhores de 2026",
+      "Stanley Kubrick",
+      "lista"
+    ],
+    "sources": [
+      {
+        "nome": "Podcast Review — os 10 melhores podcasts de 2026",
+        "url": "https://podcastreview.org/list/best-podcasts-2026/"
+      },
+      {
+        "nome": "Podnews — release da lista",
+        "url": "https://podnews.net/press-release/podcast-review-10-best-2026"
+      }
+    ],
+    "isRumor": false,
+    "imageSlug": "melhores-podcasts-2026-podcast-review-lista",
+    "imageAlt": "Arte da lista dos 10 melhores podcasts de 2026 da Podcast Review",
+    "publishedAt": "2026-12-15T20:07:00-03:00"
+  },
+  {
     "slug": "narnia-sobrinho-do-mago-novo-trailer-netflix-estreia-cinemas",
     "categorySlug": "filmes",
     "title": "Nárnia: O Sobrinho do Mago ganha novo trailer com Aslan de Meryl Streep e data nos cinemas do Brasil",

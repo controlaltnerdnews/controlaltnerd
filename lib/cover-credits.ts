@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision": { credit: "Imagem: reprodução/Marvel Studios via Omelete", alt: "Doutor Destino de capuz e máscara de metal em imagem de divulgação de Vingadores: Doutor Destino" },
+  "mayor-of-kingstown-temporada-final-trailer-paramount-plus": { credit: "Imagem: divulgação/Paramount+ (trailer oficial)", alt: "Jeremy Renner como Mike McLusky em imagem do trailer oficial da temporada final de Mayor of Kingstown" },
+  "demon-slayer-mobile-kengeki-anuncio-2027": { credit: "Imagem: divulgação/Aniplex e GungHo (trailer oficial)", alt: "Arte do trailer de anúncio de Demon Slayer Mobile: Kengeki com caçadores em batalha" },
+  "demolidor-700-homenagem-frank-miller-peach-momoko": { credit: "Capa: divulgação/Marvel Comics, arte de Lee Garbett, via ComicsBeat", alt: "Capa panorâmica de Lee Garbett para Daredevil #700 com Demolidor e Elektra" },
+  "spring-storm-and-monster-anime-2027-teaser": { credit: "Imagem: © Miyuki Mitsubachi / Hakusensha / Comitê de Produção de Spring Storm and Monster, via site oficial", alt: "Visual principal de Spring Storm and Monster com Kaya Amamine em primeiro plano" },
+  "catch-a-killer-trailer-serial-killer-classicos-terror": { credit: "Imagem: divulgação/MovieSphere+ e Lionsgate (trailer oficial)", alt: "Cena do trailer oficial de Catch a Killer em clima de suspense" },
+  "biblioteca-nacional-ia-brasileira-portugues-acervo": { credit: "Foto: divulgação/ABIN via Gov.br", alt: "Luiz Fernando Corrêa, diretor-geral da ABIN, e Marco Lucchesi, presidente da Biblioteca Nacional, em foto oficial do encontro" },
+  "melhores-podcasts-2026-podcast-review-lista": { credit: "Imagem: divulgação/Podcast Review via Podnews", alt: "Arte da lista dos 10 melhores podcasts de 2026 da Podcast Review" },
   "filmes-dunesday": { credit: "Imagem: divulgação/Marvel Studios e Warner Bros. via Omelete", alt: "Montagem com o Doutor Destino à esquerda e Paul Atreides no deserto de Duna à direita" },
   "series-streaming": { credit: "Imagem: divulgação/Prime Video via Metrópoli 360", alt: "MrBeast segurando dinheiro diante de explosão no pôster de Beast Games 3" },
   "vingadores-doutor-destino-primeiras-reacoes-critica-dividida": { credit: "Imagem: divulgação/Marvel Studios", alt: "Doutor Destino de capuz diante de janela verde em imagem oficial de Vingadores: Doutor Destino" },

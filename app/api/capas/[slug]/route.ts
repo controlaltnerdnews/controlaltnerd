@@ -5,8 +5,10 @@ import { COVER_IMAGES_3 } from "@/lib/cover-images-3";
 import { COVER_IMAGES_4 } from "@/lib/cover-images-4";
 import { COVER_IMAGES_5 } from "@/lib/cover-images-5";
 import { COVER_IMAGES_6 } from "@/lib/cover-images-6";
+import { COVER_IMAGES_7 } from "@/lib/cover-images-7";
+import { COVER_IMAGES_8 } from "@/lib/cover-images-8";
 
-const ALL_COVER_IMAGES = { ...COVER_IMAGES_BASE64, ...COVER_IMAGES_1, ...COVER_IMAGES_2, ...COVER_IMAGES_3, ...COVER_IMAGES_4, ...COVER_IMAGES_5, ...COVER_IMAGES_6 };
+const ALL_COVER_IMAGES = { ...COVER_IMAGES_BASE64, ...COVER_IMAGES_1, ...COVER_IMAGES_2, ...COVER_IMAGES_3, ...COVER_IMAGES_4, ...COVER_IMAGES_5, ...COVER_IMAGES_6, ...COVER_IMAGES_7, ...COVER_IMAGES_8 };
 
 export function generateStaticParams() {
   return Object.keys(ALL_COVER_IMAGES).map((slug) => ({ slug }));
