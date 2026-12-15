@@ -72,7 +72,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <p>Por <strong className="text-ink">{article.author}</strong> · {formatDate(article.publishedAt)}
           {article.updatedAt && article.updatedAt !== article.publishedAt ? ` · Atualizado em ${formatDate(article.updatedAt)}` : ""}
         </p>
-        <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} />
+        <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </div>
 
       <figure className="mt-6">
@@ -138,7 +138,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             {article.tags.map((t) => <span key={t} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold">#{t}</span>)}
           </p>
         )}
-        <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} />
+        <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </footer>
 
       {related.length > 0 && (

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-export default function ShareButtons({ title, url, imageUrl }: { title: string; url: string; imageUrl?: string }) {
+export default function ShareButtons({ title, url, imageUrl, category, subtitle }: { title: string; url: string; imageUrl?: string; category?: string; subtitle?: string }) {
   const [copied, setCopied] = useState(false);
   const [canNativeShare, setCanNativeShare] = useState(false);
   const encodedUrl = encodeURIComponent(url);
@@ -50,32 +50,68 @@ export default function ShareButtons({ title, url, imageUrl }: { title: string; 
       canvas.width = W; canvas.height = H;
       const ctx = canvas.getContext("2d");
       if (!ctx) return;
-      ctx.fillStyle = "#111111"; ctx.fillRect(0, 0, W, H);
-      ctx.fillStyle = "#f5c500"; ctx.fillRect(0, 0, W, 180);
-      ctx.fillStyle = "#111111"; ctx.font = "900 68px Arial, sans-serif";
-      ctx.textAlign = "center"; ctx.fillText("CTRL+ALT+NERD", W / 2, 118);
-      let y = 180;
+      ctx.fillStyle = "#f5c500"; ctx.fillRect(0, 0, W, H);
+      // elementos geek no fundo amarelo
+      ctx.fillStyle = "rgba(160,115,0,0.55)";
+      const glyphs = ["</>", "★", "⚡", "?", "✦"];
+      let seed = 11;
+      const rand = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+      for (let i = 0; i < 90; i++) {
+        ctx.font = `700 ${34 + Math.floor(rand() * 44)}px Arial, sans-serif`;
+        ctx.fillText(glyphs[Math.floor(rand() * glyphs.length)], rand() * (W - 90), rand() * 1260 + 40);
+      }
+      ctx.fillStyle = "#111111"; ctx.textAlign = "center";
+      ctx.font = "900 92px Arial, sans-serif";
+      ctx.fillText("CTRL+ALT+NERD", W / 2, 140);
+      if (category) {
+        ctx.beginPath(); ctx.roundRect(W / 2 - 190, 185, 380, 96, 48); ctx.fill();
+        ctx.fillStyle = "#f5c500"; ctx.font = "800 48px Arial, sans-serif";
+        ctx.fillText(category.toUpperCase(), W / 2, 250);
+      }
+      // capa (sem a faixa inferior da imagem)
+      const cx = 72, cy = 330, cw = W - 144, ch = 820;
       if (imageUrl) {
         const img = new Image();
         img.crossOrigin = "anonymous";
         await new Promise<void>((resolve) => { img.onload = () => resolve(); img.onerror = () => resolve(); img.src = imageUrl; });
-        if (img.width) { const h = Math.round((W * img.height) / img.width); ctx.drawImage(img, 0, y, W, h); y += h; }
+        if (img.width) {
+          const srcH = img.height * 0.88;
+          const scale = Math.max(cw / img.width, ch / srcH);
+          const dw = img.width * scale, dh = srcH * scale;
+          ctx.save();
+          ctx.beginPath(); ctx.roundRect(cx, cy, cw, ch, 36); ctx.clip();
+          ctx.drawImage(img, 0, 0, img.width, srcH, cx + (cw - dw) / 2, cy, dw, dh);
+          ctx.restore();
+        }
       }
-      y += 90;
-      ctx.fillStyle = "#ffffff"; ctx.font = "800 58px Arial, sans-serif"; ctx.textAlign = "left";
-      const words = title.split(" "); let line = "";
-      for (const w of words) {
-        if (ctx.measureText(line + w).width > W - 140 && line) { ctx.fillText(line.trim(), 70, y); y += 76; line = ""; }
-        line += w + " ";
+      ctx.strokeStyle = "#111111"; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.roundRect(cx, cy, cw, ch, 36); ctx.stroke();
+      // bloco preto inferior
+      ctx.fillStyle = "#111111"; ctx.fillRect(0, H - 660, W, 660);
+      ctx.fillStyle = "#ffffff"; ctx.textAlign = "left"; ctx.font = "800 58px Arial, sans-serif";
+      let y = H - 560;
+      const wrap = (text: string, maxW: number) => {
+        const lines: string[] = []; let line = "";
+        for (const w of text.split(" ")) {
+          if (ctx.measureText(line + w).width > maxW && line) { lines.push(line.trim()); line = ""; }
+          line += w + " ";
+        }
+        if (line.trim()) lines.push(line.trim());
+        return lines;
+      };
+      for (const line of wrap(title, W - 144).slice(0, 4)) { ctx.fillText(line, 72, y); y += 76; }
+      if (subtitle) {
+        ctx.fillStyle = "#c8c8c8"; ctx.font = "600 38px Arial, sans-serif";
+        for (const line of wrap(subtitle, W - 144).slice(0, 2)) { y += 14; ctx.fillText(line, 72, y); y += 50; }
       }
-      if (line.trim()) { ctx.fillText(line.trim(), 70, y); y += 76; }
-      y += 50;
+      // logo + botão
+      const logo = new Image();
+      await new Promise<void>((resolve) => { logo.onload = () => resolve(); logo.onerror = () => resolve(); logo.src = "/images/logo.jpg"; });
+      if (logo.width) ctx.drawImage(logo, 72, H - 264, 240, 240);
       ctx.fillStyle = "#f5c500";
-      ctx.beginPath(); ctx.roundRect(70, y, W - 140, 120, 60); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(352, H - 208, W - 424, 136, 68); ctx.fill();
       ctx.fillStyle = "#111111"; ctx.font = "900 46px Arial, sans-serif"; ctx.textAlign = "center";
-      ctx.fillText("LEIA NO PORTAL", W / 2, y + 78);
-      ctx.fillStyle = "#f5c500"; ctx.font = "700 44px Arial, sans-serif";
-      ctx.fillText(url.replace("https://", ""), W / 2, H - 90);
+      ctx.fillText("LEIA A MATÉRIA", 352 + (W - 424) / 2, H - 122);
       const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
       if (!blob) return;
       const file = new File([blob], "story-ctrl-alt-nerd.jpg", { type: "image/jpeg" });
