@@ -1,4 +1,5 @@
 import { CATEGORIES } from "./site";
+import { COVER_CREDITS } from "./cover-credits";
 import type { Article, ArticleSource } from "./types";
 
 /**
@@ -1551,6 +1552,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const category = CATEGORIES.find((c) => c.slug === seed.categorySlug) ?? CATEGORIES[0];
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
   const image = seed.imageSlug ? { imageUrl: `/api/capas/${seed.imageSlug}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  const coverKey = image?.imageUrl.replace("/api/capas/", "");
+  const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
     id: `local-${seed.slug}`,
     slug: seed.slug,
@@ -1559,8 +1562,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     excerpt: seed.excerpt,
     contentHtml: seed.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n"),
     imageUrl: image?.imageUrl,
-    imageAlt: image?.imageAlt,
-    imageCredit: image ? "Arte original Ctrl+Alt+NERD" : undefined,
+    imageAlt: coverMeta?.alt || image?.imageAlt,
+    imageCredit: coverMeta?.credit || (image ? "Imagem de divulgação" : undefined),
     author: "Equipe CTRL+ALT+NERD",
     categories: [category],
     tags: seed.tags,
