@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
 import { DemoBadge } from "@/components/ArticleCard";
 import { formatDate } from "@/lib/site";
@@ -16,7 +17,7 @@ export default async function LaunchesPage() {
       <header className="rounded-3xl bg-brand p-6 sm:p-10">
         <p className="text-xs font-black uppercase tracking-widest">Agenda</p>
         <h1 className="mt-2 font-display text-4xl uppercase sm:text-5xl">Lançamentos</h1>
-        <p className="mt-3 max-w-2xl font-medium">Os próximos lançamentos da cultura pop que a equipe está acompanhando, cadastrados no painel do portal.</p>
+        <p className="mt-3 max-w-2xl font-medium">Os próximos lançamentos da cultura pop que a equipe está acompanhando, com as matérias do portal para você se preparar.</p>
       </header>
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {launches.map((l) => (
@@ -33,7 +34,7 @@ export default async function LaunchesPage() {
                 {l.type && <span className="rounded bg-brand px-2 py-1">{l.type}</span>}
                 {l.isDemo && <DemoBadge />}
               </div>
-              <h2 className="mt-3 text-xl font-black leading-snug">{l.title}</h2>
+              <h2 className="mt-3 text-xl font-black leading-snug">{l.articleSlug ? <Link href={`/noticia/${l.articleSlug}`} className="hover:underline">{l.title}</Link> : l.title}</h2>
               <p className="mt-2 text-sm text-zinc-600">{l.excerpt}</p>
               <dl className="mt-4 space-y-1 text-sm">
                 <div className="flex gap-2"><dt className="font-black">Data:</dt><dd>{l.date ? formatDate(l.date) : "A confirmar"}</dd></div>

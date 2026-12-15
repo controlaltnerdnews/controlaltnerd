@@ -82,7 +82,7 @@ export default async function HomePage() {
               {launches.slice(0, 4).map((l) => (
                 <li key={l.slug} className="border-b border-zinc-200 pb-3 last:border-0">
                   <p className="flex flex-wrap items-center gap-2 font-black leading-snug">
-                    <span>{l.title}</span>
+                    {l.articleSlug ? <Link href={`/noticia/${l.articleSlug}`} className="hover:underline">{l.title}</Link> : <span>{l.title}</span>}
                     {l.isDemo && <DemoBadge />}
                   </p>
                   <p className="mt-1 text-xs uppercase text-zinc-500">

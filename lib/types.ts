@@ -45,6 +45,7 @@ export interface Launch {
   platform?: string;
   category?: string;
   isDemo?: boolean;
+  articleSlug?: string;
 }
 
 export interface Episode {
