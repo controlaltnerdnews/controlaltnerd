@@ -19,7 +19,7 @@ export async function GET(
   if (!base64) return new Response("Capa não encontrada", { status: 404 });
   return new Response(Buffer.from(base64, "base64"), {
     headers: {
-      "Content-Type": "image/jpeg",
+      "Content-Type": slug === "logo-transparente" ? "image/png" : "image/jpeg",
       "Cache-Control": "public, max-age=31536000, immutable",
     },
   });

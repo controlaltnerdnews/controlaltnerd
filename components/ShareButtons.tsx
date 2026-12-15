@@ -60,16 +60,20 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
         ctx.font = `700 ${34 + Math.floor(rand() * 44)}px Arial, sans-serif`;
         ctx.fillText(glyphs[Math.floor(rand() * glyphs.length)], rand() * (W - 90), rand() * 1260 + 40);
       }
+      const topLogo = new Image();
+      await new Promise<void>((resolve) => { topLogo.onload = () => resolve(); topLogo.onerror = () => resolve(); topLogo.src = "/api/capas/logo-transparente"; });
+      if (topLogo.width) {
+        const lh = 300, lw = Math.round((lh * topLogo.width) / topLogo.height);
+        ctx.drawImage(topLogo, (W - lw) / 2, 24, lw, lh);
+      }
       ctx.fillStyle = "#111111"; ctx.textAlign = "center";
-      ctx.font = "900 92px Arial, sans-serif";
-      ctx.fillText("CTRL+ALT+NERD", W / 2, 140);
       if (category) {
-        ctx.beginPath(); ctx.roundRect(W / 2 - 190, 185, 380, 96, 48); ctx.fill();
+        ctx.beginPath(); ctx.roundRect(W / 2 - 190, 340, 380, 96, 48); ctx.fill();
         ctx.fillStyle = "#f5c500"; ctx.font = "800 48px Arial, sans-serif";
-        ctx.fillText(category.toUpperCase(), W / 2, 250);
+        ctx.fillText(category.toUpperCase(), W / 2, 405);
       }
       // capa (sem a faixa inferior da imagem)
-      const cx = 72, cy = 330, cw = W - 144, ch = 820;
+      const cx = 72, cy = 470, cw = W - 144, ch = 760;
       if (imageUrl) {
         const img = new Image();
         img.crossOrigin = "anonymous";
@@ -104,14 +108,10 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
         ctx.fillStyle = "#c8c8c8"; ctx.font = "600 38px Arial, sans-serif";
         for (const line of wrap(subtitle, W - 144).slice(0, 2)) { y += 14; ctx.fillText(line, 72, y); y += 50; }
       }
-      // logo + botão
-      const logo = new Image();
-      await new Promise<void>((resolve) => { logo.onload = () => resolve(); logo.onerror = () => resolve(); logo.src = "/images/logo.jpg"; });
-      if (logo.width) ctx.drawImage(logo, 72, H - 264, 240, 240);
       ctx.fillStyle = "#f5c500";
-      ctx.beginPath(); ctx.roundRect(352, H - 208, W - 424, 136, 68); ctx.fill();
-      ctx.fillStyle = "#111111"; ctx.font = "900 46px Arial, sans-serif"; ctx.textAlign = "center";
-      ctx.fillText("LEIA A MATÉRIA", 352 + (W - 424) / 2, H - 122);
+      ctx.beginPath(); ctx.roundRect(140, H - 208, W - 280, 136, 68); ctx.fill();
+      ctx.fillStyle = "#111111"; ctx.font = "900 52px Arial, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("LEIA A MATÉRIA", W / 2, H - 122);
       const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
       if (!blob) return;
       const file = new File([blob], "story-ctrl-alt-nerd.jpg", { type: "image/jpeg" });
