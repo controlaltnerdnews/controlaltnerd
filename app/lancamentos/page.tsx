@@ -14,10 +14,10 @@ export default async function LaunchesPage() {
   const launches = await getLaunches();
   return (
     <div className="py-8">
-      <header className="rounded-3xl bg-brand p-6 sm:p-10">
-        <p className="text-xs font-black uppercase tracking-widest">Agenda</p>
+      <header className="rounded-3xl bg-ink p-6 text-white sm:p-10">
+        <p className="text-xs font-black uppercase tracking-widest text-brand">Agenda</p>
         <h1 className="mt-2 font-display text-4xl uppercase sm:text-5xl">Lançamentos</h1>
-        <p className="mt-3 max-w-2xl font-medium">Os próximos lançamentos da cultura pop que a equipe está acompanhando, com as matérias do portal para você se preparar.</p>
+        <p className="mt-3 max-w-2xl font-medium text-zinc-300">Os próximos lançamentos da cultura pop que a equipe está acompanhando, com as matérias do portal para você se preparar.</p>
       </header>
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {launches.map((l) => (
