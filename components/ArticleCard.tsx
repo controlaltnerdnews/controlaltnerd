@@ -10,7 +10,7 @@ export function CoverArt({ article, large = false }: { article: Article; large?:
         src={article.imageUrl}
         alt={article.imageAlt || article.title}
         width={large ? 1200 : 640}
-        height={large ? 675 : 400}
+        height={large ? 675 : 360}
         className="h-full w-full object-cover"
       />
     );
@@ -32,7 +32,7 @@ export function DemoBadge() {
 export default function ArticleCard({ article }: { article: Article }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5">
-      <Link href={`/noticia/${article.slug}`} className="block aspect-[16/10] overflow-hidden">
+      <Link href={`/noticia/${article.slug}`} className="block aspect-video overflow-hidden">
         <CoverArt article={article} />
       </Link>
       <div className="flex flex-1 flex-col p-4">
