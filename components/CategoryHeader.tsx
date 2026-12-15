@@ -60,15 +60,15 @@ export default function CategoryHeader({
   return (
     <header className="relative overflow-hidden rounded-3xl bg-ink text-white">
       <Halftone />
-      <div className="relative flex flex-wrap items-center gap-5 p-6 pb-12 sm:gap-7 sm:p-10 sm:pb-14">
+      <div className="relative flex flex-col items-stretch gap-5 p-6 pb-12 sm:p-10 sm:pb-14 lg:flex-row lg:items-center lg:gap-7">
         {art && (
-          <div className="hidden shrink-0 items-center justify-center rounded-full bg-brand min-[420px]:flex" style={{ width: 92, height: 92 }}>
+          <div className="hidden shrink-0 items-center justify-center rounded-full bg-brand lg:flex" style={{ width: 92, height: 92 }}>
             <svg aria-hidden="true" viewBox="0 0 240 180" className="h-[70px] w-[78px]" style={CIRCLE_PALETTE}>
               {art}
             </svg>
           </div>
         )}
-        <div className="min-w-0 flex-1">
+        <div className="w-full min-w-0 lg:w-auto lg:flex-1">
           <p className="text-xs font-black uppercase tracking-widest text-brand">Categoria</p>
           <h1 className="mt-2 font-display text-4xl uppercase leading-none sm:text-5xl">{name}</h1>
           <div className="mt-3 h-[7px] w-[86px] rounded-full bg-brand" />
@@ -76,7 +76,7 @@ export default function CategoryHeader({
           {children}
         </div>
         {art && (
-          <svg aria-hidden="true" viewBox="0 0 240 180" className="mx-auto w-60 shrink-0 lg:mx-0 lg:w-64 xl:w-72" style={RIGHT_PALETTE}>
+          <svg aria-hidden="true" viewBox="0 0 240 180" className="mx-auto w-60 max-w-full shrink-0 self-center sm:w-72 lg:mx-0 lg:w-64 xl:w-72" style={RIGHT_PALETTE}>
             {art}
           </svg>
         )}
