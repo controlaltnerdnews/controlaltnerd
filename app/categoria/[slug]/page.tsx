@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ArticleCard from "@/components/ArticleCard";
+import CategoryHeader from "@/components/CategoryHeader";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import { CATEGORIES, SPOTIFY_SHOW_URL, categoryBySlug } from "@/lib/site";
 import { getArticlesByCategory } from "@/lib/wordpress";
@@ -27,21 +28,18 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   const articles = await getArticlesByCategory(slug);
   return (
     <div className="py-8">
-      <header className="rounded-3xl bg-ink p-6 text-white sm:p-10">
-        <div className={slug === "podcast" ? "grid items-center gap-8 lg:grid-cols-2" : undefined}>
-          <div>
-            <p className="text-xs font-black uppercase tracking-widest text-brand">Categoria</p>
-            <h1 className="mt-2 font-display text-4xl uppercase sm:text-5xl">{category.name}</h1>
-            <p className="mt-3 max-w-2xl text-zinc-300">{category.description}</p>
-            {slug === "podcast" && (
-              <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
-                Abrir no Spotify
-              </a>
-            )}
-          </div>
-          {slug === "podcast" && <PodcastEmbed />}
+      <CategoryHeader slug={slug} name={category.name} description={category.description ?? ""}>
+        {slug === "podcast" && (
+          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
+            Abrir no Spotify
+          </a>
+        )}
+      </CategoryHeader>
+      {slug === "podcast" && (
+        <div className="mt-8">
+          <PodcastEmbed />
         </div>
-      </header>
+      )}
       {articles.length ? (
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {articles.map((a) => <ArticleCard key={a.slug} article={a} />)}
