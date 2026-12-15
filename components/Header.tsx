@@ -28,10 +28,10 @@ export default function Header() {
           <img
             src="/api/capas/banner-topo?v=20261215f"
             alt="CTRL+ALT+NERD — Cultura pop sem precisar reiniciar"
-            className="mx-auto block h-auto w-full max-w-[1400px] object-contain"
+            className="block h-auto w-full object-contain"
           />
         </Link>
-        <SearchForm inputId="busca-topo" className="absolute bottom-3 right-4 hidden w-full max-w-xs items-center drop-shadow-lg sm:flex lg:bottom-5 lg:right-8" />
+        <SearchForm inputId="busca-topo" className="absolute bottom-3 left-[80%] hidden w-[420px] max-w-[42vw] -translate-x-1/2 items-center drop-shadow-lg sm:flex" />
       </div>
       <div className="px-4 py-2 sm:hidden">
         <SearchForm inputId="busca-topo-mobile" className="flex w-full items-center" />
