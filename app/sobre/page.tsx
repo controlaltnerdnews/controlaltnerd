@@ -28,7 +28,7 @@ export default function AboutPage() {
 
       <section className="mt-10 grid gap-6 md:grid-cols-3" aria-label="Equipe">
         {[
-          { name: "Bruno", role: "Cofundador, apresentador do podcast e redação do Instagram." },
+          { name: "Bruno", role: "Cofundador, apresentador do podcast e editor-chefe do Instagram." },
           { name: "Dani", role: "Cofundador e participante do podcast." },
           { name: "Lufe", role: "Cofundador, participante do podcast e editor-chefe do portal." },
         ].map((person) => (
