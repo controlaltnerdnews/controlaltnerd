@@ -5,7 +5,7 @@ import { SPOTIFY_SHOW_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sobre",
-  description: "Conheça o CTRL+ALT+NERD: portal e podcast de cultura pop feito por Lufe, Bruno e Dani.",
+  description: "Conheça o CTRL+ALT+NERD: portal e podcast de cultura pop feito por Bruno, Dani e Lufe.",
 };
 
 export default function AboutPage() {
@@ -23,14 +23,14 @@ export default function AboutPage() {
 
       <figure className="mt-8 overflow-hidden rounded-3xl border-2 border-ink shadow-hard">
         <Image src="/images/equipe.jpg" alt="Equipe do CTRL+ALT+NERD em ilustração" width={1600} height={900} className="aspect-video w-full object-cover" sizes="(max-width: 1280px) 100vw, 1280px" priority />
-        <figcaption className="bg-ink px-5 py-3 text-sm text-zinc-300">A equipe do CTRL+ALT+NERD: Lufe, Bruno e Dani.</figcaption>
+        <figcaption className="bg-ink px-5 py-3 text-sm text-zinc-300">A equipe do CTRL+ALT+NERD: Bruno, Dani e Lufe.</figcaption>
       </figure>
 
       <section className="mt-10 grid gap-6 md:grid-cols-3" aria-label="Equipe">
         {[
-          { name: "Lufe", role: "Fundador, participante do podcast e editor-chefe do portal." },
           { name: "Bruno", role: "Apresentador do podcast e redação do Instagram." },
           { name: "Dani", role: "Fundador e participante do podcast." },
+          { name: "Lufe", role: "Fundador, participante do podcast e editor-chefe do portal." },
         ].map((person) => (
           <article key={person.name} className="rounded-2xl border-2 border-ink bg-brand p-6 shadow-hard">
             <h2 className="font-display text-3xl uppercase">{person.name}</h2>
