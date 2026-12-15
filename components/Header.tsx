@@ -22,13 +22,13 @@ function SearchForm({ className, inputId }: { className: string; inputId: string
 export default function Header() {
   return (
     <header className="bg-ink text-white shadow-lg">
-      <div className="relative">
+      <div className="relative bg-[#f5b301]">
         <Link href="/" aria-label="CTRL+ALT+NERD — página inicial" className="block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/api/capas/banner-topo?v=20261215d"
+            src="/api/capas/banner-topo?v=20261215e"
             alt="CTRL+ALT+NERD — Cultura pop sem precisar reiniciar"
-            className="block h-28 w-full object-cover object-center sm:h-36 lg:h-48"
+            className="mx-auto block h-auto w-full max-w-[1400px] object-contain"
           />
         </Link>
         <SearchForm inputId="busca-topo" className="absolute bottom-3 right-4 hidden w-full max-w-xs items-center drop-shadow-lg sm:flex lg:bottom-5 lg:right-8" />
