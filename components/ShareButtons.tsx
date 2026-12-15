@@ -52,7 +52,7 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
       if (!ctx) return;
       ctx.fillStyle = "#f5c500"; ctx.fillRect(0, 0, W, H);
       // elementos geek no fundo amarelo
-      ctx.fillStyle = "rgba(160,115,0,0.55)";
+      ctx.fillStyle = "rgba(17,17,17,0.75)";
       const glyphs = ["</>", "★", "⚡", "?", "✦"];
       let seed = 11;
       const rand = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
