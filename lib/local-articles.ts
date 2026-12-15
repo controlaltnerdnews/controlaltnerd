@@ -23,6 +23,7 @@ interface LocalArticleSeed {
   imageSlug?: string;
   imageAlt?: string;
   publishedAt?: string;
+  youtubeUrl?: string;
 }
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
@@ -211,6 +212,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   },
   {
     "slug": "episodio-071-o-trailer-final-de-vingadores-doutor-destino-e-o-que-assistir-antes-do-filme",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
     "categorySlug": "podcast",
     "title": "Episódio 071: o trailer final de Vingadores: Doutor Destino e o que assistir antes do filme",
     "subtitle": "Lufe, Bruno e Dani analisam o trailer, os detalhes escondidos e as teorias do MCU",
@@ -270,6 +272,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "senhor-dos-aneis-cacada-por-gollum-teaser-aragorn",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xzusELQ8lJU",
   "categorySlug": "filmes",
   "title": "O Senhor dos Anéis: A Caçada por Gollum ganha teaser e apresenta o novo Aragorn",
   "subtitle": "Andy Serkis volta a dirigir e interpretar Gollum; estreia está marcada para dezembro de 2027",
@@ -304,6 +307,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "king-trailer-shah-rukh-khan-suhana-estreia-natal",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
   "categorySlug": "filmes",
   "title": "King ganha trailer e coloca Shah Rukh Khan ao lado da filha Suhana no cinema",
   "subtitle": "Thriller de ação indiano estreia mundialmente em 24 de dezembro, na semana mais cheia do ano",
@@ -334,6 +338,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "cliff-booth-fincher-tarantino-netflix-23-dezembro",
+    "youtubeUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
   "categorySlug": "filmes",
   "title": "Cliff Booth volta com Fincher na direção e Tarantino no roteiro; Netflix lança em 23 de dezembro",
   "subtitle": "Brad Pitt retoma o dublê de Era Uma Vez em… Hollywood em história ambientada em 1977",
@@ -402,6 +407,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "harry-potter-serie-hbo-estreia-natal-trailer-final",
+    "youtubeUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
   "categorySlug": "series",
   "title": "Série de Harry Potter estreia no Natal com dois episódios e trailer final já no ar",
   "subtitle": "Nova adaptação de A Pedra Filosofal chega à HBO e ao HBO Max em 25 de dezembro, às 5h de Brasília",
@@ -436,6 +442,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "emily-em-paris-temporada-final-netflix-24-dezembro",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1pYYKv9bjLs",
   "categorySlug": "series",
   "title": "Emily em Paris se despede: temporada final chega à Netflix em 24 de dezembro",
   "subtitle": "Sexto ano terá 10 episódios, passagem por Grécia e Mônaco e decisão definitiva de Emily",
@@ -1001,6 +1008,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "grotesqqque-netflix-natal-cloverworks",
+    "youtubeUrl": "https://www.youtube.com/watch?v=8jOO9ONJr3M",
   "categorySlug": "animes",
   "title": "GROTESQQQUE: filme da CloverWorks ganha trailer e estreia mundial na Netflix no Natal",
   "subtitle": "Longa reúne três histórias independentes e chega em 25 de dezembro",
@@ -1057,6 +1065,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "catch-a-killer-trailer-fan-de-terror",
+    "youtubeUrl": "https://www.youtube.com/watch?v=vskksYVXFHs",
   "categorySlug": "terror",
   "title": "Catch a Killer: trailer coloca um fã de terror no encalço de um serial killer",
   "subtitle": "Filme de Teddy Grennan estreia no MovieSphere+ em 22 de dezembro",
@@ -1113,6 +1122,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "slug": "the-land-of-nod-a24-teaser-sundance",
+    "youtubeUrl": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
   "categorySlug": "terror",
   "title": "The Land of Nod: A24 revela teaser do novo pesadelo do diretor de Skinamarink",
   "subtitle": "Filme de Kyle Edward Ball estreia no Festival de Sundance e chega em 2027",
@@ -1569,6 +1579,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     tags: seed.tags,
     publishedAt: seed.publishedAt || "2026-12-15T09:16:00-03:00",
     sources: seed.sources,
+    youtubeUrl: seed.youtubeUrl,
     isRumor: seed.isRumor,
   };
 });
