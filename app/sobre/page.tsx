@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { SPOTIFY_SHOW_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SPOTIFY_SHOW_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sobre",
-  description: "Conheça o CTRL+ALT+NERD: portal e podcast de cultura pop feito por Bruno, Dani e Lufe.",
+  description: SITE_DESCRIPTION,
 };
 
 export default function AboutPage() {
@@ -15,9 +15,13 @@ export default function AboutPage() {
         <p className="text-xs font-black uppercase tracking-widest text-amber-700">Sobre o projeto</p>
         <h1 className="mt-2 font-display text-4xl uppercase leading-tight sm:text-5xl">Cultura pop sem precisar reiniciar</h1>
         <p className="mt-4 text-lg text-zinc-700">
-          O <strong>CTRL+ALT+NERD</strong> nasceu como podcast e agora também é portal: notícias, agenda de lançamentos e
-          conversas sobre filmes, séries, games, quadrinhos, animes, terror e tecnologia — com a mesma energia de fã
-          para fã, e apuração responsável (rumor é sempre sinalizado como rumor).
+          O Ctrl+Alt+NERD é um portal e podcast brasileiro de cultura pop, comandado por Bruno, Dani e Lufe, com
+          notícias de filmes, séries, games, quadrinhos, animes, terror e tecnologia, além de episódio semanal do
+          podcast toda sexta às 12h.
+        </p>
+        <p className="mt-4 text-lg text-zinc-700">
+          Nasceu como podcast e agora também é portal: notícias, agenda de lançamentos e conversas sobre cultura pop —
+          com a mesma energia de fã para fã, e apuração responsável (rumor é sempre sinalizado como rumor).
         </p>
       </header>
 

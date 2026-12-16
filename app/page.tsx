@@ -5,7 +5,7 @@ import NewsletterForm from "@/components/NewsletterForm";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import SectionHeading from "@/components/SectionHeading";
 import WeeklyPoll from "@/components/WeeklyPoll";
-import { CATEGORIES, SITE_NAME, SITE_SLOGAN, SITE_URL, formatDate } from "@/lib/site";
+import { CATEGORIES, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 
@@ -42,23 +42,10 @@ export default async function HomePage() {
   );
   const older = rest.filter((a) => a.publishedAt.slice(0, 10) !== heroDay);
   const latest = [...hotToday, ...evergreenToday, ...older].slice(0, 6);
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: SITE_NAME,
-    slogan: SITE_SLOGAN,
-    url: SITE_URL,
-    inLanguage: "pt-BR",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${SITE_URL}/busca?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
-  };
+  // JSON-LD (Organization + WebSite) fica no layout raiz.
 
   return (
     <div className="py-6">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       {hero && (
         <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">

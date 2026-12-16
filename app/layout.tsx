@@ -3,32 +3,73 @@ import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import Analytics from "@/components/Analytics";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { SITE_NAME, SITE_SLOGAN, SITE_URL } from "@/lib/site";
+import { INSTAGRAM_URL, SITE_DESCRIPTION, SITE_NAME, SITE_SLOGAN, SITE_URL, SPOTIFY_SHOW_URL } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} — ${SITE_SLOGAN}`, template: `%s | ${SITE_NAME}` },
-  description:
-    "Portal de cultura pop: filmes, séries, games, quadrinhos, animes, terror, tecnologia e o podcast CTRL+ALT+NERD.",
+  description: SITE_DESCRIPTION,
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: SITE_NAME,
     title: `${SITE_NAME} — ${SITE_SLOGAN}`,
-    description: "Notícias e entretenimento de cultura pop, sem precisar reiniciar.",
+    description: SITE_DESCRIPTION,
     images: [{ url: "/images/logo.jpg", alt: "Logo CTRL+ALT+NERD" }],
   },
-  twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_SLOGAN, images: ["/images/logo.jpg"] },
+  twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_DESCRIPTION, images: ["/images/logo.jpg"] },
   icons: { icon: "/icon.png?v=20261215", apple: "/apple-icon.png?v=20261215" },
   robots: { index: true, follow: true },
   verification: { google: "WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA" },
+};
+
+// Dados estruturados para buscadores e visões gerais de IA: quem é o
+// Ctrl+Alt+NERD (Organization), qual é o site oficial (WebSite) e onde
+// estão os perfis oficiais do projeto (sameAs).
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Ctrl+Alt+NERD",
+      alternateName: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/images/logo.jpg`,
+      slogan: SITE_SLOGAN,
+      description: SITE_DESCRIPTION,
+      founder: [
+        { "@type": "Person", name: "Bruno" },
+        { "@type": "Person", name: "Dani" },
+        { "@type": "Person", name: "Lufe" },
+      ],
+      sameAs: [INSTAGRAM_URL, SPOTIFY_SHOW_URL],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "Ctrl+Alt+NERD",
+      alternateName: SITE_NAME,
+      url: SITE_URL,
+      slogan: SITE_SLOGAN,
+      description: SITE_DESCRIPTION,
+      inLanguage: "pt-BR",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${SITE_URL}/busca?q={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
+    },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
       <body className="font-sans antialiased">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Header />
         <main className="mx-auto w-full max-w-7xl px-4">{children}</main>
         <Footer />
