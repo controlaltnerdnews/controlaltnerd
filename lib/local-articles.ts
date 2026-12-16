@@ -62,7 +62,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "8. Ele já abandonou o manto e virou o Nômade. Em 1974, numa história inspirada pelo escândalo de Watergate, Steve descobriu uma conspiração que chegava à presidência dos Estados Unidos, largou o uniforme e assumiu a identidade de Nômade, 'o homem sem país'. A fase durou poucas edições — e ficou famosa também pelo tropeço dele na própria capa.",
       "9. O soro não deu superpoderes, deu perfeição humana. Steve Rogers era um jovem franzino rejeitado pelo exército. O Soro do Supersoldado elevou o corpo dele ao auge da capacidade humana — força, velocidade e reflexos no limite do possível, sem passar disso. O que faz dele um herói é justamente o caráter que ele já tinha antes do soro.",
       "10. O escudo já mudou de mãos. Tanto nos quadrinhos quanto no cinema, Steve escolheu Sam Wilson, o Falcão, como sucessor. Em Vingadores: Ultimato (2019), é para Sam que ele entrega o escudo e o título de Capitão América — legado que continua na série Falcão e o Soldado Invernal e no filme Capitão América: Admirável Mundo Novo.",
-      "E aí, quantos desses você já sabia? Conta pra gente e sugere nos comentários qual personagem merece a próxima lista da categoria Curiosidades."
+      "E aí, quantos desses você já sabia?"
     ],
     "tags": [
       "Capitão América",
