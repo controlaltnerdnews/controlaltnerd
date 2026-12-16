@@ -2,7 +2,7 @@ import Script from "next/script";
 
 /** GA4 (se NEXT_PUBLIC_GA_MEASUREMENT_ID estiver definido) + Microsoft Clarity (mapa de calor). */
 export default function Analytics() {
-  const id = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+  const id = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-DDHP7H1SYF";
   return (
     <>
       {id && (
