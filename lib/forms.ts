@@ -21,7 +21,7 @@ import { NextResponse } from "next/server";
  */
 
 const DEFAULT_DESTINATION = "controlaltnerd@gmail.com";
-const SITE_ORIGIN = (process.env.NEXT_PUBLIC_SITE_URL || "https://ctrlaltnerd.vercel.app").replace(/\/$/, "");
+const SITE_ORIGIN = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.controlaltnerd.com.br").replace(/\/$/, "");
 
 // Rate limit simples em memória (por instância serverless): freia abuso óbvio
 // sem guardar IP em texto puro.

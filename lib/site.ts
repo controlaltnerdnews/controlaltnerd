@@ -2,7 +2,7 @@ import type { Category } from "./types";
 
 export const SITE_NAME = "CTRL+ALT+NERD";
 export const SITE_SLOGAN = "Cultura pop sem precisar reiniciar";
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://ctrlaltnerd.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.controlaltnerd.com.br").replace(/\/$/, "");
 export const SITE_DESCRIPTION =
   "O Ctrl+Alt+NERD é um portal e podcast brasileiro de cultura pop, comandado por Bruno, Dani e Lufe, com notícias de filmes, séries, games, quadrinhos, animes, terror e tecnologia, além de episódio semanal do podcast toda sexta às 12h.";
 export const INSTAGRAM_URL = "https://www.instagram.com/controlaltnerdpodcast";
