@@ -1,3 +1,6 @@
+/** Marcador interno no contentHtml onde o embed do X deve ser renderizado. */
+export const TWEET_EMBED_MARKER = "<!--can-tweet-embed-->";
+
 export interface Category {
   id: number | string;
   name: string;
@@ -32,6 +35,12 @@ export interface Article {
   youtubeUrl?: string;
   /** URL pública de post do X/Twitter citado na matéria (embed oficial). */
   tweetUrl?: string;
+  /**
+   * Índice do parágrafo (começando em 0) após o qual o embed do X entra,
+   * logo abaixo do "fulano disse no X:" e com a matéria continuando depois.
+   * Sem este campo, o embed fica no fim do corpo.
+   */
+  tweetAfterParagraph?: number;
   relatedSlugs?: string[];
   isDemo?: boolean;
 }

@@ -19,6 +19,9 @@ const TWEET_URL_PATTERN =
  * Embed oficial de post do X/Twitter.
  * Uso nas matérias: preencher `tweetUrl` no seed (lib/local-articles.ts)
  * com a URL pública do post, ex.: https://x.com/usuario/status/1234567890
+ * e `tweetAfterParagraph` com o índice do parágrafo que cita o post
+ * ("fulano disse no X:") para o embed entrar logo abaixo dele, com a
+ * matéria continuando depois. Sem o índice, o embed fica no fim do corpo.
  * Sem JavaScript ou se o widget do X falhar, fica o link para o post.
  */
 export default function TweetEmbed({ url }: { url?: string }) {

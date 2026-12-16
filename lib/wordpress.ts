@@ -2,7 +2,7 @@ import { DEMO_LAUNCHES } from "./demo-data";
 import { getPodcastEpisodes } from "./podcast";
 import { LOCAL_ARTICLES } from "./local-articles";
 import { CATEGORIES, stripHtml } from "./site";
-import type { Article, Category, Episode, Launch } from "./types";
+import { TWEET_EMBED_MARKER, type Article, type Category, type Episode, type Launch } from "./types";
 
 /**
  * Integração com o WordPress headless via REST API.
@@ -68,6 +68,12 @@ async function wpFetch<T>(path: string): Promise<T | null> {
   }
 }
 
+function withTweetMarker(html: string, afterParagraph?: number): string {
+  if (afterParagraph === undefined || afterParagraph < 0) return html;
+  let seen = -1;
+  return html.replace(/<\/p>/g, (match) => (++seen === afterParagraph ? `${match}\n${TWEET_EMBED_MARKER}` : match));
+}
+
 function mapPost(post: WpPost): Article {
   const terms = (post._embedded?.["wp:term"] || []).flat();
   const categories: Category[] = terms
@@ -82,7 +88,12 @@ function mapPost(post: WpPost): Article {
     title: stripHtml(post.title.rendered),
     subtitle: metaString(post.meta, "can_subtitulo"),
     excerpt: stripHtml(post.excerpt.rendered),
-    contentHtml: post.content.rendered,
+    contentHtml: withTweetMarker(
+      post.content.rendered,
+      metaString(post.meta, "can_tweet_after_paragraph") !== undefined
+        ? Number(metaString(post.meta, "can_tweet_after_paragraph"))
+        : undefined,
+    ),
     imageUrl: media?.source_url,
     imageAlt: media?.alt_text || stripHtml(post.title.rendered),
     author: post._embedded?.author?.[0]?.name || "Equipe CTRL+ALT+NERD",
@@ -94,6 +105,10 @@ function mapPost(post: WpPost): Article {
     isRumor: metaBool(post.meta, "can_rumor"),
     youtubeUrl: metaString(post.meta, "can_youtube_url"),
     tweetUrl: metaString(post.meta, "can_tweet_url"),
+    tweetAfterParagraph:
+      metaString(post.meta, "can_tweet_after_paragraph") !== undefined
+        ? Number(metaString(post.meta, "can_tweet_after_paragraph"))
+        : undefined,
     relatedSlugs: related ? related.split(",").map((s) => s.trim()).filter(Boolean) : undefined,
   };
 }

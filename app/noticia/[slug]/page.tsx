@@ -8,6 +8,7 @@ import ShareButtons from "@/components/ShareButtons";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
+import { TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
 export async function generateStaticParams() {
@@ -42,6 +43,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   if (!article) notFound();
   const related = await getRelatedArticles(article);
   const embed = youtubeEmbedUrl(article.youtubeUrl);
+  const tweetMarkerAt = article.tweetUrl ? article.contentHtml.indexOf(TWEET_EMBED_MARKER) : -1;
+  const contentBeforeTweet = tweetMarkerAt >= 0 ? article.contentHtml.slice(0, tweetMarkerAt) : article.contentHtml;
+  const contentAfterTweet = tweetMarkerAt >= 0 ? article.contentHtml.slice(tweetMarkerAt + TWEET_EMBED_MARKER.length) : null;
   const url = `${SITE_URL}/noticia/${article.slug}`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -102,9 +106,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <div className="article-body" dangerouslySetInnerHTML={{ __html: article.contentHtml }} />
+      <div className="article-body" dangerouslySetInnerHTML={{ __html: contentBeforeTweet }} />
 
       {article.tweetUrl && <TweetEmbed url={article.tweetUrl} />}
+
+      {contentAfterTweet && (
+        <div className="article-body" dangerouslySetInnerHTML={{ __html: contentAfterTweet }} />
+      )}
 
       {embed && (
         <div className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">

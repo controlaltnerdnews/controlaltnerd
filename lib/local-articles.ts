@@ -1,6 +1,6 @@
 import { CATEGORIES } from "./site";
 import { COVER_CREDITS } from "./cover-credits";
-import type { Article, ArticleSource } from "./types";
+import { TWEET_EMBED_MARKER, type Article, type ArticleSource } from "./types";
 
 /**
  * Matérias reais da primeira leva, aprovadas por Lufe em 2026-12-15
@@ -46,6 +46,12 @@ interface LocalArticleSeed {
    * igual ao youtubeUrl. Nunca inventar URL.
    */
   tweetUrl?: string;
+  /**
+   * Índice do parágrafo (começando em 0) que cita o post ("fulano disse
+   * no X:"): o embed entra logo abaixo dele e a matéria continua depois.
+   * Sem este campo, o embed fica no fim do corpo.
+   */
+  tweetAfterParagraph?: number;
   inlineImages?: InlineImage[];
 }
 
@@ -58,13 +64,14 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "isRumor": true,
     "paragraphs": [
       "O primeiro trailer de Homem do Amanhã (Man of Tomorrow) pode estar mais perto do que se imaginava — mas, por enquanto, trate a história como relato, não como anúncio oficial. Espectadores que foram à pré-estreia de Duna: Parte 3 nos Estados Unidos contaram que representantes da Warner Bros. abordavam pessoas no saguão de cinemas para mostrar o material do novo filme do Superman e colher opiniões, numa espécie de pesquisa com o público.",
-      "Um dos relatos, publicado no X nesta quarta-feira (16), descreve a cena: um representante do estúdio parou o grupo aleatoriamente no saguão de um cinema da rede Regal, exibiu o trailer de Homem do Amanhã e pediu que respondessem a uma pesquisa. A avaliação de quem viu foi positiva: nas palavras do espectador, o material está, em tradução livre, \"meio que ótimo\". Até o momento, a Warner não confirmou oficialmente a ação, e não há confirmação de que o teaser esteja anexado às sessões de Duna: Parte 3.",
-      "A expectativa dos fãs é que o primeiro teaser seja divulgado ao público geral ainda antes do fim de 2026. Vale lembrar que, meses atrás, James Gunn havia esfriado os rumores de trailer em dezembro, pedindo para o público não criar expectativa — o que torna o relato do teste ainda mais curioso. Se o estúdio já está medindo a reação de espectadores comuns, a campanha pode estar prestes a sair do papel.",
+      "Um dos relatos foi publicado no X nesta quarta-feira (16) pelo espectador @ethanrants_, que contou ter sido parado aleatoriamente, junto do grupo, no saguão de um cinema da rede Regal por um representante da Warner, que exibiu o trailer de Homem do Amanhã e pediu que respondessem a uma pesquisa. Ele elogiou o material, que achou, em tradução livre, \"meio que ótimo\" — o espectador disse no X:",
+      "Até o momento, a Warner não confirmou oficialmente a ação, e não há confirmação de que o teaser esteja anexado às sessões de Duna: Parte 3. A expectativa dos fãs é que o primeiro teaser seja divulgado ao público geral ainda antes do fim de 2026. Vale lembrar que, meses atrás, James Gunn havia esfriado os rumores de trailer em dezembro, pedindo para o público não criar expectativa — o que torna o relato do teste ainda mais curioso. Se o estúdio já está medindo a reação de espectadores comuns, a campanha pode estar prestes a sair do papel.",
       "Dirigido e escrito por James Gunn, Homem do Amanhã coloca o Superman de David Corenswet e o Lex Luthor de Nicholas Hoult forçados a unir forças diante de uma ameaça em escala global ligada a Brainiac, vivido por Lars Eidinger. O filme passa por refilmagens e tem estreia marcada para julho de 2027 nos cinemas. Assim que o teaser oficial sair, a gente publica aqui com o vídeo."
     ],
     "publishedAt": "2026-12-16T16:20:00-03:00",
     "slug": "homem-do-amanha-trailer-teste-warner-duna-parte-3",
     "tweetUrl": "https://x.com/ethanrants_/status/2133042497647788430",
+    "tweetAfterParagraph": 1,
     "sources": [
       {
         "nome": "O Vício — Warner testou trailer de Homem do Amanhã na pré-estreia de Duna: Parte 3 nos EUA",
@@ -3000,7 +3007,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           })
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
-        return `<p>${html}</p>${images ? `\n${images}` : ""}`;
+        const tweet = seed.tweetUrl && seed.tweetAfterParagraph === index ? `\n${TWEET_EMBED_MARKER}` : "";
+        return `<p>${html}</p>${tweet}${images ? `\n${images}` : ""}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
@@ -3013,6 +3021,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     sources: seed.sources,
     youtubeUrl: seed.youtubeUrl,
     tweetUrl: seed.tweetUrl,
+    tweetAfterParagraph: seed.tweetAfterParagraph,
     isRumor: seed.isRumor,
   };
 });
