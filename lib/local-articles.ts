@@ -64,6 +64,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     ],
     "publishedAt": "2026-12-16T16:20:00-03:00",
     "slug": "homem-do-amanha-trailer-teste-warner-duna-parte-3",
+    "tweetUrl": "https://x.com/ethanrants_/status/2133042497647788430",
     "sources": [
       {
         "nome": "O Vício — Warner testou trailer de Homem do Amanhã na pré-estreia de Duna: Parte 3 nos EUA",
