@@ -3,7 +3,7 @@ import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import Analytics from "@/components/Analytics";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { INSTAGRAM_URL, SITE_DESCRIPTION, SITE_NAME, SITE_SLOGAN, SITE_URL, SPOTIFY_SHOW_URL } from "@/lib/site";
+import { INSTAGRAM_URL, SITE_DESCRIPTION, SITE_NAME, SITE_SLOGAN, SITE_URL, SPOTIFY_SHOW_URL, YOUTUBE_URL } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -52,7 +52,7 @@ const jsonLd = {
         { "@type": "Person", name: "Dani" },
         { "@type": "Person", name: "Lufe" },
       ],
-      sameAs: [INSTAGRAM_URL, SPOTIFY_SHOW_URL],
+      sameAs: [INSTAGRAM_URL, SPOTIFY_SHOW_URL, YOUTUBE_URL],
     },
     {
       "@type": "WebSite",

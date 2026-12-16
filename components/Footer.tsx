@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CATEGORIES, SITE_SLOGAN, SPOTIFY_SHOW_URL } from "@/lib/site";
+import { CATEGORIES, SITE_SLOGAN, SPOTIFY_SHOW_URL, YOUTUBE_URL } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -23,6 +23,7 @@ export default function Footer() {
             <li><Link className="hover:text-brand" href="/sobre">Sobre a equipe</Link></li>
             <li><Link className="hover:text-brand" href="/podcast">Podcast</Link></li>
             <li><Link className="hover:text-brand" href="/lancamentos">Agenda de lançamentos</Link></li>
+            <li><Link className="hover:text-brand" href="/loja">Loja</Link></li>
             <li><Link className="hover:text-brand" href="/contato">Contato</Link></li>
           </ul>
         </nav>
@@ -31,6 +32,9 @@ export default function Footer() {
           <p className="mt-3 text-sm">Episódios novos e o acervo completo no Spotify.</p>
           <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-full bg-brand px-5 py-2 text-sm font-black uppercase text-ink hover:bg-brand-light">
             Abrir no Spotify
+          </a>
+          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="mt-3 block text-sm font-bold text-zinc-300 hover:text-brand">
+            Canal no YouTube →
           </a>
         </div>
       </div>

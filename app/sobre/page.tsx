@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { SITE_DESCRIPTION, SPOTIFY_SHOW_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SPOTIFY_SHOW_URL, YOUTUBE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sobre",
@@ -50,6 +50,7 @@ export default function AboutPage() {
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-6 py-3 font-black uppercase text-brand">Podcast no Spotify</a>
+          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="rounded-full border-2 border-ink px-6 py-3 font-black uppercase hover:bg-brand">Canal no YouTube</a>
           <Link href="/contato" className="rounded-full border-2 border-ink px-6 py-3 font-black uppercase hover:bg-brand">Falar com a equipe</Link>
         </div>
       </section>
