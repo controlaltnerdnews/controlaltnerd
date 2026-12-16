@@ -2696,7 +2696,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
             return `<figure class="article-inline-image"><img src="/api/capas/${img.imageSlug}?v=20261215" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
           })
           .join("\n");
-        return `<p>${escapeHtml(paragraph)}</p>${images ? `\n${images}` : ""}`;
+        const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
+        return `<p>${html}</p>${images ? `\n${images}` : ""}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
