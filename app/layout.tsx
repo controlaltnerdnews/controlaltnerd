@@ -8,6 +8,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
   title: { default: `${SITE_NAME} — ${SITE_SLOGAN}`, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   openGraph: {
@@ -19,7 +20,14 @@ export const metadata: Metadata = {
     images: [{ url: "/images/logo.jpg", alt: "Logo CTRL+ALT+NERD" }],
   },
   twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_DESCRIPTION, images: ["/images/logo.jpg"] },
-  icons: { icon: "/icon.png?v=20261215", apple: "/apple-icon.png?v=20261215" },
+  icons: {
+    icon: [
+      { url: "/icon.png?v=20261216", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png?v=20261216", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png?v=20261216", sizes: "180x180", type: "image/png" }],
+  },
+  manifest: "/manifest.webmanifest",
   robots: { index: true, follow: true },
   verification: { google: "WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA" },
 };
@@ -33,8 +41,8 @@ const jsonLd = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "Ctrl+Alt+NERD",
-      alternateName: SITE_NAME,
+      name: SITE_NAME,
+      alternateName: ["Ctrl+Alt+Nerd", "Control Alt Nerd"],
       url: SITE_URL,
       logo: `${SITE_URL}/images/logo.jpg`,
       slogan: SITE_SLOGAN,
@@ -49,8 +57,8 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "Ctrl+Alt+NERD",
-      alternateName: SITE_NAME,
+      name: SITE_NAME,
+      alternateName: ["Ctrl+Alt+Nerd", "Control Alt Nerd"],
       url: SITE_URL,
       slogan: SITE_SLOGAN,
       description: SITE_DESCRIPTION,

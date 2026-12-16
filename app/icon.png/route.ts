@@ -1,8 +1,9 @@
-import { COVER_IMAGES_BASE64 } from "@/lib/cover-images";
+import { SITE_ICONS_BASE64 } from "@/lib/site-icons";
 
+// Favicon 192x192 (múltiplo de 48px, como o Google pede) com a logo
+// do portal sobre o amarelo da identidade.
 export function GET() {
-  const base64 = COVER_IMAGES_BASE64["logo-transparente"];
-  return new Response(Buffer.from(base64, "base64"), {
+  return new Response(Buffer.from(SITE_ICONS_BASE64["192"], "base64"), {
     headers: { "Content-Type": "image/png", "Cache-Control": "public, max-age=31536000, immutable" },
   });
 }
