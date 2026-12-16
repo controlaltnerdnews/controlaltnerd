@@ -93,6 +93,7 @@ function mapPost(post: WpPost): Article {
     source: metaString(post.meta, "can_fonte"),
     isRumor: metaBool(post.meta, "can_rumor"),
     youtubeUrl: metaString(post.meta, "can_youtube_url"),
+    tweetUrl: metaString(post.meta, "can_tweet_url"),
     relatedSlugs: related ? related.split(",").map((s) => s.trim()).filter(Boolean) : undefined,
   };
 }

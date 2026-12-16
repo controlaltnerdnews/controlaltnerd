@@ -5,6 +5,7 @@ import AdSlot from "@/components/AdSlot";
 import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import ShareButtons from "@/components/ShareButtons";
+import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
@@ -102,6 +103,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       )}
 
       <div className="article-body" dangerouslySetInnerHTML={{ __html: article.contentHtml }} />
+
+      {article.tweetUrl && <TweetEmbed url={article.tweetUrl} />}
 
       {embed && (
         <div className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">

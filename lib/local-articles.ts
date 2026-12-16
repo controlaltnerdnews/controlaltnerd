@@ -40,6 +40,12 @@ interface LocalArticleSeed {
   imageAlt?: string;
   publishedAt?: string;
   youtubeUrl?: string;
+  /**
+   * Post do X/Twitter citado na matéria ("fulano no X disse"):
+   * preencher com a URL pública real do post para incorporar o tweet,
+   * igual ao youtubeUrl. Nunca inventar URL.
+   */
+  tweetUrl?: string;
   inlineImages?: InlineImage[];
 }
 
@@ -3005,6 +3011,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     publishedAt: seed.publishedAt || "2026-12-15T09:16:00-03:00",
     sources: seed.sources,
     youtubeUrl: seed.youtubeUrl,
+    tweetUrl: seed.tweetUrl,
     isRumor: seed.isRumor,
   };
 });

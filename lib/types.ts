@@ -30,6 +30,8 @@ export interface Article {
   sources?: ArticleSource[];
   isRumor?: boolean;
   youtubeUrl?: string;
+  /** URL pública de post do X/Twitter citado na matéria (embed oficial). */
+  tweetUrl?: string;
   relatedSlugs?: string[];
   isDemo?: boolean;
 }
