@@ -62,7 +62,7 @@ export default async function HomePage() {
 
       {hero && (
         <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
-          <Link href={`/noticia/${hero.slug}`} className="block aspect-video lg:aspect-auto lg:min-h-full">
+          <Link href={`/noticia/${hero.slug}`} className="block aspect-video self-center">
             <CoverArt article={hero} large />
           </Link>
           <div className="flex flex-col justify-center p-6 sm:p-10">
