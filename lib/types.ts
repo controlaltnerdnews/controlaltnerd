@@ -1,5 +1,7 @@
 /** Marcador interno no contentHtml onde o embed do X deve ser renderizado. */
 export const TWEET_EMBED_MARKER = "<!--can-tweet-embed-->";
+/** Marcador interno no contentHtml onde o vídeo do YouTube deve ser renderizado. */
+export const YOUTUBE_EMBED_MARKER = "<!--can-youtube-embed-->";
 
 export interface Category {
   id: number | string;
@@ -33,6 +35,14 @@ export interface Article {
   sources?: ArticleSource[];
   isRumor?: boolean;
   youtubeUrl?: string;
+  /**
+   * Índice do parágrafo (começando em 0) após o qual o vídeo do YouTube
+   * entra incorporado no corpo da matéria, com o texto continuando depois
+   * e sem repetir o player no fim. Nessa matéria o player do podcast
+   * (Spotify) some. Para matérias de vídeo da equipe/canal; episódios
+   * não usam e mantêm o Spotify.
+   */
+  youtubeAfterParagraph?: number;
   /** URL pública de post do X/Twitter citado na matéria (embed oficial). */
   tweetUrl?: string;
   /**

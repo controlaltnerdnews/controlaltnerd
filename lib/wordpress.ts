@@ -2,7 +2,7 @@ import { DEMO_LAUNCHES } from "./demo-data";
 import { getPodcastEpisodes } from "./podcast";
 import { LOCAL_ARTICLES } from "./local-articles";
 import { CATEGORIES, stripHtml } from "./site";
-import { TWEET_EMBED_MARKER, type Article, type Category, type Episode, type Launch } from "./types";
+import { TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type Category, type Episode, type Launch } from "./types";
 
 /**
  * Integração com o WordPress headless via REST API.
@@ -68,10 +68,15 @@ async function wpFetch<T>(path: string): Promise<T | null> {
   }
 }
 
-function withTweetMarker(html: string, afterParagraph?: number): string {
+function withEmbedMarker(html: string, marker: string, afterParagraph?: number): string {
   if (afterParagraph === undefined || afterParagraph < 0) return html;
   let seen = -1;
-  return html.replace(/<\/p>/g, (match) => (++seen === afterParagraph ? `${match}\n${TWEET_EMBED_MARKER}` : match));
+  return html.replace(/<\/p>/g, (match) => (++seen === afterParagraph ? `${match}\n${marker}` : match));
+}
+
+function metaNumber(meta: WpMeta | undefined, key: string): number | undefined {
+  const v = metaString(meta, key);
+  return v !== undefined ? Number(v) : undefined;
 }
 
 function mapPost(post: WpPost): Article {
@@ -88,11 +93,14 @@ function mapPost(post: WpPost): Article {
     title: stripHtml(post.title.rendered),
     subtitle: metaString(post.meta, "can_subtitulo"),
     excerpt: stripHtml(post.excerpt.rendered),
-    contentHtml: withTweetMarker(
-      post.content.rendered,
-      metaString(post.meta, "can_tweet_after_paragraph") !== undefined
-        ? Number(metaString(post.meta, "can_tweet_after_paragraph"))
-        : undefined,
+    contentHtml: withEmbedMarker(
+      withEmbedMarker(
+        post.content.rendered,
+        TWEET_EMBED_MARKER,
+        metaNumber(post.meta, "can_tweet_after_paragraph"),
+      ),
+      YOUTUBE_EMBED_MARKER,
+      metaNumber(post.meta, "can_youtube_after_paragraph"),
     ),
     imageUrl: media?.source_url,
     imageAlt: media?.alt_text || stripHtml(post.title.rendered),
@@ -104,11 +112,9 @@ function mapPost(post: WpPost): Article {
     source: metaString(post.meta, "can_fonte"),
     isRumor: metaBool(post.meta, "can_rumor"),
     youtubeUrl: metaString(post.meta, "can_youtube_url"),
+    youtubeAfterParagraph: metaNumber(post.meta, "can_youtube_after_paragraph"),
     tweetUrl: metaString(post.meta, "can_tweet_url"),
-    tweetAfterParagraph:
-      metaString(post.meta, "can_tweet_after_paragraph") !== undefined
-        ? Number(metaString(post.meta, "can_tweet_after_paragraph"))
-        : undefined,
+    tweetAfterParagraph: metaNumber(post.meta, "can_tweet_after_paragraph"),
     relatedSlugs: related ? related.split(",").map((s) => s.trim()).filter(Boolean) : undefined,
   };
 }

@@ -8,7 +8,7 @@ import ShareButtons from "@/components/ShareButtons";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
-import { TWEET_EMBED_MARKER } from "@/lib/types";
+import { TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
 export async function generateStaticParams() {
@@ -43,9 +43,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   if (!article) notFound();
   const related = await getRelatedArticles(article);
   const embed = youtubeEmbedUrl(article.youtubeUrl);
-  const tweetMarkerAt = article.tweetUrl ? article.contentHtml.indexOf(TWEET_EMBED_MARKER) : -1;
-  const contentBeforeTweet = tweetMarkerAt >= 0 ? article.contentHtml.slice(0, tweetMarkerAt) : article.contentHtml;
-  const contentAfterTweet = tweetMarkerAt >= 0 ? article.contentHtml.slice(tweetMarkerAt + TWEET_EMBED_MARKER.length) : null;
+  // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
+  const bodyParts = article.contentHtml.split(
+    new RegExp(`(${TWEET_EMBED_MARKER}|${YOUTUBE_EMBED_MARKER})`, "g"),
+  );
+  const hasTweetMarker = bodyParts.includes(TWEET_EMBED_MARKER);
+  const hasVideoMarker = bodyParts.includes(YOUTUBE_EMBED_MARKER);
+  // Matéria de vídeo da equipe/canal: sem player do podcast (Spotify).
+  const showPodcastPlayer =
+    article.categories.some((c) => c.slug === "podcast") &&
+    article.youtubeAfterParagraph === undefined &&
+    !hasVideoMarker;
   const url = `${SITE_URL}/noticia/${article.slug}`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -91,7 +99,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
       </figure>
 
-      {article.categories.some((c) => c.slug === "podcast") && (
+
+      {showPodcastPlayer && (
         <section aria-label="Ouça o episódio" className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
             <div>
@@ -106,15 +115,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <div className="article-body" dangerouslySetInnerHTML={{ __html: contentBeforeTweet }} />
+      {bodyParts.map((part, index) => {
+        if (part === TWEET_EMBED_MARKER) {
+          return article.tweetUrl ? <TweetEmbed key={index} url={article.tweetUrl} /> : null;
+        }
+        if (part === YOUTUBE_EMBED_MARKER) {
+          return embed ? (
+            <div key={index} className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">
+              <iframe title="Vídeo da matéria" src={embed} className="h-full w-full" loading="lazy" allowFullScreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
+            </div>
+          ) : null;
+        }
+        return part.trim() ? (
+          <div key={index} className="article-body" dangerouslySetInnerHTML={{ __html: part }} />
+        ) : null;
+      })}
 
-      {article.tweetUrl && <TweetEmbed url={article.tweetUrl} />}
+      {article.tweetUrl && !hasTweetMarker && <TweetEmbed url={article.tweetUrl} />}
 
-      {contentAfterTweet && (
-        <div className="article-body" dangerouslySetInnerHTML={{ __html: contentAfterTweet }} />
-      )}
-
-      {embed && (
+      {embed && !hasVideoMarker && (
         <div className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">
           <iframe title="Vídeo relacionado à matéria" src={embed} className="h-full w-full" loading="lazy" allowFullScreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
         </div>

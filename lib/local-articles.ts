@@ -1,6 +1,6 @@
 import { CATEGORIES } from "./site";
 import { COVER_CREDITS } from "./cover-credits";
-import { TWEET_EMBED_MARKER, type Article, type ArticleSource } from "./types";
+import { TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type ArticleSource } from "./types";
 
 /**
  * Matérias reais da primeira leva, aprovadas por Lufe em 2026-12-15
@@ -41,6 +41,13 @@ interface LocalArticleSeed {
   publishedAt?: string;
   youtubeUrl?: string;
   /**
+   * Índice do parágrafo (começando em 0) após o qual o vídeo do YouTube
+   * entra no corpo da matéria (ex.: 0 = entre o 1º e o 2º parágrafo),
+   * sem duplicar no fim e sem o player do podcast (Spotify) nessa
+   * matéria. Episódios não usam: mantêm o Spotify.
+   */
+  youtubeAfterParagraph?: number;
+  /**
    * Post do X/Twitter citado na matéria ("fulano no X disse"):
    * preencher com a URL pública real do post para incorporar o tweet,
    * igual ao youtubeUrl. Nunca inventar URL.
@@ -70,6 +77,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "publishedAt": "2026-12-16T16:58:00-03:00",
     "slug": "vingadores-doutor-destino-primeiras-impressoes-bruno-video",
     "youtubeUrl": "https://www.youtube.com/watch?v=L9j1n0nbVvc",
+    "youtubeAfterParagraph": 0,
     "sources": [
       {
         "nome": "Ctrl Alt Nerd | Podcast no YouTube — Vingadores: Doutor Destino é tudo isso mesmo? | Primeiras Impressões",
@@ -3041,7 +3049,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
         const tweet = seed.tweetUrl && seed.tweetAfterParagraph === index ? `\n${TWEET_EMBED_MARKER}` : "";
-        return `<p>${html}</p>${tweet}${images ? `\n${images}` : ""}`;
+        const video = seed.youtubeUrl && seed.youtubeAfterParagraph === index ? `\n${YOUTUBE_EMBED_MARKER}` : "";
+        return `<p>${html}</p>${tweet}${video}${images ? `\n${images}` : ""}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
@@ -3053,6 +3062,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     publishedAt: seed.publishedAt || "2026-12-15T09:16:00-03:00",
     sources: seed.sources,
     youtubeUrl: seed.youtubeUrl,
+    youtubeAfterParagraph: seed.youtubeAfterParagraph,
     tweetUrl: seed.tweetUrl,
     tweetAfterParagraph: seed.tweetAfterParagraph,
     isRumor: seed.isRumor,
