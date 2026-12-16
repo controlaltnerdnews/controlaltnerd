@@ -6,6 +6,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.contro
 export const SITE_DESCRIPTION =
   "O Ctrl+Alt+NERD é um portal e podcast brasileiro de cultura pop, comandado por Bruno, Dani e Lufe, com notícias de filmes, séries, games, quadrinhos, animes, terror e tecnologia, além de episódio semanal do podcast toda sexta às 12h.";
 export const INSTAGRAM_URL = "https://www.instagram.com/controlaltnerdpodcast";
+export const YOUTUBE_URL = "https://www.youtube.com/@CtrlAltNerdPodcast";
+export const STORE_URL = "https://umapenca.com/ctrlaltnerd/";
 export const SPOTIFY_SHOW_URL = "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h";
 export const SPOTIFY_EMBED_URL = "https://open.spotify.com/embed/show/7b6c82H9hRwRsrf5YpxS7h?utm_source=generator&theme=0";
 
@@ -18,6 +20,7 @@ export const CATEGORIES: Category[] = [
   { id: "terror", name: "Terror", slug: "terror", description: "O lado sombrio da cultura pop: filmes, séries e livros de horror." },
   { id: "tecnologia", name: "Tecnologia", slug: "tecnologia", description: "Gadgets, plataformas e tecnologia que muda o entretenimento." },
   { id: "podcast", name: "Podcast", slug: "podcast", description: "Episódios e bastidores do podcast CTRL+ALT+NERD." },
+  { id: "criticas", name: "Críticas", slug: "criticas", description: "Críticas e primeiras impressões da equipe: vale a pena assistir, jogar ou ler?" },
   { id: "quiz", name: "Quiz", slug: "quiz", description: "Testes nerds para descobrir quem você é na cultura pop. Quiz novo a cada 3 dias!" },
   { id: "curiosidades", name: "Curiosidades", slug: "curiosidades", description: "Listas, fatos e segredos dos bastidores da cultura pop que você provavelmente não sabia." },
 ];

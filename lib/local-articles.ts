@@ -64,7 +64,7 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
-    "categorySlug": "podcast",
+    "categorySlug": "criticas",
     "excerpt": "O Bruno já assistiu a Vingadores: Doutor Destino e soltou o vídeo com as primeiras impressões no canal oficial do Ctrl+Alt+NERD no YouTube. Vale a pena? A opinião sincera dele está no play.",
     "imageAlt": "Bruno, do Ctrl+Alt+NERD, diante do microfone na thumbnail do vídeo de primeiras impressões de Vingadores: Doutor Destino",
     "imageSlug": "vingadores-doutor-destino-primeiras-impressoes-bruno-video",
