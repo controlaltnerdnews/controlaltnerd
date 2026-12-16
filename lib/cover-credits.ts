@@ -1,4 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "homem-do-amanha-trailer-teste-warner-duna-parte-3": { credit: "Arte: divulgação/DC Studios, arte de Jim Lee, via MaxBlizz", alt: "Arte oficial de divulgação de Homem do Amanhã, de Jim Lee, com Lex Luthor de armadura verde e roxa ao lado do Superman" },
   "vingadores-doutor-destino-nota-rotten-tomatoes-50": { credit: "Imagem: divulgação/Marvel Studios via Screen Rant", alt: "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino" },
   "rauls-serie-netflix-critica-elenco-segunda-temporada": { credit: "Imagem: divulgação/Netflix via Omelete", alt: "Bruno Gagliasso como Guilherme Botelho em cena de divulgação de Rauls, da Netflix" },
   "squadron-42-data-lancamento-30-junho-2027": { credit: "Imagem: divulgação/Cloud Imperium Games via Gematsu", alt: "Arte oficial de Squadron 42 com o elenco de personagens e uma nave em batalha espacial" },

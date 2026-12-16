@@ -46,6 +46,43 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
     "categorySlug": "filmes",
+    "excerpt": "Relato de espectador nos EUA indica que a Warner mostrou o trailer de Homem do Amanhã no saguão de um cinema durante a pré-estreia de Duna: Parte 3, como parte de uma pesquisa de opinião. O estúdio não confirmou oficialmente.",
+    "imageAlt": "Arte oficial de divulgação de Homem do Amanhã, de Jim Lee, com Lex Luthor de armadura verde e roxa ao lado do Superman",
+    "imageSlug": "homem-do-amanha-trailer-teste-warner-duna-parte-3",
+    "isRumor": true,
+    "paragraphs": [
+      "O primeiro trailer de Homem do Amanhã (Man of Tomorrow) pode estar mais perto do que se imaginava — mas, por enquanto, trate a história como relato, não como anúncio oficial. Espectadores que foram à pré-estreia de Duna: Parte 3 nos Estados Unidos contaram que representantes da Warner Bros. abordavam pessoas no saguão de cinemas para mostrar o material do novo filme do Superman e colher opiniões, numa espécie de pesquisa com o público.",
+      "Um dos relatos, publicado no X nesta quarta-feira (16), descreve a cena: um representante do estúdio parou o grupo aleatoriamente no saguão de um cinema da rede Regal, exibiu o trailer de Homem do Amanhã e pediu que respondessem a uma pesquisa. A avaliação de quem viu foi positiva: nas palavras do espectador, o material está, em tradução livre, \"meio que ótimo\". Até o momento, a Warner não confirmou oficialmente a ação, e não há confirmação de que o teaser esteja anexado às sessões de Duna: Parte 3.",
+      "A expectativa dos fãs é que o primeiro teaser seja divulgado ao público geral ainda antes do fim de 2026. Vale lembrar que, meses atrás, James Gunn havia esfriado os rumores de trailer em dezembro, pedindo para o público não criar expectativa — o que torna o relato do teste ainda mais curioso. Se o estúdio já está medindo a reação de espectadores comuns, a campanha pode estar prestes a sair do papel.",
+      "Dirigido e escrito por James Gunn, Homem do Amanhã coloca o Superman de David Corenswet e o Lex Luthor de Nicholas Hoult forçados a unir forças diante de uma ameaça em escala global ligada a Brainiac, vivido por Lars Eidinger. O filme passa por refilmagens e tem estreia marcada para julho de 2027 nos cinemas. Assim que o teaser oficial sair, a gente publica aqui com o vídeo."
+    ],
+    "publishedAt": "2026-12-16T16:20:00-03:00",
+    "slug": "homem-do-amanha-trailer-teste-warner-duna-parte-3",
+    "sources": [
+      {
+        "nome": "O Vício — Warner testou trailer de Homem do Amanhã na pré-estreia de Duna: Parte 3 nos EUA",
+        "url": "https://ovicio.com.br/warner-testou-trailer-de-homem-do-amanha-na-pre-estreia-de-duna-parte-3-nos-eua/amp/"
+      },
+      {
+        "nome": "Critical Hits — Warner teria testado trailer de Homem do Amanhã em sessão de Duna: Parte 3",
+        "url": "https://criticalhits.com.br/cinema-e-tv/warner-teria-testado-trailer-de-homem-do-amanha-em-sessao-de-duna-parte-3/"
+      }
+    ],
+    "subtitle": "Espectador relatou exibição do material no saguão de cinema nos EUA, com pesquisa de opinião; Warner ainda não confirmou oficialmente",
+    "tags": [
+      "Homem do Amanhã",
+      "Man of Tomorrow",
+      "Superman",
+      "DCU",
+      "James Gunn",
+      "Warner Bros.",
+      "Duna: Parte 3",
+      "trailer"
+    ],
+    "title": "Warner teria testado o trailer de Homem do Amanhã com o público na pré-estreia de Duna: Parte 3"
+  },
+  {
+    "categorySlug": "filmes",
     "excerpt": "Com o embargo das críticas liberado, Vingadores: Doutor Destino estreou no Rotten Tomatoes com 50% de aprovação e selo Rotten, a menor nota da franquia Vingadores. A nota do público ainda não saiu.",
     "imageAlt": "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino",
     "imageSlug": "vingadores-doutor-destino-nota-rotten-tomatoes-50",
@@ -201,45 +238,6 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     ],
     "title": "Novo filme de Makoto Shinkai, de Your Name e Suzume, será revelado nesta quinta-feira",
     "youtubeUrl": "https://www.youtube.com/watch?v=PEnN9-YmKqo"
-  },
-  {
-    "categorySlug": "quadrinhos",
-    "excerpt": "A edição especial de março de 2027 continua a fase de Stephanie Phillips e Lee Garbett, traz uma história inédita de Frank Miller com arte de Peach Momoko e republica Daredevil nº 168, a estreia de Elektra.",
-    "imageAlt": "Capa de Lee Garbett para Daredevil nº 700, com o Demolidor em vermelho e o número 700 formado pelos prédios",
-    "imageSlug": "demolidor-700-frank-miller-peach-momoko-marvel",
-    "isRumor": false,
-    "paragraphs": [
-      "A Marvel detalhou nesta semana Daredevil nº 700, a edição especial e encorpada que celebra o marco de 700 edições do Demolidor e chega às comic shops dos Estados Unidos em 17 de março de 2027. A história principal continua a fase atual de Stephanie Phillips e Lee Garbett, com Elektra assumindo um novo papel no Universo Marvel e abrindo uma ruptura que, segundo a editora, muda para sempre a relação dela com Matt Murdock.",
-      "O coração da edição é a homenagem a Frank Miller, o autor que redefiniu o personagem. Miller, que morreu neste mês, deixou uma história inédita escrita por ele e desenhada por Peach Momoko, repetindo a parceria dos dois em Amazing Spider-Man nº 1000. A edição ainda traz um tributo à fase clássica dele e a republicação completa de Daredevil nº 168, de 1981, a primeira edição que Miller escreveu e desenhou — e justamente a estreia de Elektra.",
-      "Completam o time Genndy Tartakovsky, de Samurai Jack e O Laboratório de Dexter, escrevendo e desenhando uma história do Demolidor e Elektra, e Ann Nocenti, outra roteirista histórica do personagem, ao lado de Phillips e do desenhista Klaus Janson, trazendo de volta um nome do passado de Matt. A capa principal, em formato panorâmico, é de Garbett, com variantes de Mark Chiarello, David Mack, Bill Sienkiewicz, John Romita Jr., Paul Smith e do próprio Miller, entre outros.",
-      "Ainda não há anúncio de publicação no Brasil. Mas, com o peso histórico da edição e a despedida de Miller, é o tipo de material que costuma aparecer por aqui em edição especial. Ficamos de olho."
-    ],
-    "publishedAt": "2026-12-16T15:34:00-03:00",
-    "slug": "demolidor-700-frank-miller-peach-momoko-marvel",
-    "sources": [
-      {
-        "nome": "Marvel — anúncio oficial de Daredevil nº 700",
-        "url": "https://www.marvel.com/articles/comics/daredevil-700-milestone-issue-variant-covers"
-      },
-      {
-        "nome": "ComicsBeat — tributo a Frank Miller e conteúdo da edição",
-        "url": "https://www.comicsbeat.com/daredevil-700-frank-miller-tribute/"
-      },
-      {
-        "nome": "ICv2 — capas e data de lançamento",
-        "url": "https://icv2.com/articles/news/view/64115/daredevil-700-include-new-reprint-frank-miller-stories-cover"
-      }
-    ],
-    "subtitle": "Edição de 700 números chega em 17 de março de 2027 com tributo a Miller e a republicação da estreia de Elektra",
-    "tags": [
-      "Demolidor",
-      "Daredevil",
-      "Marvel",
-      "Frank Miller",
-      "Peach Momoko",
-      "quadrinhos"
-    ],
-    "title": "Demolidor nº 700 terá história inédita de Frank Miller com Peach Momoko e vira tributo ao autor"
   },
   {
     "categorySlug": "terror",
