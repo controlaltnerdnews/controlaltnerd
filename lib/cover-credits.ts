@@ -1,4 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "vingadores-doutor-destino-primeiras-impressoes-bruno-video": { credit: "Imagem: thumbnail oficial do vídeo no canal Ctrl Alt Nerd | Podcast (YouTube)", alt: "Bruno, do Ctrl+Alt+NERD, diante do microfone na thumbnail do vídeo de primeiras impressões de Vingadores: Doutor Destino" },
   "homem-do-amanha-trailer-teste-warner-duna-parte-3": { credit: "Arte: divulgação/DC Studios, arte de Jim Lee, via MaxBlizz", alt: "Arte oficial de divulgação de Homem do Amanhã, de Jim Lee, com Lex Luthor de armadura verde e roxa ao lado do Superman" },
   "vingadores-doutor-destino-nota-rotten-tomatoes-50": { credit: "Imagem: divulgação/Marvel Studios via Screen Rant", alt: "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino" },
   "rauls-serie-netflix-critica-elenco-segunda-temporada": { credit: "Imagem: divulgação/Netflix via Omelete", alt: "Bruno Gagliasso como Guilherme Botelho em cena de divulgação de Rauls, da Netflix" },

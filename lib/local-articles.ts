@@ -57,6 +57,39 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
+    "categorySlug": "podcast",
+    "excerpt": "O Bruno já assistiu a Vingadores: Doutor Destino e soltou o vídeo com as primeiras impressões no canal oficial do Ctrl+Alt+NERD no YouTube. Vale a pena? A opinião sincera dele está no play.",
+    "imageAlt": "Bruno, do Ctrl+Alt+NERD, diante do microfone na thumbnail do vídeo de primeiras impressões de Vingadores: Doutor Destino",
+    "imageSlug": "vingadores-doutor-destino-primeiras-impressoes-bruno-video",
+    "isRumor": false,
+    "paragraphs": [
+      "Vingadores: Doutor Destino estreou nos cinemas brasileiros nesta quarta-feira (16) dividindo a crítica — e o Ctrl+Alt+NERD já entrou na conversa. O Bruno assistiu ao filme e publicou no canal oficial do podcast no YouTube o vídeo \"Vingadores: Doutor Destino é tudo isso mesmo?\", com as primeiras impressões dele sobre o novo capítulo do MCU.",
+      "A pergunta do título é a mesma que está na cabeça de todo mundo depois das primeiras notas: com o Rotten Tomatoes marcando 50% de aprovação da crítica, o filme entrega o tamanho do evento que promete? No vídeo, o Bruno conta a opinião sincera dele e responde se vale a pena correr para o cinema — sem a gente entregar o veredito aqui, porque a graça é ouvir da boca dele.",
+      "Dá o play no vídeo incorporado aqui na matéria e depois conta pra gente nas redes do Ctrl+Alt+NERD: você concorda com o Bruno? E fica o convite para se inscrever no canal @CtrlAltNerdPodcast, onde saem os episódios e os vídeos extras da equipe — o episódio novo do podcast chega toda sexta às 12h."
+    ],
+    "publishedAt": "2026-12-16T16:58:00-03:00",
+    "slug": "vingadores-doutor-destino-primeiras-impressoes-bruno-video",
+    "youtubeUrl": "https://www.youtube.com/watch?v=L9j1n0nbVvc",
+    "sources": [
+      {
+        "nome": "Ctrl Alt Nerd | Podcast no YouTube — Vingadores: Doutor Destino é tudo isso mesmo? | Primeiras Impressões",
+        "url": "https://www.youtube.com/watch?v=L9j1n0nbVvc"
+      }
+    ],
+    "subtitle": "Bruno conta no canal oficial do Ctrl+Alt+NERD se o novo filme dos Vingadores vale a pena; assista aqui na matéria",
+    "tags": [
+      "Vingadores: Doutor Destino",
+      "Avengers: Doomsday",
+      "Marvel",
+      "MCU",
+      "primeiras impressões",
+      "Bruno",
+      "Ctrl+Alt+NERD",
+      "YouTube"
+    ],
+    "title": "\"É tudo isso mesmo?\": Bruno solta as primeiras impressões de Vingadores: Doutor Destino em vídeo no canal do Ctrl+Alt+NERD"
+  },
+  {
     "categorySlug": "filmes",
     "excerpt": "Relato de espectador nos EUA indica que a Warner mostrou o trailer de Homem do Amanhã no saguão de um cinema durante a pré-estreia de Duna: Parte 3, como parte de uma pesquisa de opinião. O estúdio não confirmou oficialmente.",
     "imageAlt": "Arte oficial de divulgação de Homem do Amanhã, de Jim Lee, com Lex Luthor de armadura verde e roxa ao lado do Superman",
