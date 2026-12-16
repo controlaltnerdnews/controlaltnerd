@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "vingadores-doutor-destino-nota-rotten-tomatoes-50": { credit: "Imagem: divulgação/Marvel Studios via Screen Rant", alt: "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino" },
+  "rauls-serie-netflix-critica-elenco-segunda-temporada": { credit: "Imagem: divulgação/Netflix via Omelete", alt: "Bruno Gagliasso como Guilherme Botelho em cena de divulgação de Rauls, da Netflix" },
+  "squadron-42-data-lancamento-30-junho-2027": { credit: "Imagem: divulgação/Cloud Imperium Games via Gematsu", alt: "Arte oficial de Squadron 42 com o elenco de personagens e uma nave em batalha espacial" },
+  "makoto-shinkai-novo-filme-revelacao-17-dezembro": { credit: "Imagem: arte de filme anterior de Makoto Shinkai via Anime Newswire", alt: "Arte de filme anterior de Makoto Shinkai, com uma garota correndo sobre as nuvens em céu azul" },
+  "demolidor-700-frank-miller-peach-momoko-marvel": { credit: "Capa: divulgação/Marvel Comics, arte de Lee Garbett, via Bleeding Cool", alt: "Capa de Lee Garbett para Daredevil nº 700, com o Demolidor em vermelho e o número 700 formado pelos prédios" },
+  "blood-covenant-trailer-antologia-terror-maika-monroe": { credit: "Imagem: divulgação/Well Go USA via Dread Central", alt: "Cena de divulgação de Blood Covenant, com uma figura demoníaca segurando o rosto de um homem" },
+  "google-gemini-decision-2-modelo-decisao-ia": { credit: "Imagem: divulgação/Google DeepMind", alt: "Arte oficial do Gemini Decision 2, do Google DeepMind, em tons de azul" },
+  "beehiiv-podcast-video-youtube-spotify-upload-unico": { credit: "Ilustração via PPC Land", alt: "Ilustração de uma apresentadora ao lado de uma televisão antiga com fita de filme, sobre podcast em vídeo" },
   "oscar-2027-shortlists-odisseia-lidera-brasil": { credit: "Imagem: divulgação/Academia via Papo de Cinema", alt: "Estatueta do Oscar dourada em imagem de divulgação da premiação" },
   "alien-novo-filme-diretor-evil-dead-burn-rumor": { credit: "Imagem: divulgação/20th Century Studios (Alien: Romulus) via Fangoria", alt: "Xenomorfo em imagem de divulgação de Alien: Romulus, da 20th Century Studios" },
   "code-geass-star-chaser-aspal-teaser-datas-2027": { credit: "Imagem: ©SUNRISE/PROJECT G-ASPAL, divulgação/Bandai Namco Filmworks via Anime News Network", alt: "Visual oficial de divulgação de Code Geass Star Chaser Aspal" },

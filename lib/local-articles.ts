@@ -46,6 +46,304 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
     "categorySlug": "filmes",
+    "excerpt": "Com o embargo das críticas liberado, Vingadores: Doutor Destino estreou no Rotten Tomatoes com 50% de aprovação e selo Rotten, a menor nota da franquia Vingadores. A nota do público ainda não saiu.",
+    "imageAlt": "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino",
+    "imageSlug": "vingadores-doutor-destino-nota-rotten-tomatoes-50",
+    "isRumor": false,
+    "paragraphs": [
+      "Saiu a nota — e ela dividiu a crítica bem no meio. Vingadores: Doutor Destino (Avengers: Doomsday) está com 50% de aprovação no Rotten Tomatoes nesta quarta-feira (16), dia da estreia nos cinemas brasileiros, com 131 críticas contabilizadas na contagem mais recente do Just Jared e 133 na conferência das 10h da manhã no horário da costa leste dos Estados Unidos feita pelo NerdSnack: 66 avaliações positivas e 67 negativas, com média de 5,4 de 10. Como o selo Fresh exige pelo menos 60%, o filme está, por enquanto, com o selo Rotten.",
+      "É um marco inédito para a franquia: é o primeiro filme dos Vingadores a ficar abaixo da linha dos 60% no agregador e, de longe, a menor nota da série — até aqui, o piso era Vingadores: Era de Ultron, com 75%. No Metacritic, que pondera as notas em vez de só contar positivo e negativo, o cenário é parecido: 41 de 100, a partir de 41 críticas, na faixa de avaliações mistas.",
+      "Sem spoilers: o ponto de maior consenso, mesmo entre quem não gostou, é Robert Downey Jr. como Doutor Destino, elogiado por veículos como Variety e USA Today. As reclamações mais repetidas miram o roteiro: personagens demais disputando espaço, primeira metade lenta e uma história que, para parte da crítica, não sustenta o tamanho do elenco. Do outro lado, quem aprovou destaca os encontros entre heróis e o gancho final.",
+      "E a nota do público? Ainda não saiu: o Popcornmeter, o medidor de audiência do Rotten Tomatoes, segue sem avaliações verificadas, porque o filme só estreia nos Estados Unidos na sexta-feira (18). A nota da crítica ainda pode oscilar alguns pontos conforme novas resenhas entrarem, mas o retrato de hoje é claro: metade da crítica recomenda, metade não. A decisão final, como sempre, é de quem compra o ingresso — e o trailer final oficial está aqui na matéria para ajudar no aquecimento."
+    ],
+    "publishedAt": "2026-12-16T15:38:00-03:00",
+    "slug": "vingadores-doutor-destino-nota-rotten-tomatoes-50",
+    "sources": [
+      {
+        "nome": "Just Jared — 50% no Rotten Tomatoes com 131 críticas",
+        "url": "https://www.justjared.com/2026/12/16/every-marvel-movie-ranked-rotten-tomatoes-score-avengers-doomsday/"
+      },
+      {
+        "nome": "Screen Rant — menor nota de um filme dos Vingadores",
+        "url": "https://screenrant.com/avengers-doomsday-mcu-rotten-tomatoes-score/"
+      },
+      {
+        "nome": "NerdSnack — contagem de críticas e Metacritic",
+        "url": "https://nerdsnack.com/avengers-doomsday-reviews/"
+      }
+    ],
+    "subtitle": "Primeiro filme dos Vingadores com selo Rotten no agregador; nota do público ainda não foi divulgada",
+    "tags": [
+      "Vingadores: Doutor Destino",
+      "Marvel",
+      "Rotten Tomatoes",
+      "crítica",
+      "MCU"
+    ],
+    "title": "Vingadores: Doutor Destino estreia com 50% no Rotten Tomatoes e vira o primeiro Vingadores com selo Rotten",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+  },
+  {
+    "categorySlug": "series",
+    "excerpt": "A série brasileira da Netflix sobre golpes digitais estreou em 9 de dezembro com 8 episódios, lidera o Top 10 da plataforma e agradou a crítica — e o Dani, do Ctrl+Alt+NERD, deu nota 4 de 5. A 2ª temporada ainda não foi confirmada.",
+    "imageAlt": "Bruno Gagliasso como Guilherme Botelho em cena de divulgação de Rauls, da Netflix",
+    "imageSlug": "rauls-serie-netflix-critica-elenco-segunda-temporada",
+    "isRumor": false,
+    "paragraphs": [
+      "Rauls, com S no final, é o fenômeno brasileiro da vez na Netflix. A série estreou em 9 de dezembro com a primeira temporada completa: 8 episódios, de cerca de 51 minutos a 1 hora cada, e em poucos dias assumiu o primeiro lugar do Top 10 da plataforma no Brasil. A produção é da KondZilla e da LB Entertainment, com produção da Manas Filmes — a mesma equipe de Sintonia — e direção-geral de Kaique Alves.",
+      "A história acompanha Biel, jovem da periferia de São Paulo que trabalha em telemarketing e vê uma dívida ameaçar a casa onde mora com a mãe, Sônia. É aí que ele entra para a Tropa dos 7, grupo que aplica golpes digitais, os chamados rauls. Samuel Naor, estreante, vive Biel; Bruno Gagliasso é o vilão Guilherme Botelho, empresário e coach de fachada; e o elenco ainda reúne Thais Lago, Giovanna Cremonezi, Traplaudo, MC Dricka, MC GP, MC Chaverin, MC Nilo e Nath Fischer.",
+      "E o que a crítica achou? O Observatório do Cinema deu 3,5 de 5, elogiando a identidade visual, o ritmo, as atuações e a crítica aos golpes legalizados, como apostas on-line e promessas de enriquecimento rápido — mas apontou que o roteiro passa pano para o protagonista. O Estação Nerd foi um pouco mais generoso e deu nota 4. E aqui no Ctrl+Alt+NERD, o Dani assistiu e deu nota 4 de 5 para a série.",
+      "Vai ter 2ª temporada? Até o momento, não foi confirmado: a Netflix ainda não anunciou renovação, data nem previsão de novos episódios, como registraram o AdoroCinema e outros veículos nesta semana. O desempenho no Top 10 é um bom sinal, mas a decisão depende da audiência das próximas semanas. Por enquanto, o que existe é a primeira temporada completa, maratonável num fim de semana — e o trailer oficial, do canal da Netflix Brasil, está aqui na matéria."
+    ],
+    "publishedAt": "2026-12-16T15:37:00-03:00",
+    "slug": "rauls-serie-netflix-critica-elenco-segunda-temporada",
+    "sources": [
+      {
+        "nome": "Observatório do Cinema — crítica de Rauls, nota 3,5 de 5",
+        "url": "https://observatoriodocinema.com.br/criticas/rauls-critica-serie-netflix/"
+      },
+      {
+        "nome": "AdoroCinema — 2ª temporada ainda não anunciada",
+        "url": "https://www.adorocinema.com/noticias/series/noticia-1000237188/"
+      },
+      {
+        "nome": "Omelete — trailer, elenco e história",
+        "url": "https://www.omelete.com.br/series-tv/rauls-serie-brasileira-netflix-trailer-bruno-gagliasso"
+      },
+      {
+        "nome": "RickVerso — elenco, história e o que se sabe da 2ª temporada",
+        "url": "https://rickverso.com.br/materias/rauls-netflix-elenco-historia-segunda-temporada"
+      }
+    ],
+    "subtitle": "Série da equipe de Sintonia tem 1 temporada com 8 episódios; renovação ainda não foi anunciada pela Netflix",
+    "tags": [
+      "Rauls",
+      "Netflix",
+      "série brasileira",
+      "Bruno Gagliasso",
+      "KondZilla",
+      "crítica"
+    ],
+    "title": "Rauls: o que a crítica achou da série brasileira da Netflix, quantos episódios tem e se vai ter 2ª temporada",
+    "youtubeUrl": "https://www.youtube.com/watch?v=kMaQ2kSb64s"
+  },
+  {
+    "categorySlug": "games",
+    "excerpt": "Depois de mais de uma década de desenvolvimento, a campanha single-player de Star Citizen ganhou data fechada: 30 de junho de 2027, para PC, com suporte completo a VR no lançamento.",
+    "imageAlt": "Arte oficial de Squadron 42 com o elenco de personagens e uma nave em batalha espacial",
+    "imageSlug": "squadron-42-data-lancamento-30-junho-2027",
+    "isRumor": false,
+    "paragraphs": [
+      "Depois de mais de uma década de espera, Squadron 42 finalmente tem data: 30 de junho de 2027. A Cloud Imperium Games anunciou nesta quarta-feira (16) que a aventura single-player cinematográfica ambientada no universo de Star Citizen chega ao PC via Steam e pela plataforma da Roberts Space Industries, com suporte completo a realidade virtual já no lançamento. Preço e pré-venda ainda não foram divulgados; por enquanto, dá para colocar o jogo na lista de desejos da Steam.",
+      "O elenco é de cinema: Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys-Davies, Jonathan Bailey, Mark Strong, Alix Wilton Regan, Damson Idris, Liam Cunningham e Jane Perry, todos com captura de performance completa na StarEngine, o motor próprio do estúdio. A história se passa em 2945, com o Império Unido da Terra enfrentando forças alienígenas hostis.",
+      "A data fecha um arco curioso: o jogo era para sair em 2026, mas o fundador Chris Roberts adiou para o segundo trimestre de 2027 para não lançar na sombra de Grand Theft Auto VI. Agora, 30 de junho é justamente o último dia dessa janela. Segundo Roberts, o jogo está nas etapas finais de polimento, com otimização, correção de bugs e a trilha orquestral sendo finalizada.",
+      "O trailer oficial de anúncio da data, publicado no canal do próprio Squadron 42 no YouTube, está aqui na matéria. Resta saber se, depois de tantos adiamentos, a data se sustenta — mas, pela primeira vez, ela existe no calendário."
+    ],
+    "publishedAt": "2026-12-16T15:36:00-03:00",
+    "slug": "squadron-42-data-lancamento-30-junho-2027",
+    "sources": [
+      {
+        "nome": "Gematsu — anúncio oficial da data",
+        "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
+      },
+      {
+        "nome": "GameSpot — data e fala de Chris Roberts",
+        "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/"
+      },
+      {
+        "nome": "Insider Gaming — plataformas, elenco e VR",
+        "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc/"
+      }
+    ],
+    "subtitle": "Campanha single-player de Star Citizen chega ao PC via Steam e plataforma da RSI, com VR completo",
+    "tags": [
+      "Squadron 42",
+      "Star Citizen",
+      "Cloud Imperium",
+      "PC",
+      "trailer"
+    ],
+    "title": "Squadron 42 finalmente ganha data: 30 de junho de 2027, após mais de uma década de espera",
+    "youtubeUrl": "https://www.youtube.com/watch?v=D2PJzlonUYw"
+  },
+  {
+    "categorySlug": "animes",
+    "excerpt": "A Toho e a CoMix Wave Films anunciaram uma coletiva de produção para esta quinta-feira (17), às 7h da manhã no horário de Brasília, no YouTube. Título, história e data seguem em segredo.",
+    "imageAlt": "Arte de filme anterior de Makoto Shinkai, com uma garota correndo sobre as nuvens em céu azul",
+    "imageSlug": "makoto-shinkai-novo-filme-revelacao-17-dezembro",
+    "isRumor": false,
+    "paragraphs": [
+      "Makoto Shinkai, diretor de Your Name, O Tempo com Você e Suzume, vai revelar seu próximo filme nesta quinta-feira (17). A Toho e a CoMix Wave Films, estúdio de longa data do diretor, anunciaram nesta quarta (16) uma coletiva de anúncio de produção que estreia no canal oficial TOHO MOVIE no YouTube às 19h no horário do Japão — 7h da manhã no horário de Brasília.",
+      "Por enquanto, é só isso que se sabe oficialmente: título, história, elenco de vozes, música e data de estreia seguem sob sigilo total. É o oitavo longa-metragem de Shinkai e o primeiro desde Suzume, lançado no Japão em novembro de 2022. O próprio diretor confirmou nas redes que se trata de um novo filme de animação em que a equipe trabalha há muito tempo.",
+      "O lançamento internacional já tem caminho definido: desde agosto, a Crunchyroll detém os direitos de distribuição fora da Ásia, em parceria com a Sony Pictures, o que inclui o Brasil no circuito de distribuição da Crunchyroll. Ou seja, quando o filme tiver data, a chance de ele passar pelos cinemas brasileiros é real.",
+      "O vídeo oficial da coletiva já está aqui na matéria, direto do canal da Toho: é só deixar o lembrete ativado para as 7h desta quinta. Assim que título e visual forem revelados, a gente conta aqui no portal."
+    ],
+    "publishedAt": "2026-12-16T15:35:00-03:00",
+    "slug": "makoto-shinkai-novo-filme-revelacao-17-dezembro",
+    "sources": [
+      {
+        "nome": "Anime Newswire — coletiva marcada para 17 de dezembro",
+        "url": "https://animenewswire.com/news/makoto-shinkai-new-film-reveal-set-for-december-17/"
+      },
+      {
+        "nome": "Indian Television — oitavo longa do diretor",
+        "url": "https://indiantelevision.com/movies/makoto-shinkai-to-announce-eighth-feature-film-on-17-december/"
+      }
+    ],
+    "subtitle": "Coletiva estreia no canal da Toho no YouTube às 7h de quinta (17), horário de Brasília",
+    "tags": [
+      "Makoto Shinkai",
+      "anime",
+      "Your Name",
+      "Suzume",
+      "Toho",
+      "Crunchyroll"
+    ],
+    "title": "Novo filme de Makoto Shinkai, de Your Name e Suzume, será revelado nesta quinta-feira",
+    "youtubeUrl": "https://www.youtube.com/watch?v=PEnN9-YmKqo"
+  },
+  {
+    "categorySlug": "quadrinhos",
+    "excerpt": "A edição especial de março de 2027 continua a fase de Stephanie Phillips e Lee Garbett, traz uma história inédita de Frank Miller com arte de Peach Momoko e republica Daredevil nº 168, a estreia de Elektra.",
+    "imageAlt": "Capa de Lee Garbett para Daredevil nº 700, com o Demolidor em vermelho e o número 700 formado pelos prédios",
+    "imageSlug": "demolidor-700-frank-miller-peach-momoko-marvel",
+    "isRumor": false,
+    "paragraphs": [
+      "A Marvel detalhou nesta semana Daredevil nº 700, a edição especial e encorpada que celebra o marco de 700 edições do Demolidor e chega às comic shops dos Estados Unidos em 17 de março de 2027. A história principal continua a fase atual de Stephanie Phillips e Lee Garbett, com Elektra assumindo um novo papel no Universo Marvel e abrindo uma ruptura que, segundo a editora, muda para sempre a relação dela com Matt Murdock.",
+      "O coração da edição é a homenagem a Frank Miller, o autor que redefiniu o personagem. Miller, que morreu neste mês, deixou uma história inédita escrita por ele e desenhada por Peach Momoko, repetindo a parceria dos dois em Amazing Spider-Man nº 1000. A edição ainda traz um tributo à fase clássica dele e a republicação completa de Daredevil nº 168, de 1981, a primeira edição que Miller escreveu e desenhou — e justamente a estreia de Elektra.",
+      "Completam o time Genndy Tartakovsky, de Samurai Jack e O Laboratório de Dexter, escrevendo e desenhando uma história do Demolidor e Elektra, e Ann Nocenti, outra roteirista histórica do personagem, ao lado de Phillips e do desenhista Klaus Janson, trazendo de volta um nome do passado de Matt. A capa principal, em formato panorâmico, é de Garbett, com variantes de Mark Chiarello, David Mack, Bill Sienkiewicz, John Romita Jr., Paul Smith e do próprio Miller, entre outros.",
+      "Ainda não há anúncio de publicação no Brasil. Mas, com o peso histórico da edição e a despedida de Miller, é o tipo de material que costuma aparecer por aqui em edição especial. Ficamos de olho."
+    ],
+    "publishedAt": "2026-12-16T15:34:00-03:00",
+    "slug": "demolidor-700-frank-miller-peach-momoko-marvel",
+    "sources": [
+      {
+        "nome": "Marvel — anúncio oficial de Daredevil nº 700",
+        "url": "https://www.marvel.com/articles/comics/daredevil-700-milestone-issue-variant-covers"
+      },
+      {
+        "nome": "ComicsBeat — tributo a Frank Miller e conteúdo da edição",
+        "url": "https://www.comicsbeat.com/daredevil-700-frank-miller-tribute/"
+      },
+      {
+        "nome": "ICv2 — capas e data de lançamento",
+        "url": "https://icv2.com/articles/news/view/64115/daredevil-700-include-new-reprint-frank-miller-stories-cover"
+      }
+    ],
+    "subtitle": "Edição de 700 números chega em 17 de março de 2027 com tributo a Miller e a republicação da estreia de Elektra",
+    "tags": [
+      "Demolidor",
+      "Daredevil",
+      "Marvel",
+      "Frank Miller",
+      "Peach Momoko",
+      "quadrinhos"
+    ],
+    "title": "Demolidor nº 700 terá história inédita de Frank Miller com Peach Momoko e vira tributo ao autor"
+  },
+  {
+    "categorySlug": "terror",
+    "excerpt": "A antologia de terror com Maika Monroe e Joe Keery ganhou trailer oficial: um escritor endividado faz um ritual para invocar um demônio que promete histórias brilhantes. Estreia digital em 19 de janeiro de 2027.",
+    "imageAlt": "Cena de divulgação de Blood Covenant, com uma figura demoníaca segurando o rosto de um homem",
+    "imageSlug": "blood-covenant-trailer-antologia-terror-maika-monroe",
+    "isRumor": false,
+    "paragraphs": [
+      "A Well Go USA divulgou o trailer oficial de Blood Covenant, antologia de terror que estreia no digital em 19 de janeiro de 2027, com Blu-ray e DVD previstos para 23 de março nos Estados Unidos. A premissa é daquelas que todo escritor já fantasiou no pior dia da vida: um autor de terror afundado em dívidas realiza um ritual oculto para invocar um demônio que promete entregar histórias brilhantes em troca, claro, de um pacto.",
+      "O argentino Mariano Cattaneo escreve e dirige a história-moldura, costurando segmentos de Kate Trefry, roteirista de Stranger Things, Spencer Keller, Bret Miller, Javier Yañez e Hasan Can Dağli. No elenco, dois nomes chamam atenção de imediato: Maika Monroe, de Corrente do Mal, e Joe Keery, o Steve de Stranger Things, além de María Eugenia Rigón, Aria Bedmar e Agustín Olcese.",
+      "O trailer, publicado no canal oficial da Well Go USA no YouTube, já está aqui na matéria. Ainda não há data confirmada para o Brasil, nem em streaming nem em mídia física. Para quem curte antologia de terror no estilo das clássicas coletâneas de contos macabros, é um título para guardar na lista de janeiro."
+    ],
+    "publishedAt": "2026-12-16T15:33:00-03:00",
+    "slug": "blood-covenant-trailer-antologia-terror-maika-monroe",
+    "sources": [
+      {
+        "nome": "Bloody Disgusting — trailer e elenco",
+        "url": "https://bloody-disgusting.com/movie/3978730/maika-monroe-and-joe-keery-battle-a-demonic-pact-in-new-horror-anthology-blood-covenant-trailer/"
+      },
+      {
+        "nome": "Dread Central — sinopse e datas de lançamento",
+        "url": "https://www.dreadcentral.com/trailer/601027/a-writer-makes-a-deal-with-demons-in-trailer-for-horror-anthology-blood-covenant-featuring-maika-monroe/"
+      }
+    ],
+    "subtitle": "Antologia com Maika Monroe e Joe Keery estreia no digital em 19 de janeiro de 2027",
+    "tags": [
+      "Blood Covenant",
+      "terror",
+      "Maika Monroe",
+      "Joe Keery",
+      "trailer",
+      "antologia"
+    ],
+    "title": "Blood Covenant: escritor faz pacto com demônio no trailer da antologia de terror com Maika Monroe e Joe Keery",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TCphL6AlPp4"
+  },
+  {
+    "categorySlug": "tecnologia",
+    "excerpt": "O novo modelo do Google DeepMind não escreve texto: ele recebe perguntas fechadas e devolve probabilidades, para agentes de IA decidirem o próximo passo. Já está disponível para desenvolvedores.",
+    "imageAlt": "Arte oficial do Gemini Decision 2, do Google DeepMind, em tons de azul",
+    "imageSlug": "google-gemini-decision-2-modelo-decisao-ia",
+    "isRumor": false,
+    "paragraphs": [
+      "O Google DeepMind lançou o Gemini Decision 2, um modelo de inteligência artificial com uma proposta diferente da dos chatbots: ele não escreve respostas. Em vez disso, recebe um conteúdo — texto, imagem, áudio, vídeo ou PDF — junto de perguntas fechadas, de sim ou não, múltipla escolha ou escala de avaliação, e devolve a probabilidade de cada resposta, em uma única passagem. É a peça que faltava para agentes de IA decidirem, por exemplo, qual ferramenta usar ou para onde encaminhar um pedido.",
+      "Segundo o Google, o modelo empata no topo do Artificial Analysis Decision Index, com 79 pontos, um salto de 13 em relação à geração anterior, e responde em 120 a 170 milissegundos. Ele aceita até mil perguntas por requisição, com contexto de até 256 mil tokens — o exemplo da empresa é varrer 100 contratos em PDF em menos de um segundo para apontar os que estão sem assinatura.",
+      "O Gemini Decision 2 já está disponível para desenvolvedores pela Decisions API no Google AI Studio e em prévia pública no Gemini for business, pelo mesmo preço da versão anterior: US$ 0,10 por milhão de tokens de entrada, sem custo de saída, com faixa gratuita para prototipagem. Não é um recurso do aplicativo Gemini que o público usa para conversar; é infraestrutura, daquelas que trabalham nos bastidores dos agentes que a gente vai usar sem perceber."
+    ],
+    "publishedAt": "2026-12-16T15:32:00-03:00",
+    "slug": "google-gemini-decision-2-modelo-decisao-ia",
+    "sources": [
+      {
+        "nome": "Google — anúncio oficial do Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+        "nome": "Talk Android — como o modelo funciona e preço",
+        "url": "https://www.talkandroid.com/540867-gemini-decision-2-google-decision-model/"
+      }
+    ],
+    "subtitle": "Modelo avalia opções e devolve probabilidades para agentes de IA; disponível no AI Studio",
+    "tags": [
+      "Google",
+      "Gemini",
+      "inteligência artificial",
+      "DeepMind",
+      "agentes de IA"
+    ],
+    "title": "Google lança Gemini Decision 2, a IA que não conversa: ela decide"
+  },
+  {
+    "categorySlug": "podcast",
+    "excerpt": "A plataforma de newsletters beehiiv lançou nesta quarta (16) a publicação de podcasts em vídeo: um upload só distribui para YouTube e Spotify, com métricas de áudio e vídeo no mesmo painel.",
+    "imageAlt": "Ilustração de uma apresentadora ao lado de uma televisão antiga com fita de filme, sobre podcast em vídeo",
+    "imageSlug": "beehiiv-podcast-video-youtube-spotify-upload-unico",
+    "isRumor": false,
+    "paragraphs": [
+      "A beehiiv, plataforma conhecida pelas newsletters, entrou de vez na disputa pelo podcast em vídeo. A empresa lançou nesta quarta-feira (16) a publicação de episódios em vídeo: o criador faz um único upload e distribui o episódio para o YouTube, para o Spotify ou para os dois, acompanhando visualizações de vídeo e downloads de áudio em um único painel de métricas.",
+      "A divisão de planos é o detalhe importante: a publicação no YouTube e as métricas de vídeo estão em todos os planos, inclusive o gratuito. Já a distribuição de vídeo para o Spotify, a reprodução hospedada nas páginas de episódio da beehiiv e as métricas combinadas de áudio e vídeo ficam nos planos pagos. O suporte a vídeo no Apple Podcasts, via HLS, está prometido para 2027, assim como ferramentas de monetização do vídeo.",
+      "Para quem produz podcast, o movimento confirma a tendência que a gente vem acompanhando aqui: o episódio deixou de ser só áudio e virou um produto que precisa estar em vídeo, em todo lugar, sem retrabalho de upload em cada plataforma. Quanto menos atrito nessa distribuição, mais tempo sobra para o que importa: gravar um episódio bom."
+    ],
+    "publishedAt": "2026-12-16T15:31:00-03:00",
+    "slug": "beehiiv-podcast-video-youtube-spotify-upload-unico",
+    "sources": [
+      {
+        "nome": "GlobeNewswire — comunicado oficial da beehiiv",
+        "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html"
+      },
+      {
+        "nome": "PPC Land — o que é grátis e o que é pago",
+        "url": "https://ppc.land/beehiiv-gives-podcasts-a-picture-free-on-youtube-and-paid-on-spotify/"
+      }
+    ],
+    "subtitle": "YouTube entra até no plano gratuito; vídeo no Spotify fica nos planos pagos e Apple Podcasts chega em 2027",
+    "tags": [
+      "podcast",
+      "beehiiv",
+      "YouTube",
+      "Spotify",
+      "podcast em vídeo"
+    ],
+    "title": "beehiiv lança podcast em vídeo com um upload só para YouTube e Spotify"
+  },
+  {
+    "categorySlug": "filmes",
     "excerpt": "A Odisseia, de Christopher Nolan, lidera as pré-listas do Oscar 2027 com sete menções. O Brasil perdeu Feito Pipa em Filme Internacional, mas segue vivo com Adolpho Veloso e o curta 18 Months.",
     "imageAlt": "Estatueta do Oscar dourada em imagem de divulgação da premiação",
     "imageSlug": "oscar-2027-shortlists-odisseia-lidera-brasil",
