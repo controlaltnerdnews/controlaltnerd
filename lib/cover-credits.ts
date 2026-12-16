@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "karoshi-codigo-de-honra-trailer-2-paris-filmes-fevereiro-2027": { credit: "Imagem: divulgação/Paris Filmes via Omelete", alt: "Imagem de divulgação de Karōshi: Código de Honra, suspense de ação produzido por Chad Stahelski" },
+  "twisted-love-netflix-serie-ana-huang-7-episodios": { credit: "Imagem: Kim Newmoney via C21Media", alt: "Kelli Breslin, showrunner da série Twisted Love da Netflix" },
+  "dokev-gameplay-2028-ps5-xbox-pc-pearl-abyss": { credit: "Imagem: divulgação/Pearl Abyss via Gematsu", alt: "Arte oficial de DokeV, jogo de mundo aberto da Pearl Abyss com criaturas Dokebi" },
+  "batman-justice-year-liga-da-justica-classica-canario-negro": { credit: "Arte: divulgação/DC Comics", alt: "Arte oficial de Batman: Justice Year, minissérie da DC com Batman e a Liga da Justiça" },
+  "necromancer-isekai-teaser-anime-2027": { credit: "Imagem: teaser oficial/GENCO via Anime News Network", alt: "Cena do teaser oficial do anime Necromancer Isekai, previsto para 2027" },
+  "river-morte-sem-rosto-trailer-diamond-films-janeiro-2027": { credit: "Imagem: thumbnail do trailer oficial/Diamond Films Brasil (YouTube)", alt: "Cena do trailer oficial de River: Morte Sem Rosto, terror da Blumhouse com Jane Levy e Jessica Rothe" },
+  "google-flow-agente-videos-60-segundos-ia": { credit: "Imagem: divulgação/Google", alt: "Imagem oficial do Google Flow, ferramenta de vídeo com IA do Google" },
+  "forever-dog-impressions-fm-parceria-podcasts-300-programas": { credit: "Imagem: divulgação/Forever Dog Studios via Podnews", alt: "Arte de divulgação da parceria entre Forever Dog Studios e Impressions FM" },
   "vingadores-doutor-destino-primeiras-impressoes-bruno-video": { credit: "Imagem: thumbnail oficial do vídeo no canal Ctrl Alt Nerd | Podcast (YouTube)", alt: "Bruno, do Ctrl+Alt+NERD, diante do microfone na thumbnail do vídeo de primeiras impressões de Vingadores: Doutor Destino" },
   "homem-do-amanha-trailer-teste-warner-duna-parte-3": { credit: "Arte: divulgação/DC Studios, arte de Jim Lee, via MaxBlizz", alt: "Arte oficial de divulgação de Homem do Amanhã, de Jim Lee, com Lex Luthor de armadura verde e roxa ao lado do Superman" },
   "vingadores-doutor-destino-nota-rotten-tomatoes-50": { credit: "Imagem: divulgação/Marvel Studios via Screen Rant", alt: "Robert Downey Jr. como Doutor Destino, de capuz e máscara de metal, em imagem de divulgação de Vingadores: Doutor Destino" },

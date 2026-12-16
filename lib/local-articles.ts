@@ -63,6 +63,282 @@ interface LocalArticleSeed {
 }
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
+{
+  "categorySlug": "filmes",
+  "excerpt": "O segundo trailer de Karōshi: Código de Honra mostra o estranho que se infiltra numa megacorporação após a morte de um funcionário e expõe um sistema de obediência e violência.",
+  "imageAlt": "Imagem de divulgação de Karōshi: Código de Honra, suspense de ação produzido por Chad Stahelski",
+  "imageSlug": "karoshi-codigo-de-honra-trailer-2-paris-filmes-fevereiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "A Paris Filmes divulgou o segundo trailer de Karōshi: Código de Honra, suspense de ação produzido por Chad Stahelski, cocriador da franquia John Wick. O vídeo oficial legendado já está no ar e você assiste aqui na matéria. A estreia no Brasil está marcada para 4 de fevereiro de 2027.",
+    "A história se passa numa Manhattan de futuro próximo, onde a lealdade à empresa e as tradições culturais remodelaram o cotidiano. Depois da morte de um funcionário de uma poderosa corporação, um estranho misterioso se infiltra na companhia — e, atrás da fachada perfeita, encontra um sistema brutal de obediência, violência e um antigo código de honra.",
+    "Escrito e dirigido por Takashi Doscher, o filme reúne Teo Yoo, de Vidas Passadas, Isabel May, Takehiro Hira, de Xógum, Bill Camp e Sho Kasamatsu, além de Giancarlo Esposito, de Breaking Bad, e Cynthia Erivo, de Wicked. É o tipo de elenco que transforma um thriller corporativo em evento.",
+    "Com a assinatura de Stahelski na produção, a expectativa é de ação coreografada com o mesmo capricho de John Wick, mas trocando o submundo dos assassinos pelo escritório — onde a reunião pode ser tão perigosa quanto um tiroteio. Karōshi: Código de Honra chega aos cinemas brasileiros em 4 de fevereiro de 2027."
+  ],
+  "publishedAt": "2026-12-16T20:14:00-03:00",
+  "slug": "karoshi-codigo-de-honra-trailer-2-paris-filmes-fevereiro-2027",
+  "sources": [
+    {
+      "nome": "Omelete — Karōshi: Código de Honra ganha novo trailer completo",
+      "url": "https://www.omelete.com.br/filmes/karoshi-codigo-de-honra-novo-trailer-completo-filme-cynthia-erivo"
+    },
+    {
+      "nome": "Paris Filmes no YouTube — Trailer 2 Oficial",
+      "url": "https://www.youtube.com/watch?v=LUiU5OK2EPo"
+    }
+  ],
+  "subtitle": "Suspense de ação do produtor de John Wick estreia em 4 de fevereiro de 2027 nos cinemas brasileiros, com distribuição da Paris Filmes",
+  "tags": [
+    "Karōshi: Código de Honra",
+    "Paris Filmes",
+    "Chad Stahelski",
+    "Cynthia Erivo",
+    "Giancarlo Esposito",
+    "trailer",
+    "cinema"
+  ],
+  "title": "Karōshi: Código de Honra ganha trailer novo e coloca Cynthia Erivo numa Manhattan corporativa mortal",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LUiU5OK2EPo"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A Netflix deu luz verde para a série de Twisted Love, primeiro livro da saga de Ana Huang, com Ava e Alex Volkov no centro de um romance proibido.",
+  "imageAlt": "Kelli Breslin, showrunner da série Twisted Love da Netflix",
+  "imageSlug": "twisted-love-netflix-serie-ana-huang-7-episodios",
+  "isRumor": false,
+  "paragraphs": [
+    "A Netflix anunciou nesta quarta-feira (16) a luz verde para Twisted Love, série baseada no romance best-seller de Ana Huang que virou sensação no BookTok. A primeira temporada terá 7 episódios e adapta o primeiro livro da saga Twisted.",
+    "Na trama, o irmão superprotetor de Ava deixa o país por um ano e confia a segurança dela a uma única pessoa: o melhor amigo, Alex Volkov, justamente quem Ava não suporta. A proximidade forçada derrete a relação gelada dos dois e vira um romance proibido — mas Alex guarda um segredo mais sombrio que o próprio coração, capaz de destruir os dois.",
+    "Quem comanda a adaptação é Kelli Breslin, roteirista de You e do reboot de Gossip Girl, como showrunner, roteirista e produtora executiva. Ana Huang também produz executivamente, ao lado de Emily Levitan, da Chapter Two Productions. Os direitos tinham sido adquiridos pela Netflix em janeiro de 2025.",
+    "Por enquanto, a plataforma não anunciou elenco nem data de estreia — ou seja, qualquer nome circulando para Ava e Alex é especulação de fã. A saga tem quatro livros, então, se a primeira temporada emplacar, há material de sobra para continuar."
+  ],
+  "publishedAt": "2026-12-16T20:13:00-03:00",
+  "slug": "twisted-love-netflix-serie-ana-huang-7-episodios",
+  "sources": [
+    {
+      "nome": "C21Media — Netflix greenlights Twisted Love series",
+      "url": "https://www.c21media.net/news/netflix-greenlights-twisted-love-series-based-on-booktok-romance-hit/"
+    },
+    {
+      "nome": "Just Jared — Twisted Love officially coming to Netflix",
+      "url": "https://www.justjared.com/2026/12/16/twisted-love-tv-series-officially-coming-to-netflix-everything-we-know-about-the-ana-huang-book-adaptation/"
+    }
+  ],
+  "subtitle": "Romance de Ana Huang ganha adaptação comandada por Kelli Breslin, de You e Gossip Girl; elenco e data ainda não foram anunciados",
+  "tags": [
+    "Twisted Love",
+    "Ana Huang",
+    "Netflix",
+    "BookTok",
+    "Kelli Breslin",
+    "série"
+  ],
+  "title": "Fenômeno do BookTok, Twisted Love vira série da Netflix com 7 episódios"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "A Pearl Abyss soltou o primeiro gameplay substancial de DokeV em cerca de cinco anos e confirmou a janela de 2028 para o rival de Pokémon em mundo aberto.",
+  "imageAlt": "Arte oficial de DokeV, jogo de mundo aberto da Pearl Abyss com criaturas Dokebi",
+  "imageSlug": "dokev-gameplay-2028-ps5-xbox-pc-pearl-abyss",
+  "isRumor": false,
+  "paragraphs": [
+    "Ele vive! A Pearl Abyss publicou nesta quarta-feira (16) um vídeo de gameplay de DokeV, o jogo de ação e aventura em mundo aberto de colecionar criaturas que estava praticamente sumido desde 2021. Junto do vídeo, o estúdio confirmou o lançamento para 2028 no PlayStation 5, Xbox Series e PC. Assista ao vídeo oficial aqui na matéria.",
+    "DokeV se inspira nos Dokkaebi, criaturas do folclore coreano — no jogo, chamadas de Dokebi, visíveis apenas para crianças. O gameplay mostra uma cidade costeira que mistura palácio histórico coreano, ruas modernas, farol, escolas e casas tradicionais, tudo reinterpretado em visual contemporâneo.",
+    "O combate é propositalmente brincalhão: pistolas de água, martelos gigantes e os Dokebi lutando ao seu lado. Fora das batalhas, dá para jogar futebol, beisebol, dardos, máquinas de garra e até Yutnori, jogo de tabuleiro tradicional coreano.",
+    "A Pearl Abyss tratou o vídeo como um relatório de progresso: a equipe segue trabalhando e promete revelar mais antes do lançamento em 2028, sem mês, preço ou pré-venda por enquanto. Depois de anos de silêncio, só o fato de DokeV voltar a se mexer já é notícia."
+  ],
+  "publishedAt": "2026-12-16T20:12:00-03:00",
+  "slug": "dokev-gameplay-2028-ps5-xbox-pc-pearl-abyss",
+  "sources": [
+    {
+      "nome": "Gematsu — DokeV launches in 2028 for PS5, Xbox Series, and PC",
+      "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer"
+    },
+    {
+      "nome": "Polygon — DokeV gameplay trailer",
+      "url": "https://www.polygon.com/pokemon-competitor-dokev-pearl-abyss-gameplay-trailer/"
+    }
+  ],
+  "subtitle": "Jogo de colecionar criaturas da Pearl Abyss chega a PS5, Xbox Series e PC; vídeo oficial mostra cidade coreana e combates com armas de brinquedo",
+  "tags": [
+    "DokeV",
+    "Pearl Abyss",
+    "PS5",
+    "Xbox Series",
+    "PC",
+    "gameplay"
+  ],
+  "title": "DokeV reaparece após anos de silêncio com gameplay novo e lançamento marcado para 2028",
+  "youtubeUrl": "https://www.youtube.com/watch?v=wFZ0w9mhCec"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A DC soltou as primeiras páginas e os designs de Batman: Justice Year: os sete clássicos da Liga, mais a Canário Negro, num visual que resgata a Era de Prata.",
+  "imageAlt": "Arte oficial de Batman: Justice Year, minissérie da DC com Batman e a Liga da Justiça",
+  "imageSlug": "batman-justice-year-liga-da-justica-classica-canario-negro",
+  "isRumor": false,
+  "paragraphs": [
+    "A DC revelou novos detalhes e as primeiras páginas de Batman: Justice Year, minissérie em seis edições de Joshua Williamson, com arte do brasileiro Bruno Redondo e cores de Adriano Lucas. A estreia está marcada para 31 de março de 2027 nas comic shops dos EUA.",
+    "A formação da Liga da Justiça na história reúne os sete integrantes clássicos — Batman, Superman, Mulher-Maravilha, Aquaman, Caçador de Marte, Flash e Lanterna Verde — e ainda soma a Canário Negro, completando oito heróis com visuais coloridos que resgatam o espírito da Era de Prata.",
+    "Na trama, um Batman ainda no começo da carreira, cético e acostumado a trabalhar sozinho, começa a atuar ao lado da Liga e descobre o que consegue fazer em equipe sem abandonar a missão em Gotham. O problema: justamente quando ele passa a enxergar além da cidade, um novo serial killer ataca Gotham.",
+    "A DC posiciona a série na tradição de Batman: Ano Um, O Longo Dia das Bruxas e DC: A Nova Fronteira. A edição nº 1 terá 32 páginas, capa principal de Redondo e variantes de Alex Ross, Chris Samnee e Mark Brooks."
+  ],
+  "publishedAt": "2026-12-16T20:11:00-03:00",
+  "slug": "batman-justice-year-liga-da-justica-classica-canario-negro",
+  "sources": [
+    {
+      "nome": "DC Comics — DC reveals new details and first look at Batman: Justice Year",
+      "url": "https://www.dc.com/blog/2026-12-15/dc-reveals-new-details-and-first-look-at-batman-justice-year"
+    },
+    {
+      "nome": "Critical Hits — DC revela formação clássica da Liga da Justiça",
+      "url": "https://criticalhits.com.br/quadrinhos/dc-revela-formacao-classica-da-liga-da-justica-em-batman-justice-year/"
+    }
+  ],
+  "subtitle": "Minissérie de Joshua Williamson e Bruno Redondo mostra o primeiro ano do Batman na Liga e estreia em 31 de março de 2027",
+  "tags": [
+    "Batman: Justice Year",
+    "DC Comics",
+    "Liga da Justiça",
+    "Bruno Redondo",
+    "Joshua Williamson",
+    "Canário Negro"
+  ],
+  "title": "Batman: Justice Year revela a Liga da Justiça clássica — com Canário Negro de quebra"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "O teaser oficial de Necromancer Isekai mostra o protagonista Matteo e confirma a janela de 2027, ainda sem data exata ou plataforma no Brasil.",
+  "imageAlt": "Cena do teaser oficial do anime Necromancer Isekai, previsto para 2027",
+  "imageSlug": "necromancer-isekai-teaser-anime-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Necromancer Isekai: How I Went from Abandoned Villager to the Emperor’s Favorite ganhou seu primeiro teaser oficial, divulgado pela REMOW e pela GENCO. O vídeo confirma a estreia do anime de TV em 2027 — assista aqui na matéria.",
+    "A história acompanha Matteo, um aldeão comum que renasce como neto de Lawrence, um aristocrata influente do império, e desperta uma habilidade lendária ligada à necromancia. É a adaptação da série de light novels de Nazuna Miki, ilustrada por Kaito Shibano.",
+    "O elenco de vozes traz Maaya Uchida como Matteo, Yuki Yomichi como Ishtar, Sayako Tōjō como Hecate e Mei Igarashi como Metis. A direção é de Masahiko Komino no estúdio l-a-unch・BOX, com produção da GENCO.",
+    "Por enquanto, não há data exata, emissora ou plataforma de streaming anunciadas — a REMOW detém os direitos de distribuição fora do Japão. Assim que houver confirmação para o Brasil, a gente atualiza."
+  ],
+  "publishedAt": "2026-12-16T20:10:00-03:00",
+  "slug": "necromancer-isekai-teaser-anime-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — Necromancer Isekai anime streams teaser",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802"
+    },
+    {
+      "nome": "GENCO no YouTube — teaser oficial",
+      "url": "https://www.youtube.com/watch?v=9dLKNxWn7ro"
+    }
+  ],
+  "subtitle": "Anime da light novel de Nazuna Miki terá Maaya Uchida como Matteo, o aldeão renascido como neto de aristocrata",
+  "tags": [
+    "Necromancer Isekai",
+    "anime",
+    "isekai",
+    "Maaya Uchida",
+    "2027",
+    "teaser"
+  ],
+  "title": "Necromancer Isekai ganha primeiro teaser e confirma estreia em 2027",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9dLKNxWn7ro"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "A Diamond Films revelou o trailer completo de River: Morte Sem Rosto, slasher em rio isolado com duas veteranas do terror moderno.",
+  "imageAlt": "Cena do trailer oficial de River: Morte Sem Rosto, terror da Blumhouse com Jane Levy e Jessica Rothe",
+  "imageSlug": "river-morte-sem-rosto-trailer-diamond-films-janeiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "A Diamond Films divulgou o trailer completo de River: Morte Sem Rosto, novo terror com selo Blumhouse que estreia nos cinemas brasileiros em 14 de janeiro de 2027. O trailer oficial legendado está incorporado aqui na matéria.",
+    "A trama gira em torno da luta pela sobrevivência num rio extenso e isolado, cujas margens escondem segredos — e um assassino de identidade desconhecida. É a fórmula clássica do slasher: personagens isolados, poucas rotas de fuga e uma perseguição que não dá trégua.",
+    "O elenco é o grande chamariz: Jane Levy, de A Morte do Demônio, vive Lucy, e Jessica Rothe, de A Morte Te Dá Parabéns, interpreta Carla. Duas das protagonistas mais marcantes do terror da última década dividindo a tela.",
+    "River marca a estreia de Joshua Giuliano na direção de longas e já acumulou críticas positivas nas exibições internacionais. Para quem gosta de começar o ano com susto, 14 de janeiro é a data para guardar."
+  ],
+  "publishedAt": "2026-12-16T20:09:00-03:00",
+  "slug": "river-morte-sem-rosto-trailer-diamond-films-janeiro-2027",
+  "sources": [
+    {
+      "nome": "JWave — River reúne estrelas de A Morte do Demônio e A Morte Te Dá Parabéns",
+      "url": "https://www.jwave.com.br/2026/12/river-morte-sem-rosto-reune-estrelas-de-a-morte-do-demonio-e-a-morte-te-da-parabens-em-novo-terror/"
+    },
+    {
+      "nome": "Diamond Films Brasil no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=GEHnJt3yrMA"
+    }
+  ],
+  "subtitle": "Terror com selo Blumhouse estreia em 14 de janeiro de 2027 nos cinemas brasileiros, com distribuição da Diamond Films",
+  "tags": [
+    "River: Morte Sem Rosto",
+    "Blumhouse",
+    "Diamond Films",
+    "Jane Levy",
+    "Jessica Rothe",
+    "terror",
+    "trailer"
+  ],
+  "title": "River: Morte Sem Rosto junta Jane Levy e Jessica Rothe em perseguição mortal no trailer novo",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GEHnJt3yrMA"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O novo agente do Google Flow monta lista de planos, gera imagens, narração e trilha, sincroniza cortes e exporta em 16:9, 9:16 e 1:1 sem sair do chat.",
+  "imageAlt": "Imagem oficial do Google Flow, ferramenta de vídeo com IA do Google",
+  "imageSlug": "google-flow-agente-videos-60-segundos-ia",
+  "isRumor": false,
+  "paragraphs": [
+    "O Google apresentou um agente redesenhado dentro do Google Flow, sua ferramenta de criação de vídeo com IA. A novidade: ele agora planeja, gera, sonoriza e edita vídeos de vários planos de até 60 segundos numa única conversa contínua, do briefing ao arquivo final.",
+    "No exemplo do Google, um vídeo de lançamento de 60 segundos é montado assim: o agente lista os planos, mapeia história e estilo visual, usa imagens de referência e logos enviados pelo usuário, escreve a narração, gera a voz, cria trilha contínua com o Lyria, anima logos em motion graphics e sincroniza os cortes com o áudio. Correções pontuais podem ser pedidas sem refazer o vídeo inteiro.",
+    "O agente sai do painel lateral e ganha dois modos, Standard e Deep Thinking, para produções mais longas e em várias etapas. A exportação sai em 16:9, 9:16 e 1:1, formatos prontos para YouTube, Shorts e Reels.",
+    "Por enquanto, o acesso antecipado vale para assinantes elegíveis do Google AI Ultra na web desktop, em flow.google.com, com entrada automática e opção de voltar ao Flow clássico nas configurações. O Google promete ampliar o acesso no começo de 2027."
+  ],
+  "publishedAt": "2026-12-16T20:08:00-03:00",
+  "slug": "google-flow-agente-videos-60-segundos-ia",
+  "sources": [
+    {
+      "nome": "Google Blog — A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    }
+  ],
+  "subtitle": "Recurso chega em acesso antecipado para assinantes do Google AI Ultra no desktop, com expansão prevista para o começo de 2027",
+  "tags": [
+    "Google Flow",
+    "Google",
+    "inteligência artificial",
+    "vídeo",
+    "Google AI Ultra"
+  ],
+  "title": "Google Flow ganha agente que planeja, gera e edita vídeos de até 60 segundos numa conversa só"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "No aniversário de 10 anos, a Forever Dog Studios anunciou parceria estratégica com a Impressions FM para construir, crescer e monetizar programas.",
+  "imageAlt": "Arte de divulgação da parceria entre Forever Dog Studios e Impressions FM",
+  "imageSlug": "forever-dog-impressions-fm-parceria-podcasts-300-programas",
+  "isRumor": false,
+  "paragraphs": [
+    "A Forever Dog Studios, estúdio independente de entretenimento, e a Impressions FM, empresa de vendas de mídia e crescimento, anunciaram nesta quarta-feira (16) uma parceria estratégica para ajudar criadores, marcas e empresas de mídia a construir, crescer e monetizar negócios de entretenimento.",
+    "A ideia é juntar disciplinas que a indústria costuma separar: desenvolvimento criativo, produção de conteúdo, crescimento de audiência, vendas de publicidade e mídia paga. Somadas, as duas operações reúnem a experiência de 300 programas que geram mais de 100 milhões de plays por mês.",
+    "A parceria oferece quatro frentes, que podem ser contratadas juntas ou separadas: construir formatos e franquias originais, expandir audiência com estratégia e distribuição multiplataforma, vender publicidade e parcerias de marca, e uma quarta voltada a crescimento.",
+    "O anúncio coincide com os 10 anos da Forever Dog, que começou como rede independente de podcasts e virou estúdio multidisciplinar — o caso mais citado é o Moguls of Media, que saiu de um único podcast para uma operação com mais de 20 programas. É mais um sinal de que podcast, hoje, é tratado como franquia, não só como programa."
+  ],
+  "publishedAt": "2026-12-16T20:07:00-03:00",
+  "slug": "forever-dog-impressions-fm-parceria-podcasts-300-programas",
+  "sources": [
+    {
+      "nome": "Podnews — Forever Dog Studios and Impressions FM partnership",
+      "url": "https://podnews.net/press-release/forever-dog-studios-impressions-fm"
+    }
+  ],
+  "subtitle": "Parceria quer transformar podcasts em franquias de entretenimento, juntando produção, crescimento de audiência e vendas de publicidade",
+  "tags": [
+    "podcast",
+    "Forever Dog Studios",
+    "Impressions FM",
+    "indústria",
+    "monetização"
+  ],
+  "title": "Forever Dog e Impressions FM se unem e somam 300 programas e 100 milhões de plays mensais"
+},
   {
     "categorySlug": "criticas",
     "excerpt": "O Bruno já assistiu a Vingadores: Doutor Destino e soltou o vídeo com as primeiras impressões no canal oficial do Ctrl+Alt+NERD no YouTube. Vale a pena? A opinião sincera dele está no play.",
