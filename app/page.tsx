@@ -22,7 +22,11 @@ export default async function HomePage() {
   const byRecency = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const withViews = await getPopularArticles(articles, articles.length);
   const viewsBySlug = new Map(withViews.map(({ article, views }) => [article.slug, views]));
-  const popular = withViews.slice(0, 5);
+  // Nem na lateral "Mais populares" curiosidades/quiz ocupam o 1º lugar.
+  const popular = [
+    ...withViews.filter(({ article }) => !isEvergreen(article)),
+    ...withViews.filter(({ article }) => isEvergreen(article)),
+  ].slice(0, 5);
   const hero = byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
   const heroDay = hero?.publishedAt.slice(0, 10);
   const rest = byRecency.filter((a) => a.slug !== hero?.slug);
