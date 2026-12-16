@@ -48,7 +48,7 @@ export default async function HomePage() {
     <div className="py-6">
 
       {hero && (
-        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-white text-ink shadow-hard lg:grid-cols-2">
+        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
           <Link href={`/noticia/${hero.slug}`} className="block aspect-video self-center">
             <CoverArt article={hero} large />
           </Link>
@@ -61,8 +61,8 @@ export default async function HomePage() {
             <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">
               <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
             </h1>
-            <p className="mt-4 text-lg text-zinc-600">{hero.subtitle || hero.excerpt}</p>
-            <p className="mt-6 text-sm text-zinc-500">{hero.author} · {formatDate(hero.publishedAt)}</p>
+            <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
+            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)}</p>
           </div>
         </section>
       )}
