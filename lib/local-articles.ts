@@ -10,6 +10,22 @@ import type { Article, ArticleSource } from "./types";
  * fallback local (veja lib/wordpress.ts).
  */
 
+/**
+ * Imagem de referência dentro do corpo da matéria (ex.: uma por tópico
+ * das listas de Curiosidades). Para as próximas matérias de lista, a
+ * automação deve preencher `inlineImages` com uma entrada por tópico:
+ * `afterParagraph` é o índice (começando em 0) do parágrafo após o qual
+ * a imagem aparece; `imageSlug` aponta para a imagem embutida em
+ * lib/cover-images*.ts (servida por /api/capas/<slug>) e o crédito/alt
+ * vêm de lib/cover-credits.ts. A imagem deve casar com o fato do tópico
+ * (ex.: capa da primeira revista, escudo triangular, cartaz da época).
+ */
+export interface InlineImage {
+  afterParagraph: number;
+  imageSlug: string;
+  caption?: string;
+}
+
 interface LocalArticleSeed {
   slug: string;
   categorySlug: string;
@@ -24,6 +40,7 @@ interface LocalArticleSeed {
   imageAlt?: string;
   publishedAt?: string;
   youtubeUrl?: string;
+  inlineImages?: InlineImage[];
 }
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
@@ -76,7 +93,49 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "isRumor": false,
     "imageSlug": "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america",
     "imageAlt": "Chris Evans como Capitão América segurando o escudo em imagem de divulgação da Marvel",
-    "publishedAt": "2026-12-15T20:14:00-03:00"
+    "publishedAt": "2026-12-15T20:14:00-03:00",
+    "inlineImages": [
+          {
+                "afterParagraph": 1,
+                "imageSlug": "capitao-america-fato-1"
+          },
+          {
+                "afterParagraph": 2,
+                "imageSlug": "capitao-america-fato-2"
+          },
+          {
+                "afterParagraph": 3,
+                "imageSlug": "capitao-america-fato-3"
+          },
+          {
+                "afterParagraph": 4,
+                "imageSlug": "capitao-america-fato-4"
+          },
+          {
+                "afterParagraph": 5,
+                "imageSlug": "capitao-america-fato-5"
+          },
+          {
+                "afterParagraph": 6,
+                "imageSlug": "capitao-america-fato-6"
+          },
+          {
+                "afterParagraph": 7,
+                "imageSlug": "capitao-america-fato-7"
+          },
+          {
+                "afterParagraph": 8,
+                "imageSlug": "capitao-america-fato-8"
+          },
+          {
+                "afterParagraph": 9,
+                "imageSlug": "capitao-america-fato-9"
+          },
+          {
+                "afterParagraph": 10,
+                "imageSlug": "capitao-america-fato-10"
+          }
+    ],
   },
   {
     "slug": "vingadores-doutor-destino-quantas-cenas-pos-creditos-infinity-vision",
@@ -2233,7 +2292,19 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     title: seed.title,
     subtitle: seed.subtitle,
     excerpt: seed.excerpt,
-    contentHtml: seed.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n"),
+    contentHtml: seed.paragraphs
+      .map((paragraph, index) => {
+        const images = (seed.inlineImages ?? [])
+          .filter((img) => img.afterParagraph === index)
+          .map((img) => {
+            const meta = COVER_CREDITS[img.imageSlug];
+            const caption = img.caption || meta?.credit || "";
+            return `<figure class="article-inline-image"><img src="/api/capas/${img.imageSlug}?v=20261215" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
+          })
+          .join("\n");
+        return `<p>${escapeHtml(paragraph)}</p>${images ? `\n${images}` : ""}`;
+      })
+      .join("\n"),
     imageUrl: image?.imageUrl,
     imageAlt: coverMeta?.alt || image?.imageAlt,
     imageCredit: coverMeta?.credit || (image ? "Imagem de divulgação" : undefined),
