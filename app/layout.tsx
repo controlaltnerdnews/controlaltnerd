@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.webmanifest",
   robots: { index: true, follow: true },
-  verification: { google: "WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA" },
+  verification: { google: ["WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA", "FOEa_MJROo1vABzPmkaIx8I8YdVk0mWsV0SRIwDJFhU"] },
 };
 
 // Dados estruturados para buscadores e visões gerais de IA: quem é o
