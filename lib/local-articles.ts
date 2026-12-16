@@ -45,6 +45,400 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   {
+    "categorySlug": "filmes",
+    "excerpt": "A Odisseia, de Christopher Nolan, lidera as pré-listas do Oscar 2027 com sete menções. O Brasil perdeu Feito Pipa em Filme Internacional, mas segue vivo com Adolpho Veloso e o curta 18 Months.",
+    "imageAlt": "Estatueta do Oscar dourada em imagem de divulgação da premiação",
+    "imageSlug": "oscar-2027-shortlists-odisseia-lidera-brasil",
+    "isRumor": false,
+    "paragraphs": [
+      "A Academia de Hollywood divulgou nesta terça-feira (15) as shortlists, as pré-listas de 12 categorias da 99ª edição do Oscar. É uma etapa preliminar: ainda não são as indicações oficiais, mas já dá para medir quem chega forte à temporada de premiações. Quem lidera é A Odisseia, de Christopher Nolan, presente em sete disputas.",
+      "Logo atrás vêm A Bola Preta, da Espanha, Digger e Duna: Parte Três, com cinco menções cada, enquanto Devoradores de Estrelas e O Bosque Selvagem aparecem em quatro. Para o público nerd, a pré-lista de Efeitos Visuais é a mais divertida de acompanhar: avançaram Duna: Parte Três, Godzilla Minus Zero, Homem-Aranha: Um Novo Dia e Star Wars: O Mandaloriano e Grogu. Vingadores: Doutor Destino, que estreia hoje nos cinemas brasileiros, ficou fora dessa categoria.",
+      "O ângulo brasileiro é agridoce. Feito Pipa, de Allan Deberton, representante do país, ficou fora dos 15 pré-selecionados a Melhor Filme Internacional, e Sul de Teerã, de Kleber Mendonça Filho, também não avançou em curta documental. Mas o Brasil segue na disputa: Adolpho Veloso entrou na pré-lista de Melhor Fotografia por Rainha ao Mar, e o curta de animação 18 Months, dirigido pelos brasileiros Paulo Garcia e Natália Gouvea, do Zombie Studio, avançou em Curta de Animação — concorrendo, porém, como produção norte-americana.",
+      "Os próximos passos já têm data: a votação das indicações acontece de 11 a 15 de janeiro de 2027, os indicados serão anunciados em 21 de janeiro e a cerimônia está marcada para 14 de março de 2027, no Dolby Theatre, em Los Angeles. Até lá, a torcida brasileira fica com Veloso e com o curta do Zombie Studio."
+    ],
+    "publishedAt": "2026-12-16T08:30:00-03:00",
+    "slug": "oscar-2027-shortlists-odisseia-lidera-brasil",
+    "sources": [
+      {
+        "nome": "Papo de Cinema — shortlists e o Brasil no Oscar 2027",
+        "url": "https://www.papodecinema.com.br/noticias/oscar-2027-short"
+      },
+      {
+        "nome": "Exibidor — A Odisseia lidera com sete categorias",
+        "url": "https://www.exibidor.com.br/noticias/mercado/16145-a-odisseia-lidera-shortlist-do-oscar-2027-em-sete-categorias"
+      },
+      {
+        "nome": "A.V. Club — lista completa das pré-listas",
+        "url": "https://www.avclub.com/academy-awards-2027-99th-oscars-shortlist"
+      }
+    ],
+    "subtitle": "Academia revelou as shortlists de 12 categorias da 99ª edição; indicações oficiais saem em 21 de janeiro de 2027",
+    "tags": [
+      "Oscar 2027",
+      "A Odisseia",
+      "Christopher Nolan",
+      "cinema brasileiro",
+      "premiação"
+    ],
+    "title": "Oscar 2027 divulga pré-listas: A Odisseia lidera, Feito Pipa fica fora e Brasil segue com fotografia e curta"
+  },
+  {
+    "categorySlug": "terror",
+    "excerpt": "Segundo reportagem ainda não confirmada pelo estúdio, Sébastien Vaniček, de Infestado e Evil Dead Burn, estaria à frente de um filme de Alien totalmente novo, sem ligação com os anteriores.",
+    "imageAlt": "Xenomorfo em imagem de divulgação de Alien: Romulus, da 20th Century Studios",
+    "imageSlug": "alien-novo-filme-diretor-evil-dead-burn-rumor",
+    "isRumor": true,
+    "paragraphs": [
+      "Atenção, isto é rumor de bastidores, ainda sem confirmação oficial: segundo reportagem do Deadline, repercutida pela Fangoria na terça-feira (15) e pela Polygon nesta quarta (16), Sébastien Vaniček, diretor de Infestado e do vindouro Evil Dead Burn, teria sido contratado para escrever e dirigir um projeto secreto chamado Obscura na 20th Century Studios.",
+      "De acordo com as fontes ouvidas pelo Deadline, Obscura seria, na verdade, um novo filme de Alien, original e sem ligação com os anteriores — ou seja, nada de Ellen Ripley, nada de David e nada de Weyland-Yutani. Vaniček teria sido considerado inicialmente para dirigir a sequência de Alien: Romulus, mas apresentou outra ideia durante o processo e acabou convencendo o estúdio a apostar num caminho novo.",
+      "A mesma reportagem indica que a sequência direta de Romulus estaria pausada para ajustes no roteiro, o que explicaria a mudança de planos. Vale reforçar: a 20th Century Studios não confirmou o projeto e recusou comentar. Não há elenco, cronograma nem data de estreia.",
+      "Se o rumor se confirmar, é uma aposta interessante: Vaniček fez nome com terror de baixo orçamento e tensão física, exatamente o tipo de energia que combina com um xenomorfo. Por enquanto, porém, trate como o que é — uma reportagem bem apurada, mas ainda sem o carimbo do estúdio."
+    ],
+    "publishedAt": "2026-12-16T08:29:00-03:00",
+    "slug": "alien-novo-filme-diretor-evil-dead-burn-rumor",
+    "sources": [
+      {
+        "nome": "Fangoria — diretor de Evil Dead Burn e o novo Alien",
+        "url": "https://www.fangoria.com/evil-dead-burn-director-alien/"
+      },
+      {
+        "nome": "Polygon — situação da sequência de Alien: Romulus",
+        "url": "https://www.polygon.com/alien-romulus-sequel-status-remains-uncertain/"
+      },
+      {
+        "nome": "Collider — repercussão da reportagem do Deadline",
+        "url": "https://collider.com/new-alien-movie-sebastien-vanicek/"
+      }
+    ],
+    "subtitle": "Reportagem do Deadline, repercutida por Fangoria e Polygon, fala em projeto secreto na 20th Century Studios; estúdio não confirmou",
+    "tags": [
+      "Alien",
+      "rumor",
+      "Evil Dead Burn",
+      "Sébastien Vaniček",
+      "terror",
+      "20th Century Studios"
+    ],
+    "title": "Rumor: diretor de Evil Dead Burn pode comandar novo Alien sem Ripley nem Weyland-Yutani"
+  },
+  {
+    "categorySlug": "animes",
+    "excerpt": "A Bandai Namco Filmworks divulgou teaser, mais nomes do elenco e o calendário de Code Geass Star Chaser Aspal: quatro partes entre março e maio de 2027 no Japão.",
+    "imageAlt": "Visual oficial de divulgação de Code Geass Star Chaser Aspal",
+    "imageSlug": "code-geass-star-chaser-aspal-teaser-datas-2027",
+    "isRumor": false,
+    "paragraphs": [
+      "A Bandai Namco Filmworks divulgou nesta quarta-feira (16) um novo teaser trailer de Code Geass Star Chaser Aspal, o próximo anime da franquia Code Geass, junto com mais nomes do elenco e o calendário completo de exibição no Japão. A obra será lançada em quatro partes nos cinemas japoneses: 5 de março, 2 de abril, 30 de abril e 28 de maio de 2027, com sessões antecipadas em cidades do país entre janeiro e fevereiro.",
+      "A história se passa no ano 606 da era Kōreki, sob o domínio do Império Romano, e acompanha Aspal, um jovem escravizado que encontra Zoe, uma mulher misteriosa que existe apenas como uma cabeça sem corpo. É uma premissa bem diferente da rebelião de Lelouch, o que já mostra a intenção de expandir o universo da franquia para outro tom e outra época.",
+      "Ivan Shibata dubla Aspal e Hibiku Yamamura vive Zoe. Entre os nomes anunciados agora estão Takuya Satō, Taito Ban, Kenyū Horiuchi, Yūya Uchida, Minami Tanaka, Yui Tsukada e Mamiko Noto. A direção é de Kazuya Nomura, os roteiros são de Mado Nozaki e a animação fica com a Sunrise, o estúdio clássico da série.",
+      "Por enquanto, não há confirmação de lançamento no Brasil, nem de streaming ou dublagem. O teaser oficial, publicado no canal de Code Geass no YouTube, já está aqui na matéria para você sentir o clima dessa nova era da franquia."
+    ],
+    "publishedAt": "2026-12-16T08:28:00-03:00",
+    "slug": "code-geass-star-chaser-aspal-teaser-datas-2027",
+    "sources": [
+      {
+        "nome": "Anime News Network — teaser, elenco e datas",
+        "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824"
+      }
+    ],
+    "subtitle": "Novo anime da franquia estreia nos cinemas japoneses em março de 2027, com animação da Sunrise",
+    "tags": [
+      "Code Geass",
+      "anime",
+      "Sunrise",
+      "teaser",
+      "Bandai Namco"
+    ],
+    "title": "Code Geass Star Chaser Aspal ganha novo teaser e datas das quatro partes",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G9pJfW749sQ"
+  },
+  {
+    "categorySlug": "games",
+    "excerpt": "Questline e Awaken Realms anunciaram Tainted Grail: A King Foretold, aventura final da franquia, com 50 masmorras, mundo aberto vertical e estreia prevista para a primavera de 2027 no hemisfério norte.",
+    "imageAlt": "Screenshot oficial de Tainted Grail: A King Foretold em paisagem sombria de Tuathan",
+    "imageSlug": "tainted-grail-a-king-foretold-anuncio-2027",
+    "isRumor": false,
+    "paragraphs": [
+      "A Questline e a Awaken Realms anunciaram na terça-feira (15) Tainted Grail: A King Foretold, um RPG de ação e fantasia sombria standalone apresentado como a última grande aventura da franquia Tainted Grail. O lançamento está previsto para a primavera de 2027 no hemisfério norte, para PC, PlayStation 5 e Xbox Series X|S, por US$ 29,99 ou o equivalente regional.",
+      "A aventura se passa em Tuathan, uma região de ilhas flutuantes no coração da Wyrdness, lar dos Fore-Dwellers. O jogo promete história principal totalmente dublada, mundo aberto vertical, 50 masmorras e uma campanha de cerca de 20 a 25 horas, com novos sistemas de travessia, criação de magias e poderes ligados aos Fore-Dwellers.",
+      "Quem quiser testar antes terá chance: uma demo está planejada para fevereiro de 2027. E os donos de Tainted Grail: The Fall of Avalon já ganharam um presente no anúncio, a DLC gratuita Tuathan Bonus Content, com quatro conjuntos de armadura. Também foi anunciada uma edição de colecionador limitada a mil cópias.",
+      "O trailer oficial de revelação, publicado no canal da IGN e indicado no anúncio oficial na Steam, você confere aqui na matéria. Para quem curte RPG sombrio com clima de lenda arturiana distorcida, é um nome para ficar de olho em 2027."
+    ],
+    "publishedAt": "2026-12-16T08:27:00-03:00",
+    "slug": "tainted-grail-a-king-foretold-anuncio-2027",
+    "sources": [
+      {
+        "nome": "Steam — anúncio oficial da Questline e da Awaken Realms",
+        "url": "https://store.steampowered.com/news/app/1466060/view/699909759597281887"
+      },
+      {
+        "nome": "RPG Site — plataformas, preço e janela de lançamento",
+        "url": "https://www.rpgsite.net/news/21959-tainted-grail-a-king-foretold-release-ps5-xbox-steam-pc-dark-fantasy-rpg"
+      },
+      {
+        "nome": "Insider Gaming — trailer de revelação",
+        "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/"
+      }
+    ],
+    "subtitle": "RPG de ação sombrio standalone terá demo em fevereiro e lançamento para PC, PS5 e Xbox Series",
+    "tags": [
+      "Tainted Grail",
+      "RPG",
+      "Awaken Realms",
+      "jogo",
+      "trailer"
+    ],
+    "title": "Tainted Grail: A King Foretold é anunciado como capítulo final da saga e chega em 2027",
+    "youtubeUrl": "https://www.youtube.com/watch?v=uSg6vK33jsY"
+  },
+  {
+    "categorySlug": "quadrinhos",
+    "excerpt": "A Marvel vai relançar Edge of Spider-Verse em cinco edições, cada uma com duas histórias: um rosto conhecido do Aranhaverso e um herói aracnídeo inédito.",
+    "imageAlt": "Capa de Nico Leon para Edge of Spider-Verse nº 1, da Marvel Comics",
+    "imageSlug": "edge-of-spider-verse-nova-minisserie-marvel-2027",
+    "isRumor": false,
+    "paragraphs": [
+      "A Marvel anunciou um novo volume de Edge of Spider-Verse, minissérie em cinco edições cuja primeira parte chega às comic shops dos Estados Unidos em 10 de março de 2027. O formato é o clássico da franquia: cada edição traz duas histórias, uma com um personagem conhecido do Aranhaverso e outra apresentando um herói aracnídeo totalmente novo.",
+      "Na edição de estreia, Ryan North e Alan Robinson contam a primeira história completa de Spiders-Man, o personagem formado por milhares de aranhas que acreditam ser um homem — sim, é tão bizarro quanto parece. A segunda história, de J.M. DeMatteis e Steve Skroce, apresenta uma versão alternativa de Ben Reilly, o Aranha Escarlate. Nas edições seguintes, retornam nomes como Spinstress e o Homem-Aranha Índia.",
+      "A capa principal da primeira edição é de Nico Leon, e Adam Hughes assina uma capa variante com a Ghost-Spider, a Spider-Gwen. O timing não é coincidência: a série antecede Spider-Man: Beyond the Spider-Verse, o filme que fecha a trilogia animada, previsto para 18 de junho de 2027 — embora as histórias dos quadrinhos sigam a própria continuidade, separada da dos filmes.",
+      "Ainda não há anúncio de publicação no Brasil. Mas, com o filme no horizonte e o Aranhaverso em alta, é bem provável que a minissérie apareça por aqui em algum momento de 2027."
+    ],
+    "publishedAt": "2026-12-16T08:26:00-03:00",
+    "slug": "edge-of-spider-verse-nova-minisserie-marvel-2027",
+    "sources": [
+      {
+        "nome": "Polygon — anúncio da nova minissérie",
+        "url": "https://www.polygon.com/spider-verse-comic-series-2027-marvel/"
+      },
+      {
+        "nome": "ComicsBeat — equipes e capas da edição 1",
+        "url": "https://www.comicsbeat.com/edge-of-spider-verse-2027/"
+      },
+      {
+        "nome": "Geek Therapy — comunicado da Marvel",
+        "url": "https://geektherapy.org/marvel-brings-back-edge-of-spider-verse-with-a-five-issue-anthology-in-march-2027/"
+      }
+    ],
+    "subtitle": "Minissérie em cinco edições estreia em março de 2027 com Spiders-Man e um novo Ben Reilly",
+    "tags": [
+      "Edge of Spider-Verse",
+      "Marvel",
+      "Homem-Aranha",
+      "quadrinhos",
+      "Aranhaverso"
+    ],
+    "title": "Marvel anuncia nova Edge of Spider-Verse antes do filme final da saga animada"
+  },
+  {
+    "categorySlug": "series",
+    "excerpt": "Shawn Hatosy foi escalado como o marido da protagonista de The Break-In, nova série limitada do Peacock estrelada e produzida por Elisabeth Moss.",
+    "imageAlt": "Capa do romance The Break-In, de Katherine Faulkner, que será adaptado pelo Peacock",
+    "imageSlug": "the-break-in-shawn-hatosy-elisabeth-moss-peacock",
+    "isRumor": false,
+    "paragraphs": [
+      "Segundo Variety e Deadline, Shawn Hatosy, o Dr. Jack Abbot de The Pitt, foi escalado para The Break-In, nova série limitada do Peacock. Ele viverá Jamie Rathbone, marido da protagonista Alice Rathbone, papel de Elisabeth Moss, de The Handmaid's Tale, que também é produtora executiva da produção pela sua Love & Squalor Pictures. Moss havia sido anunciada no papel no começo de dezembro.",
+      "A série adapta o romance de mistério doméstico de Katherine Faulkner e foi encomendada pelo Peacock em junho de 2026. Na sinopse oficial, Alice mata em legítima defesa um jovem armado que invade sua casa para proteger a filha. Ela é inocentada, mas passa a investigar o caso por acreditar que a invasão não foi aleatória — e descobre segredos que ligam as famílias Rathbone e Jones. Jamie, o personagem de Hatosy, é CEO de uma instituição de caridade.",
+      "A produção reúne a equipe de All Her Fault: roteiro e produção executiva de Megan Gallagher, produção da Carnival Films e do estúdio Universal Global Television, com direção principal de Otto Bathurst. É uma combinação que promete o mesmo clima de suspense doméstico que fez sucesso recente no streaming.",
+      "Por enquanto, não há data de estreia, número de episódios ou início de filmagens anunciados, e papéis como o do invasor Ezra Jones e o da filha Martha ainda não foram escalados publicamente. Fica a expectativa de ver Moss e Hatosy dividindo a tela num mistério daqueles de maratonar."
+    ],
+    "publishedAt": "2026-12-16T08:25:00-03:00",
+    "slug": "the-break-in-shawn-hatosy-elisabeth-moss-peacock",
+    "sources": [
+      {
+        "nome": "Klieg Post — escalação segundo Variety e Deadline",
+        "url": "https://kliegpost.com/article/shawn-hatosy-joins-elisabeth-moss-peacock-the-break-in-jamie-rathbone"
+      },
+      {
+        "nome": "MEAWW — elenco e sinopse da adaptação",
+        "url": "https://meaww.com/will-there-be-the-break-in-series-peacock-adaptation-katherine-faulkner-novel-cast-shawn-hatosy-jamie-rathbone-elisabeth-moss-alice-the-pitt"
+      }
+    ],
+    "subtitle": "Adaptação do romance de Katherine Faulkner reúne a equipe de All Her Fault; ainda sem data de estreia",
+    "tags": [
+      "The Break-In",
+      "Peacock",
+      "Elisabeth Moss",
+      "Shawn Hatosy",
+      "série"
+    ],
+    "title": "The Break-In: Shawn Hatosy, de The Pitt, vai contracenar com Elisabeth Moss em série limitada do Peacock"
+  },
+  {
+    "categorySlug": "tecnologia",
+    "excerpt": "O Google DeepMind apresentou o Lyria 4, modelo de música que monta um plano da faixa antes de gerar e permite editar só uma seção ou um instrumento, com português entre os idiomas.",
+    "imageAlt": "Plano estruturado de música do Lyria 4 em arte oficial do Google DeepMind",
+    "imageSlug": "google-lyria-4-ia-musica-edita-instrumentos",
+    "isRumor": false,
+    "paragraphs": [
+      "O Google DeepMind anunciou na terça-feira (15) o Lyria 4, seu novo modelo de inteligência artificial para música, pensado como um colaborador de estúdio e não apenas um gerador de clipes a partir de texto. A grande novidade é o planejamento: antes de gerar qualquer som, o modelo monta um plano estruturado da faixa, com intro, verso, refrão, ponte e outro marcados no tempo, além de BPM, instrumentos e letra.",
+      "As faixas podem ter de 45 segundos a 5 minutos, em 48 kHz. O Lyria 4 aceita gravações do usuário como ponto de partida — um riff, um loop de bateria, uma melodia cantarolada ou um vocal — e permite editar só uma seção ou um instrumento por vez, trocar o gênero da música e até traduzir a letra mantendo o timbre e a melodia. Português está entre os idiomas citados pelo Google.",
+      "A distribuição começou no mesmo dia: o modelo chega ao Google Flow Music, à Gemini API e ao Google AI Studio, com prévia no app Gemini para assinantes elegíveis do Google AI Ultra. No YouTube, ele entra no Dream Track, primeiro nos Shorts e depois no Studio. Toda faixa gerada ou editada leva a marca d'água inaudível SynthID, para identificar conteúdo criado por IA.",
+      "O Google afirma treinar o modelo com material que ele e o YouTube têm direito de usar e reconhece limites atuais, como edições curtas em mixagens densas e pronúncia em alguns idiomas. No vídeo oficial aqui da matéria, o duo Mathame monta uma faixa com o Lyria 4 e mostra o fluxo na prática."
+    ],
+    "publishedAt": "2026-12-16T08:24:00-03:00",
+    "slug": "google-lyria-4-ia-musica-edita-instrumentos",
+    "sources": [
+      {
+        "nome": "Google DeepMind — anúncio oficial do Lyria 4",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+      },
+      {
+        "nome": "Google Labs — Lyria 4 no Flow Music",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      }
+    ],
+    "subtitle": "Novo modelo do DeepMind gera faixas de até 5 minutos, aceita gravações do usuário e traduz a letra mantendo a voz",
+    "tags": [
+      "Google",
+      "Lyria 4",
+      "inteligência artificial",
+      "música",
+      "DeepMind"
+    ],
+    "title": "Google lança Lyria 4, IA que planeja a música antes de compor e edita instrumento por instrumento",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7xRooahzm-8"
+  },
+  {
+    "categorySlug": "podcast",
+    "excerpt": "O Popcast, podcast de cultura pop do New York Times, ganhou uma série de performances ao vivo filmadas na redação do jornal, e a estreia foi um concerto surpresa de Rosalía.",
+    "imageAlt": "Rosalía se apresentando na redação do New York Times no Popcast: Encore",
+    "imageSlug": "popcast-encore-rosalia-concerto-new-york-times",
+    "isRumor": false,
+    "paragraphs": [
+      "Podcast também pode virar palco. O Popcast, programa semanal de cultura pop do The New York Times apresentado por Jon Caramanica e Joe Coscarelli, ganhou uma série derivada em vídeo chamada Popcast: Encore, com performances ao vivo filmadas dentro da redação do jornal — só com artistas que já passaram pelo programa como convidados.",
+      "A estreia aconteceu em 10 de dezembro com ninguém menos que Rosalía. A cantora apresentou um set de sete músicas do álbum LUX — entre elas Porcelana, La Perla e La Rumba Del Perdón — num concerto de cerca de 37 minutos publicado com exclusividade no YouTube do Popcast. É o tipo de formato que mistura entrevista, bastidor e show intimista, e que combina demais com a era do podcast em vídeo.",
+      "O gancho para esta semana: uma nova entrevista com Rosalía, acompanhada dos bastidores da performance, sai nesta quinta-feira (17), segundo o blog oficial do YouTube e a descrição do vídeo. A cantora chega ao momento com nove indicações ao Grammy, incluindo Álbum do Ano na edição de 2027.",
+      "Para quem produz ou consome podcast, o Popcast: Encore é um sinal claro de para onde o formato está indo: menos só áudio, mais experiência audiovisual e conteúdo que vira evento. O concerto completo está no vídeo oficial aqui da matéria."
+    ],
+    "publishedAt": "2026-12-16T08:23:00-03:00",
+    "slug": "popcast-encore-rosalia-concerto-new-york-times",
+    "sources": [
+      {
+        "nome": "Blog oficial do YouTube — estreia do Popcast: Encore",
+        "url": "https://blog.youtube/culture-and-trends/watch-rosalia-popcast-set-exclusively-youtube/"
+      },
+      {
+        "nome": "Consequence — o set de Rosalía na redação do NYT",
+        "url": "https://consequence.net/2026/12/rosalia-lux-the-new-york-times-performance/"
+      },
+      {
+        "nome": "Editor & Publisher — anúncio da série pelo NYT",
+        "url": "https://www.editorandpublisher.com/stories/introducing-popcast-encore-a-new-concert-video-series-from-the-new-york-times,264910"
+      }
+    ],
+    "subtitle": "Série derivada em vídeo do Popcast estreou com set de sete músicas do álbum LUX; entrevista e bastidores saem nesta quinta (17)",
+    "tags": [
+      "podcast",
+      "Popcast",
+      "Rosalía",
+      "New York Times",
+      "música"
+    ],
+    "title": "Podcast vira show: Rosalía inaugura o Popcast: Encore com concerto na redação do New York Times",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oxpdrl9gfTU"
+  },
+  {
+    "categorySlug": "curiosidades",
+    "excerpt": "Com Vingadores: Doutor Destino estreando nos cinemas, reunimos dez feitos absurdos de Victor von Doom nas HQs, do primeiro Doombot ao reinado como Deus Imperador.",
+    "imageAlt": "Doutor Destino de capuz verde e máscara de metal em arte da Marvel Comics",
+    "imageSlug": "coisas-mais-bizarras-doutor-destino-quadrinhos",
+    "inlineImages": [
+      {
+        "afterParagraph": 1,
+        "imageSlug": "doutor-destino-bizarro-1"
+      },
+      {
+        "afterParagraph": 2,
+        "imageSlug": "doutor-destino-bizarro-2"
+      },
+      {
+        "afterParagraph": 3,
+        "imageSlug": "doutor-destino-bizarro-3"
+      },
+      {
+        "afterParagraph": 4,
+        "imageSlug": "doutor-destino-bizarro-4"
+      },
+      {
+        "afterParagraph": 5,
+        "imageSlug": "doutor-destino-bizarro-5"
+      },
+      {
+        "afterParagraph": 6,
+        "imageSlug": "doutor-destino-bizarro-6"
+      },
+      {
+        "afterParagraph": 7,
+        "imageSlug": "doutor-destino-bizarro-7"
+      },
+      {
+        "afterParagraph": 8,
+        "imageSlug": "doutor-destino-bizarro-8"
+      },
+      {
+        "afterParagraph": 9,
+        "imageSlug": "doutor-destino-bizarro-9"
+      },
+      {
+        "afterParagraph": 10,
+        "imageSlug": "doutor-destino-bizarro-10"
+      }
+    ],
+    "isRumor": false,
+    "paragraphs": [
+      "Victor von Doom é provavelmente o vilão mais ambicioso dos quadrinhos: um monarca, cientista e feiticeiro que trata deuses como degraus. Com a estreia de Vingadores: Doutor Destino nos cinemas brasileiros, o CTRL+ALT+NERD separou dez coisas bizarras que o Doutor Destino já fez nas HQs — sem spoilers do filme, só o histórico insano do personagem.",
+      "1. Estreou mandando os heróis roubarem um tesouro pirata. Na primeira aparição, em Fantastic Four nº 5 (1962), Destino faz Sue Storm refém e usa sua plataforma do tempo para mandar Reed, Johnny e Ben ao passado atrás do tesouro do Barba Negra, que escondia gemas mágicas de Merlin. E o primeiro soco que o Coisa acerta nele? Era um robô duplicata — o primeiro Doombot, ainda sem esse nome.",
+      "2. Roubou o Poder Cósmico e a prancha do Surfista Prateado. Em Fantastic Four nº 57 a 60 (1966–1967), Destino convida o Surfista ao seu castelo, drena o Poder Cósmico dele com um traje especial e sai voando na prancha, se autoproclamando mestre de toda a humanidade. Ele só perde o poder ao tentar deixar a Terra e esbarrar na barreira que Galactus havia imposto ao Surfista.",
+      "3. Trocou de corpo com o Demolidor. Em Daredevil nº 37 e 38 (1968), Destino captura Matt Murdock exausto e usa um raio de transferência para trocar de consciência com ele, atacando o Quarteto Fantástico disfarçado de aliado. O plano desmorona porque Murdock, no corpo de Destino, ordena que a Latvéria declare guerra aos vizinhos — forçando o vilão a desfazer a troca.",
+      "4. Roubou o poder de Galactus e depois o do Beyonder. Em Marvel Super Heroes Secret Wars nº 10 (1984), em vez de lutar pelo prêmio, Destino transforma o corpo de Klaw num dispositivo, drena o Poder Cósmico de Galactus e, com ele, rouba os poderes de alterar a realidade do Beyonder. Ele cura o próprio rosto, destrói os heróis e vira praticamente um deus — até perder o controle e o Beyonder retomar tudo.",
+      "5. Governou o mundo inteiro — e enjoou. Na graphic novel Emperor Doom (1987), Destino sequestra o Homem-Púrpura, amplifica o poder de controle mental dele e escraviza praticamente toda a população da Terra, com os Vingadores como serviçais. O regime traz paz mundial e o fim das armas nucleares, mas sem liberdade. Entediado com governar tudo, ele simplesmente deixa a resistência vencer.",
+      "6. Foi ao Inferno, ano após ano, lutar pela alma da mãe. Toda véspera do solstício de verão, Destino batalhava as forças do Inferno pela alma de Cynthia, sua mãe, sempre em empate. Em Triumph and Torment (1989), ele obriga o Doutor Estranho a descer com ele ao Hades e finge trocar a alma do Mago Supremo pela dela. A mãe o renega pelo gesto — e essa renúncia redime a alma dela. Destino liberta a mãe ao preço de perder o amor dela.",
+      "7. Sacrificou o grande amor da vida e vestiu a pele dela como armadura. Em Fantastic Four (vol. 3) nº 67 (2003), para obter o poder místico que teria tido se escolhesse a magia em vez da ciência, Destino faz um pacto com demônios: o preço é algo insubstituível. Ele reencontra Valeria, seu amor de infância, declara-se, coloca um medalhão no pescoço dela — e o ritual a mata, transformando a pele dela em sua nova armadura mística.",
+      "8. Transformou Galactus em gerador da Latvéria. Em Fantastic Four nº 8 (2019), Destino captura o Devorador de Mundos, funde o corpo dele a uma montanha e passa a drenar seu Poder Cósmico para abastecer o país, prometendo energia ilimitada ao planeta. Sim: o vilão ligou um deus cósmico na tomada.",
+      "9. Matou os Beyonders e reinou como Deus Imperador por oito anos. Em Secret Wars (2015), com o Doutor Estranho e o Homem-Molecular, Destino transforma Homens-Moleculares de todo o Multiverso numa bomba que mata os Beyonders e absorve o poder deles. Com os fragmentos das realidades mortas, ele monta o Battleworld, apaga Reed Richards da história, casa-se com Sue Storm e é adorado como deus criador por oito anos — até admitir que Reed usaria aquele poder melhor que ele.",
+      "10. Arrancou a coluna do Thanos com uma mão só. Em Secret Wars nº 8 (2015), Thanos lidera uma invasão contra Doomstadt e chama Destino de deus falso, mandando-o se curvar. Destino pergunta se ele está com a Manopla do Infinito. Ao ouvir que não, enfia a mão no torso do Titã Louco e arranca sua coluna, com o crânio, matando-o em segundos.",
+      "E aí: depois dessa lista, você ainda acha que os Vingadores têm alguma chance no cinema?"
+    ],
+    "publishedAt": "2026-12-16T08:10:00-03:00",
+    "slug": "coisas-mais-bizarras-doutor-destino-quadrinhos",
+    "sources": [
+      {
+        "nome": "Nerdist — história completa do Doutor Destino nos quadrinhos",
+        "url": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history/"
+      },
+      {
+        "nome": "Marvel — quando Destino roubou a prancha do Surfista Prateado",
+        "url": "https://www.marvel.com/articles/comics/what-happened-when-doctor-doom-stole-the-silver-surfer-s-board"
+      },
+      {
+        "nome": "Screen Rant — a troca de corpo com o Demolidor",
+        "url": "https://screenrant.com/doctor-doom-switched-bodies-daredevil/"
+      },
+      {
+        "nome": "Marvel — as maiores batalhas de Destino contra os Vingadores",
+        "url": "https://www.marvel.com/articles/comics/doctor-doom-biggest-battles-with-the-avengers-explained"
+      },
+      {
+        "nome": "CBR — Triumph and Torment e a alma da mãe de Destino",
+        "url": "https://www.cbr.com/doctor-strange-doctor-doom-triumph-and-torment-explainer-marvel/"
+      },
+      {
+        "nome": "Marvel — Secret Wars e o Battleworld explicados",
+        "url": "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      }
+    ],
+    "subtitle": "Roubar o poder de deuses, governar o mundo e enjoar, trocar de corpo com o Demolidor: Victor von Doom não conhece limites",
+    "tags": [
+      "Doutor Destino",
+      "Victor von Doom",
+      "Marvel",
+      "curiosidades",
+      "quadrinhos",
+      "Vingadores"
+    ],
+    "title": "As coisas mais bizarras que o Doutor Destino já fez nos quadrinhos"
+  },
+  {
     "slug": "10-fatos-que-voce-nao-sabia-sobre-o-capitao-america",
     "categorySlug": "curiosidades",
     "title": "10 fatos que você não sabia sobre o Capitão América",
