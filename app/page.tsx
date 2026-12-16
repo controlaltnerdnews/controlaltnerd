@@ -9,6 +9,15 @@ import { CATEGORIES, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 
+// Destaque fixado a pedido de Lufe (2026-12-16): a crítica do Bruno fica
+// no hero da home até sexta, 2026-12-18 às 12h (America/Sao_Paulo). Depois
+// desse horário a home volta sozinha à regra normal, sem novo deploy —
+// o revalidate abaixo garante a regeneração da página nesse intervalo.
+export const revalidate = 300;
+
+const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
+const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();
+
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
   // Regra editorial (Lufe, 2026-12-15): Curiosidades (e Quiz) nunca são o
@@ -27,9 +36,17 @@ export default async function HomePage() {
     ...withViews.filter(({ article }) => !isEvergreen(article)),
     ...withViews.filter(({ article }) => isEvergreen(article)),
   ].slice(0, 5);
-  const hero = byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
-  const heroDay = hero?.publishedAt.slice(0, 10);
+  const pinnedHero =
+    Date.now() < PINNED_HERO_UNTIL
+      ? byRecency.find((a) => a.slug === PINNED_HERO_SLUG && !isEvergreen(a))
+      : undefined;
+  const hero = pinnedHero ?? byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
   const rest = byRecency.filter((a) => a.slug !== hero?.slug);
+  // Com o destaque fixado (matéria de outro dia), "Últimas notícias" segue
+  // priorizando as notícias do dia mais recente, não o dia do hero.
+  const heroDay = pinnedHero
+    ? (rest.find((a) => !isEvergreen(a))?.publishedAt.slice(0, 10) ?? hero?.publishedAt.slice(0, 10))
+    : hero?.publishedAt.slice(0, 10);
   const hotToday = rest
     .filter((a) => !isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay)
     .sort(
