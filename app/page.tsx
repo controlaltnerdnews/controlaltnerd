@@ -48,21 +48,21 @@ export default async function HomePage() {
     <div className="py-6">
 
       {hero && (
-        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
+        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-white text-ink shadow-hard lg:grid-cols-2">
           <Link href={`/noticia/${hero.slug}`} className="block aspect-video self-center">
             <CoverArt article={hero} large />
           </Link>
           <div className="flex flex-col justify-center p-6 sm:p-10">
             <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
               <span className="rounded bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
-              {hero.isRumor && <span className="rounded bg-red-600 px-2 py-1">Rumor</span>}
+              {hero.isRumor && <span className="rounded bg-red-600 px-2 py-1 text-white">Rumor</span>}
               {hero.isDemo && <DemoBadge />}
             </div>
             <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">
-              <Link href={`/noticia/${hero.slug}`} className="hover:text-brand">{hero.title}</Link>
+              <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
             </h1>
-            <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
-            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)}</p>
+            <p className="mt-4 text-lg text-zinc-600">{hero.subtitle || hero.excerpt}</p>
+            <p className="mt-6 text-sm text-zinc-500">{hero.author} · {formatDate(hero.publishedAt)}</p>
           </div>
         </section>
       )}
