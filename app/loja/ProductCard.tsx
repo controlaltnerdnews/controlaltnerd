@@ -64,7 +64,7 @@ export default function ProductCard({
   const [fit, setFit] = useState<(typeof FITS)[number]>("Regular");
 
   const colorLabel = COLORS.find((c) => c.id === color)?.label ?? color;
-  const wornImage = `/api/capas/loja-mockup-${product.slug}-${fit === "Babylook" ? "babylook-" : ""}${color}`;
+  const wornImage = `/api/capas/loja-mockup-${product.slug}-${fit === "Babylook" ? "babylook-" : ""}${color}?v=3`;
   const name = `Camiseta ${product.title} ${colorLabel.toUpperCase()} - ${fit}`;
   const views = [
     { id: "vestida" as const, label: "Vestida", image: wornImage, alt: `${product.alt} (cor ${colorLabel.toLowerCase()})` },
