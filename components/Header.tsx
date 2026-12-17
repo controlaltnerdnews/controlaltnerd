@@ -26,7 +26,7 @@ export default function Header() {
         <Link href="/" aria-label="CTRL+ALT+NERD — página inicial" className="block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/api/capas/banner-topo?v=20261215f"
+            src="/api/capas/banner-topo?v=20261217"
             alt="CTRL+ALT+NERD — Cultura pop sem precisar reiniciar"
             className="block h-auto w-full object-contain"
           />
@@ -45,6 +45,7 @@ export default function Header() {
             </Link>
           ))}
           <Link href="/lancamentos" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Lançamentos</Link>
+          <Link href="/loja" className="whitespace-nowrap rounded bg-ink px-3 py-2 text-sm font-black uppercase text-brand hover:bg-zinc-800">Loja</Link>
         </div>
       </nav>
     </header>
