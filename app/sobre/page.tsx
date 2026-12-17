@@ -37,7 +37,7 @@ export default function AboutPage() {
           { name: "Lufe", instagram: "lufeleal", role: "Cofundador, participante do podcast e editor-chefe do portal." },
         ].map((person) => (
           <article key={person.name} className="rounded-2xl border-2 border-ink bg-brand p-6 shadow-hard">
-            <h2 className="flex flex-wrap items-baseline gap-x-3 font-display text-3xl uppercase">
+            <h2 className="flex flex-wrap items-center gap-x-3 gap-y-1 font-display text-3xl uppercase leading-none">
               {person.name}
               <a
                 href={`https://www.instagram.com/${person.instagram}`}
