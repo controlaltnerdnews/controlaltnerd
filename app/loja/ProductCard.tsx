@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { LOJA_IMAGES } from "@/lib/loja-images";
 
 // Cores reais da camiseta tradicional na UmaPenca.
 export const COLORS = [
@@ -64,10 +65,10 @@ export default function ProductCard({
   const [fit, setFit] = useState<(typeof FITS)[number]>("Regular");
 
   const colorLabel = COLORS.find((c) => c.id === color)?.label ?? color;
-  const wornImage = `/api/capas/loja-mockup-${product.slug}-${fit === "Babylook" ? "babylook-" : ""}${color}?v=3`;
+  const wornImage = LOJA_IMAGES[`${product.slug}|${fit.toLowerCase()}|${color}`] ?? product.printImage;
   const name = `Camiseta ${product.title} ${colorLabel.toUpperCase()} - ${fit}`;
   const views = [
-    { id: "vestida" as const, label: "Vestida", image: wornImage, alt: `${product.alt} (cor ${colorLabel.toLowerCase()})` },
+    { id: "vestida" as const, label: "Camiseta", image: wornImage, alt: `${product.alt} (cor ${colorLabel.toLowerCase()})` },
     { id: "estampa" as const, label: "Estampa", image: product.printImage, alt: product.printAlt },
   ];
   const current = views.find((v) => v.id === view) ?? views[0];
@@ -81,8 +82,8 @@ export default function ProductCard({
           src={current.image}
           alt={current.alt}
           width={900}
-          height={1125}
-          className="aspect-[4/5] w-full object-cover"
+          height={1350}
+          className="aspect-[2/3] w-full bg-white object-contain"
           sizes="(max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
         />
       </div>
