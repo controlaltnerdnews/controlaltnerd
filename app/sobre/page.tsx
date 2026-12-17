@@ -32,12 +32,23 @@ export default function AboutPage() {
 
       <section className="mt-10 grid gap-6 md:grid-cols-3" aria-label="Equipe">
         {[
-          { name: "Bruno", role: "Cofundador, apresentador do podcast e editor-chefe de mídias sociais." },
-          { name: "Dani", role: "Cofundador e participante do podcast." },
-          { name: "Lufe", role: "Cofundador, participante do podcast e editor-chefe do portal." },
+          { name: "Bruno", instagram: "underbrunoath", role: "Cofundador, apresentador do podcast e editor-chefe de mídias sociais." },
+          { name: "Dani", instagram: "hijodenena", role: "Cofundador e participante do podcast." },
+          { name: "Lufe", instagram: "lufeleal", role: "Cofundador, participante do podcast e editor-chefe do portal." },
         ].map((person) => (
           <article key={person.name} className="rounded-2xl border-2 border-ink bg-brand p-6 shadow-hard">
-            <h2 className="font-display text-3xl uppercase">{person.name}</h2>
+            <h2 className="flex flex-wrap items-baseline gap-x-3 font-display text-3xl uppercase">
+              {person.name}
+              <a
+                href={`https://www.instagram.com/${person.instagram}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-base font-bold normal-case underline decoration-2 underline-offset-4 hover:opacity-70"
+                aria-label={`Instagram de ${person.name}: @${person.instagram}`}
+              >
+                @{person.instagram}
+              </a>
+            </h2>
             <p className="mt-2 font-medium">{person.role}</p>
           </article>
         ))}
