@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdSlot from "@/components/AdSlot";
 import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
+import NewsletterBox from "@/components/NewsletterBox";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import ShareButtons from "@/components/ShareButtons";
 import TweetEmbed from "@/components/TweetEmbed";
@@ -172,6 +173,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </footer>
+
+      <NewsletterBox />
 
       {related.length > 0 && (
         <section aria-label="Matérias relacionadas" className="mt-12">
