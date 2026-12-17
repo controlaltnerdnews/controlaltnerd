@@ -8,7 +8,7 @@ import ShareButtons from "@/components/ShareButtons";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
-import { TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER } from "@/lib/types";
+import { TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
 export async function generateStaticParams() {
@@ -45,10 +45,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const embed = youtubeEmbedUrl(article.youtubeUrl);
   // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
   const bodyParts = article.contentHtml.split(
-    new RegExp(`(${TWEET_EMBED_MARKER}|${YOUTUBE_EMBED_MARKER})`, "g"),
+    new RegExp(`(${TWEET_EMBED_MARKER}|<!--can-youtube-embed(?::[A-Za-z0-9_-]+)?-->)`, "g"),
   );
   const hasTweetMarker = bodyParts.includes(TWEET_EMBED_MARKER);
-  const hasVideoMarker = bodyParts.includes(YOUTUBE_EMBED_MARKER);
+  const hasVideoMarker = bodyParts.some((part) => part.startsWith("<!--can-youtube-embed"));
   // Matéria de vídeo da equipe/canal: sem player do podcast (Spotify).
   const showPodcastPlayer =
     article.categories.some((c) => c.slug === "podcast") &&
@@ -119,10 +119,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         if (part === TWEET_EMBED_MARKER) {
           return article.tweetUrl ? <TweetEmbed key={index} url={article.tweetUrl} /> : null;
         }
-        if (part === YOUTUBE_EMBED_MARKER) {
-          return embed ? (
+        if (part.startsWith("<!--can-youtube-embed")) {
+          const inlineId = part.match(/can-youtube-embed:([A-Za-z0-9_-]+)/)?.[1];
+          const src = inlineId ? `https://www.youtube-nocookie.com/embed/${inlineId}` : embed;
+          return src ? (
             <div key={index} className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">
-              <iframe title="Vídeo da matéria" src={embed} className="h-full w-full" loading="lazy" allowFullScreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
+              <iframe title="Vídeo da matéria" src={src} className="h-full w-full" loading="lazy" allowFullScreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
             </div>
           ) : null;
         }

@@ -26,6 +26,18 @@ export interface InlineImage {
   caption?: string;
 }
 
+/**
+ * Vídeo do YouTube dentro do corpo da matéria, um por tópico (ex.:
+ * listas de Curiosidades em que cada item tem seu vídeo). Reutilizável
+ * como `inlineImages`: `afterParagraph` é o índice do parágrafo após o
+ * qual o vídeo entra; `youtubeUrl` precisa ser a URL real verificada
+ * (título/canal conferidos via oEmbed), nunca inventada.
+ */
+export interface InlineVideo {
+  afterParagraph: number;
+  youtubeUrl: string;
+}
+
 interface LocalArticleSeed {
   slug: string;
   categorySlug: string;
@@ -60,9 +72,427 @@ interface LocalArticleSeed {
    */
   tweetAfterParagraph?: number;
   inlineImages?: InlineImage[];
+  inlineVideos?: InlineVideo[];
 }
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
+{
+  "categorySlug": "filmes",
+  "excerpt": "A estreia oficial de Duna: Parte Três é nesta quinta (17), mas o filme de Denis Villeneuve já assumiu a liderança da bilheteria brasileira nas sessões antecipadas.",
+  "imageAlt": "Cartaz de divulgação de Duna: Parte Três, da Warner Bros. Pictures e Legendary",
+  "imageSlug": "duna-parte-tres-estreia-bilheteria-brasil",
+  "isRumor": false,
+  "paragraphs": [
+    "Duna: Parte Três estreia oficialmente nos cinemas brasileiros nesta quinta-feira (17), com distribuição da Warner Bros. Pictures — e chega à estreia já no topo: nas sessões antecipadas, que começaram na terça (15) em cinemas selecionados, o filme arrecadou mais de R$ 2,5 milhões e levou quase 100 mil espectadores logo no primeiro dia, assumindo a liderança da bilheteria nacional, segundo números divulgados pela Warner. O trailer oficial você assiste aqui na matéria.",
+    "Dirigido por Denis Villeneuve, com roteiro dele e de Brian K. Vaughan, o longa adapta Messias de Duna, de Frank Herbert. A história se passa quase duas décadas depois de Paul Atreides assumir o Império: cercado pelo poder que conquistou, ele enfrenta as consequências das próprias escolhas, visões de uma queda iminente e uma conspiração que envolve até Chani.",
+    "Timothée Chalamet e Zendaya voltam como Paul e Chani, acompanhados de Anya Taylor-Joy como Alia, Robert Pattinson como Scytale, Florence Pugh, Rebecca Ferguson, Jason Momoa, Javier Bardem, Charlotte Rampling e Isaach de Bankolé. É, de longe, um dos elencos mais pesados do ano.",
+    "No Brasil, o filme está em cartaz em versões dubladas e legendadas, com recursos de acessibilidade e salas IMAX e premium em destaque — o formato em que as sessões antecipadas mais lotaram. Se a largada serve de termômetro, o deserto de Arrakis vai dominar o fim de semana."
+  ],
+  "publishedAt": "2026-12-17T08:14:00-03:00",
+  "slug": "duna-parte-tres-estreia-bilheteria-brasil",
+  "sources": [
+    {
+      "nome": "JWave — Duna: Parte Três lidera bilheteria brasileira antes da estreia oficial",
+      "url": "https://www.jwave.com.br/2026/12/duna-parte-tres-lidera-bilheteria-brasileira-antes-mesmo-de-sua-estreia-oficial/"
+    },
+    {
+      "nome": "Almanaque da Cultura — Duna: Parte Três lidera bilheteria brasileira",
+      "url": "https://almanaquedacultura.com.br/cinema/duna-parte-tres-lidera-bilheteria-brasileira/"
+    },
+    {
+      "nome": "Warner Bros. Pictures Brasil no YouTube — Trailer Oficial",
+      "url": "https://www.youtube.com/watch?v=HTIwKVDPFss"
+    }
+  ],
+  "subtitle": "Sessões antecipadas renderam mais de R$ 2,5 milhões e quase 100 mil espectadores no primeiro dia, segundo a Warner",
+  "tags": [
+    "Duna: Parte Três",
+    "Denis Villeneuve",
+    "Timothée Chalamet",
+    "Zendaya",
+    "Warner Bros.",
+    "bilheteria",
+    "cinema"
+  ],
+  "title": "Duna: Parte Três estreia hoje no Brasil já liderando a bilheteria",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=HTIwKVDPFss"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "O mistério acabou: o novo filme de Makoto Shinkai se chama Window between us (Mado), estreia em 2027 e já tem visual oficial revelado.",
+  "imageAlt": "Visual oficial de Window between us, novo filme de Makoto Shinkai previsto para 2027",
+  "imageSlug": "window-between-us-makoto-shinkai-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Makoto Shinkai finalmente abriu a janela: em coletiva realizada em Tóquio nesta quinta-feira (17), o diretor de Your Name e Suzume revelou seu novo longa, Window between us — no original, Mado, que significa justamente \"janela\". A estreia nos cinemas japoneses está marcada para 2027, com distribuição da TOHO no Japão.",
+    "Fora da Ásia, incluindo a Índia, a distribuição fica com a Crunchyroll em parceria com a Sony Pictures, o que aumenta bastante a chance de o filme chegar aos cinemas brasileiros em janela próxima da japonesa. A produção é da CoMix Wave Films, estúdio de sempre de Shinkai, que assina direção e roteiro.",
+    "A protagonista é Inaho, dublada por Kurumi Inagaki, atriz de apenas 15 anos. Na sinopse oficial, um lugar chamado Ásia fica a 200 milhões de quilômetros de casa; Inaho vive sozinha com o pai desde que perdeu a mãe na infância, até que a música de um rádio antigo desperta algo nela e nos amigos. Quando a \"janela\" se abrir, a garota mudará o mundo.",
+    "É o primeiro filme de Shinkai desde Suzume, de 2022 — quatro anos de espera que, pelo tamanho da promessa (uma história em escala de centenas de milhões de quilômetros), parecem ter sido bem gastos. O visual oficial já foi divulgado e mostra o céu imenso que virou assinatura do diretor."
+  ],
+  "publishedAt": "2026-12-17T08:13:00-03:00",
+  "slug": "window-between-us-makoto-shinkai-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — Makoto Shinkai reveals new film Window between us",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913"
+    },
+    {
+      "nome": "Crunchyroll via Anime News Network — anúncio oficial",
+      "url": "https://www.animenewsnetwork.com/press-release/2026-12-17/crunchyroll-announces-the-title-of-makoto-shinkai-highly-anticipated-next-feature-film-window-/.244916"
+    },
+    {
+      "nome": "Screen Daily — Suzume director reveals Window between us",
+      "url": "https://www.screendaily.com/news/suzume-director-makoto-shinkai-reveals-next-film-titled-window-between-us/5223473.article"
+    }
+  ],
+  "subtitle": "Diretor de Suzume e Your Name apresentou o longa em coletiva em Tóquio; Crunchyroll e Sony distribuem fora da Ásia",
+  "tags": [
+    "Makoto Shinkai",
+    "Window between us",
+    "Mado",
+    "Crunchyroll",
+    "TOHO",
+    "anime",
+    "cinema"
+  ],
+  "title": "Makoto Shinkai revela Window between us, seu novo filme para 2027"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "No aniversário de 39 anos de Mega Man, a Capcom confirmou a data de Dual Override, apresentou Sand Woman e os Build Men e abriu a pré-venda.",
+  "imageAlt": "Arte oficial de Mega Man: Dual Override, da Capcom, com o herói azul em destaque",
+  "imageSlug": "mega-man-dual-override-data-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Mega Man fez 39 anos nesta quinta-feira (17) e a Capcom comemorou do melhor jeito: confirmando que Mega Man: Dual Override chega em 23 de abril de 2027 para PlayStation 4 e 5, Nintendo Switch e Switch 2, PC, Xbox Series X/S e Xbox One. O vídeo especial de aniversário, com o trailer novo, você assiste aqui na matéria.",
+    "No trailer, Mega Man e Proto Man ativam os modos Override, com as armaduras se expandindo e revelando circuitos e luzes — é daí que vem o nome do jogo. Os novos antagonistas apresentados são Sand Woman e os Build Men, uma dupla capaz de se fundir num inimigo ainda mais poderoso. No fim do vídeo, ainda aparece uma personagem humana misteriosa, de jaleco e cabelo chanel dramático.",
+    "O jogo terá edições Standard e Deluxe em todas as plataformas, com edição física apenas no PS5. A Standard já inclui bônus de pré-venda, a skin Helmetless e Prototype Support Chips; a Deluxe adiciona mais chips, skins temáticas e arranjos musicais exclusivos. A pré-venda já está aberta nas lojas digitais.",
+    "Depois de anos de silêncio da série principal, Dual Override é a aposta da Capcom para recolocar o Bombardeiro Azul no centro das atenções — e lançar em praticamente tudo que tem tela é um bom começo."
+  ],
+  "publishedAt": "2026-12-17T08:12:00-03:00",
+  "slug": "mega-man-dual-override-data-2027",
+  "sources": [
+    {
+      "nome": "Press Start — Mega Man: Dual Override release date and pre-order bonuses",
+      "url": "https://press-start.com.au/news/playstation/2026/12/17/mega-man-dual-override-has-locked-down-a-release-date-and-pre-order-bonuses/"
+    },
+    {
+      "nome": "Capcom Australia & New Zealand no YouTube — Mega Man Anniversary Special",
+      "url": "https://www.youtube.com/watch?v=4G02i_njoJg"
+    }
+  ],
+  "subtitle": "Capcom comemorou os 39 anos do herói azul com vídeo especial, novos chefões e pré-venda aberta em todas as plataformas",
+  "tags": [
+    "Mega Man: Dual Override",
+    "Capcom",
+    "Mega Man",
+    "PS5",
+    "Nintendo Switch 2",
+    "Xbox",
+    "PC"
+  ],
+  "title": "Mega Man: Dual Override ganha data: 23 de abril de 2027",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=4G02i_njoJg"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A Apple TV renovou Stick para a terceira temporada antes do encerramento da segunda, celebrando os 100% de aprovação da crítica no Rotten Tomatoes.",
+  "imageAlt": "Owen Wilson como Pryce Cahill em cena de divulgação de Stick, da Apple TV",
+  "imageSlug": "stick-renovada-3-temporada-apple-tv",
+  "isRumor": false,
+  "paragraphs": [
+    "A Apple TV anunciou nesta quarta-feira (16) a renovação de Stick para a terceira temporada — antes mesmo de a segunda terminar. A comédia esportiva criada por Jason Keller e estrelada por Owen Wilson virou uma das queridinhas do catálogo, e a plataforma fez questão de destacar: a 2ª temporada ostenta 100% de aprovação da crítica no Rotten Tomatoes.",
+    "Na temporada atual, de 10 episódios lançados às quartas, Santi (Peter Dager) avança no golfe profissional enquanto Pryce Cahill (Wilson) tenta um retorno improvável: virar o golfista mais velho a vencer um major, com Rhea Seehorn como a treinadora Amanda e Marc Maron como Mitts. O episódio 8 estreou nesta quarta e o final da temporada chega em 30 de dezembro.",
+    "O elenco ainda reúne Mariana Treviño, Lilli Kay, Judy Greer e Timothy Olyphant. Wilson, além de protagonista, é produtor executivo da série.",
+    "A Apple ainda não divulgou data, número de episódios ou trama do terceiro ano. Mas, com a renovação antecipada, os fãs podem assistir ao final da 2ª temporada sem medo de cliffhanger órfão."
+  ],
+  "publishedAt": "2026-12-17T08:11:00-03:00",
+  "slug": "stick-renovada-3-temporada-apple-tv",
+  "sources": [
+    {
+      "nome": "Apple TV Press — Stick scores season three renewal",
+      "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/"
+    }
+  ],
+  "subtitle": "Comédia esportiva ganhou novo ano antes mesmo do fim da 2ª temporada, que termina em 30 de dezembro",
+  "tags": [
+    "Stick",
+    "Owen Wilson",
+    "Apple TV",
+    "renovação",
+    "comédia",
+    "golfe"
+  ],
+  "title": "Stick, com Owen Wilson, é renovada para a 3ª temporada pela Apple TV"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A edição completa de Hulk nº 1 será distribuída de graça em 1º de maio de 2027, e as variantes virão em blind bags com raridades reveladas pela Marvel.",
+  "imageAlt": "Capa de Alessandro Cappuccio para Hulk nº 1, nova série da Marvel Comics",
+  "imageSlug": "hulk-1-gratis-comics-giveaway-day-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "A Marvel revelou nesta quarta-feira (16) as capas variantes em blind bag de Hulk nº 1, a nova série mensal escrita por Chris Condon com arte de Alessandro Cappuccio, que assume o personagem depois da saga Infernal Hulk. E tem presente: a edição nº 1 completa será distribuída gratuitamente nas lojas participantes do Comics Giveaway Day, em 1º de maio de 2027 — será o único título da Marvel no evento.",
+    "A edição gratuita traz a capa principal de Cappuccio. Já as variantes exclusivas vêm nas True Believers Blind Bags, vendidas no mesmo dia, com artes de Gary Frank, Kaare Andrews, Tradd Moore, Sanford Greene, Alexander Lozano, Gabriele Dell'Otto, Skottie Young e Clayton Crain, além de versões foil da capa de Cappuccio.",
+    "Pela primeira vez, a Marvel divulgou a chave de raridade das blind bags: as comuns são as de Gary Frank, Skottie Young, Kaare Andrews e Clayton Crain; as incomuns, de Alexander Lozano, Sanford Greene e a foil prateada; as raras, de Tradd Moore e a foil dourada; e as ultrarraras, de Gabriele Dell'Otto e a foil verde. As caixas de display com 20 itens ainda trazem uma variante exclusiva \"Gamma Irradiated\", que brilha no escuro, desenhada por Patrick Gleason.",
+    "Para quem coleciona, é o pacote completo: HQ de graça, caça às variantes e um Hulk novo em folha. Para quem só quer ler, é o melhor preço possível para começar uma série."
+  ],
+  "publishedAt": "2026-12-17T08:10:00-03:00",
+  "slug": "hulk-1-gratis-comics-giveaway-day-2027",
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Marvel reveals Hulk #1 blind bag covers",
+      "url": "https://bleedingcool.com/comics/marvel-reveals-hulk-1-blind-bag-covers-for-free-comic-book-day-2027/"
+    },
+    {
+      "nome": "AIPT — Marvel reveals Hulk #1 blind bag",
+      "url": "https://aiptcomics.com/2026/12/16/marvel-reveals-hulk-1-blind-bag/"
+    }
+  ],
+  "subtitle": "Marvel revelou as capas variantes da nova série de Chris Condon e Alessandro Cappuccio, com chave de raridade inédita",
+  "tags": [
+    "Hulk",
+    "Marvel Comics",
+    "Chris Condon",
+    "Alessandro Cappuccio",
+    "Free Comic Book Day",
+    "blind bag"
+  ],
+  "title": "Hulk nº 1 será grátis no Comics Giveaway Day 2027 — e terá blind bags raras"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Fitas VHS de um programa infantil esquecido assombram o protagonista de Play House, novo terror de micro-orçamento da Blumhouse Atomic.",
+  "imageAlt": "Cartaz de divulgação de Play House, terror da Focus Features e Blumhouse Atomic",
+  "imageSlug": "play-house-blumhouse-teaser-trailer",
+  "isRumor": false,
+  "paragraphs": [
+    "A Focus Features e a Blumhouse Atomic divulgaram nesta quarta-feira (16) o teaser de Play House, e o trailer completo chega já nesta quinta (17). O teaser oficial da Blumhouse você assiste aqui na matéria — e ele aposta no medo mais eficiente do gênero: coisa de criança onde não devia ter coisa de criança.",
+    "Na trama, Elliot (Will Harrison) reforma uma casa dilapidada tentando reconquistar a ex e encontra fitas VHS de um programa infantil esquecido, \"Mr. Morton's Monster Alley\". A obsessão pelas fitas faz o mundo sinistro do programa vazar para a vida real dele. O elenco tem ainda Jessica Sula, Jordan Gonzalez e James Urbaniak.",
+    "Dirigido por Nicolas Curcio em sua estreia em longa, com roteiro dele e de Kirby Gladstein, o filme é uma produção de micro-orçamento que venceu o Fantastic Pitches e estreou no Fantastic Fest 2026 — mais um capítulo da parceria entre Focus, Blumhouse Atomic e Divide/Conquer, a mesma de Obsession.",
+    "Play House estreia nos cinemas em 2 de abril de 2027. Se o teaser já deixa esse incômodo, o trailer completo promete piorar — no melhor sentido."
+  ],
+  "publishedAt": "2026-12-17T08:09:00-03:00",
+  "slug": "play-house-blumhouse-teaser-trailer",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Play House teaser invites you into Mr. Morton's Monster Alley",
+      "url": "https://bloody-disgusting.com/movie/3978709/play-house-teaser-invites-you-into-mr-mortons-monster-alley-ahead-of-trailer-reveal-tomorrow/"
+    },
+    {
+      "nome": "JoBlo — Play House teaser",
+      "url": "https://www.joblo.com/play-house-teaser/"
+    },
+    {
+      "nome": "Blumhouse no YouTube — Play House Teaser",
+      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo"
+    }
+  ],
+  "subtitle": "Focus Features e Blumhouse Atomic preparam trailer completo para esta quinta; estreia marcada para 2 de abril de 2027",
+  "tags": [
+    "Play House",
+    "Blumhouse",
+    "Focus Features",
+    "terror",
+    "teaser",
+    "trailer"
+  ],
+  "title": "Play House: terror da Blumhouse transforma programa infantil em pesadelo no teaser",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=D5MeRXUd-Wo"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Google apresentou o Gemini Live 1 e o Gemini Live Duplex 1, modelo full-duplex que conversa em tempo real sem esperar a sua vez de falar.",
+  "imageAlt": "Arte de divulgação do Gemini Live, assistente de voz do Google",
+  "imageSlug": "gemini-live-duplex-1-google-voz",
+  "isRumor": false,
+  "paragraphs": [
+    "O Google anunciou nesta quarta-feira (16) dois novos modelos de conversa em tempo real: o Gemini Live 1 e o Gemini Live Duplex 1. A estrela é o segundo: é o primeiro modelo \"full-duplex\" da empresa, capaz de ver, ouvir e falar ao mesmo tempo — sem aquela pausa robótica de esperar o outro terminar de falar.",
+    "Na prática, o Duplex 1 faz escuta ativa, solta sons de concordância enquanto você fala, interrompe e é interrompido de forma proativa e continua enxergando a câmera ou a tela mesmo enquanto responde. Por ora, ele é otimizado principalmente para inglês e está disponível para desenvolvedores no Google AI Studio e na Live Interactions API.",
+    "Já o Gemini Live 1 é o modelo de produção para agentes de voz em escala global, com mais de 70 idiomas e mais de 2.000 vozes, e passa a alimentar uma grande atualização do Gemini Live no app Gemini para celular, com liberação gradual. Segundo benchmarks citados pelo Google, o Duplex 1 estreou em primeiro lugar no Artificial Analysis Speech-to-Speech Index, e o Live 1, em terceiro.",
+    "Os dois modelos geram áudios com a marca d'água imperceptível SynthID, para identificar conteúdo de IA. Se a conversa fluir como o Google promete, falar com o celular está prestes a ficar bem menos estranho."
+  ],
+  "publishedAt": "2026-12-17T08:08:00-03:00",
+  "slug": "gemini-live-duplex-1-google-voz",
+  "sources": [
+    {
+      "nome": "9to5Google — Gemini Live Duplex 1",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+    },
+    {
+      "nome": "FoneArena — Google introduces Gemini Live 1 and Duplex 1",
+      "url": "https://www.fonearena.com/blog/498927/google-introduces-gemini-live-1-duplex-1-features.html/amp"
+    }
+  ],
+  "subtitle": "Novos modelos Gemini Live 1 e Duplex 1 prometem conversa sem turnos, com interrupções naturais e escuta ativa",
+  "tags": [
+    "Google",
+    "Gemini Live",
+    "Gemini Live Duplex 1",
+    "inteligência artificial",
+    "voz"
+  ],
+  "title": "Gemini Live Duplex 1: a IA do Google que vê, ouve e fala ao mesmo tempo"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "A DV anunciou controles de brand suitability para podcasts em AdsWizz, Audacy e Spotify, com exclusões por gênero e idioma e medição por episódio a caminho.",
+  "imageAlt": "Duas pessoas gravando podcast em estúdio, em imagem sobre publicidade em podcasts",
+  "imageSlug": "doubleverify-controles-anuncios-podcasts-spotify",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem anuncia em podcast ganhou um controle que faltava: a DV (DoubleVerify) anunciou nesta quarta-feira (16) controles de brand suitability que atravessam AdsWizz, Audacy e Spotify. Com a ferramenta Authentic Brand Suitability, anunciantes que compram mídia programática podem excluir gêneros e idiomas inteiros das campanhas, com o mesmo critério em todas as plataformas.",
+    "Os filtros cobrem gêneros como notícias, comédia, esportes, negócios, saúde e true crime, e idiomas que incluem inglês, espanhol, francês, alemão, japonês e português. O acesso começa pela The Trade Desk, sujeito à disponibilidade de inventário, plataforma e mercado.",
+    "O próximo passo, ainda em desenvolvimento com os parceiros, é a medição por episódio: usando a IA DV Neura, a empresa quer classificar o conteúdo de cada episódio — e não só do programa inteiro — nas suas categorias de adequação de marca. É a resposta para um problema clássico do meio: um mesmo podcast pode falar de tudo, e o anúncio precisa saber onde está pisando.",
+    "Para criadores, o recado é duplo: mais controle para as marcas tende a destravar mais verba para o áudio, mas também aumenta a pressão por transparência sobre o conteúdo de cada episódio."
+  ],
+  "publishedAt": "2026-12-17T08:07:00-03:00",
+  "slug": "doubleverify-controles-anuncios-podcasts-spotify",
+  "sources": [
+    {
+      "nome": "DoubleVerify — brand suitability em podcasts (AdsWizz, Audacy e Spotify)",
+      "url": "https://doubleverify.com/company/newsroom/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify?hs_amp=true"
+    },
+    {
+      "nome": "Inside Audio Marketing — DV expands brand suitability",
+      "url": "https://www.insideaudiomarketing.com/post/dv-expands-brand-suitability-across-major-platforms"
+    }
+  ],
+  "subtitle": "DoubleVerify lançou filtros por gênero e idioma — incluindo português — para marcas escolherem onde seus comerciais aparecem",
+  "tags": [
+    "podcast",
+    "publicidade",
+    "DoubleVerify",
+    "Spotify",
+    "AdsWizz",
+    "Audacy"
+  ],
+  "title": "Anúncios em podcasts ganham controle fino em Spotify, Audacy e AdsWizz"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "A dublagem brasileira não traduz: ela reinventa. Reunimos oito pérolas clássicas — com imagem e vídeo de cada momento para rever (e repetir junto).",
+  "imageAlt": "Chapolin Colorado em imagem de divulgação da série clássica",
+  "imageSlug": "perolas-dublagem-brasileira-frases-videos",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cadu Maverick e a turma de Tá Dando Onda (Imagem: divulgação/Sony Pictures Animation)",
+      "imageSlug": "perola-ta-dando-onda"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Rochelle, a mãe do Chris, na voz brasileira de Guilene Conte (Imagem: divulgação/Paramount via Critical Hits)",
+      "imageSlug": "perola-rochelle-dois-empregos"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Chapolin Colorado, dublado no Brasil por Marcelo Gastaldi (Imagem: divulgação/Televisa)",
+      "imageSlug": "perola-chapolin-astucia"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "He-Man erguendo a espada diante do Castelo de Grayskull (Imagem: divulgação/Filmation)",
+      "imageSlug": "perola-he-man-grayskull"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Pernalonga, o dono do \"o que é que há, velhinho?\" (Imagem: divulgação/Warner Bros.)",
+      "imageSlug": "perola-pernalonga-velhinho"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Cena de As Branquelas, fenômeno da dublagem brasileira (Imagem: divulgação/Sony Pictures via UOL)",
+      "imageSlug": "perola-branquelas-poodle"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Kuzco, Yzma, Kronk e Pacha em A Nova Onda do Imperador (Imagem: divulgação/Disney)",
+      "imageSlug": "perola-kuzco-alavanca-kronk"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Os Power Rangers clássicos, do bordão \"é hora de morfar\" (Imagem: divulgação/Saban)",
+      "imageSlug": "perola-power-rangers-morfar"
+    }
+  ],
+  "inlineVideos": [
+    {
+      "afterParagraph": 2,
+      "youtubeUrl": "https://www.youtube.com/watch?v=2taNP8ctEZI"
+    },
+    {
+      "afterParagraph": 3,
+      "youtubeUrl": "https://www.youtube.com/watch?v=dpsg0EvKc_8"
+    },
+    {
+      "afterParagraph": 4,
+      "youtubeUrl": "https://www.youtube.com/watch?v=XykSpUlHu1c"
+    },
+    {
+      "afterParagraph": 5,
+      "youtubeUrl": "https://www.youtube.com/watch?v=JUE6UQ7IZMw"
+    },
+    {
+      "afterParagraph": 6,
+      "youtubeUrl": "https://www.youtube.com/watch?v=bwwfVo-3Fcs"
+    },
+    {
+      "afterParagraph": 7,
+      "youtubeUrl": "https://www.youtube.com/watch?v=Mxf8fF-CCww"
+    },
+    {
+      "afterParagraph": 8,
+      "youtubeUrl": "https://www.youtube.com/watch?v=M3PgzxsHrQE"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Existe um tipo de frase que só faz sentido no Brasil: nasceu na cabine de dublagem, não no roteiro original, e mesmo assim virou patrimônio nacional. A dublagem brasileira é famosa por adaptar piadas, inventar bordões e, de vez em quando, deixar a cena ainda mais engraçada do que era. Abaixo, oito pérolas que o país inteiro sabe de cor — com imagem e vídeo de cada momento.",
+    "1. \"Taca a mãe pra ver se quica\" — Tá Dando Onda (2007). Logo no começo do filme, o pinguim Cadu Maverick discute com o irmão Glen e solta a frase, referência direta à música do Dr. Silvana & Cia. A versão brasileira, dirigida por Guilherme Briggs no estúdio Delart, ainda transformou Shiverpool em \"Frio de Janeiro\" e fez do João Frango (Alexandre Moreno) um caipira do \"Pantanal Mato-grossense\". Cadu tem a voz de Gustavo Pereira e Lani, de Fernanda Souza. É o caso clássico de dublagem que vira outro filme — melhor.",
+    "2. \"Eu não preciso disso, meu marido tem dois empregos!\" — Todo Mundo Odeia o Chris. A Rochelle de Guilene Conte transformou a mãe do Chris num fenômeno brasileiro: a frase virou bordão, meme e resposta pronta para qualquer perrengue. A série inteira é um desfile de adaptações geniais, com Gutemberg Barros como Julius e Bruno Pontes como Chris nas temporadas finais. No vídeo abaixo, uma cena da Rochelle no canal oficial do Comedy Central Brasil para matar a saudade.",
+    "3. \"Não contavam com minha astúcia!\" — Chapolin Colorado. Marcelo Gastaldi dublou Chapolin e Chaves e criou, em português, a voz que o Brasil inteiro reconhece de olhos fechados. \"Sigam-me os bons\", \"suspeitei desde o princípio\" e o clássico da astúcia são invenções da versão brasileira que grudaram no personagem para sempre. Abaixo, um episódio dublado completo para rever o herói em ação.",
+    "4. \"Pelos poderes de Grayskull, eu tenho a força!\" — He-Man. No original, o príncipe Adam grita \"I have the power\"; no Brasil, Garcia Júnior transformou o grito em \"eu tenho a força\", na dublagem clássica da Herbert Richers. A frase ficou tão grande que atravessou gerações e continua sendo repetida por quem nem viu o desenho dos anos 80. Abaixo, um episódio completo dublado.",
+    "5. \"O que é que há, velhinho?\" — Pernalonga. O \"What's up, doc?\" original virou, no Brasil, a saudação mais famosa dos desenhos animados. Mário Monjardim foi a voz clássica que eternizou o bordão, e Alexandre Moreno assumiu o coelho a partir de 2003, mantendo a frase viva nas produções atuais da Warner. No vídeo, um episódio dublado do WB Kids Brasil.",
+    "6. \"Segura meu poodle!\" — As Branquelas (2004). Poucos filmes devem tanto à dublagem quanto esse: Duda Ribeiro e Nizo Neto transformaram os irmãos Wilson disfarçados numa máquina de bordões, com adaptações que citam até o Programa do Ratinho. A cena da bolsa com o poodle é uma das mais lembradas — e está no vídeo abaixo, dublado, do jeitinho que o Brasil decorou.",
+    "7. \"Puxe a alavanca, Kronk!\" — A Nova Onda do Imperador (2000). A Disney brasileira escalou um time de outro planeta: Selton Mello como Kuzco, Marieta Severo como Yzma, Humberto Martins como Pacha e Guilherme Briggs como Kronk. O resultado é uma das dublagens mais elogiadas do país, cheia de frases que viraram linguagem do dia a dia. No vídeo, entrevistas com os dubladores contando os bastidores.",
+    "8. \"É hora de morfar!\" — Power Rangers. Três palavras e uma geração inteira levantava do sofá. O bordão brasileiro da transformação virou sinônimo da franquia por aqui e segue vivo nas temporadas novas. Abaixo, a morfagem dublada para fechar a lista do jeito certo: gritando junto."
+  ],
+  "publishedAt": "2026-12-17T07:50:00-03:00",
+  "slug": "perolas-dublagem-brasileira-frases-videos",
+  "sources": [
+    {
+      "nome": "Canaltech — Bordões de desenhos que foram febre no Brasil",
+      "url": "https://canaltech.com.br/entretenimento/bordoes-de-desenhos-que-foram-febre-no-brasil-anos-2000/"
+    },
+    {
+      "nome": "Filme10 — Filmes que só são bons por conta da dublagem brasileira",
+      "url": "https://filme10.com.br/9-filmes-que-so-sao-bons-por-conta-da-dublagem-brasileira/"
+    },
+    {
+      "nome": "Minha Série Favorita — Tá Dando Onda: quem são os dubladores brasileiros",
+      "url": "https://minhaseriefavorita.com/ta-dando-onda-dubladores-brasileiros/"
+    },
+    {
+      "nome": "Casa da Dublagem — Vozes consagradas do Brasil",
+      "url": "https://casadadublagem10.blogspot.com/2019/03/materias-vozes-consagradas-do-brasil.html"
+    }
+  ],
+  "subtitle": "Do \"taca a mãe pra ver se quica\" ao \"é hora de morfar\", a dublagem brasileira criou bordões que o original nunca teve",
+  "tags": [
+    "dublagem brasileira",
+    "bordões",
+    "Chapolin",
+    "He-Man",
+    "Todo Mundo Odeia o Chris",
+    "As Branquelas",
+    "Power Rangers"
+  ],
+  "title": "Pérolas da dublagem brasileira: 8 frases que o Brasil decorou"
+},
 {
   "categorySlug": "filmes",
   "excerpt": "O segundo trailer de Karōshi: Código de Honra mostra o estranho que se infiltra numa megacorporação após a morte de um funcionário e expõe um sistema de obediência e violência.",
@@ -3326,7 +3756,14 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
         const tweet = seed.tweetUrl && seed.tweetAfterParagraph === index ? `\n${TWEET_EMBED_MARKER}` : "";
         const video = seed.youtubeUrl && seed.youtubeAfterParagraph === index ? `\n${YOUTUBE_EMBED_MARKER}` : "";
-        return `<p>${html}</p>${tweet}${video}${images ? `\n${images}` : ""}`;
+        const inlineVideos = (seed.inlineVideos ?? [])
+          .filter((v) => v.afterParagraph === index)
+          .map((v) => {
+            const id = v.youtubeUrl.match(/[?&]v=([A-Za-z0-9_-]+)/)?.[1] || v.youtubeUrl.match(/youtu\.be\/([A-Za-z0-9_-]+)/)?.[1] || "";
+            return id ? `\n<!--can-youtube-embed:${id}-->` : "";
+          })
+          .join("");
+        return `<p>${html}</p>${tweet}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
