@@ -120,7 +120,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           return article.tweetUrl ? <TweetEmbed key={index} url={article.tweetUrl} /> : null;
         }
         if (part.startsWith("<!--can-youtube-embed")) {
-          const inlineId = part.match(/can-youtube-embed:([A-Za-z0-9_-]+)/)?.[1];
+          const inlineId = part.match(/can-youtube-embed:([A-Za-z0-9_-]{11})/)?.[1];
           const src = inlineId ? `https://www.youtube-nocookie.com/embed/${inlineId}` : embed;
           return src ? (
             <div key={index} className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">
