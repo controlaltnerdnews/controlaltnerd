@@ -18,7 +18,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa Acerto Crítico: dado d20 em chamas com asas de dragão",
     printAlt: "Estampa Acerto Crítico sozinha, sem a camiseta",
     defaultColor: "preto",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/acerto-critico-500601.html",
   },
   {
     slug: "insira-ficha",
@@ -27,7 +27,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa Insira Ficha: fliperama arcade neon retrô",
     printAlt: "Estampa Insira Ficha sozinha, sem a camiseta",
     defaultColor: "preto",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/insira-ficha-500603.html",
   },
   {
     slug: "exploracao-espacial",
@@ -36,7 +36,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa Exploração Espacial: emblema circular com astronauta",
     printAlt: "Estampa Exploração Espacial sozinha, sem a camiseta",
     defaultColor: "preto",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/exploracao-espacial-500604.html",
   },
   {
     slug: "gato-de-schrodinger",
@@ -45,7 +45,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa O Gato de Schrödinger: gatinho em caixa de papelão com fórmulas",
     printAlt: "Estampa O Gato de Schrödinger sozinha, sem a camiseta",
     defaultColor: "branco",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/o-gato-de-schrodinger-500606.html",
   },
   {
     slug: "erro-critico",
@@ -54,7 +54,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa Erro Crítico: dado d20 rachado mostrando o número 1",
     printAlt: "Estampa Erro Crítico sozinha, sem a camiseta",
     defaultColor: "preto",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/erro-critico-500608.html",
   },
   {
     slug: "mecha",
@@ -63,7 +63,7 @@ const PRODUCTS: Product[] = [
     alt: "Modelo vestindo camiseta com estampa Mecha: cabeça de robô gigante com flores de cerejeira",
     printAlt: "Estampa Mecha sozinha, sem a camiseta",
     defaultColor: "preto",
-    productUrl: null,
+    productUrl: "https://umapenca.com/ctrlaltnerd/camiseta/mecha-unidade-de-reparo-500609.html",
   },
 ];
 

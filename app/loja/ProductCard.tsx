@@ -64,7 +64,7 @@ export default function ProductCard({
   const [fit, setFit] = useState<(typeof FITS)[number]>("Regular");
 
   const colorLabel = COLORS.find((c) => c.id === color)?.label ?? color;
-  const wornImage = `/api/capas/loja-mockup-${product.slug}-${color}`;
+  const wornImage = `/api/capas/loja-mockup-${product.slug}-${fit === "Babylook" ? "babylook-" : ""}${color}`;
   const name = `Camiseta ${product.title} ${colorLabel.toUpperCase()} - ${fit}`;
   const views = [
     { id: "vestida" as const, label: "Vestida", image: wornImage, alt: `${product.alt} (cor ${colorLabel.toLowerCase()})` },
@@ -159,7 +159,7 @@ export default function ProductCard({
             type="button"
             role="radio"
             aria-checked={fit === f}
-            onClick={() => setFit(f)}
+            onClick={() => { setFit(f); setView("vestida"); }}
             className={`rounded-lg border-2 py-1 text-[11px] font-black uppercase ${
               fit === f ? "border-ink bg-brand text-ink" : "border-zinc-200 bg-white text-zinc-500"
             }`}
