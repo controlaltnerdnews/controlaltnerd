@@ -374,7 +374,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "categorySlug": "curiosidades",
-  "excerpt": "A dublagem brasileira não traduz: ela reinventa. Reunimos oito pérolas clássicas — com imagem e vídeo de cada momento para rever (e repetir junto).",
+  "excerpt": "A dublagem brasileira não traduz: ela reinventa. Reunimos oito pérolas clássicas — com vídeo dos momentos para rever (e repetir junto).",
   "imageAlt": "Chapolin Colorado em imagem de divulgação da série clássica",
   "imageSlug": "perolas-dublagem-brasileira-frases-videos",
   "inlineImages": [
@@ -382,41 +382,6 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "afterParagraph": 1,
       "caption": "Cadu Maverick e a turma de Tá Dando Onda (Imagem: divulgação/Sony Pictures Animation)",
       "imageSlug": "perola-ta-dando-onda"
-    },
-    {
-      "afterParagraph": 2,
-      "caption": "Rochelle, a mãe do Chris, na voz brasileira de Guilene Conte (Imagem: divulgação/Paramount via Critical Hits)",
-      "imageSlug": "perola-rochelle-dois-empregos"
-    },
-    {
-      "afterParagraph": 3,
-      "caption": "Chapolin Colorado, dublado no Brasil por Marcelo Gastaldi (Imagem: divulgação/Televisa)",
-      "imageSlug": "perola-chapolin-astucia"
-    },
-    {
-      "afterParagraph": 4,
-      "caption": "He-Man erguendo a espada diante do Castelo de Grayskull (Imagem: divulgação/Filmation)",
-      "imageSlug": "perola-he-man-grayskull"
-    },
-    {
-      "afterParagraph": 5,
-      "caption": "Pernalonga, o dono do \"o que é que há, velhinho?\" (Imagem: divulgação/Warner Bros.)",
-      "imageSlug": "perola-pernalonga-velhinho"
-    },
-    {
-      "afterParagraph": 6,
-      "caption": "Cena de As Branquelas, fenômeno da dublagem brasileira (Imagem: divulgação/Sony Pictures via UOL)",
-      "imageSlug": "perola-branquelas-poodle"
-    },
-    {
-      "afterParagraph": 7,
-      "caption": "Kuzco, Yzma, Kronk e Pacha em A Nova Onda do Imperador (Imagem: divulgação/Disney)",
-      "imageSlug": "perola-kuzco-alavanca-kronk"
-    },
-    {
-      "afterParagraph": 8,
-      "caption": "Os Power Rangers clássicos, do bordão \"é hora de morfar\" (Imagem: divulgação/Saban)",
-      "imageSlug": "perola-power-rangers-morfar"
     }
   ],
   "inlineVideos": [
@@ -451,7 +416,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   ],
   "isRumor": false,
   "paragraphs": [
-    "Existe um tipo de frase que só faz sentido no Brasil: nasceu na cabine de dublagem, não no roteiro original, e mesmo assim virou patrimônio nacional. A dublagem brasileira é famosa por adaptar piadas, inventar bordões e, de vez em quando, deixar a cena ainda mais engraçada do que era. Abaixo, oito pérolas que o país inteiro sabe de cor — com imagem e vídeo de cada momento.",
+    "Existe um tipo de frase que só faz sentido no Brasil: nasceu na cabine de dublagem, não no roteiro original, e mesmo assim virou patrimônio nacional. A dublagem brasileira é famosa por adaptar piadas, inventar bordões e, de vez em quando, deixar a cena ainda mais engraçada do que era. Abaixo, oito pérolas que o país inteiro sabe de cor — com vídeo dos momentos para rever junto.",
     "1. \"Taca a mãe pra ver se quica\" — Tá Dando Onda (2007). Logo no começo do filme, o pinguim Cadu Maverick discute com o irmão Glen e solta a frase, referência direta à música do Dr. Silvana & Cia. A versão brasileira, dirigida por Guilherme Briggs no estúdio Delart, ainda transformou Shiverpool em \"Frio de Janeiro\" e fez do João Frango (Alexandre Moreno) um caipira do \"Pantanal Mato-grossense\". Cadu tem a voz de Gustavo Pereira e Lani, de Fernanda Souza. É o caso clássico de dublagem que vira outro filme — melhor.",
     "2. \"Eu não preciso disso, meu marido tem dois empregos!\" — Todo Mundo Odeia o Chris. A Rochelle de Guilene Conte transformou a mãe do Chris num fenômeno brasileiro: a frase virou bordão, meme e resposta pronta para qualquer perrengue. A série inteira é um desfile de adaptações geniais, com Gutemberg Barros como Julius e Bruno Pontes como Chris nas temporadas finais. No vídeo abaixo, uma cena da Rochelle no canal oficial do Comedy Central Brasil para matar a saudade.",
     "3. \"Não contavam com minha astúcia!\" — Chapolin Colorado. Marcelo Gastaldi dublou Chapolin e Chaves e criou, em português, a voz que o Brasil inteiro reconhece de olhos fechados. \"Sigam-me os bons\", \"suspeitei desde o princípio\" e o clássico da astúcia são invenções da versão brasileira que grudaram no personagem para sempre. Abaixo, um episódio dublado completo para rever o herói em ação.",
