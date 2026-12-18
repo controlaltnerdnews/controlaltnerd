@@ -16,10 +16,9 @@ import { COVER_IMAGES_74 } from "@/lib/cover-images-74";
 import { COVER_IMAGES_75 } from "@/lib/cover-images-75";
 import { COVER_IMAGES_76 } from "@/lib/cover-images-76";
 import { COVER_IMAGES_77 } from "@/lib/cover-images-77";
-import { COVER_IMAGES_78 } from "@/lib/cover-images-78";
 import { COVER_IMAGES_79 } from "@/lib/cover-images-79";
 
-const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_78, ...COVER_IMAGES_79 };
+const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_79 };
 
 export async function GET(
   request: Request,
