@@ -9,14 +9,14 @@ import { CATEGORIES, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 
-// Destaque fixado a pedido de Lufe (2026-12-16): a crítica do Bruno fica
-// no hero da home até sexta, 2026-12-18 às 12h (America/Sao_Paulo). Depois
-// desse horário a home volta sozinha à regra normal, sem novo deploy —
-// o revalidate abaixo garante a regeneração da página nesse intervalo.
+// Destaque fixado a pedido de Lufe (2026-12-17): a entrevista com
+// Gabriella Vergani fica no hero da home, substituindo o pin da crítica
+// do Bruno. Sem expiração curta — fica até Lufe pedir para trocar.
+// O revalidate abaixo garante a regeneração periódica da página.
 export const revalidate = 300;
 
-const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
-const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();
+const PINNED_HERO_SLUG = "gabriella-vergani-entrevista-hollywood-on-the-streets-the-showcase";
+const PINNED_HERO_UNTIL = new Date("2027-12-31T23:59:59-03:00").getTime();
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
