@@ -85,6 +85,86 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "podcast",
+  "excerpt": "Bruno, Dani e Lufe analisam o trailer final de Harry Potter e a Pedra Filosofal e debatem se a série da HBO vai conquistar uma nova geração sem perder a essência dos livros e dos filmes.",
+  "imageAlt": "Cena do trailer final de Harry Potter e a Pedra Filosofal, nova série da HBO",
+  "imageSlug": "episodio-073-harry-potter-nova-serie-justica-livros",
+  "isRumor": false,
+  "paragraphs": [
+    "A magia está de volta ao Ctrl+Alt+Nerd: o episódio 073, \"Harry Potter: A Nova Série Vai Fazer Justiça aos Livros?\", já está no ar nesta sexta-feira (18). Em 27 minutos de conversa, Bruno, Dani e Lufe pegam o trailer final de Harry Potter e a Pedra Filosofal e colocam na mesa a pergunta que todo fã está fazendo a uma semana da estreia.",
+    "O trailer final, divulgado pela HBO no começo de dezembro, mostrou mais de Hogwarts, dos personagens e dos momentos clássicos do primeiro livro, agora com o espaço que uma série tem para explorar o que os filmes precisaram resumir. É justamente esse o centro do debate do episódio: com mais tempo de tela, a nova adaptação consegue ser mais fiel à obra de J.K. Rowling?",
+    "A conversa passa pelo novo elenco, pelos detalhes do trailer que mais chamaram a atenção e pelas expectativas para essa releitura — incluindo o desafio de conquistar uma nova geração sem apagar a memória afetiva de quem cresceu com os filmes. A série estreia em 25 de dezembro, no Natal, com dois episódios na HBO e no HBO Max, e o episódio chega como o aquecimento perfeito para a maratona.",
+    "Dá o play no player desta página ou abre o episódio no Spotify e vem com a gente nessa conversa de nostalgia e expectativa. E conta nos comentários da matéria: a nova série vai fazer justiça aos livros ou Hogwarts já tinha a cara definitiva nos cinemas?"
+  ],
+  "publishedAt": "2026-12-18T12:12:00-03:00",
+  "slug": "episodio-073-harry-potter-nova-serie-justica-livros",
+  "sources": [
+    {
+      "nome": "Spotify — Ctrl+Alt+Nerd",
+      "url": "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h"
+    },
+    {
+      "nome": "Spotify for Podcasters — Episódio 073",
+      "url": "https://podcasters.spotify.com/pod/show/ctrlaltnerd/episodes/073---Harry-Potter-A-Nova-Srie-Vai-Fazer-Justia-aos-Livros-e3u65t4"
+    },
+    {
+      "nome": "Apple Podcasts — Ctrl+Alt+Nerd",
+      "url": "https://podcasts.apple.com/us/podcast/ctrl-alt-nerd/id1861554380?uo=4"
+    }
+  ],
+  "subtitle": "Bruno, Dani e Lufe analisam o trailer final da série da HBO, a uma semana da estreia de Natal, e debatem elenco, fidelidade aos livros e o peso dos filmes",
+  "tags": [
+    "Ctrl+Alt+Nerd",
+    "episódio 073",
+    "Harry Potter",
+    "Harry Potter e a Pedra Filosofal",
+    "HBO",
+    "HBO Max",
+    "Spotify"
+  ],
+  "title": "Episódio 073: Harry Potter — a nova série vai fazer justiça aos livros?",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k"
+},
+{
+  "categorySlug": "filmes",
+  "excerpt": "A Nintendo marcou um Direct só do filme para terça (22), às 11h de Brasília, com as primeiras cenas do live-action de Zelda.",
+  "imageAlt": "Link e Zelda em campo verde em imagem de divulgação do filme live-action de The Legend of Zelda",
+  "imageSlug": "zelda-live-action-trailer-nintendo-direct-terca-22",
+  "isRumor": false,
+  "paragraphs": [
+    "Pode marcar na agenda: a Nintendo anunciou um Nintendo Direct dedicado ao filme live-action de The Legend of Zelda para a próxima terça-feira, 22 de dezembro, às 11h (horário de Brasília). A apresentação vai mostrar as primeiras cenas da adaptação — ou seja, é o dia de finalmente ver Hyrule em carne e osso, com o primeiro trailer esperado na transmissão.",
+    "O anúncio foi feito por Shigeru Miyamoto, criador da franquia, nas redes oficiais da Nintendo. Segundo ele, o Direct vai apresentar o mundo de The Legend of Zelda ganhando vida pela primeira vez em um filme live-action, com imagens inéditas. A Nintendo avisou que não haverá nenhuma novidade sobre jogos na apresentação: o foco é 100% o filme, e a duração ainda não foi divulgada.",
+    "Dirigido por Wes Ball, de Planeta dos Macacos: O Reinado, o longa traz Benjamin Evan Ainsworth como Link e Bo Bragason como a princesa Zelda. O elenco ainda conta com Uli Latukefu, Dichen Lachman, Yvonne Strahovski, Lydia Peckham e Sam Neill, com produção de Miyamoto e Avi Arad e distribuição da Sony Pictures.",
+    "The Legend of Zelda estreia nos cinemas brasileiros em 29 de abril de 2027. Na terça, assim que o trailer oficial sair, a gente incorpora o vídeo aqui na matéria — então salva o link e volta às 11h para assistir com a gente. E aí, você concorda com as escolhas de elenco? Deixa nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-18T11:46:00-03:00",
+  "slug": "zelda-live-action-trailer-nintendo-direct-terca-22",
+  "sources": [
+    {
+      "nome": "Omelete — Trailer do filme live-action de Zelda ganha data",
+      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer"
+    },
+    {
+      "nome": "Polygon — Nintendo Direct do filme de Zelda em 22 de dezembro",
+      "url": "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/"
+    },
+    {
+      "nome": "Gematsu — The Legend of Zelda (Movie) Direct em 22 de dezembro",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
+    }
+  ],
+  "subtitle": "Nintendo Direct especial na terça (22), às 11h de Brasília, vai mostrar as primeiras cenas de Hyrule em live-action",
+  "tags": [
+    "The Legend of Zelda",
+    "Nintendo",
+    "Nintendo Direct",
+    "live-action",
+    "trailer",
+    "Wes Ball"
+  ],
+  "title": "Trailer do filme live-action de The Legend of Zelda será lançado na terça (22)"
+},
+{
   "categorySlug": "filmes",
   "excerpt": "Sam Rockwell é o detetive Raymond Gunn e Scarlett Johansson é a estrela Venus Nova em Metropia, a cidade que imagina o futuro como em 1939.",
   "imageAlt": "Arte de divulgação de Ray Gunn, animação de Brad Bird na Netflix",
