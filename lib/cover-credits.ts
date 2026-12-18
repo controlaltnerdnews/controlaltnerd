@@ -1,6 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "episodio-073-harry-potter-nova-serie-justica-livros": { credit: "Imagem: thumbnail do trailer final oficial/HBO Max (YouTube)", alt: "Cena do trailer final de Harry Potter e a Pedra Filosofal, nova série da HBO" },
-  "zelda-live-action-trailer-nintendo-direct-terca-22": { credit: "Imagem: divulgação/Nintendo/Sony Pictures via Omelete", alt: "Link e Zelda em campo verde em imagem de divulgação do filme live-action de The Legend of Zelda" },
   "ray-gunn-netflix-estreia-brad-bird-hoje": { credit: "Imagem: divulgação/Netflix via SafeZone Games", alt: "Arte de divulgação de Ray Gunn, animação de Brad Bird na Netflix" },
   "frisco-king-estreia-paramount-plus-samuel-l-jackson": { credit: "Imagem: divulgação/Paramount+ via CinePoca", alt: "Samuel L. Jackson como Russell Lee Washington Jr. em arte de Frisco King, do Paramount+" },
   "yu-yu-hakusho-burning-spirit-jogo-mobile-pre-registro": { credit: "Imagem: visual oficial de anúncio via Anime Corner", alt: "Yusuke, Kuwabara, Kurama e Hiei no visual de anúncio de Yu Yu Hakusho: Burning Spirit" },
