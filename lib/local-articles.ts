@@ -86,6 +86,419 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "Sam Rockwell é o detetive Raymond Gunn e Scarlett Johansson é a estrela Venus Nova em Metropia, a cidade que imagina o futuro como em 1939.",
+  "imageAlt": "Arte de divulgação de Ray Gunn, animação de Brad Bird na Netflix",
+  "imageSlug": "ray-gunn-netflix-estreia-brad-bird-hoje",
+  "isRumor": false,
+  "paragraphs": [
+    "A sexta-feira (18) é de estreia grande na Netflix: Ray Gunn, a nova animação de Brad Bird, já está no catálogo. É o primeiro longa do diretor desde Os Incríveis 2 (2018) e um projeto que ele cultivava há mais de 30 anos — uma mistura de ficção científica com os filmes policiais dos anos 40. O trailer oficial você assiste aqui na matéria.",
+    "A história se passa em Metropia, uma cidade gigantesca de um futuro alternativo imaginado a partir de 1939: carros voadores, torres art déco e humanos dividindo as ruas com alienígenas. É nesse cenário que o detetive particular Raymond Gunn, com voz de Sam Rockwell, tenta manter o escritório funcionando enquanto a tecnologia ameaça tornar o trabalho dele obsoleto.",
+    "O caso que muda tudo envolve alienígenas, um assassinato e a estrela multimídia Venus Nova, dublada por Scarlett Johansson — que também canta no filme. Tom Waits faz Eye-Ra, o parceiro alienígena do protagonista, e o elenco de vozes ainda tem Bobby Cannavale, Alan Tudyk, Matt Berry e Michelle Rodriguez.",
+    "Produzido pela Skydance Animation, Ray Gunn teve sessões limitadas em cinemas selecionados a partir de 4 de dezembro, incluindo exibições em 70mm, e chega agora ao streaming no mundo todo, com 1h59 de duração. Para quem cresceu com O Gigante de Ferro, é o retorno de um dos maiores nomes da animação — e com um detetive de chapéu no centro."
+  ],
+  "publishedAt": "2026-12-18T08:14:00-03:00",
+  "slug": "ray-gunn-netflix-estreia-brad-bird-hoje",
+  "sources": [
+    {
+      "nome": "Netflix Brasil no YouTube — Trailer oficial 2",
+      "url": "https://www.youtube.com/watch?v=aRsxWnce4l4"
+    },
+    {
+      "nome": "El País — Ray Gunn, homenaje retrofuturista al policiaco clásico",
+      "url": "https://elpais.com/cultura/cine/2026-12-18/ray-gunn-un-trepidante-homenaje-retrofuturista-y-animado-al-policiaco-clasico.html"
+    },
+    {
+      "nome": "SafeZone Games — Ray Gunn na Netflix: data, elenco e trailer",
+      "url": "https://safezonegames.com/ray-gunn-netflix-quando-estreia-elenco-trailer/"
+    }
+  ],
+  "subtitle": "Animação guardada por mais de 30 anos pelo diretor de Os Incríveis e Ratatouille chega ao catálogo brasileiro nesta sexta (18)",
+  "tags": [
+    "Ray Gunn",
+    "Brad Bird",
+    "Netflix",
+    "animação",
+    "Sam Rockwell",
+    "Scarlett Johansson",
+    "estreia"
+  ],
+  "title": "Ray Gunn estreia hoje na Netflix: Brad Bird volta com detetive noir em cidade retrofuturista",
+  "youtubeUrl": "https://www.youtube.com/watch?v=aRsxWnce4l4",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Russell Lee Washington Jr. troca Nova Orleans por Frisco, no Texas, e transforma golpes pequenos em negócio grande — com participação de Sylvester Stallone.",
+  "imageAlt": "Samuel L. Jackson como Russell Lee Washington Jr. em arte de Frisco King, do Paramount+",
+  "imageSlug": "frisco-king-estreia-paramount-plus-samuel-l-jackson",
+  "isRumor": false,
+  "paragraphs": [
+    "O universo de Tulsa King ganha um novo dono nesta sexta-feira (18): Frisco King estreia no Paramount+ com os dois primeiros episódios de uma vez. A série de Taylor Sheridan coloca Samuel L. Jackson no centro como Russell Lee Washington Jr., o Lee, gângster de Nova Orleans que conheceu Dwight Manfredi, o personagem de Sylvester Stallone, na prisão. O anúncio oficial de data você assiste aqui na matéria.",
+    "Em vez de seguir o caminho de Tulsa, Lee desembarca em Frisco, no Texas, e descobre um playground de golpistas escondido sob a superfície polida do subúrbio americano. A ideia é transformar esquemas pequenos em negócio grande, com a ajuda de um protegido ambicioso e de uma rede crescente de parceiros excêntricos.",
+    "Asa Germann faz Teddy, o jovem empreendedor que vira protegido de Lee; Kai Caster é Keith, manobrista do hotel Sandman recrutado pelo protagonista; e Lilah Pate e Savanna Gann vivem London e Avery, líderes de torcida que entram para a rede dele. Stallone aparece em participação especial como Manfredi, e Jackson também assina a produção executiva ao lado de Sheridan e Stallone.",
+    "A primeira temporada tem oito episódios, todos escritos por Sheridan, com um novo capítulo a cada sexta até o final em 29 de janeiro de 2027. Jackson apresentou uma cena exclusiva da série no painel do Paramount+ na CCXP26, em São Paulo, no dia 5 — ou seja, o Brasil viu Frisco King antes de quase todo mundo."
+  ],
+  "publishedAt": "2026-12-18T08:13:00-03:00",
+  "slug": "frisco-king-estreia-paramount-plus-samuel-l-jackson",
+  "sources": [
+    {
+      "nome": "Paramount Press Express — estreia em 18 de dezembro com dois episódios",
+      "url": "https://www.paramountpressexpress.com/paramount-plus/shows/frisco-king/releases/?view=113705-samuel-l-jackson-brings-the-house-down-at-paramount-ccxp-panel-and-debuts-exclusive-frisco-king-clip"
+    },
+    {
+      "nome": "CinePoca — quando estreia no Brasil",
+      "url": "https://cinepoca.com.br/frisco-king-quando-estreia-no-brasil/"
+    },
+    {
+      "nome": "Paramount+ Brasil no YouTube — anúncio de data",
+      "url": "https://www.youtube.com/watch?v=JoHXh-_L8aQ"
+    }
+  ],
+  "subtitle": "Derivado de Taylor Sheridan chega com dois episódios nesta sexta (18) e capítulos semanais até 29 de janeiro",
+  "tags": [
+    "Frisco King",
+    "Paramount+",
+    "Samuel L. Jackson",
+    "Taylor Sheridan",
+    "Tulsa King",
+    "Sylvester Stallone",
+    "série"
+  ],
+  "title": "Frisco King estreia hoje no Paramount+: Samuel L. Jackson assume o império depois de Tulsa King",
+  "youtubeUrl": "https://www.youtube.com/watch?v=JoHXh-_L8aQ",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Anunciado na quinta (17), o battle RPG da AKLAS LABO abriu pré-registro nesta sexta (18) e terá adesivos exclusivos na Jump Festa 2027.",
+  "imageAlt": "Yusuke, Kuwabara, Kurama e Hiei no visual de anúncio de Yu Yu Hakusho: Burning Spirit",
+  "imageSlug": "yu-yu-hakusho-burning-spirit-jogo-mobile-pre-registro",
+  "isRumor": false,
+  "paragraphs": [
+    "O detetive espiritual mais querido do Brasil vai voltar aos games: Yu Yu Hakusho: Chojo Bujutsukai – BURNING SPIRIT – foi anunciado na quinta-feira (17) como novo jogo para smartphones baseado no anime de TV. Nesta sexta (18), o pré-registro abriu no Japão para iOS e Android.",
+    "O título pode ser lido como algo próximo de \"torneio marcial do topo\" — uma referência clara ao clima de torneio que consagrou a saga do Torneio das Trevas, embora o anúncio não confirme que a história se passe naquele arco. O que está confirmado é o gênero: um RPG de batalha com história nova ao lado de Yusuke Urameshi, Kazuma Kuwabara, Kurama, Hiei e Genkai.",
+    "Quem comanda o lançamento é a AKLAS LABO, e a divulgação já tem ação marcada: na Jump Festa 2027, neste fim de semana (19 e 20) em Makuhari Messe, quem mostrar o pré-registro ganha um adesivo original de um dos quatro protagonistas, com um segundo adesivo para quem seguir e repostar a conta oficial do jogo.",
+    "Ainda não há data de lançamento, modelo de preço nem confirmação de versão global — por enquanto, é um anúncio japonês. A novidade chega às vésperas de um marco: o anime de Yu Yu Hakusho completa 35 anos em 2027, e o mangá de Yoshihiro Togashi segue sendo um dos mais amados pelo público brasileiro. Assim que houver confirmação para o Ocidente, a gente atualiza."
+  ],
+  "publishedAt": "2026-12-18T08:12:00-03:00",
+  "slug": "yu-yu-hakusho-burning-spirit-jogo-mobile-pre-registro",
+  "sources": [
+    {
+      "nome": "Gamer.ne.jp — pré-registro de Burning Spirit aberto em 18 de dezembro",
+      "url": "https://www.gamer.ne.jp/news/202612180092/"
+    },
+    {
+      "nome": "Anime Corner — Yu Yu Hakusho announces new mobile game",
+      "url": "https://animecorner.me/yu-yu-hakusho-announces-new-mobile-game-burning-spirit/"
+    },
+    {
+      "nome": "Critical Hits — Yu Yu Hakusho anuncia Burning Spirit",
+      "url": "https://criticalhits.com.br/games/yu-yu-hakusho-anuncia-burning-spirit-novo-jogo-mobile/"
+    }
+  ],
+  "subtitle": "Jogo para iOS e Android traz Yusuke, Kuwabara, Kurama, Hiei e Genkai em história nova; lançamento global ainda não foi anunciado",
+  "tags": [
+    "Yu Yu Hakusho",
+    "Burning Spirit",
+    "jogo mobile",
+    "RPG",
+    "Yusuke Urameshi",
+    "Jump Festa 2027",
+    "games"
+  ],
+  "title": "Yu Yu Hakusho anuncia Burning Spirit, novo RPG mobile — pré-registro já abriu no Japão"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Anunciada em agosto de 2024, a nova temporada finalmente tem janela, visual e vídeo — e continua direto do fim da primeira.",
+  "imageAlt": "Usato e Amako no teaser da 2ª temporada de The Wrong Way to Use Healing Magic",
+  "imageSlug": "the-wrong-way-to-use-healing-magic-2-temporada-teaser-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "A espera acabou para quem acompanhou Usato: a 2ª temporada de The Wrong Way to Use Healing Magic estreia em julho de 2027. O anúncio, feito na quinta-feira (17), veio com visual inédito e o primeiro teaser, que você assiste aqui na matéria. A Crunchyroll confirmou que transmite a continuação.",
+    "A maior mudança está atrás do microfone: Kikuko Inoue assume a voz de Rose, a capitã durona da equipe de resgate do Reino de Llinger, substituindo Atsuko Tanaka, que dublou a personagem na primeira temporada e morreu em agosto de 2024. É no teaser que a nova voz aparece pela primeira vez no material promocional da série.",
+    "A história continua direto de onde a primeira temporada parou, no começo de 2024: depois da batalha contra o exército do Rei Demônio, Usato deixa Llinger com os companheiros para entregar cartas reais a outras nações antes da próxima invasão — jornada que também mantém em aberto a busca de Amako pela mãe.",
+    "Takahide Ogata retorna na direção, com produção dos estúdios Add e Shin-Ei Animation, e o elenco principal volta com Shogo Sakata como Usato e Saya Aizawa como Amako. O anime adapta as light novels de Kurokata, publicadas em 12 volumes. Dia exato de estreia e número de episódios ainda serão anunciados."
+  ],
+  "publishedAt": "2026-12-18T08:11:00-03:00",
+  "slug": "the-wrong-way-to-use-healing-magic-2-temporada-teaser-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — teaser, visual e estreia em julho de 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870"
+    },
+    {
+      "nome": "Estação Tori — 2ª temporada ganha teaser e data",
+      "url": "https://www.estacaotori.com.br/noticia/animes/the-wrong-way-to-use-healing-magic-2a-temporada-ganha-teaser-visual-e-data-de-estreia-00069"
+    },
+    {
+      "nome": "GREE Entertainment no YouTube — teaser oficial",
+      "url": "https://www.youtube.com/watch?v=WBKhtUGbMec"
+    }
+  ],
+  "subtitle": "Kikuko Inoue assume a voz de Rose após a morte de Atsuko Tanaka; Crunchyroll transmite a continuação",
+  "tags": [
+    "The Wrong Way to Use Healing Magic",
+    "anime",
+    "Crunchyroll",
+    "2ª temporada",
+    "Kikuko Inoue",
+    "teaser"
+  ],
+  "title": "The Wrong Way to Use Healing Magic ganha teaser e data: 2ª temporada estreia em julho de 2027",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WBKhtUGbMec",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Busca por relíquia egípcia joga Indy num mistério com Vlad Drácula, uma lança mítica e um segredo que sobreviveu ao Terceiro Reich.",
+  "imageAlt": "Arte de divulgação de Indiana Jones and the Cult of the Impaler, nova série da Marvel",
+  "imageSlug": "indiana-jones-cult-of-the-impaler-marvel-dracula-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "É o tipo de ideia que parece óbvia depois que alguém fala: Indiana Jones vai enfrentar o legado de Drácula nos quadrinhos. A Marvel detalhou Indiana Jones and the Cult of the Impaler, minissérie em cinco edições escrita por Benjamin Percy e desenhada por Federico Vicentini, com a primeira edição chegando às comic shops dos EUA em 3 de março de 2027.",
+    "É a primeira série totalmente nova de Indiana Jones na Marvel em mais de 40 anos — o retorno do personagem à editora tinha sido anunciado na San Diego Comic-Con. A história se passa na linha do tempo dos filmes originais e começa com a busca por uma relíquia egípcia lendária, que arrasta Indy para um mistério mortal envolvendo Vlad Drácula, uma lança mítica e um segredo que sobreviveu à queda do Terceiro Reich.",
+    "O caminho passa por tumbas perdidas, cemitérios assombrados e bibliotecas ocultas. Percy explicou a proposta como o desenho clássico da franquia: a aventura começa com ceticismo e vai revelando, aos poucos, o místico e o sobrenatural — história com pé no chão, camadas de terror e maravilha por cima.",
+    "A edição nº 1 terá capa principal de Lee Bermejo, capa conectada em cinco partes de Vicentini e variantes de Alex Ross, Matteo Lolli, Leonardo Romero, Luke Ross e Giuseppe Camuncoli. Depois dela, a Marvel ainda promete Indiana Jones and the Sword of Pandemonium, de Jason Aaron e Aaron Kuder, em data posterior."
+  ],
+  "publishedAt": "2026-12-18T08:10:00-03:00",
+  "slug": "indiana-jones-cult-of-the-impaler-marvel-dracula-2027",
+  "sources": [
+    {
+      "nome": "Marvel — Cult of the Impaler begins a new era",
+      "url": "https://www.marvel.com/articles/comics/indiana-jones-and-the-cult-of-the-impaler-2027-1-variant-covers-series-preview"
+    },
+    {
+      "nome": "Polygon — Indiana Jones returning in 2027 to fight Dracula",
+      "url": "https://www.polygon.com/indiana-jones-vs-dracula-marvel-series-announced/"
+    },
+    {
+      "nome": "Laughing Place — Marvel announces Cult of the Impaler",
+      "url": "https://www.laughingplace.com/entertainment/indiana-jones-and-the-cult-of-the-impaler-marvel-comic/"
+    }
+  ],
+  "subtitle": "Minissérie em cinco edições de Benjamin Percy e Federico Vicentini chega em 3 de março de 2027 nos EUA",
+  "tags": [
+    "Indiana Jones",
+    "Marvel Comics",
+    "Drácula",
+    "Benjamin Percy",
+    "Federico Vicentini",
+    "quadrinhos"
+  ],
+  "title": "Indiana Jones contra Drácula: Marvel detalha Cult of the Impaler, primeira série nova do herói em 40 anos"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "No fundo de um açougue, uma garota assiste a histórias numa tela que precisa ser alimentada — e o pai encontra jeitos cada vez piores de alimentar.",
+  "imageAlt": "Cena de Fresh Meat, antologia de terror do Dead Meat",
+  "imageSlug": "fresh-meat-dead-meat-antologia-terror-shudder-estreia",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem vive de terror no YouTube conhece o Dead Meat; agora, o canal virou cinema de verdade. Fresh Meat, a antologia criada por James A. Janisse e Chelsea Rebecca, estreia nesta sexta-feira (18) no streaming com exclusividade do Shudder, depois de uma passagem relâmpago pelos cinemas em outubro.",
+    "O filme reúne 13 curtas originais de terror selecionados entre mais de 550 inscrições de cineastas emergentes do mundo todo, representando seis países: Estados Unidos, Canadá, Japão, Austrália, Áustria e Holanda. Cada cineasta selecionado recebeu US$ 2.500, e a exibição nos cinemas ainda teve votação do público via QR code, com US$ 25 mil para os mais votados.",
+    "Quem costura tudo é Sate the Screen, história de ligação escrita e dirigida por Janisse: no fundo de um açougue, uma garota assiste a contos horríveis numa tela misteriosa com um apetite insaciável — e, conforme a fome cresce, o pai dela usa meios cada vez mais macabros para satisfazê-la. Treze pesadelos e uma coisa faminta, como resume a sinopse oficial.",
+    "O desempenho impressiona para um projeto nascido na internet: em um único dia de exibição, em 12 de outubro, Fresh Meat gerou quase US$ 300 mil em 564 salas. O Shudder ainda não opera no Brasil e não há estreia brasileira anunciada — mas, para a comunidade do terror, é o tipo de lançamento que mostra até onde um canal pode chegar."
+  ],
+  "publishedAt": "2026-12-18T08:09:00-03:00",
+  "slug": "fresh-meat-dead-meat-antologia-terror-shudder-estreia",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Fresh Meat acquired by Shudder",
+      "url": "https://bloody-disgusting.com/movie/3977450/fresh-meat-movie-anthology-dead-meat-shudder/"
+    },
+    {
+      "nome": "iHorror — Fresh Meat lands on Shudder December 18",
+      "url": "https://ihorror.com/fresh-meat-dead-meat-anthology-shudder-december-18/"
+    },
+    {
+      "nome": "Horror Obsessive — Fresh Meat feeds the screen on Shudder",
+      "url": "https://horrorobsessive.com/2026/12/07/fresh-meat-shudder-dead-meat-anthology/"
+    }
+  ],
+  "subtitle": "Filme de James A. Janisse e Chelsea Rebecca foi escolhido entre mais de 550 inscrições e faturou quase US$ 300 mil em um único dia nos cinemas",
+  "tags": [
+    "Fresh Meat",
+    "Dead Meat",
+    "Shudder",
+    "antologia",
+    "terror",
+    "James A. Janisse",
+    "estreia"
+  ],
+  "title": "Fresh Meat estreia hoje no Shudder: antologia do Dead Meat reúne 13 curtas de terror do mundo todo"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Nano roda numa única GPU de datacenter e o Flash mira os modelos chineses abertos — com licença que só aperta para empresas bilionárias.",
+  "imageAlt": "Arte de divulgação dos modelos Mistral 5 Nano e Flash, apelidados de NemoChonks",
+  "imageSlug": "mistral-5-nano-flash-modelos-abertos-nvidia",
+  "isRumor": false,
+  "paragraphs": [
+    "A Mistral apresentou na quinta-feira (17) a prévia da família Mistral 5: dois modelos de pesos abertos, Nano e Flash, apelidados internamente de NemoChonks. Eles foram pré-treinados em conjunto com a equipe Nemotron, da Nvidia, e pós-treinados pela própria Mistral — e já estão disponíveis para baixar no Hugging Face e usar via API.",
+    "O Nano é o modelo \"de uma GPU só\": 95 bilhões de parâmetros no total, cerca de 7 bilhões ativos por token, rodando numa única placa H100 ou H200 de datacenter. O Flash é o irmão maior, com 422 bilhões de parâmetros e 24 bilhões ativos, mirando o desempenho de modelos abertos recentes da DeepSeek, da GLM e da Qwen com uma pegada menor. Os dois aceitam texto e imagem e trabalham com contexto de 1 milhão de tokens.",
+    "Nos números divulgados, o Flash marcou 40,4 no Índice de Inteligência da Artificial Analysis, ocupando com o Nano duas das cinco primeiras posições entre modelos de pesos abertos. A Mistral também destaca desempenho em código e em defesa cibernética: nas tarefas defensivas do índice de cibersegurança, o Nano empatou no topo entre modelos abertos contra um concorrente 28 vezes maior.",
+    "O preço da prévia é agressivo: o Nano custa US$ 0,105 por milhão de tokens de entrada e US$ 0,30 de saída; o Flash, US$ 0,21 e US$ 0,60. A licença é uma versão modificada da MIT: uso comercial liberado, mas empresas com receita acima de US$ 1 bilhão e hospedadores de modelos precisam negociar licença comercial. Para quem quer IA rodando na própria infraestrutura, é um dos lançamentos abertos mais fortes do ano."
+  ],
+  "publishedAt": "2026-12-18T08:08:00-03:00",
+  "slug": "mistral-5-nano-flash-modelos-abertos-nvidia",
+  "sources": [
+    {
+      "nome": "FoneArena — Mistral 5 Nano and Flash unveiled",
+      "url": "https://www.fonearena.com/blog/498997/mistral-5-nano-flash.html"
+    },
+    {
+      "nome": "DebugBar — Mistral 5 Nano and Flash: Mistral is back in force",
+      "url": "https://www.debugbar.com/mistral-5-nano-flash-torrent-specs-license-hardware/"
+    }
+  ],
+  "subtitle": "Dupla apelidada de NemoChonks tem pesos abertos, contexto de 1 milhão de tokens e preços baixos na API",
+  "tags": [
+    "Mistral 5",
+    "Mistral AI",
+    "Nvidia",
+    "inteligência artificial",
+    "pesos abertos",
+    "tecnologia"
+  ],
+  "title": "Mistral 5 Nano e Flash: modelos abertos feitos com a Nvidia chegam para baixar e rodar"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Canada Now, Haunted Canada e Canadian Creepies levaram dois troféus cada; Geist venceu o voto popular pelo quarto ano seguido.",
+  "imageAlt": "Cerimônia do Canadian Podcast Awards 2026 em vídeo oficial",
+  "imageSlug": "canadian-podcast-awards-2026-independentes-vencem",
+  "isRumor": false,
+  "paragraphs": [
+    "A nona edição do Canadian Podcast Awards, anunciada em transmissão ao vivo, foi uma festa dos independentes: dos 27 podcasts vencedores em 30 categorias, 17 são programas sem nenhuma rede por trás — e sete são feitos por uma pessoa só. Entre as redes, quem mais venceu foi a Sonar Network, com três programas. A cerimônia oficial você assiste aqui na matéria.",
+    "Três séries levaram prêmio em dobro. Canada Now, de Ashley Smith, venceu a categoria inaugural de melhor podcast .CA e a de negócios. Haunted Canada, de Nadine Bailey, ficou com documentário e produção. E Canadian Creepies, de Valerie Catharine, levou arte da série e true crime — provando que capa bonita e crime real andam juntos.",
+    "Outros destaques: a dupla Reid Vanier e Richard Eden venceu estreia com You Wanted This e artes com Ghostfacers, podcast de rewatch de Supernatural que chegou ao quarto prêmio desde 2022. Geist venceu o voto popular pelo quarto ano consecutivo, e Sorry About The Murder, que tinha vencido como estreia em 2025, desta vez levou ficção.",
+    "Para quem faz podcast independente — como a gente aqui no Ctrl+Alt+NERD —, o recado é animador: premiação de indústria reconhecendo, em maioria, quem grava sem estrutura gigante atrás. As indicações quase dobraram nesta edição, o que mostra a cena crescendo justamente pela base."
+  ],
+  "publishedAt": "2026-12-18T08:07:00-03:00",
+  "slug": "canadian-podcast-awards-2026-independentes-vencem",
+  "sources": [
+    {
+      "nome": "Podnews — 9th Annual Canadian Podcast Awards: winners",
+      "url": "https://podnews.net/press-release/canada-podcast-awards-2026"
+    },
+    {
+      "nome": "Broadcast Dialogue — independent creators dominate",
+      "url": "https://broadcastdialogue.com/independent-creators-dominate-9th-canadian-podcast-awards/"
+    }
+  ],
+  "subtitle": "Nona edição da premiação teve sete programas feitos por uma pessoa só e três séries com prêmio em dobro",
+  "tags": [
+    "podcast",
+    "Canadian Podcast Awards",
+    "podcast independente",
+    "premiação",
+    "Ghostfacers"
+  ],
+  "title": "Independentes dominam o Canadian Podcast Awards: 17 dos 27 vencedores não têm rede por trás",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=dVPoaBnwwYg"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "One Piece é gigante, e Eiichiro Oda nem sempre amarra tudo: reunimos os furos mais debatidos pelos fãs, com o outro lado de cada um.",
+  "imageAlt": "Luffy e os Chapéus de Palha em arte de One Piece",
+  "imageSlug": "maiores-furos-roteiro-one-piece",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Ace contra Barba Negra, o confronto sem Haki (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-ace-barba-negra"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Zoro preso na cera do Mr. 3 em Little Garden (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-zoro-pes"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Luffy no meio da Guerra dos Melhores, em Marineford (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-luffy-marineford"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "Sabo, o irmão que todo mundo achava que tinha morrido (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-sabo-vivo"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Vivi como Miss Wednesday, sem disfarce nenhum (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-vivi-infiltrada"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Sanji, o leitor da enciclopédia das Akuma no Mi (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-sanji-akuma"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "A fraqueza à água dos usuários de Akuma no Mi (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-agua-akuma"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Luffy de Gear 4 contra Katakuri (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-gear4-katakuri"
+    },
+    {
+      "afterParagraph": 9,
+      "caption": "Pell, o falcão que sobreviveu à bomba de Crocodile (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-pell-bomba"
+    },
+    {
+      "afterParagraph": 10,
+      "caption": "Shanks e o braço apostado na nova geração (Imagem: reprodução/Toei Animation via Legião dos Heróis)",
+      "imageSlug": "one-piece-furo-shanks-braco"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "One Piece passa de mil episódios e quase três décadas de mangá. Com esse tamanho, é impossível não deixar costuras: poderes que surgem depois, personagens que sobrevivem ao impossível e decisões que só fazem sentido porque a história precisava delas. Abaixo, os dez furos mais debatidos pelos fãs — com o contraponto de cada um, porque metade deles tem explicação. Aviso: spoilers de vários arcos, de Alabasta a Dressrosa.",
+    "1. Ace e Barba Negra sem Haki na luta. No confronto que decide o destino de Ace, nem ele nem Teach usam qualquer forma de Haki — sendo que, pouco antes, Shanks e Barba Branca já tinham exibido o Haki do Rei numa conversa. Ace, comandante de uma das divisões de Barba Branca, deveria conhecer ao menos o básico. O outro lado: o sistema de Haki claramente foi desenvolvido depois, e Oda foi encaixando a habilidade retroativamente nos personagens antigos.",
+    "2. Zoro quase corta os pés e luta minutos depois. Preso na cera do Mr. 3 em Little Garden, Zoro decide que a saída é cortar os próprios pés — e começa. Luffy chega a tempo, mas Zoro segue para a batalha seguinte sem tratar o ferimento nem descansar. O outro lado: é o Zoro. A resistência absurda dele virou característica do personagem, embora a cena continue sendo citada como exagero até pelos fãs mais fiéis.",
+    "3. Luffy sobreviver a Marineford. Na Guerra dos Melhores, Luffy apanha de dois chutes na velocidade da luz de Kizaru, encara Sengoku de perto e sai vivo de um campo de batalha cheio de almirantes e Yonkou, sendo de longe um dos mais fracos ali. O outro lado: a história mostra justamente que ele só sobrevive porque meio mundo o protege — e o preço foi o maior trauma da série.",
+    "4. Ninguém sabia que Sabo estava vivo. Em Dressrosa, descobrimos que Sabo, o irmão de infância dado como morto, é o número dois do Exército Revolucionário. Sendo o braço direito do homem mais procurado do mundo, como Ace — que rodava os mares atrás de Barba Negra — nunca ouviu falar dele? O outro lado: os Revolucionários vivem nas sombras, e Sabo passou anos sem memória, o que ajuda a explicar o anonimato.",
+    "5. Vivi infiltrada na Baroque Works sem disfarce. A princesa de Alabasta, figura pública e conhecida no próprio reino, se infiltra na organização criminosa de Crocodile como Miss Wednesday sem esconder o rosto — e ninguém reconhece. O outro lado: a Baroque Works operava em células e codinomes, e Crocodile subestimava todo mundo. Mas o rosto da princesa deveria ter entregado o jogo.",
+    "6. Sanji, o especialista que não sabia o básico. Sanji leu a enciclopédia das Akuma no Mi quando criança e reconhece poderes pelo nome — mas, no começo da jornada, não sabia que usuários de fruta não podem nadar, a fraqueza mais famosa de todas. O outro lado: conhecimento de livro nem sempre vira conhecimento de mundo, e o Sanji criança sonhava com invisibilidade, não com o resto do catálogo.",
+    "7. A fraqueza à água, que muda conforme a cena. Usuários de Akuma no Mi desmaiam no mar, mas chuva e água bebida não fazem efeito — e banheira ora enfraquece, ora quase apaga o Luffy, sem padrão claro. O outro lado: a regra que Oda repetiu depois é a da água parada cobrindo parte do corpo, o que explica chuva e banho rápido, mas as cenas antigas continuam inconsistentes.",
+    "8. Luffy correndo depois do Gear 4 contra Katakuri. O Gear 4 deixa Luffy murcho e incapaz de andar por dez minutos — foi assim contra Doflamingo. Contra Katakuri, porém, ele sai da forma e corre para fugir e recuperar o Haki. O outro lado: Luffy evolui no meio da luta e o corpo dele se adapta; ainda assim, a diferença de tratamento entre os dois arcos é gritante.",
+    "9. Pell sobreviveu à bomba de Crocodile. O sacrifício mais emocionante de Alabasta: Pell, o falcão, carrega para o céu uma bomba com raio de destruição de quilômetros e explode com ela. Capítulos depois, ele aparece vivo diante do próprio túmulo. O outro lado: One Piece quase nunca mata personagens fora dos grandes momentos — mas esse é o caso que até fã defensor da obra admite que passou do ponto.",
+    "10. Shanks perdeu o braço para um Rei dos Mares. O monstro que arrancou o braço de Shanks para salvar o Luffy criança é derrotado, anos depois, com um único soco do Luffy no começo da jornada. Um Yonkou, mesmo mais jovem, deveria ter resolvido aquilo sem perder o braço. O outro lado é o mais bonito: Shanks apostou o braço na nova geração — a cena é símbolo, não conta de poder. Mas que a conta não fecha, não fecha."
+  ],
+  "publishedAt": "2026-12-18T07:50:00-03:00",
+  "slug": "maiores-furos-roteiro-one-piece",
+  "sources": [
+    {
+      "nome": "Legião dos Heróis — Os 10 maiores furos de roteiro de One Piece",
+      "url": "https://www.legiaodosherois.com.br/lista/maiores-furos-roteiro-one-piece.html"
+    },
+    {
+      "nome": "CBR — 10 One Piece plot holes that aren’t actually plot holes",
+      "url": "https://www.Cbr.Com/one-piece-plot-holes-not-actually-plot-holes/"
+    },
+    {
+      "nome": "Screen Rant — One Piece e as mortes falsas",
+      "url": "https://screenrant.com/one-piece-anime-worst-trope-fake-deaths-op-ed/"
+    }
+  ],
+  "subtitle": "Do braço do Shanks ao Pell que sobreviveu à bomba: uma obra de décadas sempre deixa costuras — e algumas viraram lenda",
+  "tags": [
+    "One Piece",
+    "Eiichiro Oda",
+    "furos de roteiro",
+    "Luffy",
+    "Shanks",
+    "curiosidades"
+  ],
+  "title": "Os 10 maiores furos de roteiro de One Piece que os fãs nunca perdoaram"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Diante da recepção dividida da crítica, os diretores defenderam as escolhas do novo Vingadores e já apontaram para Guerras Secretas, que começa a ser filmado em três semanas.",
   "imageAlt": "Robert Downey Jr. como Doutor Destino em imagem de divulgação de Vingadores: Doutor Destino",
   "imageSlug": "vingadores-doutor-destino-irmaos-russo-reagem-criticas",
