@@ -44,6 +44,7 @@ export default function Header() {
               {c.name}
             </Link>
           ))}
+          <Link href="/loja" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Loja</Link>
           <Link href="/lancamentos" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Lançamentos</Link>
         </div>
       </nav>
