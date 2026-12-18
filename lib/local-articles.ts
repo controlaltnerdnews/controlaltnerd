@@ -73,9 +73,384 @@ interface LocalArticleSeed {
   tweetAfterParagraph?: number;
   inlineImages?: InlineImage[];
   inlineVideos?: InlineVideo[];
+  /**
+   * Índices de parágrafos (começando em 0) renderizados em negrito —
+   * ex.: perguntas de entrevista, para diferenciar das respostas.
+   */
+  boldParagraphs?: number[];
 }
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
+{
+  "categorySlug": "filmes",
+  "excerpt": "Diante da recepção dividida da crítica, os diretores defenderam as escolhas do novo Vingadores e já apontaram para Guerras Secretas, que começa a ser filmado em três semanas.",
+  "imageAlt": "Robert Downey Jr. como Doutor Destino em imagem de divulgação de Vingadores: Doutor Destino",
+  "imageSlug": "vingadores-doutor-destino-irmaos-russo-reagem-criticas",
+  "isRumor": false,
+  "paragraphs": [
+    "Os irmãos Russo se manifestaram diante das críticas a Vingadores: Doutor Destino. Joe e Anthony Russo compartilharam no Instagram um vídeo de uma exibição antecipada em que Joe lê uma mensagem preparada pela dupla aos fãs — um recado que, sem citar resenha nenhuma, responde diretamente ao clima de divisão em torno do filme, que registra cerca de 44% de aprovação no Rotten Tomatoes nesta quinta-feira (17).",
+    "O argumento central é que o risco foi intencional: segundo Joe, Doutor Destino não é um filme \"seguro\" e eles não voltaram à Marvel para jogar no seguro — nem o público, nas palavras dele, queria algo assim, porque o que é seguro não fica com a gente por dias, semanas ou anos.",
+    "A dupla também puxou a própria história como escudo: lembrou que, em 2018, Guerra Infinita transformou metade do universo em pó, muita gente disse que eles tinham quebrado os Vingadores — e, um ano depois, o público compareceu em massa para a conclusão em Ultimato. A aposta, claramente, é que a história se repita.",
+    "Sem entregar nada da trama, Joe resumiu o tema do filme numa pergunta sobre o que cada um está disposto a sacrificar por quem ama, e avisou que a resposta começa a ser filmada em três semanas: Vingadores: Guerras Secretas. O recado final foi direto aos fãs: guardem os celulares, nada de spoilers, formem suas próprias opiniões — e discutam. Vingadores: Doutor Destino está em cartaz nos cinemas brasileiros."
+  ],
+  "publishedAt": "2026-12-17T20:14:00-03:00",
+  "slug": "vingadores-doutor-destino-irmaos-russo-reagem-criticas",
+  "sources": [
+    {
+      "nome": "O Vício — Irmãos Russo reagem às críticas",
+      "url": "https://ovicio.com.br/vingadores-doutor-destino-irmaos-russo-reagem-as-criticas/"
+    },
+    {
+      "nome": "People — Diretores pedem que fãs formem suas próprias opiniões",
+      "url": "https://people.com/avengers-doomsday-directors-urge-fans-to-form-your-own-opinions-12389169"
+    },
+    {
+      "nome": "NME — Russo Brothers respond to Avengers: Doomsday backlash",
+      "url": "https://www.nme.com/news/film/russo-brothers-avengers-doomsday-backlash-secret-wars-3979156"
+    }
+  ],
+  "subtitle": "Joe e Anthony Russo compartilharam a mensagem lida aos fãs numa exibição antecipada e pediram: sem spoilers, formem suas próprias opiniões",
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "irmãos Russo",
+    "Marvel Studios",
+    "Vingadores: Guerras Secretas",
+    "crítica",
+    "cinema"
+  ],
+  "title": "\"Não é um filme seguro\": irmãos Russo reagem às críticas de Vingadores: Doutor Destino"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "O MGM+ encomendou a segunda temporada de House of Ashur e ainda leva a primeira temporada e toda a franquia Spartacus original para o catálogo.",
+  "imageAlt": "Cena do trailer oficial de Spartacus: House of Ashur, série de gladiadores com Nick E. Tarabay",
+  "imageSlug": "spartacus-house-of-ashur-2-temporada-mgm-plus",
+  "isRumor": false,
+  "paragraphs": [
+    "Ashur escapou da morte mais uma vez — dentro e fora da tela. O MGM+ anunciou nesta quinta-feira (17) a encomenda da segunda temporada de Spartacus: House of Ashur, assumindo a exclusividade dos novos episódios meses depois de a Starz cancelar a série, em maio. Serão 10 episódios, com produção a partir de 2027 em Belgrado, na Sérvia.",
+    "Nick E. Tarabay e Graham McTavish voltam como Ashur e o treinador Korris, e Steven S. DeKnight segue como showrunner. Na nova temporada, Ashur resolve virar o jogo contra a elite que o humilhou e fazer Roma se curvar — mas antes precisa encobrir o assassinato de César, enquanto se alia a Crasso, o homem mais rico de Roma, e o público exige o retorno de Achillia, agora conhecida como a Deusa da Morte.",
+    "A série parte de uma linha do tempo alternativa: Ashur sobrevive aos eventos da série original e ganha uma escola de gladiadores como recompensa por ajudar Roma a derrotar Spartacus, usando as arenas para conquistar influência política numa elite que nunca o aceitou como igual.",
+    "O acordo ainda leva ao MGM+ a primeira temporada de House of Ashur e as quatro produções originais — Sangue e Areia, Deuses da Arena, A Vingança e A Guerra dos Condenados —, que continuam também na Starz. A segunda temporada estreia no MGM+ nos Estados Unidos e em mercados internacionais incluindo o Brasil; a data ainda não foi anunciada."
+  ],
+  "publishedAt": "2026-12-17T20:13:00-03:00",
+  "slug": "spartacus-house-of-ashur-2-temporada-mgm-plus",
+  "sources": [
+    {
+      "nome": "MGM+ — Comunicado oficial da 2ª temporada",
+      "url": "http://press.amazonmgmstudios.com/us/en/press-release/mgm-orders-spartacus-house-of-ashur"
+    },
+    {
+      "nome": "JWave — House of Ashur é renovada e ganha nova casa no MGM+",
+      "url": "https://www.jwave.com.br/2026/12/spartacus-house-of-ashur-e-renovada-para-segunda-temporada-e-ganha-nova-casa-no-mgm/"
+    },
+    {
+      "nome": "TheWrap — House of Ashur revived at MGM+ after Starz cancellation",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/spartacus-house-of-ashur-season-2-revived-mgm-plus-after-starz-cancellation/"
+    }
+  ],
+  "subtitle": "Cancelada pela Starz em maio, a série terá 10 novos episódios filmados em Belgrado em 2027, com estreia também no Brasil pelo MGM+",
+  "tags": [
+    "Spartacus: House of Ashur",
+    "MGM+",
+    "Nick E. Tarabay",
+    "Graham McTavish",
+    "Steven S. DeKnight",
+    "série"
+  ],
+  "title": "Ashur não morre: Spartacus: House of Ashur é salva pelo MGM+ e ganha 2ª temporada"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "A SEGA soltou a Prologue Demo de Stranger Than Heaven: começo da saga de 50 anos em Kokura, 1915, com combate direcional e arma exclusiva para quem transferir o save.",
+  "imageAlt": "Cena do trailer da demo prólogo de Stranger Than Heaven, novo jogo do RGG Studio",
+  "imageSlug": "stranger-than-heaven-demo-prologo-ps5-xbox",
+  "isRumor": false,
+  "paragraphs": [
+    "A SEGA e o RGG Studio liberaram nesta quinta-feira (17) a Prologue Demo gratuita de Stranger Than Heaven para PlayStation 5 e Xbox Series X|S. O trailer oficial da demo você assiste aqui na matéria. No PC, a demo só chega junto do lançamento completo, em 15 de janeiro de 2027.",
+    "A demo traz o começo do jogo: o protagonista Makoto Daito chega ao Japão e tenta construir seu lugar em Kokura, Fukuoka, em 1915 — a primeira das cinco cidades e cinco eras que a saga atravessa ao longo de 50 anos. Dá para explorar a cidade, fazer histórias paralelas e atividades, melhorar habilidades e armas e aprender o sistema de combate direcional, em que você controla os lados esquerdo e direito do corpo de Makoto de forma independente para atacar e defender.",
+    "O melhor: o save da demo é transferido para o jogo completo, e quem fizer a transferência ainda desbloqueia a arma exclusiva Bamboo Bokuto. Ou seja, nada do progresso é jogado fora.",
+    "Stranger Than Heaven lança em 15 de janeiro de 2027 para PS5, Xbox Series X|S e PC (Steam e Microsoft Store), chegando também ao Game Pass no dia um. Para quem curte o trabalho do estúdio de Like a Dragon, é o aquecimento perfeito — e de graça."
+  ],
+  "publishedAt": "2026-12-17T20:12:00-03:00",
+  "slug": "stranger-than-heaven-demo-prologo-ps5-xbox",
+  "sources": [
+    {
+      "nome": "Gematsu — Prologue Demo now available for PS5, Xbox Series",
+      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
+    },
+    {
+      "nome": "Siliconera — Try the Stranger Than Heaven Prologue Demo on consoles",
+      "url": "https://www.siliconera.com/try-the-stranger-than-heaven-prologue-demo-on-consoles/"
+    },
+    {
+      "nome": "SEGA no YouTube — Prologue Demo Trailer",
+      "url": "https://www.youtube.com/watch?v=9ER340WZoxY"
+    }
+  ],
+  "subtitle": "Prólogo do novo jogo do RGG Studio já está disponível nos consoles; lançamento completo em 15 de janeiro de 2027, também no PC e no Game Pass",
+  "tags": [
+    "Stranger Than Heaven",
+    "RGG Studio",
+    "SEGA",
+    "PS5",
+    "Xbox Series",
+    "demo",
+    "Game Pass"
+  ],
+  "title": "Stranger Than Heaven libera demo gratuita no PS5 e no Xbox — e o save vai para o jogo completo",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9ER340WZoxY",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A prévia de Fantastic Four: Incursions nº 1 mostra um Bruce Banner cientista, marcado por uma tragédia pessoal, diante de outra Terra em rota de colisão.",
+  "imageAlt": "Capa de Fantastic Four: Incursions nº 1, da Marvel, com o Quarteto Fantástico e Bruce Banner",
+  "imageSlug": "quarteto-fantastico-incursions-1-bruce-banner-origem",
+  "isRumor": false,
+  "paragraphs": [
+    "A Marvel divulgou a prévia de Fantastic Four: Incursions nº 1, edição única que chega às comic shops dos EUA em 23 de dezembro, escrita por Ethan S. Parker e Griffin Sheridan com arte de Paco Medina. A premissa é uma troca de origens daquelas: numa Terra, o Quarteto Fantástico ganhou poderes de radiação gama; na outra, Bruce Banner nunca se transformou no Hulk.",
+    "Na prévia, Banner — cientista em tempo integral — explica aos militares o fenômeno impossível no céu: outra Terra em rota de colisão com a dele. Na história dele, a bomba gama não criou um monstro verde, mas uma tragédia pessoal: a explosão teria matado Betty Ross e Rick Jones, deixando Bruce como único sobrevivente. É a culpa de sobrevivente que o empurra a tentar contato com a outra Terra.",
+    "Pela descrição oficial, restam oito horas até os dois universos colidirem e serem destruídos. Enquanto um Quarteto gama enfrenta uma entidade cósmica nascida da missão desesperada de Banner, Reed Richards encara o único problema que ele não consegue resolver.",
+    "A edição é a terceira da linha Incursions, que revisita os cataclismos que antecederam Guerras Secretas (2015): X-Men: Incursions saiu em novembro, Homem-Aranha: Incursions neste mês, e Vingadores: Incursions fecha a leva em janeiro de 2027."
+  ],
+  "publishedAt": "2026-12-17T20:11:00-03:00",
+  "slug": "quarteto-fantastico-incursions-1-bruce-banner-origem",
+  "sources": [
+    {
+      "nome": "ComicBook.com — Bruce Banner gets a tragic new origin in Fantastic Four: Incursions #1 preview",
+      "url": "https://comicbook.com/comics/news/bruce-banner-gets-a-tragic-new-origin-in-fantastic-four-incursions-1-preview-exclusive/"
+    },
+    {
+      "nome": "GateCrashers — Marvel reveals more on Incursions one-shots",
+      "url": "https://gatecrashers.fan/2026/09/24/marvel-reveals-more-on-incursions-one-shots/"
+    }
+  ],
+  "subtitle": "Edição única chega em 23 de dezembro nos EUA com um Quarteto movido a raios gama e um Banner de poderes cósmicos — a oito horas do fim de dois universos",
+  "tags": [
+    "Quarteto Fantástico",
+    "Marvel Comics",
+    "Bruce Banner",
+    "Hulk",
+    "Incursions",
+    "Paco Medina",
+    "quadrinhos"
+  ],
+  "title": "E se Bruce Banner nunca virasse o Hulk? Quarteto Fantástico: Incursions troca as origens da Marvel"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A REMOW liberou a abertura sem créditos de Spirit Circle, com o tema \"ZendaiMimon\", do grupo Girls Archives., escrito pelo produtor 40mP.",
+  "imageAlt": "Cena da abertura oficial do anime Spirit Circle, que estreia em 27 de dezembro na Crunchyroll",
+  "imageSlug": "spirit-circle-abertura-anime-crunchyroll-27-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "A REMOW liberou nesta quinta-feira (17) a abertura oficial sem créditos de Spirit Circle, o anime do mangá de Satoshi Mizukami, de Lucifer and the Biscuit Hammer. O tema \"ZendaiMimon\" é do grupo nipo-coreano Girls Archives., com letra e composição do produtor de Vocaloid 40mP — assista aqui na matéria.",
+    "A estreia é daquelas incomuns: os sete primeiros episódios chegam de uma vez em 27 de dezembro na Crunchyroll, no mundo todo exceto Japão e China. Depois disso, a série entra no ritmo semanal a partir do episódio 8, em 8 de janeiro de 2027, totalizando 18 episódios.",
+    "A história acompanha Fuuta Okeya, estudante que enxerga espíritos e vê a vida virar de cabeça para baixo ao conhecer a aluna transferida Kouko Ishigami, que promete destruir a alma dele e quebrar o ciclo de reencarnação. Os dois têm uma ligação que atravessa vidas passadas, e Fuuta embarca numa jornada pelas próprias encarnações, do passado remoto ao futuro distante.",
+    "Spirit Circle é o trabalho final de direção de Tatsuo Satō, de Martian Successor Nadesico, concluído sob a liderança do diretor assistente Kentaro Mizuno nos estúdios NAGOMI e EOTA, com produção da Twin Engine. O mangá original foi publicado entre 2012 e 2016, em seis volumes — história fechada, sem enrolação."
+  ],
+  "publishedAt": "2026-12-17T20:10:00-03:00",
+  "slug": "spirit-circle-abertura-anime-crunchyroll-27-dezembro",
+  "sources": [
+    {
+      "nome": "Anime News Network — Spirit Circle streams creditless opening ahead of premiere",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/spirit-circle-tv-anime-streams-creditless-opening-theme-song-ahead-of-premiere/.244932"
+    },
+    {
+      "nome": "REMOW no YouTube — abertura oficial",
+      "url": "https://www.youtube.com/watch?v=D1B5cvku7Zk"
+    }
+  ],
+  "subtitle": "Anime do mangá de Satoshi Mizukami chega em 27 de dezembro com maratona de estreia; depois, episódios semanais a partir de 8 de janeiro",
+  "tags": [
+    "Spirit Circle",
+    "Satoshi Mizukami",
+    "Crunchyroll",
+    "anime",
+    "REMOW",
+    "abertura"
+  ],
+  "title": "Spirit Circle solta a abertura oficial e estreia com 7 episódios de uma vez na Crunchyroll",
+  "youtubeUrl": "https://www.youtube.com/watch?v=D1B5cvku7Zk",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O trailer oficial apresenta as regras de sobrevivência da família quando o vilão viral das creepypastas se infiltra no bairro disfarçado de humano.",
+  "imageAlt": "Cena do trailer oficial de The Third Parent, terror com Crispin Glover como Tommy Taffy",
+  "imageSlug": "the-third-parent-trailer-tommy-taffy-creepypasta",
+  "isRumor": false,
+  "paragraphs": [
+    "A Bleecker Street divulgou o trailer oficial de The Third Parent, terror baseado na série viral de creepypastas de Elias Witherow. O vídeo apresenta as regras que uma família precisa seguir para sobreviver quando Tommy Taffy bate à porta — assista aqui na matéria, se tiver coragem.",
+    "Tommy Taffy, vilão nascido no r/nosleep do Reddit e expandido em contos e num romance, é interpretado por Crispin Glover com aquela aparência de boneco e alegria perturbadora que fizeram a fama do personagem. Na trama, durante as comemorações de 4 de julho, a figura se disfarça de humano, se infiltra num bairro suburbano e impõe um regime autoritário a uma família desavisada.",
+    "Rob Lowe e Roselyn Sanchez completam o elenco principal do filme escrito e dirigido por David Michaels, em sua estreia na direção de longas. A classificação é R, por violência sangrenta forte, gore e linguagem — ou seja, nada de terror aguado.",
+    "The Third Parent estreia nos cinemas dos Estados Unidos em 22 de janeiro de 2027. Ainda não há data confirmada para o Brasil; assim que houver distribuidora e estreia por aqui, a gente atualiza."
+  ],
+  "publishedAt": "2026-12-17T20:09:00-03:00",
+  "slug": "the-third-parent-trailer-tommy-taffy-creepypasta",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Viral creepypasta villain Tommy Taffy comes to life in trailer",
+      "url": "https://bloody-disgusting.com/movie/3978743/viral-creepypasta-villain-tommy-taffy-comes-to-life-in-the-third-parent-trailer/"
+    },
+    {
+      "nome": "Rue Morgue — Tommy Taffy invades your space in red-band trailer",
+      "url": "https://rue-morgue.com/tommy-taffy-invades-your-space-in-red-band-the-third-parent-trailer/"
+    },
+    {
+      "nome": "Bleecker Street no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=6OL2BW2TZzQ"
+    }
+  ],
+  "subtitle": "Terror com Crispin Glover, Rob Lowe e Roselyn Sanchez estreia em 22 de janeiro de 2027 nos EUA, com classificação R por violência e gore",
+  "tags": [
+    "The Third Parent",
+    "Tommy Taffy",
+    "creepypasta",
+    "Crispin Glover",
+    "Rob Lowe",
+    "terror",
+    "trailer"
+  ],
+  "title": "Tommy Taffy bate à porta: The Third Parent ganha trailer e leva a creepypasta aos cinemas",
+  "youtubeUrl": "https://www.youtube.com/watch?v=6OL2BW2TZzQ",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Muse Video 2 gera clipes de até 30 segundos com áudio sincronizado e monta histórias em várias cenas; o Image 2 promete retratos, pôsteres e produtos mais realistas.",
+  "imageAlt": "Imagem de divulgação dos novos modelos Muse Video 2 e Muse Image 2, da Meta",
+  "imageSlug": "meta-muse-video-2-image-2-videos-30-segundos",
+  "isRumor": false,
+  "paragraphs": [
+    "A Meta apresentou o Muse Video 2 e o Muse Image 2, seus modelos mais capazes para criar e editar vídeo e imagem. A proposta é transformar o Muse num parceiro criativo: você descreve a ideia — de um meme a um vídeo narrativo mais longo —, revisa as escolhas e ajusta os detalhes em conversa, sem precisar de editor profissional.",
+    "O Muse Video 2 gera clipes individuais de até 30 segundos com áudio sincronizado ao que acontece na tela. Para histórias maiores, o Muse cria os clipes de várias cenas e monta tudo; também dá para estender um clipe existente, mantendo movimento, luz e som, e usar imagem ou vídeo de referência para preservar personagens e estilo entre cenas.",
+    "Já o Muse Image 2 renova a geração e edição de imagens no Muse e no Meta AI, com mais realismo em retratos, produtos, pôsteres, lugares e ilustrações. Na edição de vídeo, dá para selecionar um quadro específico e pedir a mudança naquele instante — trocar a iluminação ou abrir o plano, por exemplo.",
+    "Os modelos já estão chegando ao Instagram (efeitos de vídeo nos Stories), ao Edits, ao WhatsApp e ao Messenger, além da Meta Model API e do Muse Code para desenvolvedores. Tudo que é gerado no Muse ou no Meta AI carrega o Content Seal, marca d’água invisível que ajuda a identificar conteúdo de IA ao ser compartilhado nos apps da empresa."
+  ],
+  "publishedAt": "2026-12-17T20:08:00-03:00",
+  "slug": "meta-muse-video-2-image-2-videos-30-segundos",
+  "sources": [
+    {
+      "nome": "Meta — Tell your story with new Muse Image and Video features",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/"
+    },
+    {
+      "nome": "TechCrunch — Meta’s Muse can now make images and videos",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    }
+  ],
+  "subtitle": "Novos modelos de IA criam e editam vídeo e imagem no Muse, no Meta AI e nos apps da Meta, com marca d’água invisível Content Seal",
+  "tags": [
+    "Meta",
+    "Muse Video 2",
+    "Muse Image 2",
+    "inteligência artificial",
+    "Instagram",
+    "WhatsApp",
+    "vídeo"
+  ],
+  "title": "Meta lança Muse Video 2 e Image 2: vídeos de até 30 segundos com som, direto no Instagram e no WhatsApp"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Editoras que usam o Omny Studio podem distribuir episódios em vídeo ao Spotify sem refazer o fluxo de trabalho — e ganhar com plays de vídeo e de áudio.",
+  "imageAlt": "Arte de divulgação da integração entre Omny Studio e Spotify para podcasts em vídeo",
+  "imageSlug": "omny-studio-spotify-video-podcasts-triton",
+  "isRumor": false,
+  "paragraphs": [
+    "A Triton Digital anunciou nesta quinta-feira (17) uma integração direta entre o Omny Studio e o Spotify: quem publica podcasts pela plataforma agora pode enviar episódios em vídeo ao Spotify sem reconstruir o jeito de trabalhar. A escolha é programa a programa — dá para ligar o vídeo num show e manter outro só no áudio.",
+    "Quem opta pelo vídeo pode ganhar tanto com o consumo em vídeo quanto em áudio, candidatando-se ao Spotify Partner Program para monetizar pela Spotify Audience Network e pela receita de vídeo Premium em países selecionados. Também é possível publicar sem monetização. Já quem prefere ficar só no áudio continua monetizando pela Triton Ad Platform, e ligar o vídeo no Spotify não afeta a distribuição em outras plataformas.",
+    "Outro ponto pensado para redes grandes: as métricas. O Omny Studio mostra os números juntos ou separados nas visões Summary, Downloads e Platform Plays, mantendo as métricas certificadas pelo IAB distintas dos plays reportados pela plataforma — distinção cada vez mais importante com a audiência espalhada.",
+    "A integração coroa um movimento que a Triton começou em dezembro de 2025, ao adicionar vídeo ao Omny Studio. Como resumiu Sharon Taylor, diretora de receita da empresa, o podcast ganhou uma \"segunda porta de entrada\" — e o vídeo virou parte central de como o público descobre programas."
+  ],
+  "publishedAt": "2026-12-17T20:07:00-03:00",
+  "slug": "omny-studio-spotify-video-podcasts-triton",
+  "sources": [
+    {
+      "nome": "Business Wire — Triton Digital and Omny Studio enable video podcast distribution on Spotify",
+      "url": "https://www.businesswire.com/news/home/20261217529267/en/"
+    },
+    {
+      "nome": "Inside Audio Marketing — Triton brings Spotify video to Omny Studio publishers",
+      "url": "https://www.insideaudiomarketing.com/post/triton-brings-spotify-video-to-omny-studio-publishers"
+    }
+  ],
+  "subtitle": "Integração da Triton Digital permite escolher programa a programa quem vai de vídeo, quem fica só no áudio e como monetizar",
+  "tags": [
+    "podcast",
+    "Spotify",
+    "Omny Studio",
+    "Triton Digital",
+    "podcast em vídeo",
+    "monetização"
+  ],
+  "title": "Podcast em vídeo sem trocar de casa: Omny Studio agora publica direto no Spotify"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A brasileira Gabriella Vergani conversou com o CTRL+ALT+NERD sobre a seleção de \"The Showcase\" em Nova York, os bastidores de Hollywood on The Streets e o lado pouco visto de Hollywood.",
+  "imageAlt": "Cena de \"Anora\" apresentada por atores em \"The Showcase\", episódio de Hollywood on The Streets, em imagem exclusiva de divulgação",
+  "imageSlug": "gabriella-vergani-entrevista-hollywood-on-the-streets-the-showcase",
+  "inlineImages": [
+    {
+      "afterParagraph": 5,
+      "caption": "Cena de \"Malcolm & Marie\" em \"The Showcase\" — imagem exclusiva de divulgação",
+      "imageSlug": "gabriella-vergani-hots-malcolm-marie"
+    },
+    {
+      "afterParagraph": 10,
+      "caption": "Cena de \"Babylon\" em \"The Showcase\" — imagem exclusiva de divulgação",
+      "imageSlug": "gabriella-vergani-hots-babylon"
+    }
+  ],
+  "boldParagraphs": [2, 4, 6, 9, 11, 13],
+  "isRumor": false,
+  "paragraphs": [
+    "Uma brasileira mostrando Hollywood como ela quase ninguém vê: esse é o coração de Hollywood on The Streets, série documental de Gabriella Vergani. O quarto episódio, \"The Showcase\", foi selecionado pelo New York Tri-State International Film Festival, na categoria Short Documentary — o segundo reconhecimento internacional da produção em 2026, depois de uma passagem premiada pelo Golden Lion International Film Festival, na Índia.",
+    "O CTRL+ALT+NERD conversou com Gabriella por e-mail sobre a seleção, as histórias por trás das câmeras e os próximos passos da série. O episódio está disponível no YouTube e você assiste aqui na matéria. Confira a entrevista:",
+    "Como foi receber a notícia da seleção de \"The Showcase\" no festival de Nova York, depois do reconhecimento na Índia?",
+    "Receber a notícia da seleção de The Showcase em Nova York, depois do reconhecimento na Índia, foi muito especial. São contextos tão diferentes: a Índia, geograficamente distante, mas com um público que consome e valoriza muito o cinema; e Nova York, um dos grandes centros da indústria cinematográfica americana. Ver o episódio chegar a esses dois lugares me mostra como essa temática pode atravessar fronteiras e ter relevância em diferentes polos do cinema. Isso me dá ainda mais confiança para continuar mostrando o lado cru e pouco visto de Hollywood — um lugar cheio de histórias, de pessoas de diferentes idades e origens, vivendo circunstâncias muito diversas.",
+    "O que esse episódio, especificamente, tem de especial dentro da série Hollywood on The Streets?",
+    "Acho que The Showcase é um dos episódios mais especiais da série porque revela uma parte essencial de Hollywood: os atores que estão estudando aqui e começando sua trajetória. São artistas que vêm de diferentes partes do mundo, trazendo suas culturas, seus talentos, seus esforços e seus sonhos. O episódio indiretamente também mostra como a imigração ajuda a construir a riqueza cultural da indústria do entretenimento em Los Angeles. Muitas vezes, vemos o resultado na tela em inglês, mas, por trás desses projetos, há pessoas de tantos países, com outros idiomas e referências culturais, que contribuem de maneira significativa para essa indústria. Para mim, o episódio celebra essa diversidade e mostra como essas diferentes trajetórias enriquecem a cultura audiovisual no mundo todo.",
+    "A série mostra uma Los Angeles longe do glamour. Qual foi a cena ou história que mais te marcou durante as gravações?",
+    "Um dos momentos que mais me marcou foi conhecer a história de uma jovem atriz que veio sozinha para Los Angeles em busca do sonho de trabalhar com atuação e estava há quase dois anos sem ver os pais. Enquanto editava essa parte, me emocionei e me peguei chorando.",
+    "Essa realidade é mais comum do que muita gente imagina. Nem todos têm visto ou condições financeiras para viajar aos Estados Unidos, então algumas pessoas passam muito tempo sem conseguir rever a família. Elas abrem mão dessa convivência e da presença de quem amam para tentar construir uma vida aqui e seguir seus sonhos.",
+    "Como brasileira trabalhando em Hollywood, qual é o maior desafio de contar essas histórias?",
+    "Acho que o principal desafio hoje é mais de produção do que de conteúdo. Tenho muitas ambições para a série e várias pautas que gostaria de explorar com mais profundidade. Los Angeles me dá muita liberdade para observar e contar histórias, mas, para chegar a certos lugares e mostrar tudo isso, preciso ampliar minha rede de contatos, formar uma equipe e conseguir as autorizações necessárias. Hollywood é um bairro, mas concentra uma quantidade enorme de produtoras, artistas e profissionais vivendo e trabalhando. Há muitas histórias acontecendo ali que podem levar o público ainda mais para dentro desse universo. Meu desafio é construir a estrutura para acessar essas histórias e registrá-las da maneira que imagino. Ainda não tenho a escala de produção que gostaria — mas estou trabalhando para chegar lá.",
+    "O episódio está disponível no YouTube. Como tem sido a reação do público?",
+    "Tem sido muito especial ver o episódio disponível no YouTube, porque isso permite que ele chegue a pessoas de diferentes lugares. Fico feliz quando o público se aproxima das histórias e percebe que, por trás da imagem de Hollywood, existem pessoas reais, com sonhos, desafios e trajetórias muito diferentes. Para mim, essa troca é uma das partes mais bonitas de fazer a série: a história começa em Los Angeles, mas pode tocar alguém do outro lado do mundo.",
+    "Quais são os próximos passos da série — novos episódios, novos festivais?",
+    "A série ainda tem uma longa jornada pela frente, com muitos episódios e histórias de Los Angeles que quero explorar. Cada episódio tem sua própria identidade e pode seguir um caminho de circulação em festivais, o que me permite apresentar diferentes temas e alcançar novos públicos.",
+    "Então, acompanhem, porque ainda vêm muitas histórias interessantes. Meu objetivo é que Hollywood on the Streets se torne um diário contemporâneo de Los Angeles — um retrato da cidade e das pessoas que a vivem hoje."
+  ],
+  "publishedAt": "2026-12-17T20:00:00-03:00",
+  "slug": "gabriella-vergani-entrevista-hollywood-on-the-streets-the-showcase",
+  "sources": [
+    {
+      "nome": "Entrevista concedida por Gabriella Vergani ao CTRL+ALT+NERD (via assessoria de Lara Aluz)",
+      "url": "https://www.youtube.com/watch?v=Vc-l6LHaTLY"
+    },
+    {
+      "nome": "\"The Showcase\" — episódio de Hollywood on The Streets no YouTube",
+      "url": "https://www.youtube.com/watch?v=Vc-l6LHaTLY"
+    }
+  ],
+  "subtitle": "Episódio \"The Showcase\" foi selecionado em Nova York após reconhecimento na Índia; diretora fala ao CTRL+ALT+NERD sobre imigração, sonhos e a Los Angeles longe do glamour",
+  "tags": [
+    "Gabriella Vergani",
+    "Hollywood on The Streets",
+    "The Showcase",
+    "entrevista",
+    "documentário",
+    "festival de cinema",
+    "Nova York",
+    "brasileiros em Hollywood"
+  ],
+  "title": "\"O lado cru e pouco visto de Hollywood\": Gabriella Vergani fala ao CTRL+ALT+NERD sobre \"The Showcase\"",
+  "youtubeAfterParagraph": 1,
+  "youtubeUrl": "https://www.youtube.com/watch?v=Vc-l6LHaTLY"
+},
 {
   "categorySlug": "filmes",
   "excerpt": "A estreia oficial de Duna: Parte Três é nesta quinta (17), mas o filme de Denis Villeneuve já assumiu a liderança da bilheteria brasileira nas sessões antecipadas.",
@@ -3728,7 +4103,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
             return id ? `\n<!--can-youtube-embed:${id}-->` : "";
           })
           .join("");
-        return `<p>${html}</p>${tweet}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
+        const bold = seed.boldParagraphs?.includes(index);
+        return `<p>${bold ? `<strong>${html}</strong>` : html}</p>${tweet}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
