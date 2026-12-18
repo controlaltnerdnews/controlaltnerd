@@ -9,14 +9,16 @@ import { CATEGORIES, formatDate } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 
-// Destaque fixado a pedido de Lufe (2026-12-17): a entrevista com
-// Gabriella Vergani fica no hero da home, substituindo o pin da crítica
-// do Bruno. Sem expiração curta — fica até Lufe pedir para trocar.
+// Destaque fixado a pedido de Lufe: a crítica do Bruno segue no hero
+// da home até sexta, 2026-12-18 às 12h (America/Sao_Paulo), e a
+// entrevista com Gabriella Vergani fica logo abaixo do hero, primeira
+// posição de "Últimas notícias" (correção de Lufe em 2026-12-17).
 // O revalidate abaixo garante a regeneração periódica da página.
 export const revalidate = 300;
 
-const PINNED_HERO_SLUG = "gabriella-vergani-entrevista-hollywood-on-the-streets-the-showcase";
-const PINNED_HERO_UNTIL = new Date("2027-12-31T23:59:59-03:00").getTime();
+const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
+const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();
+const PINNED_SECOND_SLUG = "gabriella-vergani-entrevista-hollywood-on-the-streets-the-showcase";
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
@@ -58,7 +60,15 @@ export default async function HomePage() {
     (a) => isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay,
   );
   const older = rest.filter((a) => a.publishedAt.slice(0, 10) !== heroDay);
-  const latest = [...hotToday, ...evergreenToday, ...older].slice(0, 6);
+  const orderedLatest = [...hotToday, ...evergreenToday, ...older];
+  // Entrevista fixada logo abaixo do hero (Lufe, 2026-12-17): primeira
+  // posição de "Últimas notícias", sem duplicar se já estiver na lista.
+  const pinnedSecond = orderedLatest.find((a) => a.slug === PINNED_SECOND_SLUG);
+  const latest = (
+    pinnedSecond
+      ? [pinnedSecond, ...orderedLatest.filter((a) => a.slug !== PINNED_SECOND_SLUG)]
+      : orderedLatest
+  ).slice(0, 6);
   // JSON-LD (Organization + WebSite) fica no layout raiz.
 
   return (
