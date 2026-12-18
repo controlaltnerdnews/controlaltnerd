@@ -10,7 +10,7 @@ import ShareButtons from "@/components/ShareButtons";
 import InstagramEmbed from "@/components/InstagramEmbed";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
-import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
+import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
@@ -86,7 +86,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">{article.title}</h1>
       {article.subtitle && <p className="mt-4 text-xl text-zinc-600">{article.subtitle}</p>}
       <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y-2 border-zinc-200 py-4 text-sm text-zinc-600">
-        <p>Por <strong className="text-ink">{article.author}</strong> · {formatDate(article.publishedAt)}
+        <p>Por <strong className="text-ink">{article.author}</strong> · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}
           {article.updatedAt && article.updatedAt !== article.publishedAt ? ` · Atualizado em ${formatDate(article.updatedAt)}` : ""}
         </p>
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />

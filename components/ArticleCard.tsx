@@ -1,6 +1,6 @@
 import SafeImage from "@/components/SafeImage";
 import Link from "next/link";
-import { formatDate } from "@/lib/site";
+import { formatDate, readingTimeLabel } from "@/lib/site";
 import type { Article } from "@/lib/types";
 
 export function CoverArt({ article, large = false }: { article: Article; large?: boolean }) {
@@ -48,7 +48,7 @@ export default function ArticleCard({ article }: { article: Article }) {
           <Link href={`/noticia/${article.slug}`} className="group-hover:underline">{article.title}</Link>
         </h3>
         <p className="mt-2 line-clamp-3 text-sm text-zinc-600">{article.subtitle || article.excerpt}</p>
-        <p className="mt-auto pt-4 text-xs text-zinc-500">{article.author} · {formatDate(article.publishedAt)}</p>
+        <p className="mt-auto pt-4 text-xs text-zinc-500">{article.author} · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}</p>
       </div>
     </article>
   );

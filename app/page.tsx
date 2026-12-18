@@ -5,7 +5,7 @@ import NewsletterForm from "@/components/NewsletterForm";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import SectionHeading from "@/components/SectionHeading";
 import WeeklyPoll from "@/components/WeeklyPoll";
-import { CATEGORIES, formatDate } from "@/lib/site";
+import { CATEGORIES, formatDate, readingTimeLabel } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 
@@ -89,7 +89,7 @@ export default async function HomePage() {
               <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
             </h1>
             <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
-            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)}</p>
+            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
           </div>
         </section>
       )}

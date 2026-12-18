@@ -40,6 +40,13 @@ export function stripHtml(html: string): string {
   return html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
 
+/** Tempo de leitura estimado: ~200 palavras por minuto, mínimo de 1 min. */
+export function readingTimeLabel(contentHtml?: string): string {
+  const words = stripHtml(contentHtml || "").split(/\s+/).filter(Boolean).length;
+  const minutes = Math.max(1, Math.ceil(words / 200));
+  return `${minutes} min de leitura`;
+}
+
 export function youtubeEmbedUrl(url?: string): string | null {
   if (!url) return null;
   try {
