@@ -1,11 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CURRENT_QUIZ } from "@/lib/quizzes";
+import { CURRENT_QUIZ, PAST_QUIZZES } from "@/lib/quizzes";
 import { SITE_URL } from "@/lib/site";
 
 export default function Quiz() {
-  const quiz = CURRENT_QUIZ;
+  const [quizId, setQuizId] = useState(CURRENT_QUIZ.id);
+  const quiz = [CURRENT_QUIZ, ...PAST_QUIZZES].find((q) => q.id === quizId) ?? CURRENT_QUIZ;
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<string[]>([]);
   const [copied, setCopied] = useState(false);
@@ -35,8 +36,15 @@ export default function Quiz() {
 
   const quizUrl = `${SITE_URL}/categoria/quiz`;
   const shareText = result
-    ? `Fiz o quiz "${quiz.title}" no CTRL+ALT+NERD e sou o ${result.name}! E você, qual Vingador é?`
+    ? `Fiz o quiz "${quiz.title}" no CTRL+ALT+NERD e meu resultado foi: ${result.name}! E você, qual é o seu?`
     : `Faça o quiz "${quiz.title}" no CTRL+ALT+NERD!`;
+
+  function selectQuiz(id: string) {
+    setQuizId(id);
+    setAnswers([]);
+    setStep(0);
+    setCopied(false);
+  }
 
   async function copyLink() {
     try {
@@ -52,6 +60,24 @@ export default function Quiz() {
     <section className="mt-8 rounded-3xl bg-ink p-6 text-white sm:p-10" aria-label="Quiz da vez">
       <p className="text-xs font-black uppercase tracking-widest text-brand">Quiz nerd · novo a cada 3 dias</p>
       <h2 className="mt-3 font-display text-3xl uppercase leading-tight sm:text-4xl">{quiz.title}</h2>
+      {PAST_QUIZZES.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          {[CURRENT_QUIZ, ...PAST_QUIZZES].map((q, i) => (
+            <button
+              key={q.id}
+              type="button"
+              onClick={() => selectQuiz(q.id)}
+              className={
+                q.id === quiz.id
+                  ? "rounded-full bg-brand px-4 py-2 text-sm font-black text-ink"
+                  : "rounded-full border-2 border-zinc-600 px-4 py-2 text-sm font-black text-zinc-300 hover:border-brand hover:text-brand"
+              }
+            >
+              {i === 0 ? "Quiz da vez" : `Anterior: ${q.title}`}
+            </button>
+          ))}
+        </div>
+      )}
 
       {!finished ? (
         <>
