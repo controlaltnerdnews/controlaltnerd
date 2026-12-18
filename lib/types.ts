@@ -1,5 +1,6 @@
 /** Marcador interno no contentHtml onde o embed do X deve ser renderizado. */
 export const TWEET_EMBED_MARKER = "<!--can-tweet-embed-->";
+export const INSTAGRAM_EMBED_MARKER = "<!--can-instagram-embed-->";
 /** Marcador interno no contentHtml onde o vídeo do YouTube deve ser renderizado. */
 export const YOUTUBE_EMBED_MARKER = "<!--can-youtube-embed-->";
 
@@ -51,6 +52,9 @@ export interface Article {
    * Sem este campo, o embed fica no fim do corpo.
    */
   tweetAfterParagraph?: number;
+  /** URL pública de post/reels do Instagram citado na matéria (embed oficial). */
+  instagramUrl?: string;
+  instagramAfterParagraph?: number;
   relatedSlugs?: string[];
   isDemo?: boolean;
 }

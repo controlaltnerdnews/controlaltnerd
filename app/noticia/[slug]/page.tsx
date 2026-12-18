@@ -6,10 +6,11 @@ import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
 import NewsletterBox from "@/components/NewsletterBox";
 import PodcastEmbed from "@/components/PodcastEmbed";
 import ShareButtons from "@/components/ShareButtons";
+import InstagramEmbed from "@/components/InstagramEmbed";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, youtubeEmbedUrl } from "@/lib/site";
-import { TWEET_EMBED_MARKER } from "@/lib/types";
+import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 
 export async function generateStaticParams() {
@@ -46,9 +47,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const embed = youtubeEmbedUrl(article.youtubeUrl);
   // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
   const bodyParts = article.contentHtml.split(
-    new RegExp(`(${TWEET_EMBED_MARKER}|<!--can-youtube-embed(?::[A-Za-z0-9_-]+)?-->)`, "g"),
+    new RegExp(`(${TWEET_EMBED_MARKER}|${INSTAGRAM_EMBED_MARKER}|<!--can-youtube-embed(?::[A-Za-z0-9_-]+)?-->)`, "g"),
   );
   const hasTweetMarker = bodyParts.includes(TWEET_EMBED_MARKER);
+  const hasInstagramMarker = bodyParts.includes(INSTAGRAM_EMBED_MARKER);
   const hasVideoMarker = bodyParts.some((part) => part.startsWith("<!--can-youtube-embed"));
   // Matéria de vídeo da equipe/canal: sem player do podcast (Spotify).
   const showPodcastPlayer =
@@ -120,6 +122,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         if (part === TWEET_EMBED_MARKER) {
           return article.tweetUrl ? <TweetEmbed key={index} url={article.tweetUrl} /> : null;
         }
+        if (part === INSTAGRAM_EMBED_MARKER) {
+          return article.instagramUrl ? <InstagramEmbed key={index} url={article.instagramUrl} /> : null;
+        }
         if (part.startsWith("<!--can-youtube-embed")) {
           const inlineId = part.match(/can-youtube-embed:([A-Za-z0-9_-]{11})/)?.[1];
           const src = inlineId ? `https://www.youtube-nocookie.com/embed/${inlineId}` : embed;
@@ -135,6 +140,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       })}
 
       {article.tweetUrl && !hasTweetMarker && <TweetEmbed url={article.tweetUrl} />}
+      {article.instagramUrl && !hasInstagramMarker && <InstagramEmbed url={article.instagramUrl} />}
 
       {embed && !hasVideoMarker && (
         <div className="my-8 aspect-video overflow-hidden rounded-3xl border-2 border-ink">

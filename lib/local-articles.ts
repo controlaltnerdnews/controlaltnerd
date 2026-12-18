@@ -1,6 +1,6 @@
 import { CATEGORIES } from "./site";
 import { COVER_CREDITS } from "./cover-credits";
-import { TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type ArticleSource } from "./types";
+import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type ArticleSource } from "./types";
 
 /**
  * Matérias reais da primeira leva, aprovadas por Lufe em 2026-12-15
@@ -71,6 +71,9 @@ interface LocalArticleSeed {
    * Sem este campo, o embed fica no fim do corpo.
    */
   tweetAfterParagraph?: number;
+  /** Post/reels do Instagram citado na matéria: URL pública real para embed. */
+  instagramUrl?: string;
+  instagramAfterParagraph?: number;
   inlineImages?: InlineImage[];
   inlineVideos?: InlineVideo[];
   /**
@@ -86,6 +89,8 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "excerpt": "Diante da recepção dividida da crítica, os diretores defenderam as escolhas do novo Vingadores e já apontaram para Guerras Secretas, que começa a ser filmado em três semanas.",
   "imageAlt": "Robert Downey Jr. como Doutor Destino em imagem de divulgação de Vingadores: Doutor Destino",
   "imageSlug": "vingadores-doutor-destino-irmaos-russo-reagem-criticas",
+  "instagramAfterParagraph": 0,
+  "instagramUrl": "https://www.instagram.com/reel/DhBmr5oRYIa/",
   "isRumor": false,
   "paragraphs": [
     "Os irmãos Russo se manifestaram diante das críticas a Vingadores: Doutor Destino. Joe e Anthony Russo compartilharam no Instagram um vídeo de uma exibição antecipada em que Joe lê uma mensagem preparada pela dupla aos fãs — um recado que, sem citar resenha nenhuma, responde diretamente ao clima de divisão em torno do filme, que registra cerca de 44% de aprovação no Rotten Tomatoes nesta quinta-feira (17).",
@@ -4095,6 +4100,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
         const tweet = seed.tweetUrl && seed.tweetAfterParagraph === index ? `\n${TWEET_EMBED_MARKER}` : "";
+        const instagram = seed.instagramUrl && seed.instagramAfterParagraph === index ? `\n${INSTAGRAM_EMBED_MARKER}` : "";
         const video = seed.youtubeUrl && seed.youtubeAfterParagraph === index ? `\n${YOUTUBE_EMBED_MARKER}` : "";
         const inlineVideos = (seed.inlineVideos ?? [])
           .filter((v) => v.afterParagraph === index)
@@ -4104,7 +4110,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           })
           .join("");
         const bold = seed.boldParagraphs?.includes(index);
-        return `<p>${bold ? `<strong>${html}</strong>` : html}</p>${tweet}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
+        return `<p>${bold ? `<strong>${html}</strong>` : html}</p>${tweet}${instagram}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
@@ -4119,6 +4125,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
     youtubeAfterParagraph: seed.youtubeAfterParagraph,
     tweetUrl: seed.tweetUrl,
     tweetAfterParagraph: seed.tweetAfterParagraph,
+    instagramUrl: seed.instagramUrl,
+    instagramAfterParagraph: seed.instagramAfterParagraph,
     isRumor: seed.isRumor,
   };
 });
