@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "jumanji-mundo-real-trailer-final-jogo-mundo-real": { credit: "Imagem: thumbnail do trailer final oficial/Sony Pictures Brasil (YouTube)", alt: "Quarteto de Jumanji: Mundo Real em arte do trailer final oficial da Sony Pictures" },
+  "en-diciembre-llegaban-las-brisas-parte-2-netflix": { credit: "Imagem: divulgação/Netflix via What's on Netflix", alt: "As quatro protagonistas de En diciembre llegaban las brisas em imagem de divulgação da Netflix" },
+  "chainsaw-man-devil-crush-pre-registro-mobile": { credit: "Arte: divulgação/CyberAgent via Siliconera", alt: "Denji, Makima, Aki e Power na arte oficial de Chainsaw Man Devil Crush" },
+  "static-tres-hqs-marco-2027-new-titans-annual": { credit: "Capa: divulgação/DC Comics, arte de Diego Olortegui, via AIPT", alt: "Capa de Static nº 2, da DC Comics, com arte de Diego Olortegui" },
+  "evangelion-rebuild-quatro-filmes-netflix-hoje": { credit: "Imagem: thumbnail do trailer oficial/GKIDS (YouTube)", alt: "Shinji e uma unidade Eva em imagem do trailer de Evangelion: 1.11" },
+  "frostbite-estreia-digital-vod-avalanche-teleferico": { credit: "Imagem: divulgação/Saban Films via Bloody Disgusting", alt: "Teleférico sobre a neve em imagem de divulgação de Frostbite" },
+  "gemini-helium-google-modelo-rapido-substitui-hydrogen": { credit: "Imagem: divulgação/Google via 9to5Google", alt: "Arte de divulgação do Gemini Helium, novo modelo de IA do Google" },
+  "inside-alien-podcast-bastidores-classico-terror": { credit: "Imagem: divulgação/Be Afraid Media e Dread Central", alt: "O alienígena de Alien em imagem de divulgação do podcast Inside Alien" },
   "episodio-073-harry-potter-nova-serie-justica-livros": { credit: "Imagem: thumbnail do trailer final oficial/HBO Max (YouTube)", alt: "Cena do trailer final de Harry Potter e a Pedra Filosofal, nova série da HBO" },
   "ray-gunn-netflix-estreia-brad-bird-hoje": { credit: "Imagem: divulgação/Netflix via SafeZone Games", alt: "Arte de divulgação de Ray Gunn, animação de Brad Bird na Netflix" },
   "frisco-king-estreia-paramount-plus-samuel-l-jackson": { credit: "Imagem: divulgação/Paramount+ via CinePoca", alt: "Samuel L. Jackson como Russell Lee Washington Jr. em arte de Frisco King, do Paramount+" },

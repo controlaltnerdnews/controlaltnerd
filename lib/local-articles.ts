@@ -85,6 +85,322 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "excerpt": "Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan voltam para a despedida da trilogia, que estreia no Brasil em 7 de janeiro de 2027.",
+  "imageAlt": "Quarteto de Jumanji: Mundo Real em arte do trailer final oficial da Sony Pictures",
+  "imageSlug": "jumanji-mundo-real-trailer-final-jogo-mundo-real",
+  "isRumor": false,
+  "paragraphs": [
+    "A Sony Pictures liberou o trailer final de Jumanji: Mundo Real, o capítulo que encerra a trilogia iniciada com Bem-Vindo à Selva (2017). O vídeo oficial, de cerca de 90 segundos, você assiste aqui na matéria — e a virada da vez está no título: em vez de puxar os jogadores para dentro do jogo, é o jogo que escapa do console e espalha o caos pelo mundo real.",
+    "Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan voltam como os avatares Bravestone, Mouse, Shelly e Ruby, ao lado dos jovens Alex Wolff, Morgan Turner, Ser'Darius Blain e Madison Iseman. Danny DeVito, Nick Jonas e Rhys Darby também retornam para a despedida, que o estúdio apresenta como o capítulo final dessa fase da franquia.",
+    "A direção é de Jake Kasdan, o mesmo dos dois filmes anteriores, com roteiro dele ao lado de Jeff Pinkner e Scott Rosenberg, a partir do livro de Chris Van Allsburg. Animais selvagens soltos na cidade e personagens do videogame existindo fora da tela são o centro da prévia, que troca a selva virtual por ruas bem reais.",
+    "Nos Estados Unidos, Jumanji: Mundo Real estreia no Natal, 25 de dezembro, só nos cinemas. No Brasil, a estreia está marcada para 7 de janeiro de 2027, nas férias de verão. Pré-venda e classificação indicativa nacional ainda não foram divulgadas — quando saírem, a gente atualiza por aqui."
+  ],
+  "publishedAt": "2026-12-18T20:14:00-03:00",
+  "slug": "jumanji-mundo-real-trailer-final-jogo-mundo-real",
+  "sources": [
+    {
+      "nome": "O Vício — Jumanji: Mundo Real ganha trailer final",
+      "url": "https://ovicio.com.br/jumanji-mundo-real-ganha-trailer-final-assista/"
+    },
+    {
+      "nome": "Geek Ninja — trailer final e estreia no Brasil em 7 de janeiro",
+      "url": "https://geekninja.com.br/jumanji-mundo-real-trailer-final/"
+    },
+    {
+      "nome": "BroadwayWorld — Sony libera trailer final de Jumanji: Open World",
+      "url": "https://www.broadwayworld.com/bwwtv/article/JUMANJI-OPEN-WORLD-Final-Trailer-Released-Ahead-of-December-25-Theatrical-Release-20261217"
+    },
+    {
+      "nome": "Sony Pictures Brasil no YouTube — trailer final legendado",
+      "url": "https://www.youtube.com/watch?v=qGvCW1Dxtds"
+    }
+  ],
+  "subtitle": "Última prévia do capítulo final da trilogia mostra o jogo escapando do console e invadindo as ruas; estreia brasileira é em 7 de janeiro de 2027",
+  "tags": [
+    "Jumanji: Mundo Real",
+    "Jumanji: Open World",
+    "trailer final",
+    "Sony Pictures",
+    "Dwayne Johnson",
+    "Jack Black",
+    "cinema"
+  ],
+  "title": "Jumanji: Mundo Real ganha trailer final — e agora o jogo invade a vida real",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=qGvCW1Dxtds"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Drama colombiano baseado no romance de Marvel Moreno estreou em 4 de dezembro, passou de 3 milhões de visualizações e já garantiu continuação.",
+  "imageAlt": "As quatro protagonistas de En diciembre llegaban las brisas em imagem de divulgação da Netflix",
+  "imageSlug": "en-diciembre-llegaban-las-brisas-parte-2-netflix",
+  "isRumor": false,
+  "paragraphs": [
+    "Duas semanas depois da estreia, a Netflix confirmou nesta sexta-feira (18) que En diciembre llegaban las brisas — em tradução livre, Em dezembro chegavam as brisas — vai ganhar uma segunda parte. O anúncio veio em um reel no Instagram da Netflix Colômbia, com as quatro protagonistas reagindo a uma carta de confirmação, e a plataforma avisou: a história de Lina, Dora, Beatriz e Catalina ainda não chegou ao fim.",
+    "A série colombiana estreou no mundo todo em 4 de dezembro, com oito episódios, e virou fenômeno rápido: segundo a Netflix Colômbia, foram mais de 3 milhões de visualizações em duas semanas, com presença no Top 10 de 36 países e o posto de segunda série de língua não inglesa mais vista da plataforma no período.",
+    "Baseada no romance de 1987 de Marvel Moreno, a produção se passa na Barranquilla de 1958 e acompanha quatro amigas da alta sociedade — Lina (Daniella Reyes), Dora (Melanie Dell'Olmo), Catalina (Francisca Estévez) e Beatriz (Valentina Duque) — tentando decidir o próprio futuro numa época que esperava que elas casassem, cuidassem da casa e ficassem quietas. A amizade entre elas é o que permite empurrar essas regras.",
+    "A primeira parte não adapta o livro inteiro, então a continuação tem material de sobra — e quem leu o romance avisa que o caminho fica bem mais sombrio. Ainda não há data de estreia, número de episódios ou calendário de filmagem para a segunda parte; a expectativa é que ela chegue ao longo de 2027, mas a Netflix não confirmou prazo."
+  ],
+  "publishedAt": "2026-12-18T20:13:00-03:00",
+  "slug": "en-diciembre-llegaban-las-brisas-parte-2-netflix",
+  "sources": [
+    {
+      "nome": "What's on Netflix — Parte 2 confirmada em 18 de dezembro",
+      "url": "https://www.whats-on-netflix.com/news/the-december-breeze-part-2-netflix-renewal-confirmed/"
+    },
+    {
+      "nome": "Marie Claire Colômbia — segunda temporada confirmada",
+      "url": "https://marieclairecolombia.com/en-diciembre-llegaban-las-brisas-segunda-temporada-netflix/"
+    },
+    {
+      "nome": "Caracol Radio — Netflix confirma segunda temporada",
+      "url": "https://caracol.com.co/2026/12/18/confirmado-la-serie-en-diciembre-llegaban-las-brisas-tendra-una-segunda-temporada/"
+    }
+  ],
+  "subtitle": "Sucesso colombiano da Netflix, baseado em Marvel Moreno, terá continuação após passar de 3 milhões de visualizações em duas semanas",
+  "tags": [
+    "En diciembre llegaban las brisas",
+    "Netflix",
+    "série colombiana",
+    "Marvel Moreno",
+    "renovação",
+    "streaming"
+  ],
+  "title": "En diciembre llegaban las brisas é renovada: Netflix confirma a Parte 2 duas semanas após a estreia"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Primeiro jogo mobile oficial do anime é um RPG de puzzle match-3 da GOODROID, com recompensas de pré-registro até um ticket SSR garantido.",
+  "imageAlt": "Denji, Makima, Aki e Power na arte oficial de Chainsaw Man Devil Crush",
+  "imageSlug": "chainsaw-man-devil-crush-pre-registro-mobile",
+  "isRumor": false,
+  "paragraphs": [
+    "O primeiro jogo mobile oficial de Chainsaw Man abriu pré-registro nesta sexta-feira (18) para iOS e Android, no mundo todo (com exceção de algumas regiões). Chainsaw Man Devil Crush, da GOODROID, estúdio do grupo CyberAgent, chega com visual novo, teaser oficial — que você assiste aqui na matéria — e uma escolha de gênero que vai dividir a torcida: é um RPG de puzzle match-3.",
+    "Na prática, você monta um time com os caçadores de demônios, combina três peças da mesma cor na parte de baixo da tela para encadear combos e manda Denji, Makima, Aki e Power atacarem os demônios que vêm em sequência. O teaser foca no quarteto e só mostra um pouco de gameplay perto do fim, mas já confirma o clima da primeira saga do anime.",
+    "A campanha de pré-registro distribui recompensas conforme o número de inscritos cresce: ícones de Denji e Pochita aos 50 mil, ouro equivalente a dezenas de invocações nas metas seguintes e, aos 300 mil registros, um ticket de personagem SSR garantido para todo mundo. A MAPPA produziu uma abertura original para o jogo, com tema do Maximum the Hormone.",
+    "Devil Crush será gratuito para baixar, com anúncios e compras dentro do app. Ainda não há data de lançamento confirmada — a data que aparece nas lojas não é final, segundo a divulgação. Ou seja: dá para garantir o pré-registro agora, mas o dia de caçar demônio no celular segue em aberto."
+  ],
+  "publishedAt": "2026-12-18T20:12:00-03:00",
+  "slug": "chainsaw-man-devil-crush-pre-registro-mobile",
+  "sources": [
+    {
+      "nome": "Siliconera — Devil Crush é um match-3 e o pré-registro abriu",
+      "url": "https://www.siliconera.com/chainsaw-man-devil-crush-is-a-match-3-mobile-game/"
+    },
+    {
+      "nome": "Anime News Wire — pré-registro mundial aberto em 18 de dezembro",
+      "url": "https://animenewswire.com/news/chainsaw-man-devil-crush-pre-registration-opens-worldwide/"
+    },
+    {
+      "nome": "Pocket Gamer — pré-registro aberto para iOS e Android",
+      "url": "https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/"
+    }
+  ],
+  "subtitle": "RPG de puzzle da GOODROID abriu pré-registro mundial nesta sexta (18) para iOS e Android, ainda sem data de lançamento",
+  "tags": [
+    "Chainsaw Man",
+    "Devil Crush",
+    "jogo mobile",
+    "GOODROID",
+    "CyberAgent",
+    "match-3",
+    "pré-registro"
+  ],
+  "title": "Chainsaw Man Devil Crush abre pré-registro: primeiro jogo mobile do anime é um match-3",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=NWNgCFCXorg"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Solicitações de março de 2027 da DC trazem Static em três HQs no mesmo mês, incluindo anual escrito por Stephanie Williams com arte de Natacha Bustos.",
+  "imageAlt": "Capa de Static nº 2, da DC Comics, com arte de Diego Olortegui",
+  "imageSlug": "static-tres-hqs-marco-2027-new-titans-annual",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem esperou por uma HQ do Static vai receber três de uma vez: as solicitações de março de 2027 da DC Comics, divulgadas nesta sexta-feira (18), colocam Virgil Hawkins em três lançamentos no mesmo mês — e o destaque é New Titans 2027 Annual nº 1, em que Stephanie Williams escreve o personagem pela primeira vez, com arte de Natacha Bustos.",
+    "No anual, que sai em 31 de março nos Estados Unidos, os poderes instáveis do Static viram caso de investigação: Cyborg bate na porta de Karen Beecher-Duncan, que tinha deixado o heroísmo para cuidar da família e trabalhar nos Laboratórios S.T.A.R., pedindo ajuda para entender o que está acontecendo com Virgil. Ela volta a vestir o traje de Bumblebee, os dois encolhem até o nível microscópico e acabam puxados para o Microverso — onde esbarram numa descoberta ligada à ameaça de Darkseid. A edição ainda traz história complementar de Wyatt Kennedy e Alessio Zonno com Mutano e Ravena.",
+    "Antes disso, Static aparece em New Titans nº 45, em 17 de março, de Tate Brombal e Marcus To, nas mãos de um assassino em busca de vingança, com Donna Troy como a Titã que o vilão não previu. E em 24 de março sai Static nº 2, de Cody Ziglar e Diego Olortegui, em que Virgil, vigiado pela Divisão de Resposta Sobre-Humana em Dakota City, procura a antiga parceira Rocket para reconstruir a dupla.",
+    "O trio de lançamentos mostra a DC apostando pesado no personagem dentro da linha Next Level, que também terá a série da Vixen escrita por Stephanie Williams. Para o leitor brasileiro, as datas são das comic shops dos Estados Unidos; edição nacional ainda não foi anunciada."
+  ],
+  "publishedAt": "2026-12-18T20:11:00-03:00",
+  "slug": "static-tres-hqs-marco-2027-new-titans-annual",
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Stephanie Williams escreve Static em março de 2027",
+      "url": "https://bleedingcool.com/comics/stephanie-williams-writes-static-in-march-2027/"
+    },
+    {
+      "nome": "AIPT — solicitações completas da DC para março de 2027",
+      "url": "https://aiptcomics.com/2026/12/18/march-2027-dc-comics-solicitations/"
+    }
+  ],
+  "subtitle": "New Titans Annual, Static nº 2 e New Titans nº 45 colocam Virgil Hawkins no centro da DC em março de 2027",
+  "tags": [
+    "Static",
+    "DC Comics",
+    "New Titans",
+    "Stephanie Williams",
+    "Natacha Bustos",
+    "quadrinhos",
+    "Virgil Hawkins"
+  ],
+  "title": "Static em dose tripla: DC anuncia três HQs do herói em março de 2027, com anual de Stephanie Williams"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Os quatro longas de Hideaki Anno entram no catálogo mundial nesta sexta (18), reunindo a franquia inteira num serviço só.",
+  "imageAlt": "Shinji e uma unidade Eva em imagem do trailer de Evangelion: 1.11",
+  "imageSlug": "evangelion-rebuild-quatro-filmes-netflix-hoje",
+  "isRumor": false,
+  "paragraphs": [
+    "A maratona está liberada: os quatro filmes da tetralogia Rebuild of Evangelion entraram nesta sexta-feira (18) no catálogo mundial da Netflix, incluindo o Brasil. Com isso, a plataforma reúne num serviço só a série de TV clássica, os filmes ligados a ela e os longas que recontam a história de Shinji Ikari com desfecho próprio. O trailer oficial do primeiro filme você assiste aqui na matéria.",
+    "A ordem para assistir é a de lançamento: Evangelion: 1.11 Você (Não) Está Sozinho, Evangelion: 2.22 Você (Não) Pode Avançar, Evangelion: 3.33 Você (Não) Pode Refazer e Evangelion: 3.0+1.01 A Esperança. A página brasileira do primeiro longa lista áudio em português e no japonês original, com legendas em português.",
+    "Produzidos pelo Studio Khara, de Hideaki Anno, os quatro filmes levaram quase 14 anos para serem concluídos, de 2007 até o capítulo final em 2021 — que virou o maior sucesso de bilheteria da franquia no Japão. O primeiro recria o começo da série, o segundo já muda o rumo da história, o terceiro salta 14 anos no tempo e o quarto entrega um final inédito. Quem nunca viu o anime consegue acompanhar só pelos filmes; quem viu encontra outro caminho.",
+    "Fora do Japão, a tetralogia tinha passado os últimos anos no Prime Video, de onde saiu em agosto. Agora muda de endereço a tempo do recesso de fim de ano. E a franquia segue viva: um novo anime, parceria do Studio Khara com o CloverWorks, foi anunciado nas comemorações de 30 anos, ainda sem previsão de estreia."
+  ],
+  "publishedAt": "2026-12-18T20:10:00-03:00",
+  "slug": "evangelion-rebuild-quatro-filmes-netflix-hoje",
+  "sources": [
+    {
+      "nome": "Plateia 360 — quatro filmes estreiam nesta sexta na Netflix",
+      "url": "https://plateia360.com.br/evangelion-netflix-filmes-rebuild/"
+    },
+    {
+      "nome": "Canaltech — tetralogia Rebuild chega à Netflix em 18 de dezembro",
+      "url": "https://canaltech.com.br/entretenimento/ray-gunn-chega-a-netflix-veja-mais-13-estreias-para-assistir-no-fim-de-semana/"
+    },
+    {
+      "nome": "Geek Ninja — filmes Rebuild chegam hoje à Netflix",
+      "url": "https://geekninja.com.br/evangelion-rebuild-filmes-netflix-hoje/"
+    }
+  ],
+  "subtitle": "Tetralogia Rebuild entra no catálogo nesta sexta (18), com áudio em português no primeiro longa e a saga completa num serviço só",
+  "tags": [
+    "Evangelion",
+    "Rebuild of Evangelion",
+    "Netflix",
+    "Hideaki Anno",
+    "Studio Khara",
+    "anime"
+  ],
+  "title": "Evangelion completo na Netflix: os quatro filmes Rebuild estreiam hoje",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=q9tcjD5GrBQ"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Suspense de sobrevivência de Lukas Rinker, diretor de Holy Shit!, prende uma família nos destroços de um teleférico soterrado pela neve.",
+  "imageAlt": "Teleférico sobre a neve em imagem de divulgação de Frostbite",
+  "imageSlug": "frostbite-estreia-digital-vod-avalanche-teleferico",
+  "isRumor": false,
+  "paragraphs": [
+    "O terror de fim de semana tem endereço gelado: Frostbite estreou nesta sexta-feira (18) em digital e VOD nos Estados Unidos, pela Saban Films. O suspense de sobrevivência de Lukas Rinker, diretor do original Screambox Holy Shit!, coloca uma família soterrada viva nos destroços de um teleférico depois que uma avalanche derruba a gôndola no Monte Kilgore. O trailer oficial você assiste aqui na matéria.",
+    "A premissa é claustrofóbica e direta: congelando, feridos e ficando sem ar, os passageiros têm poucas horas antes que a montanha termine o que começou. A sinopse oficial ainda promete uma virada desconfortável — quanto mais eles querem sair, mais parece que alguma coisa quer entrar.",
+    "Zoe Boyle, Kris Hitchen, Andrew Scarborough e Lily Curley lideram o elenco, num filme enxuto de 82 minutos, escrito e dirigido por Rinker. É o tipo de terror de espaço confinado que troca o monstro pela própria natureza: neve, frio e falta de oxigênio fazendo o papel de vilão.",
+    "Por enquanto, o lançamento confirmado é o digital americano; ainda não há data anunciada para o Brasil nas fontes consultadas. Para quem curte suspense de sobrevivência no estilo de Frozen, de Adam Green, Frostbite entra na lista de estreias de terror desta semana."
+  ],
+  "publishedAt": "2026-12-18T20:09:00-03:00",
+  "slug": "frostbite-estreia-digital-vod-avalanche-teleferico",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — estreias de terror da semana, Frostbite em 18 de dezembro",
+      "url": "https://bloody-disgusting.com/movie/3978990/8-new-horror-movies-released-this-week-friday-december-18/"
+    },
+    {
+      "nome": "Heaven of Horror — Frostbite em VOD a partir de 18 de dezembro",
+      "url": "https://www.heavenofhorror.com/reviews/frostbite-2026-thriller/"
+    },
+    {
+      "nome": "Bloody Disgusting — trailer de Frostbite e estreia em 18 de dezembro",
+      "url": "https://bloody-disgusting.com/movie/3976195/frostbite-trailer-buries-a-family-beneath-an-avalanche-in-claustrophobic-survival-thriller/"
+    }
+  ],
+  "subtitle": "Filme de Lukas Rinker chegou ao digital e VOD americano nesta sexta (18), com família soterrada após avalanche",
+  "tags": [
+    "Frostbite",
+    "terror",
+    "suspense de sobrevivência",
+    "Lukas Rinker",
+    "Saban Films",
+    "VOD"
+  ],
+  "title": "Frostbite estreia hoje no VOD: avalanche soterra família em teleférico",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=0efDA5-SfYI"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "Novo modelo rápido do Google promete o mesmo desempenho do antecessor usando mais de 40% menos tokens de saída, segundo a empresa.",
+  "imageAlt": "Arte de divulgação do Gemini Helium, novo modelo de IA do Google",
+  "imageSlug": "gemini-helium-google-modelo-rapido-substitui-hydrogen",
+  "isRumor": false,
+  "paragraphs": [
+    "O Google lançou nesta sexta-feira (18) o Gemini Helium, seu novo modelo de inteligência artificial voltado para tarefas rápidas e em grande volume. Ele substitui o Gemini Hydrogen, lançado há pouco mais de um mês, e marca uma mudança de nome: a empresa abandonou o número de geração e passou a batizar os modelos só com nomes de elementos.",
+    "Segundo o Google, no nível padrão de raciocínio o Helium iguala a melhor nota de inteligência do Hydrogen usando mais de 40% menos tokens de saída — ou seja, responde gastando menos. Nos testes internos da empresa, o custo estimado de programação ao vivo cai de 20% a 30% no nível médio, e as tarefas de código terminam até duas vezes mais rápido no nível máximo. No índice Artificial Analysis citado pelo anúncio, o Helium marca 55 contra 50 do antecessor.",
+    "O preço na API continua o mesmo do Hydrogen: US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de tokens de saída, com janela de contexto de 1 milhão de tokens. O modelo foi pensado para fluxos de trabalho intensos, vários subagentes trabalhando em paralelo e tarefas complexas do dia a dia, incluindo programação.",
+    "O lançamento é global e começa hoje: Gemini API, Google AI Studio, Google Antigravity, Gemini para empresas e o aplicativo Gemini — onde o Helium vira o modelo padrão do novo agente Gemini, com acesso gratuito pela seleção automática e completo para assinantes Pro e Ultra, que também recebem o modelo no Modo IA da Busca. São números da própria empresa, então vale esperar os testes independentes, mas a direção é clara: IA mais rápida e barata para o uso de todo dia."
+  ],
+  "publishedAt": "2026-12-18T20:08:00-03:00",
+  "slug": "gemini-helium-google-modelo-rapido-substitui-hydrogen",
+  "sources": [
+    {
+      "nome": "Google — Gemini Helium: IA rápida para cargas de trabalho intensas",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "nome": "9to5Google — Google anuncia Gemini Helium para substituir o Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    }
+  ],
+  "subtitle": "Modelo chega hoje à API, ao AI Studio e ao app Gemini, com o mesmo preço do antecessor e foco em velocidade e custo",
+  "tags": [
+    "Gemini Helium",
+    "Google",
+    "inteligência artificial",
+    "Gemini",
+    "IA generativa",
+    "tecnologia"
+  ],
+  "title": "Google lança Gemini Helium, modelo rápido que substitui o Hydrogen um mês depois"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Série em quatro partes de Mark Ramsey reconta a criação do clássico de Ridley Scott pela história do roteirista Dan O'Bannon.",
+  "imageAlt": "O alienígena de Alien em imagem de divulgação do podcast Inside Alien",
+  "imageSlug": "inside-alien-podcast-bastidores-classico-terror",
+  "isRumor": false,
+  "paragraphs": [
+    "Um dos maiores clássicos do terror espacial ganhou um podcast à altura: Inside Alien, série em quatro partes escrita e narrada por Mark Ramsey, foi apresentada oficialmente nesta sexta-feira (18) pela Be Afraid Media e pelo Dread Central. Os três primeiros episódios já estão disponíveis, com novos capítulos às terças-feiras, nas plataformas de podcast.",
+    "A série, não oficial, reconta a criação improvável de Alien (1979), de Ridley Scott, pela vida de Dan O'Bannon, o roteirista que lutava contra rejeições, dores e um mercado que não garantia nada enquanto tentava tirar a história do papel. É menos um making of tradicional e mais a história humana de um sonhador que precisou de toda a sorte do mundo para ver o filme existir.",
+    "Ramsey trabalha com o designer de som Jeff Schmidt para tratar a narrativa como um filme feito de áudio, com imersão sonora recriando as cenas. E tem bônus para fã: um episódio extra traz uma conversa inédita com Tom Skerritt, o capitão Dallas, revisitando a Nostromo pelos olhos de quem comandava a tripulação condenada.",
+    "Inside Alien entra para a Be Afraid Podcast Network, rede que reúne programas de terror como Creepy e Hometown Ghost Stories. Para quem ama bastidores de cinema — e quer ouvir como um roteiro improvável virou um dos filmes mais influentes do gênero —, é a dica de podcast do fim de semana."
+  ],
+  "publishedAt": "2026-12-18T20:07:00-03:00",
+  "slug": "inside-alien-podcast-bastidores-classico-terror",
+  "sources": [
+    {
+      "nome": "Dread Central — Inside Alien estreia na Be Afraid Network",
+      "url": "https://www.dreadcentral.com/podcasts/601455/inside-alien-podcast-be-afraid/"
+    },
+    {
+      "nome": "EIN Presswire — Be Afraid Media apresenta Inside Alien",
+      "url": "https://www.einpresswire.com/article-print/963345934/be-afraid-media-presents-inside-alien-a-cinematic-podcast-about-the-making-of-a-horror-classic"
+    }
+  ],
+  "subtitle": "Primeiros três episódios já estão no ar, com bônus trazendo conversa inédita com Tom Skerritt, o capitão Dallas",
+  "tags": [
+    "Inside Alien",
+    "podcast",
+    "Alien",
+    "Ridley Scott",
+    "Dan O'Bannon",
+    "Dread Central",
+    "terror"
+  ],
+  "title": "Inside Alien: podcast reconta os bastidores do clássico de terror com entrevista inédita de Tom Skerritt"
+},
+{
   "categorySlug": "podcast",
   "excerpt": "Bruno, Dani e Lufe analisam o trailer final de Harry Potter e a Pedra Filosofal e debatem se a série da HBO vai conquistar uma nova geração sem perder a essência dos livros e dos filmes.",
   "imageAlt": "Cena do trailer final de Harry Potter e a Pedra Filosofal, nova série da HBO",
