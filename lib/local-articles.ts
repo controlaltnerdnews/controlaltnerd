@@ -86,6 +86,405 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "O novo filme de My Hero Academia foi anunciado neste sábado (19) na Jump Festa 2027, com história original de Kōhei Horikoshi, que assume como produtor executivo-chefe pela primeira vez na franquia.",
+  "imageAlt": "Ilustração de Kōhei Horikoshi com Deku, Bakugo, Uraraka e Todoroki anunciando o novo filme de My Hero Academia",
+  "imageSlug": "my-hero-academia-novo-filme-horikoshi-produtor-executivo",
+  "isRumor": false,
+  "paragraphs": [
+    "Deku ainda não pendurou a capa. Neste sábado (19), no palco de My Hero Academia da Jump Festa 2027, foi anunciada a produção de um novo filme da franquia, com vídeo oficial de anúncio que você assiste aqui na matéria. É o quinto longa-metragem da série — e o primeiro com Kōhei Horikoshi, criador do mangá, como produtor executivo-chefe.",
+    "A história é original, concebida pelo próprio Horikoshi, e ataca justamente o ponto que o mangá não mostrou: o momento em que o One For All desaparece completamente de dentro de Izuku Midoriya, depois da batalha final. Segundo a carta do autor divulgada no evento, o filme também acompanha a vida dos alunos da Turma 1-A na U.A. depois desse desfecho — um capítulo inédito tanto no mangá quanto no anime.",
+    "A equipe é a clássica da franquia: Kenji Nagasaki, diretor e diretor-chefe do anime desde a primeira temporada, comanda o longa no estúdio BONES FILM, com design de personagens de Yoshihiko Umakoshi e produção e supervisão da BONES. Horikoshi ainda desenhou uma ilustração especial para celebrar o anúncio, com Deku, Bakugo, Uraraka e Todoroki segurando cartazes do filme.",
+    "Ainda não há data de estreia, no Japão ou no Brasil, nem elenco confirmado além da equipe principal. O anime de TV encerrou na oitava temporada, com episódio final exibido em dezembro de 2025, e o mangá terminou em 2024 após 42 volumes e mais de 100 milhões de cópias em circulação no mundo. Quando a data sair, a gente atualiza por aqui — e conta nos comentários: você queria ver o Deku sem o One For All?"
+  ],
+  "publishedAt": "2026-12-19T08:14:00-03:00",
+  "slug": "my-hero-academia-novo-filme-horikoshi-produtor-executivo",
+  "sources": [
+    {
+      "nome": "Anime News Network — novo filme de My Hero Academia anunciado na Jump Festa",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/my-hero-academia-reveals-new-anime-film-with-original-story/.245005"
+    },
+    {
+      "nome": "TOHO animation no YouTube — vídeo oficial de anúncio do filme",
+      "url": "https://www.youtube.com/watch?v=CLBcMyp377c"
+    }
+  ],
+  "subtitle": "Anunciado na Jump Festa 2027, o quinto longa mostra o momento em que o One For All desaparece de vez de dentro do Deku",
+  "tags": [
+    "My Hero Academia",
+    "Jump Festa 2027",
+    "Kōhei Horikoshi",
+    "Deku",
+    "anime",
+    "cinema"
+  ],
+  "title": "My Hero Academia ganha novo filme com história inédita — e Horikoshi como produtor executivo pela primeira vez",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=CLBcMyp377c"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A 4ª temporada de Jujutsu Kaisen, Jogo do Abate – Parte 2, estreia em outubro de 2027. A janela foi anunciada neste sábado (19) na Jump Festa 2027, junto com o primeiro trailer oficial.",
+  "imageAlt": "Cena do primeiro trailer da 4ª temporada de Jujutsu Kaisen, Jogo do Abate – Parte 2",
+  "imageSlug": "jujutsu-kaisen-4-temporada-outubro-2027-trailer",
+  "isRumor": false,
+  "paragraphs": [
+    "O Jogo do Abate tem data para continuar. Neste sábado (19), no palco de Jujutsu Kaisen da Jump Festa 2027, foi confirmado que a 4ª temporada do anime, batizada de Jogo do Abate – Parte 2, estreia em outubro de 2027 no Japão. O primeiro trailer oficial, que você assiste aqui na matéria, mostra Yuji decidido, Hakari e Panda encarando Kashimo, Maki em rota de guerra e o sorriso nada tranquilizador de Sukuna.",
+    "A nova leva continua o arco criado por Gege Akutami: depois das colônias de Tóquio nº 1 e Sendai, a história avança para Tóquio nº 2 e Sakurajima, com Kinji Hakari, Maki Zen'in, Yuki Tsukumo e Choso no centro das lutas. Yuji, Megumi e os outros feiticeiros seguem no torneio mortal montado por Kenjaku para acumular pontos e tentar salvar Tsumiki, irmã de Megumi.",
+    "Também foram anunciadas as vozes de duas peças-chave da Parte 2: Ami Koshimizu será Hana Kurusu e Miyuki Sawashiro dará voz ao Anjo, a entidade que divide o corpo com ela e tem a técnica capaz de apagar outras técnicas. A MAPPA continua na animação, agora com direção de Takeru Sato, assistente de direção na 3ª temporada, e Shota Goshozono como diretor-chefe.",
+    "Ainda não há dia exato de estreia nem confirmação de plataforma e dublagem para o Brasil. O mangá de Akutami terminou em setembro de 2024, com 30 volumes e mais de 150 milhões de cópias em circulação — ou seja, a Parte 2 entra na reta final da obra. Conta nos comentários qual luta você mais quer ver animada."
+  ],
+  "publishedAt": "2026-12-19T08:13:00-03:00",
+  "slug": "jujutsu-kaisen-4-temporada-outubro-2027-trailer",
+  "sources": [
+    {
+      "nome": "Anime News Network — 4ª temporada de Jujutsu Kaisen estreia em outubro de 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-season-4-the-culling-game-part-2-anime-reveals-more-cast-october-2027-debut-in-video/.245001"
+    },
+    {
+      "nome": "Critical Hits — retorno da 4ª temporada marcado para outubro de 2027",
+      "url": "https://criticalhits.com.br/anime/jujutsu-kaisen-marca-retorno-da-4a-temporada-para-outubro-de-2027/"
+    },
+    {
+      "nome": "TOHO animation no YouTube — primeiro trailer oficial da 4ª temporada",
+      "url": "https://www.youtube.com/watch?v=p8uEJBTwXoc"
+    }
+  ],
+  "subtitle": "Anúncio na Jump Festa 2027 confirma janela de estreia, novas vozes de Hana Kurusu e do Anjo e a MAPPA de volta na animação",
+  "tags": [
+    "Jujutsu Kaisen",
+    "Jump Festa 2027",
+    "MAPPA",
+    "Jogo do Abate",
+    "anime"
+  ],
+  "title": "Jujutsu Kaisen marca a 4ª temporada para outubro de 2027 e solta o primeiro trailer do Jogo do Abate – Parte 2",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=p8uEJBTwXoc"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Kate Hudson vai estrelar e produzir Calamities, thriller policial de 8 episódios do Prime Video criado por David Weil, com Glen Powell entre os produtores executivos.",
+  "imageAlt": "Kate Hudson em evento em Los Angeles, em outubro de 2026",
+  "imageSlug": "calamities-kate-hudson-xerife-prime-video",
+  "isRumor": false,
+  "paragraphs": [
+    "Kate Hudson trocou a quadra de basquete pelo distintivo. A atriz foi confirmada como protagonista e produtora executiva de Calamities, novo thriller policial do Prime Video ambientado no Texas, criado por David Weil, de Hunters e Citadel. O anúncio saiu nesta sexta-feira (18) e a série terá 8 episódios, com produção da Amazon MGM Studios.",
+    "Hudson vive a xerife Abilene “Annie” Oakes, descrita como uma lutadora que quebra regras e procura respostas sobre o próprio passado. A trama começa quando uma negociação de drogas explode em violência numa cidadezinha de fronteira, colocando em rota de colisão a xerife, uma assassina de aluguel sociopata, um agente do FBI ansioso demais e uma seita implacável do cartel — essa é a sinopse oficial divulgada pelo estúdio.",
+    "Nos bastidores, Weil escreve, dirige e comanda a série como showrunner. Glen Powell e Dan Cohen produzem pela Barnstorm, enquanto Hudson produz ao lado de Weil e Natalie Laine Williams pela Please Enjoy. Vale o aviso: Powell está só atrás das câmeras, não faz parte do elenco. Os papéis da assassina, do agente e dos membros do cartel ainda não foram escalados.",
+    "Calamities foi encomendada direto para série em abril, mas ainda não tem data de estreia nem início de filmagens anunciado. A nova série não atrapalha Running Point, comédia da Netflix estrelada por Hudson, cuja 3ª temporada já foi gravada. Quando o Prime Video soltar trailer e data, a gente traz por aqui."
+  ],
+  "publishedAt": "2026-12-19T08:12:00-03:00",
+  "slug": "calamities-kate-hudson-xerife-prime-video",
+  "sources": [
+    {
+      "nome": "TheWrap — Kate Hudson lidera o thriller Calamities no Prime Video",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/kate-hudson-calamities-prime-video-cast-amazon/"
+    },
+    {
+      "nome": "Parade — Kate Hudson estrela série policial da Amazon com Glen Powell na produção",
+      "url": "https://parade.com/entertainment/kate-hudson-lead-amazon-crime-thriller-series-calamities-glen-powell-attached"
+    }
+  ],
+  "subtitle": "Série de 8 episódios de David Weil coloca a atriz no meio de uma guerra entre xerife, assassina de aluguel, agente do FBI e uma seita do cartel",
+  "tags": [
+    "Calamities",
+    "Kate Hudson",
+    "Prime Video",
+    "Glen Powell",
+    "David Weil",
+    "séries"
+  ],
+  "title": "Kate Hudson vira xerife de cidade de fronteira em Calamities, novo thriller do Prime Video com Glen Powell na produção"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "A Bandai Namco liberou uma demo gratuita de Ace Combat 8: Wings of Theve com a campanha até a missão 4 e trechos do treinamento. O save da demo é aproveitado no jogo completo.",
+  "imageAlt": "Caça em combate aéreo sobre cidade nevada em Ace Combat 8: Wings of Theve, com a interface de voo na tela",
+  "imageSlug": "ace-combat-8-demo-gratis-campanha-missao-4",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem estava de olho em Ace Combat 8: Wings of Theve agora pode decolar sem pagar nada. A Bandai Namco liberou uma demo gratuita do jogo de combate aéreo para PC (Steam), PlayStation 5 e Xbox Series X|S, anunciada na noite de quinta-feira (17). A demo traz o início da campanha até a missão 4, além de trechos selecionados do treinamento de campanha.",
+    "O detalhe que faz a demo valer a pena: o progresso da campanha é transferido para o jogo completo, então dá para continuar de onde parou se você comprar depois. O modo online não entra no teste, e a Bandai Namco avisa que alguns detalhes da demo podem diferir da versão final. Não foi anunciada data para a demo sair do ar.",
+    "No PC, o teste tem uma utilidade extra: conferir se a máquina aguenta o jogo. Ace Combat 8 pede, no mínimo, Windows 11, SSD, 16 GB de RAM e placa de vídeo com ray tracing por hardware, como uma GeForce RTX 2060 ou Radeon RX 6600 XT, mirando 1080p com upscaling a 30 fps no preset baixo. São 150 GB de espaço em SSD, então prepare o disco.",
+    "Lançado no começo de outubro, o jogo completo está com 30% de desconto na Steam brasileira até 4 de janeiro de 2027, saindo por R$ 216,65 (preço conferido em 18 de dezembro), com interface e legendas em português do Brasil. Testou a demo? Conta nos comentários se seu PC sobreviveu ao voo."
+  ],
+  "publishedAt": "2026-12-19T08:11:00-03:00",
+  "slug": "ace-combat-8-demo-gratis-campanha-missao-4",
+  "sources": [
+    {
+      "nome": "Steam — anúncio oficial da demo de Ace Combat 8",
+      "url": "https://store.steampowered.com/news/app/2288340/view/374525325788315891"
+    },
+    {
+      "nome": "DailyGamer — demo grátis no PC com campanha até a missão 4 e requisitos",
+      "url": "https://www.dailygamer.com.br/en/article/ace-combat-8-wings-of-theve-demo-steam/"
+    }
+  ],
+  "subtitle": "Teste gratuito já está no ar para PC, PS5 e Xbox Series; no PC, ele serve para conferir se sua máquina aguenta os requisitos pesados do jogo",
+  "tags": [
+    "Ace Combat 8",
+    "Bandai Namco",
+    "demo",
+    "Steam",
+    "PS5",
+    "Xbox Series",
+    "games"
+  ],
+  "title": "Ace Combat 8 libera demo grátis com a campanha até a missão 4 — e o progresso vai para o jogo completo"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Jessica Jones: Alias nº 1 chega às lojas americanas em 23 de dezembro, reunindo Brian Michael Bendis, Michael Gaydos e David Mack, a equipe que criou a personagem em 2001.",
+  "imageAlt": "Capa de Jessica Jones: Alias nº 1, arte de David Mack, com a detetive em primeiro plano",
+  "imageSlug": "jessica-jones-alias-1-bendis-gaydos-25-anos",
+  "isRumor": false,
+  "paragraphs": [
+    "Vinte e cinco anos depois de estrear em Alias, Jessica Jones volta para as mãos de quem a criou. Jessica Jones: Alias nº 1 chega às comic shops dos Estados Unidos na quarta-feira, 23 de dezembro, com roteiro de Brian Michael Bendis, arte de Michael Gaydos e capa de David Mack — exatamente o trio da série original de 2001, que foi o primeiro título do selo adulto Max da Marvel.",
+    "Na nova minissérie, de 5 edições, Jessica tenta voltar ao básico do trabalho de detetive particular depois de um período turbulento como primeira-dama de Nova York. O plano dura pouco: um caso simples de sequestro — que começa com um favor pedido por Jessica Drew, a Mulher-Aranha — arrasta a investigadora para os cantos mais obscuros e bizarros do Universo Marvel. Bendis já adiantou que a história passa por lugares como Latvéria, a Terra Selvagem e até o espaço.",
+    "A primeira edição tem 32 páginas, classificação T+ e preço de US$ 4,99 nos Estados Unidos, com cinco capas: a principal de David Mack, uma variante de 25 anos de Corin Howell, uma de Miguel Mercado e variantes raras de Ito (1:25) e do próprio Mack (1:50). As páginas de prévia divulgadas nesta sexta-feira (18) mostram Jessica recebendo o caso na Alias Investigative Services, no bom e velho clima noir da série clássica.",
+    "Ainda não há anúncio de publicação no Brasil. Para quem só conhece a Jessica da série de TV, vale o aviso: é essa fase dos quadrinhos, crua e investigativa, que inspirou a versão das telas. Se a Panini trouxer para cá, a gente avisa por aqui — e conta nos comentários qual é sua fase favorita da detetive."
+  ],
+  "publishedAt": "2026-12-19T08:10:00-03:00",
+  "slug": "jessica-jones-alias-1-bendis-gaydos-25-anos",
+  "sources": [
+    {
+      "nome": "Bleeding Cool — prévia de Jessica Jones: Alias nº 1, lançamento em 23 de dezembro",
+      "url": "https://bleedingcool.com/comics/jessica-jones-alias-1-preview-a-favor-brings-jessica-back/"
+    },
+    {
+      "nome": "AIPT Comics — prévia exclusiva e entrevista com Bendis sobre a reunião com Gaydos",
+      "url": "https://aiptcomics.com/2026/12/07/exclusive-jessica-jones-alias-1-preview-and-bendis-interview/"
+    }
+  ],
+  "subtitle": "Minissérie em 5 edições traz de volta a equipe original de Alias, com capas de David Mack e um caso que arrasta a detetive para os cantos mais estranhos da Marvel",
+  "tags": [
+    "Jessica Jones",
+    "Alias",
+    "Marvel Comics",
+    "Brian Michael Bendis",
+    "Michael Gaydos",
+    "quadrinhos"
+  ],
+  "title": "Jessica Jones volta às raízes: Bendis e Gaydos se reúnem em Alias nº 1, que chega dia 23 pelos 25 anos da personagem"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Michael Stuhlbarg entrou para o elenco do novo filme do universo de Longlegs, ao lado de Nicolas Cage de volta ao papel-título e Sterling K. Brown. A estreia está marcada para 14 de janeiro de 2028.",
+  "imageAlt": "Cena do trailer oficial de Longlegs, com o clima sombrio do filme de Osgood Perkins",
+  "imageSlug": "longlegs-novo-filme-michael-stuhlbarg-paramount",
+  "isRumor": false,
+  "paragraphs": [
+    "O universo de Longlegs ganhou mais um nome de peso. Michael Stuhlbarg, de Me Chame pelo Seu Nome e Até os Ossos, entrou para o elenco do novo filme de Osgood Perkins, segundo o Deadline nesta sexta-feira (18). Ele se junta a Nicolas Cage, que volta ao papel do assassino Longlegs, e a Sterling K. Brown. Os personagens de Stuhlbarg e Brown, assim como toda a trama, seguem em segredo absoluto.",
+    "Perkins volta a escrever, dirigir e produzir, e a Paramount já cravou a estreia nos cinemas para 14 de janeiro de 2028. Um detalhe de linguagem que o estúdio faz questão de manter: o projeto é descrito como um filme ambientado no universo de Longlegs, e não simplesmente uma sequência direta — e ainda não tem título oficial. Quem não volta é Maika Monroe, a agente Lee Harker do filme original.",
+    "Outra mudança importante é a casa: em vez da NEON, que lançou o primeiro Longlegs em 2024 com aquela campanha de marketing críptica que dominou a conversa naquele ano, o novo capítulo sai pela Paramount. Na produção estão Brian Kavanaugh-Jones, Perkins e Chris Ferguson, Dave Caplan, Dan Kagan e o próprio Cage.",
+    "Por enquanto, o anúncio de elenco é toda a notícia: nada de sinopse, título ou início de filmagens. Se a campanha seguir o padrão do primeiro filme, o mistério faz parte do pacote. Conta nos comentários: você encara outro encontro com o Longlegs do Cage?"
+  ],
+  "publishedAt": "2026-12-19T08:09:00-03:00",
+  "slug": "longlegs-novo-filme-michael-stuhlbarg-paramount",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Michael Stuhlbarg entra para o novo Longlegs",
+      "url": "https://bloody-disgusting.com/movie/3978976/longlegs-2-michael-stuhlbarg-nicolas-cage/"
+    },
+    {
+      "nome": "Dread Central — Stuhlbarg se junta a Cage e Brown no filme de Osgood Perkins",
+      "url": "https://www.dreadcentral.com/news/601483/michael-stuhlbarg-joins-new-longlegs-movie/"
+    }
+  ],
+  "subtitle": "Osgood Perkins volta a escrever e dirigir o capítulo do universo de Longlegs na Paramount, marcado para 14 de janeiro de 2028 e ainda sem título oficial",
+  "tags": [
+    "Longlegs",
+    "Osgood Perkins",
+    "Nicolas Cage",
+    "Michael Stuhlbarg",
+    "Sterling K. Brown",
+    "terror",
+    "Paramount"
+  ],
+  "title": "Novo filme de Longlegs escala Michael Stuhlbarg ao lado de Nicolas Cage e Sterling K. Brown — estreia já tem data"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A OpenAI lançou o GPT-Live-1.2, modelo de voz que entende vídeo ao vivo da câmera ou da tela do celular enquanto conversa. Ele já é o padrão de voz do ChatGPT nos planos pagos.",
+  "imageAlt": "Celular mostrando conversa por vídeo ao vivo com o ChatGPT traduzindo um cardápio, em imagem de divulgação da OpenAI",
+  "imageSlug": "gpt-live-1-2-openai-video-ao-vivo-chatgpt",
+  "isRumor": false,
+  "paragraphs": [
+    "O modo de voz do ChatGPT ganhou olhos. Nesta sexta-feira (18), a OpenAI lançou o GPT-Live-1.2, nova versão do seu modelo de conversa em tempo real que, além de ouvir e falar ao mesmo tempo, agora também enxerga: dá para apontar a câmera do celular para o que está ao redor e fazer perguntas sobre o que a IA está vendo, ou compartilhar a tela do aparelho durante a conversa.",
+    "Os exemplos que a própria OpenAI destaca são bem pé no chão: traduzir um cardápio em outro idioma, identificar para que serve uma peça de um eletrodoméstico ou receber um passo a passo falado para montar um móvel, com a IA acompanhando o processo pela câmera. O modelo também promete raciocínio melhor, percepção de áudio mais apurada e mais obediência às instruções — e, quando a pergunta aperta, ele passa o bastão para um modelo maior nos bastidores.",
+    "Na prática, o GPT-Live-1.2 já virou o modelo de voz padrão do ChatGPT para assinantes Plus, Pro, Business e Enterprise, com vídeo ao vivo e compartilhamento de tela nos aplicativos de iOS e Android. Quem usa os planos Free e Go recebe a variante GPT-Live-1.2 Quip, sem o vídeo nativo. A OpenAI ainda lançou 15 vozes novas e liberou o modelo para desenvolvedores via API, com testes em organizações como o Be My Eyes, aplicativo de assistência visual para pessoas cegas e com baixa visão.",
+    "O lançamento coloca a OpenAI de frente com o Gemini Live, do Google, que também vem ganhando recursos de ação em tempo real. A própria empresa reconhece limites: o vídeo pode perder movimentos rápidos e ler mal textos pequenos. Testou por aí? Conta nos comentários o que você mostrou para o ChatGPT."
+  ],
+  "publishedAt": "2026-12-19T08:08:00-03:00",
+  "slug": "gpt-live-1-2-openai-video-ao-vivo-chatgpt",
+  "sources": [
+    {
+      "nome": "TechCrunch — OpenAI adiciona conversa por vídeo ao vivo ao ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+  ],
+  "subtitle": "Novo modelo de voz vira padrão nos planos pagos, com vídeo ao vivo e compartilhamento de tela no celular; versão Quip chega aos planos gratuitos",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT-Live-1.2",
+    "inteligência artificial",
+    "tecnologia"
+  ],
+  "title": "ChatGPT agora enxerga: OpenAI lança o GPT-Live-1.2, que ouve, fala e vê pela câmera ao mesmo tempo"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "A Buzzsprout lançou o Podcast Playback 2026, retrospectiva que transforma o ano do seu podcast em cartões compartilháveis. Outras hospedagens, como RSS.com e Ausha, lançaram as suas na mesma semana.",
+  "imageAlt": "Arte oficial do Buzzsprout Playback 2026, com cartões de retrospectiva de podcast ao redor do logo",
+  "imageSlug": "buzzsprout-playback-2026-retrospectiva-podcast",
+  "isRumor": false,
+  "paragraphs": [
+    "Dezembro é o mês da retrospectiva — e agora quem faz podcast também tem a sua. Nesta sexta-feira (18), a Buzzsprout, uma das maiores plataformas de hospedagem de podcasts, lançou o Podcast Playback 2026: uma retrospectiva dentro do aplicativo que resume o ano do seu programa em cartões feitos para compartilhar com a audiência.",
+    "Os cartões mostram os episódios mais populares de 2026, de onde os ouvintes acompanharam o programa, o lugar mais distante que o podcast alcançou, a sequência de meses publicando, quantos países e cidades ouviram você, o primeiro download do ano e o mês mais forte. Tem até um cartão que separa quantos downloads de episódios em vídeo foram assistidos e quantos foram só ouvidos — sinal de como o podcast em vídeo virou parte do jogo.",
+    "A Buzzsprout não está sozinha: na mesma semana, a RSS.com lançou o Rewind, a Ausha soltou o Replay e o Spotify for Creators já tinha liberado o Wrapped dele no começo do mês. Para incentivar o compartilhamento, a Buzzsprout ainda sorteia um crédito de US$ 50 por dia, até 27 de dezembro, entre quem postar um momento do Playback nas redes sociais com a hashtag da campanha.",
+    "Para quem produz de forma independente, a graça vai além da vaidade: é um material pronto para agradecer a audiência, mostrar crescimento para possíveis patrocinadores e planejar 2027 com números na mão. Você já viu a retrospectiva do seu podcast favorito? Conta nos comentários qual foi o episódio que mais te pegou neste ano."
+  ],
+  "publishedAt": "2026-12-19T08:07:00-03:00",
+  "slug": "buzzsprout-playback-2026-retrospectiva-podcast",
+  "sources": [
+    {
+      "nome": "Buzzsprout — anúncio oficial do Podcast Playback 2026",
+      "url": "https://www.buzzsprout.com/new/147-look-back-at-your-year-in-podcasting"
+    },
+    {
+      "nome": "Podnews — hospedagens de podcast lançam retrospectivas do ano",
+      "url": "https://podnews.net/update/wrapup-stats-26"
+    },
+    {
+      "nome": "PodSubs — Buzzsprout lança o Playback 2026 com cartões compartilháveis",
+      "url": "https://podsubs.com/podcast-news/buzzsprout-podcast-playback-2026-year-in-podcasting"
+    }
+  ],
+  "subtitle": "Ferramenta mostra episódios mais ouvidos, cidades e países alcançados e o ouvinte mais distante; RSS.com, Ausha e Spotify também entraram na onda",
+  "tags": [
+    "podcast",
+    "Buzzsprout",
+    "Playback 2026",
+    "retrospectiva",
+    "Spotify"
+  ],
+  "title": "Retrospectiva para quem faz podcast: Buzzsprout lança o Playback 2026 com os números do seu ano em cartões compartilháveis"
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "curiosidades-jujutsu-kaisen-8-fatos",
+  "imageSlug": "curiosidades-jujutsu-kaisen-8-fatos",
+  "imageAlt": "Yuji Itadori ferido e em posição de luta em arte de divulgação de Jujutsu Kaisen",
+  "title": "8 fatos que você não sabia sobre Jujutsu Kaisen",
+  "subtitle": "Do nome inventado por Gege Akutami ao Sukuna de uma crônica de 720: os bastidores por trás do fenômeno das maldições",
+  "excerpt": "Jujutsu Kaisen nasceu de uma história curta, virou um dos mangás mais vendidos de todos os tempos e esconde referências que vão de Bleach a uma lenda japonesa de mais de 1.300 anos. Confira 8 fatos verificados sobre a obra de Gege Akutami.",
+  "paragraphs": [
+    "Poucas obras recentes cresceram tão rápido quanto Jujutsu Kaisen: em poucos anos, a história de Yuji Itadori, Satoru Gojo e Ryomen Sukuna saiu das páginas da Weekly Shonen Jump para dominar o anime, o cinema e as conversas dos fãs. Mas por trás das expansões de domínio existem bastidores bem curiosos — e alguns deles desmentem o que muita gente repete por aí. Separamos 8 fatos verificados sobre a criação, os personagens e os números da franquia.",
+    "1. O título é uma palavra inventada. Jujutsu junta os kanji de maldição e técnica, mas kaisen não existia como termo pronto: Gege Akutami combinou os kanji de girar/circular e batalha. A ideia é passar a sensação de um ciclo sem fim de conflito entre feiticeiros e as maldições nascidas das emoções negativas humanas — ou seja, o nome já resume o tema da obra.",
+    "2. A história começou pelo passado. Antes da série principal, Akutami publicou em 2017, na revista Jump GIGA, uma história curta de quatro capítulos protagonizada por Yuta Okkotsu, que depois foi reunida no volume Jujutsu Kaisen 0. Só em março de 2018 estreou o mangá principal na Weekly Shonen Jump, que terminou em setembro de 2024 com 271 capítulos e 30 volumes.",
+    "3. Ninguém sabe quem é Gege Akutami — e as influências são declaradas. Gege Akutami é um pseudônimo: o autor nunca revelou publicamente o nome real nem o rosto. Ele conta que virou mangaká depois de ler escondido, na revista do irmão mais velho, justamente a edição em que Bleach estreou, e resume a própria formação dizendo que Bleach, Hunter x Hunter e Neon Genesis Evangelion se empilharam até formar o autor que ele é.",
+    "4. Gojo não foi inspirado no Kakashi. Apesar da comparação constante com o sensei de Naruto, Akutami afirmou que o visual de Satoru Gojo veio de um personagem bem mais obscuro: o examinador de bandagens e venda nos olhos da segunda fase do Exame Chunin. O mais engraçado é que, ao perguntar sobre ele para Masashi Kishimoto, criador de Naruto, Akutami ouviu algo como: tinha um cara assim mesmo?",
+    "5. O nome do Yuji mistura um colega de escola com uma planta medicinal. Segundo o fanbook oficial, o nome Yuji foi emprestado de um colega de classe de Akutami, enquanto o sobrenome Itadori vem de uma planta usada na medicina tradicional japonesa para aliviar a dor. É um nome pensado para combinar com o coração do personagem: alguém que tenta tirar o sofrimento dos outros, mesmo carregando a pior maldição dentro de si.",
+    "6. Sukuna existia muito antes do mangá. Ryomen Sukuna aparece no Nihon Shoki, crônica oficial japonesa concluída em 720, descrito como um homem da província de Hida com duas faces, quatro braços e quatro pernas, que desafiava as ordens do imperador e foi morto por um enviado da corte. Nas tradições locais de Hida, porém, a mesma figura é lembrada como herói e fundador de templos — vilão para a capital, protetor para o povo da região.",
+    "7. O mangá passou de 150 milhões de cópias em circulação. A marca foi anunciada pela conta oficial da franquia em dezembro de 2025, contando edições digitais e o volume Jujutsu Kaisen 0. O detalhe impressionante é a velocidade: em setembro de 2024, quando a série terminou, eram 100 milhões — ou seja, foram cerca de 50 milhões a mais em pouco mais de um ano, já com o mangá encerrado.",
+    "8. O filme Jujutsu Kaisen 0 virou um fenômeno de bilheteria. Lançado no Japão em dezembro de 2021, o longa protagonizado por Yuta Okkotsu vendeu mais de 20,5 milhões de ingressos e arrecadou mais de 26,5 bilhões de ienes no mundo todo, cerca de 191 milhões de dólares na época. Com isso, ele entrou para o grupo das maiores bilheterias de um filme de anime na história, à frente de sucessos como O Tempo com Você.",
+    "E aí, qual desses fatos mais te surpreendeu: o Gojo que não veio do Kakashi, o Sukuna de 1.300 anos ou os 150 milhões de cópias? Conta pra gente nos comentários da matéria — e aproveita para dizer qual outro anime ou mangá merece a próxima lista de curiosidades do CTRL+ALT+NERD."
+  ],
+  "tags": [
+    "Jujutsu Kaisen",
+    "Gege Akutami",
+    "Yuji Itadori",
+    "Satoru Gojo",
+    "Ryomen Sukuna",
+    "Yuta Okkotsu",
+    "Jujutsu Kaisen 0",
+    "MAPPA",
+    "mangá",
+    "anime",
+    "Curiosidades"
+  ],
+  "sources": [
+    {
+      "nome": "Encyclopaedia Britannica — Jujutsu Kaisen",
+      "url": "https://www.britannica.com/topic/Jujutsu-Kaisen"
+    },
+    {
+      "nome": "Anime News Network — mangá passa de 150 milhões de cópias",
+      "url": "https://www.animenewsnetwork.com/news/2026-01-03/jujutsu-kaisen-manga-franchise-surpasses-150-million-copies-in-circulation-worldwide/.232721"
+    },
+    {
+      "nome": "Oricon — 150 milhões de cópias em circulação no mundo",
+      "url": "https://us.oricon-group.com/news/7238/"
+    },
+    {
+      "nome": "Anime News Network — bilheteria mundial de Jujutsu Kaisen 0",
+      "url": "https://www.animenewsnetwork.com/news/2022-11-24/jujutsu-kaisen-0-tops-weathering-with-you-as-6th-biggest-anime-film-of-all-time-globally/.192238"
+    },
+    {
+      "nome": "ComicBook.com — visual do Gojo veio de Naruto, mas não do Kakashi",
+      "url": "https://comicbook.com/anime/news/jujutsu-kaisen-anime-naruto-gojo/"
+    },
+    {
+      "nome": "CBR — fatos sobre Gege Akutami e a origem do nome de Yuji Itadori",
+      "url": "https://www.cbr.com/gege-akutami-jjk-creator-fun-facts-trivia/"
+    },
+    {
+      "nome": "ABEMA Times — quem é Gege Akutami e suas influências",
+      "url": "https://times.abema.tv/en/articles/-/10176991"
+    },
+    {
+      "nome": "Wikipedia — Ryomen Sukuna e a figura do Nihon Shoki",
+      "url": "https://en.wikipedia.org/wiki/Ryomen_Sukuna"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-19T07:50:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "jujutsu-kaisen-fato-1",
+      "caption": "O logo de Jujutsu Kaisen em kanji, com os caracteres que formam o título criado por Gege Akutami"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "jujutsu-kaisen-fato-2",
+      "caption": "Yuta Okkotsu, protagonista da história curta de 2017 que depois virou Jujutsu Kaisen 0"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "jujutsu-kaisen-fato-3",
+      "caption": "A abertura da 1ª temporada do anime, com o logo da obra sobre a cidade iluminada pelas maldições"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "jujutsu-kaisen-fato-4",
+      "caption": "Satoru Gojo jovem, de óculos escuros, no arco do passado da 2ª temporada"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "jujutsu-kaisen-fato-5",
+      "caption": "Yuji Itadori, cujo nome mistura um colega de classe do autor com uma planta medicinal"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "jujutsu-kaisen-fato-6",
+      "caption": "Ryomen Sukuna, o Rei das Maldições, inspirado na figura de duas faces do Nihon Shoki"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "jujutsu-kaisen-fato-7",
+      "caption": "Arte oficial anunciando os 150 milhões de cópias do mangá em circulação no mundo, ao lado da capa do volume 30"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "jujutsu-kaisen-fato-8",
+      "caption": "Arte de divulgação do filme Jujutsu Kaisen 0, um dos maiores sucessos de bilheteria de um anime no cinema"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan voltam para a despedida da trilogia, que estreia no Brasil em 7 de janeiro de 2027.",
   "imageAlt": "Quarteto de Jumanji: Mundo Real em arte do trailer final oficial da Sony Pictures",
   "imageSlug": "jumanji-mundo-real-trailer-final-jogo-mundo-real",

@@ -25,8 +25,25 @@ import { COVER_IMAGES_84 } from "@/lib/cover-images-84";
 import { COVER_IMAGES_85 } from "@/lib/cover-images-85";
 import { COVER_IMAGES_86 } from "@/lib/cover-images-86";
 import { COVER_IMAGES_87 } from "@/lib/cover-images-87";
+import { COVER_IMAGES_88 } from "@/lib/cover-images-88";
+import { COVER_IMAGES_89 } from "@/lib/cover-images-89";
+import { COVER_IMAGES_90 } from "@/lib/cover-images-90";
+import { COVER_IMAGES_91 } from "@/lib/cover-images-91";
+import { COVER_IMAGES_92 } from "@/lib/cover-images-92";
+import { COVER_IMAGES_93 } from "@/lib/cover-images-93";
+import { COVER_IMAGES_94 } from "@/lib/cover-images-94";
+import { COVER_IMAGES_95 } from "@/lib/cover-images-95";
+import { COVER_IMAGES_96 } from "@/lib/cover-images-96";
+import { COVER_IMAGES_97 } from "@/lib/cover-images-97";
+import { COVER_IMAGES_98 } from "@/lib/cover-images-98";
+import { COVER_IMAGES_99 } from "@/lib/cover-images-99";
+import { COVER_IMAGES_100 } from "@/lib/cover-images-100";
+import { COVER_IMAGES_101 } from "@/lib/cover-images-101";
+import { COVER_IMAGES_102 } from "@/lib/cover-images-102";
+import { COVER_IMAGES_103 } from "@/lib/cover-images-103";
+import { COVER_IMAGES_104 } from "@/lib/cover-images-104";
 
-const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_79, ...COVER_IMAGES_80, ...COVER_IMAGES_81, ...COVER_IMAGES_82, ...COVER_IMAGES_83, ...COVER_IMAGES_84, ...COVER_IMAGES_85, ...COVER_IMAGES_86, ...COVER_IMAGES_87 };
+const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_79, ...COVER_IMAGES_80, ...COVER_IMAGES_81, ...COVER_IMAGES_82, ...COVER_IMAGES_83, ...COVER_IMAGES_84, ...COVER_IMAGES_85, ...COVER_IMAGES_86, ...COVER_IMAGES_87, ...COVER_IMAGES_88, ...COVER_IMAGES_89, ...COVER_IMAGES_90, ...COVER_IMAGES_91, ...COVER_IMAGES_92, ...COVER_IMAGES_93, ...COVER_IMAGES_94, ...COVER_IMAGES_95, ...COVER_IMAGES_96, ...COVER_IMAGES_97, ...COVER_IMAGES_98, ...COVER_IMAGES_99, ...COVER_IMAGES_100, ...COVER_IMAGES_101, ...COVER_IMAGES_102, ...COVER_IMAGES_103, ...COVER_IMAGES_104 };
 
 export async function GET(
   request: Request,
