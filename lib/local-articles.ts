@@ -86,6 +86,302 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "Xbox e Skydance anunciaram o primeiro filme de Halo e uma série de TV de Warcraft com Jonathan Nolan, Lisa Joy e Athena Wickham, da Kilter Films, como produtores executivos.",
+  "imageAlt": "Master Chief em arte de divulgação de Halo, com a armadura verde e o visor dourado",
+  "imageSlug": "halo-filme-xbox-skydance-warcraft-serie",
+  "isRumor": false,
+  "paragraphs": [
+    "Depois de 25 anos de jogos e uma série de TV, Halo finalmente vai para a tela grande. O Xbox anunciou nesta sexta-feira (18) a expansão da parceria com a Skydance para desenvolver o primeiro longa-metragem da franquia. No mesmo acordo, Warcraft faz o caminho inverso: depois do filme de 2016, o universo da Blizzard vai virar série de televisão.",
+    "A série de Warcraft já nasce com nomes pesados nos bastidores: Jonathan Nolan, Lisa Joy e Athena Wickham, da Kilter Films — a mesma equipe por trás da adaptação de Fallout — serão os produtores executivos. Segundo o Xbox, a ideia é construir sobre a história extensa da franquia criando uma porta de entrada acessível para quem nunca jogou.",
+    "Já o filme de Halo ainda está no comecinho. O estúdio diz que vai trabalhar junto da equipe criativa da franquia e se inspirar no universo rico dos jogos, mas elenco, direção, roteiro e data de estreia serão anunciados só mais adiante. O mesmo vale para a série de Warcraft, que ainda não tem canal ou streaming definido.",
+    "O acordo amplia uma lista que já tinha data: a sequência de Um Filme Minecraft chega em 23 de julho de 2027 e Call of Duty: Modern Warfare, dirigido por Peter Berg com roteiro de Taylor Sheridan, em 30 de junho de 2028. Conta nos comentários: você prefere ver o Master Chief no cinema ou queria uma terceira temporada da série?"
+  ],
+  "publishedAt": "2026-12-19T20:14:00-03:00",
+  "slug": "halo-filme-xbox-skydance-warcraft-serie",
+  "sources": [
+    {
+      "nome": "Xbox Wire — Halo vira filme e Warcraft, série, na parceria com a Skydance",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+    },
+    {
+      "nome": "TheWrap — Skydance e Xbox expandem parceria para filme de Halo e série de Warcraft",
+      "url": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+    }
+  ],
+  "subtitle": "Xbox e Skydance expandem a parceria: Halo ganha longa-metragem e Warcraft, série com a equipe de Fallout na produção executiva",
+  "tags": [
+    "Halo",
+    "Warcraft",
+    "Xbox",
+    "Skydance",
+    "Master Chief",
+    "adaptação de game"
+  ],
+  "title": "Halo vai virar filme pela primeira vez — e Warcraft troca o cinema por uma série de TV"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A Netflix cancelou Leanne após duas temporadas, menos de quatro meses depois da estreia da segunda. A Warner Bros. TV tenta transferir a comédia para a CBS, mas o contrato com a Netflix trava a mudança.",
+  "imageAlt": "Leanne Morgan e Kristen Johnston em cena da segunda temporada de Leanne, da Netflix",
+  "imageSlug": "leanne-cancelada-netflix-cbs-resgate",
+  "isRumor": false,
+  "paragraphs": [
+    "Leanne não volta para uma terceira temporada na Netflix. O cancelamento da comédia estrelada por Leanne Morgan e cocriada por Chuck Lorre foi noticiado na sexta-feira (18), menos de quatro meses depois de a segunda temporada estrear, em 27 de agosto. No total, a série soma 26 episódios: 16 na primeira temporada, lançada em julho de 2025, e 10 na segunda.",
+    "Os números ajudam a explicar a decisão. A segunda temporada passou só uma semana no Top 10 global de séries em inglês da Netflix, na 9ª posição com 2,1 milhões de visualizações, bem abaixo do desempenho da estreia. Para uma plataforma que decide rápido, foi pouco.",
+    "Mas a história pode não ter acabado. A Warner Bros. Television, estúdio da série, está tentando transferir Leanne para a CBS — rede onde Lorre construiu boa parte da carreira, de The Big Bang Theory a Georgie & Mandy — e a emissora teria interesse. O problema é o contrato: o acordo padrão da Netflix mantém exclusividade sobre as temporadas produzidas por anos e impede novas temporadas em outro lugar por um bom tempo. As conversas para liberar a série mais cedo já começaram, mas qualquer acordo ainda está longe.",
+    "Enquanto isso, as duas temporadas continuam no catálogo da Netflix. Se o resgate sair, será um caso raro de comédia do streaming migrando para a TV aberta — caminho que Um Dia de Cada Vez fez ao ir para o canal Pop depois do cancelamento. Você assistia a Leanne? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-19T20:13:00-03:00",
+  "slug": "leanne-cancelada-netflix-cbs-resgate",
+  "sources": [
+    {
+      "nome": "TheWrap — Leanne é cancelada na Netflix e pode ir para a CBS",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/leanne-canceled-netflix-eyed-for-move-to-cbs/"
+    },
+    {
+      "nome": "TV Insider — Leanne cancelada após duas temporadas, com possível mudança para a CBS",
+      "url": "https://www.tvinsider.com/1344670/leanne-canceled-netflix-potential-move-cbs/"
+    }
+  ],
+  "subtitle": "Sitcom de Leanne Morgan e Chuck Lorre não terá 3ª temporada no streaming, mas o estúdio tenta levar a série para a TV aberta americana",
+  "tags": [
+    "Leanne",
+    "Netflix",
+    "CBS",
+    "Chuck Lorre",
+    "Leanne Morgan",
+    "cancelamento"
+  ],
+  "title": "Leanne é cancelada pela Netflix após duas temporadas — e a CBS pode resgatar a comédia"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "1000xRESIST, aventura narrativa de ficção científica do estúdio sunset visitor, está grátis na Epic Games Store até domingo (20), às 13h de Brasília.",
+  "imageAlt": "Arte de 1000xRESIST com a protagonista Watcher de cabelo roxo e óculos",
+  "imageSlug": "1000xresist-gratis-epic-games-ate-domingo",
+  "isRumor": false,
+  "paragraphs": [
+    "Corre que é relâmpago: 1000xRESIST entrou de graça neste sábado (19) na Epic Games Store, como o quarto jogo misterioso da promoção de fim de ano da loja. O resgate fecha neste domingo (20), às 13h no horário de Brasília, quando o próximo título misterioso assume o lugar. Quem pegar dentro do prazo fica com o jogo na biblioteca para sempre, mesmo sem baixar agora. Fora da oferta, ele custa R$ 52,99.",
+    "O jogo é a estreia do estúdio independente sunset visitor, de Vancouver, publicado pela Fellow Traveller, e foi um dos indies mais elogiados de 2024: venceu um Peabody Award, prêmio raríssimo para um game, soma 86 de média no Metacritic e recebeu quatro indicações no D.I.C.E. Awards, incluindo Jogo de Aventura do Ano.",
+    "A premissa mistura ficção científica e drama familiar. Mil anos no futuro, uma doença trazida por alienígenas quase extinguiu a humanidade, e os sobreviventes vivem no subsolo. Você é Watcher, uma clone a serviço da ALLMOTHER, a figura quase divina dessa sociedade — até descobrir um segredo que coloca tudo em dúvida. São mais de 10 horas de campanha, com exploração em terceira pessoa, trechos de romance visual e idas e vindas pelas memórias da ALLMOTHER. A versão da Epic é para PC com Windows e tem legendas em português do Brasil.",
+    "Para resgatar, basta entrar na conta da Epic pelo site ou pelo launcher, abrir a página do jogo, selecionar Obter e confirmar o pedido zerado — sem precisar de cartão. Depois é só conferir se ele entrou na biblioteca. Já pegou o seu? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-19T20:12:00-03:00",
+  "slug": "1000xresist-gratis-epic-games-ate-domingo",
+  "sources": [
+    {
+      "nome": "TudoCelular — Epic Games Store libera o quarto jogo grátis misterioso",
+      "url": "https://www.tudocelular.com/jogos/noticias/n270002/epic-games-store-jogo-gratis-19122026.html"
+    },
+    {
+      "nome": "GameTimes — 1000xRESIST grátis na Epic Games até domingo às 13h",
+      "url": "https://gametimes.com.br/1000xresist-gratis-epic-games-ate-20-dezembro/"
+    }
+  ],
+  "subtitle": "Aventura de ficção científica premiada é o quarto jogo misterioso da promoção de fim de ano; resgatou, fica na biblioteca para sempre",
+  "tags": [
+    "1000xRESIST",
+    "Epic Games Store",
+    "jogo grátis",
+    "PC",
+    "indie",
+    "ficção científica"
+  ],
+  "title": "1000xRESIST está grátis na Epic Games — mas só até este domingo, às 13h"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Masashi Kishimoto anunciou na Jump Festa 2027 que Naruto: Shadow Rising será serializado semanalmente na Weekly Shonen Jump em 2027, por cerca de seis meses.",
+  "imageAlt": "Esboços de Sasuke, Naruto e Sakura adultos na arte de anúncio de Naruto: Shadow Rising",
+  "imageSlug": "naruto-shadow-rising-kishimoto-manga-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Doze anos depois do fim da serialização original, Masashi Kishimoto vai voltar a escrever e desenhar Naruto semanalmente. Neste sábado (19), no palco da franquia na Jump Festa 2027, foi confirmado que Naruto: Shadow Rising estreia em 2027 na Weekly Shonen Jump, como série curta de cerca de seis meses. O vídeo oficial de anúncio você assiste aqui na matéria.",
+    "A história se passa num intervalo que o mangá original nunca mostrou: o período antes de Naruto se tornar Hokage, quando o Time 7 já está entrando na vida adulta. Sakura acabou de se tornar mãe, Sasuke dá um apelido novo a Naruto e o trio se reúne para uma nova jornada — uma história de estrada em que o grupo esbarra num segredo do Primeiro Hokage. Nas palavras de Kishimoto, é uma história de superação em que Naruto bate numa parede, e a última pessoa que ainda não o reconhecia finalmente o reconhece.",
+    "Shadow Rising faz parte do Project Rasengan, plano de expansão de Naruto e Boruto anunciado em outubro, que também inclui um crossover com Ninku, o card game da Bandai previsto para junho de 2027 e o lançamento mundial de Naruto Mobile, agora chamado Naruto: Ninja Duel.",
+    "Ainda não há data exata de estreia nem confirmação de publicação no Brasil. O mangá original de Kishimoto foi publicado de 1999 a 2014 e virou um dos maiores fenômenos dos quadrinhos japoneses. Conta nos comentários: você queria ver o Naruto adulto desenhado pelo próprio Kishimoto de novo?"
+  ],
+  "publishedAt": "2026-12-19T20:11:00-03:00",
+  "slug": "naruto-shadow-rising-kishimoto-manga-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — mangá Naruto Shadow Rising estreia em 2027 na Weekly Shonen Jump",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/masashi-kishimoto-naruto-shadow-rising-manga-debuts-in-2027-in-weekly-shonen-jump/.245003"
+    },
+    {
+      "nome": "Oricon — novo mangá de Naruto começa serialização semanal em 2027",
+      "url": "https://us.oricon-group.com/news/9659/"
+    },
+    {
+      "nome": "NARUTO / BORUTO Official Channel no YouTube — vídeo oficial do novo mangá",
+      "url": "https://www.youtube.com/watch?v=msjHeUBGItM"
+    }
+  ],
+  "subtitle": "Nova série curta reúne o Time 7 antes de Naruto virar Hokage, com Sakura recém-mãe e um segredo do Primeiro Hokage no caminho",
+  "tags": [
+    "Naruto",
+    "Naruto Shadow Rising",
+    "Masashi Kishimoto",
+    "mangá",
+    "Weekly Shonen Jump",
+    "Jump Festa 2027"
+  ],
+  "title": "Kishimoto volta a desenhar Naruto: Shadow Rising estreia em 2027 na Weekly Shonen Jump",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=msjHeUBGItM"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "O anime de Kagurabachi estreia no Japão em 3 de abril de 2027. O primeiro trailer oficial e o visual principal foram revelados na Jump Festa 2027, com Junichi Suwabe como Genichi Sojo.",
+  "imageAlt": "Chihiro Rokuhira de olhos vermelhos no primeiro trailer oficial de Kagurabachi",
+  "imageSlug": "kagurabachi-anime-trailer-estreia-abril-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "O anime de Kagurabachi finalmente tem data e trailer. Neste sábado (19), no palco principal da Jump Festa 2027, foi confirmado que a adaptação do mangá de Takeru Hokazono estreia no Japão em 3 de abril de 2027. O primeiro trailer oficial, que você assiste aqui na matéria, mostra Chihiro Rokuhira em ação com a Enten, sua katana encantada, e apresenta o primeiro grande vilão da história.",
+    "A novidade de elenco é de peso: Junichi Suwabe, a voz de Ryomen Sukuna em Jujutsu Kaisen, será Genichi Sojo, o traficante de armas que empunha uma das katanas encantadas roubadas e cruza o caminho de Chihiro. O protagonista terá a voz de Taihi Kimura, vencedor do prêmio de melhor ator revelação no Seiyu Awards 2025.",
+    "A animação é do estúdio Cypic, do grupo CyberAgent, com direção de Tetsuya Takeuchi, design de personagens de Keigo Sasaki e música de Yutaka Yamada. Fora do Japão, a exibição será pela Crunchyroll, em parceria anunciada para a estreia de abril — ainda sem confirmação específica de dublagem brasileira.",
+    "Antes da estreia, um evento em 25 de março de 2027 vai exibir os dois primeiros episódios em 30 cinemas japoneses. Kagurabachi é um dos títulos mais comentados da nova geração da Weekly Shonen Jump, então a expectativa é alta. Conta nos comentários: o trailer fez jus ao mangá?"
+  ],
+  "publishedAt": "2026-12-19T20:10:00-03:00",
+  "slug": "kagurabachi-anime-trailer-estreia-abril-2027",
+  "sources": [
+    {
+      "nome": "PR Newswire — anime Kagurabachi estreia no Japão em 3 de abril de 2027",
+      "url": "https://www.prnewswire.com/news-releases/the-anime-kagurabachi--premieres-in-japan-on-april-3-2027-302972132.html"
+    },
+    {
+      "nome": "ComicBook.com — Kagurabachi confirma data e mostra o vilão no trailer",
+      "url": "https://comicbook.com/anime/news/kagurabachi-confirms-anime-release-date-with-first-look-at-its-biggest-villain-watch-new-trailer/"
+    },
+    {
+      "nome": "CyberAgent ANIME Global no YouTube — primeiro trailer oficial de Kagurabachi",
+      "url": "https://www.youtube.com/watch?v=WKxTx5WL7nA"
+    }
+  ],
+  "subtitle": "Anúncio na Jump Festa 2027 revela visual principal e Junichi Suwabe, voz do Sukuna, como o vilão Genichi Sojo",
+  "tags": [
+    "Kagurabachi",
+    "anime",
+    "Jump Festa 2027",
+    "Crunchyroll",
+    "Junichi Suwabe",
+    "trailer"
+  ],
+  "title": "Kagurabachi ganha primeiro trailer e data: anime estreia em 3 de abril de 2027",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=WKxTx5WL7nA"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O primeiro trailer de The Vanishing Tour mostra uma banda de rock assaltada e abandonada no deserto. O terror com Amber Benson, de Buffy, estreia em VOD em 26 de janeiro de 2027.",
+  "imageAlt": "Personagem mascarado sob luz vermelha em cena de The Vanishing Tour",
+  "imageSlug": "the-vanishing-tour-trailer-terror-amber-benson",
+  "isRumor": false,
+  "paragraphs": [
+    "Uma banda falida, um show desastroso e um assalto no meio do deserto: esse é o ponto de partida de The Vanishing Tour, terror que ganhou seu primeiro trailer nesta sexta-feira (18) com exclusividade da revista Rue Morgue — e que você assiste aqui na matéria. A Level 33 Entertainment adquiriu os direitos para os Estados Unidos e o Canadá e lança o filme em VOD no dia 26 de janeiro de 2027.",
+    "Na história, o grupo tenta uma última chance de redenção na estrada, mas é violentamente assaltado e deixado no meio de um deserto desolado. O refúgio que encontram, um complexo isolado, guarda um segredo bem mais assustador do que qualquer coisa lá fora.",
+    "Escrito e dirigido por Patrick Meaney, de House of Demons, o filme traz Mina Tobias, Ryan Lee, Nicolette Norgaard, Auden Wyle, Brendan Wayne e Amber Benson, a Tara de Buffy: A Caça-Vampiros, em seu primeiro papel de destaque nas telas desde 2019. Antes de fechar distribuição, o longa venceu o Grande Prêmio de Melhor Filme no Marina del Rey Film Festival e um prêmio no Sin City Horror Fest.",
+    "Ainda não há data ou plataforma confirmadas para o Brasil. Para quem curte terror independente com clima de filme de drive-in dos anos 1970 e 1980, vale ficar de olho. Conta nos comentários se o trailer te pegou."
+  ],
+  "publishedAt": "2026-12-19T20:09:00-03:00",
+  "slug": "the-vanishing-tour-trailer-terror-amber-benson",
+  "sources": [
+    {
+      "nome": "Rue Morgue — trailer exclusivo e data de estreia de The Vanishing Tour",
+      "url": "https://rue-morgue.com/exclusive-trailer-release-news-the-vanishing-tour-has-a-frightening-destination/"
+    },
+    {
+      "nome": "iHorror — trailer de The Vanishing Tour prende banda no deserto",
+      "url": "https://ihorror.com/the-vanishing-tour-trailer-patrick-meaney-level-33/"
+    },
+    {
+      "nome": "Rue Morgue Magazine no YouTube — trailer oficial de The Vanishing Tour",
+      "url": "https://www.youtube.com/watch?v=1gcAciAgWtk"
+    }
+  ],
+  "subtitle": "Filme de Patrick Meaney, premiado em festivais, chega ao VOD nos EUA e no Canadá em 26 de janeiro de 2027",
+  "tags": [
+    "The Vanishing Tour",
+    "terror",
+    "trailer",
+    "Amber Benson",
+    "Buffy",
+    "VOD"
+  ],
+  "title": "The Vanishing Tour: banda de rock fica presa no deserto no trailer do terror com Amber Benson",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=1gcAciAgWtk"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A Meta lançou o Muse Glimmer 1.5, modelo aberto de cerca de 30 bilhões de parâmetros sob licença Apache 2.0, feito para agentes e programação rodando localmente.",
+  "imageAlt": "Ilustração de um computador de mesa com gráficos e papéis saindo da tela, arte do Muse Glimmer 1.5",
+  "imageSlug": "meta-muse-glimmer-1-5-modelo-aberto-30b",
+  "isRumor": false,
+  "paragraphs": [
+    "A Meta entrou de vez na disputa dos modelos abertos. Na sexta-feira (18), a empresa liberou o Muse Glimmer 1.5, uma inteligência artificial de cerca de 30 bilhões de parâmetros com os pesos abertos sob a licença Apache 2.0 — ou seja, qualquer pessoa pode baixar, usar e até adaptar o modelo, inclusive comercialmente. Ele lê texto, imagens e vídeo e responde em texto.",
+    "O diferencial é onde ele roda: nada de nuvem. Segundo a Meta, as versões compactadas de 4 bits funcionam num Mac ou PC com uma única placa de vídeo comum, com 24 a 32 GB de memória, sem precisar de internet. É um modelo pensado para programar e agir como agente, executando tarefas em várias etapas com ferramentas — e a empresa ainda liberou um motor de inferência aberto para rodá-lo localmente.",
+    "Nos números divulgados pela própria Meta, o salto em relação à versão 1.0 é grande: 74,1 no teste de programação DeepSWE, contra 4,4 da versão anterior. Vale o aviso de sempre: são testes da própria empresa, no nível máximo de raciocínio do modelo, então o desempenho real pode variar. O contexto passa de 1 milhão de tokens, o que permite lidar com documentos e códigos bem longos de uma vez.",
+    "A Meta também faz um alerta no cartão do modelo: como os pesos são abertos, as proteções de segurança podem ser removidas por quem modificar o modelo, e os resultados de segurança valem só para a versão oficial lançada. Os arquivos estão disponíveis no Hugging Face. Você rodaria uma IA dessas no seu computador? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-19T20:08:00-03:00",
+  "slug": "meta-muse-glimmer-1-5-modelo-aberto-30b",
+  "sources": [
+    {
+      "nome": "On The Wire — Meta lança Muse Glimmer 1.5, modelo aberto de 30B",
+      "url": "https://onthewire.ai/article/meta-releases-muse-glimmer-1-5-a-30b-open-weights-model-it-says-runs-on-a-single"
+    },
+    {
+      "nome": "LLMs Ranked — Muse Glimmer 1.5, modelo aberto para agentes locais",
+      "url": "https://llmsranked.com/news/muse-glimmer-1-5-launch/"
+    }
+  ],
+  "subtitle": "Modelo com pesos abertos sob licença Apache 2.0 foi feito para programar e executar tarefas sem internet, numa placa de vídeo comum",
+  "tags": [
+    "Meta",
+    "Muse Glimmer 1.5",
+    "inteligência artificial",
+    "modelo aberto",
+    "Apache 2.0"
+  ],
+  "title": "Meta libera o Muse Glimmer 1.5: IA aberta de 30 bilhões de parâmetros que roda no seu PC"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O Spotify reformulou os arquivos locais: áudios pessoais enviados pelo menu Criar sincronizam entre celular, computador e TV e podem ser compartilhados com até 10 pessoas.",
+  "imageAlt": "Arte do Spotify com arquivos de áudio pessoais listados sobre fundo rosa e roxo",
+  "imageSlug": "spotify-arquivos-locais-sincroniza-compartilha",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem guarda demo, gravação de aula, nota de voz ou aquele episódio piloto de podcast no celular ganhou uma mãozinha do Spotify. A plataforma reformulou o recurso de arquivos locais: agora dá para enviar áudios pessoais direto pelo menu Criar, e eles sincronizam entre os aparelhos da conta — o que você sobe no celular aparece no computador e na TV, e sobrevive até à troca de telefone.",
+    "Antes, arquivo local ficava preso no aparelho onde foi adicionado. Agora os envios vão para uma coleção de arquivos locais na Sua Biblioteca e podem entrar em qualquer playlist, inclusive pública ou colaborativa. Mas com uma trava importante: tudo é privado por padrão, e mesmo numa playlist pública só enxerga o arquivo quem você autorizou. Dá para compartilhar com até 10 pessoas e revogar o acesso quando quiser.",
+    "O Spotify deixa claro que isso não é um caminho para lançar música: áudio importado não gera royalties, não pode ser monetizado e não aparece em busca, recomendações nem paradas — ou seja, não compete com os lançamentos dos artistas. Há limites de uso: 10 horas de áudio no plano gratuito e 100 horas no Premium. Quem já usava arquivos locais mantém os arquivos antigos, que não contam para o limite.",
+    "A novidade está chegando aos poucos, no celular e no computador, para ouvintes maiores de 18 anos dos planos gratuito e Premium em mercados selecionados — o Spotify ainda não listou quais. Se a opção Importar para Sua Biblioteca ainda não aparece no seu menu Criar, é porque a liberação não chegou à sua conta. Você usaria para guardar o quê? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-19T20:07:00-03:00",
+  "slug": "spotify-arquivos-locais-sincroniza-compartilha",
+  "sources": [
+    {
+      "nome": "TechCrunch — Spotify permite enviar e ouvir áudios próprios entre aparelhos",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+    },
+    {
+      "nome": "Android Authority — arquivos locais do Spotify agora sincronizam entre aparelhos",
+      "url": "https://mobile.androidauthority.com/spotify-local-files-cloud-share-rollout-3747731/"
+    }
+  ],
+  "subtitle": "Arquivos locais reformulados saem do menu Criar, ficam privados por padrão e não geram royalties nem entram nas paradas",
+  "tags": [
+    "Spotify",
+    "arquivos locais",
+    "áudio",
+    "podcast",
+    "streaming"
+  ],
+  "title": "Spotify agora sincroniza seus áudios pessoais entre aparelhos — e dá para compartilhar com até 10 pessoas"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "O novo filme de My Hero Academia foi anunciado neste sábado (19) na Jump Festa 2027, com história original de Kōhei Horikoshi, que assume como produtor executivo-chefe pela primeira vez na franquia.",
   "imageAlt": "Ilustração de Kōhei Horikoshi com Deku, Bakugo, Uraraka e Todoroki anunciando o novo filme de My Hero Academia",
   "imageSlug": "my-hero-academia-novo-filme-horikoshi-produtor-executivo",

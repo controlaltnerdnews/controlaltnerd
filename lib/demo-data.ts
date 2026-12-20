@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
   {
+    id: "launch-kagurabachi-anime",
+    slug: "kagurabachi-anime",
+    title: "Kagurabachi (anime)",
+    excerpt: "Adaptação do mangá de Takeru Hokazono estreia no Japão, com exibição internacional pela Crunchyroll.",
+    imageUrl: "/api/capas/kagurabachi-anime-trailer-estreia-abril-2027?v=20261219",
+    date: "2027-04-03T12:00:00-03:00",
+    type: "Anime",
+    platform: "TV japonesa / Crunchyroll",
+    category: "Animes",
+    articleSlug: "kagurabachi-anime-trailer-estreia-abril-2027",
+  },
+  {
+    id: "launch-the-vanishing-tour",
+    slug: "the-vanishing-tour",
+    title: "The Vanishing Tour",
+    excerpt: "Terror de Patrick Meaney com Amber Benson chega ao VOD nos Estados Unidos e no Canadá pela Level 33.",
+    imageUrl: "/api/capas/the-vanishing-tour-trailer-terror-amber-benson?v=20261219",
+    date: "2027-01-26T12:00:00-03:00",
+    type: "Filme",
+    platform: "VOD (EUA e Canadá)",
+    category: "Terror",
+    articleSlug: "the-vanishing-tour-trailer-terror-amber-benson",
+  },
+  {
     id: "launch-jessica-jones-alias-1",
     slug: "jessica-jones-alias-1",
     title: "Jessica Jones: Alias nº 1",

@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "halo-filme-xbox-skydance-warcraft-serie": { credit: "Imagem: arte de divulgação de Halo/Xbox via Critical Hits", alt: "Master Chief em arte de divulgação de Halo, com a armadura verde e o visor dourado" },
+  "leanne-cancelada-netflix-cbs-resgate": { credit: "Imagem: divulgação/Netflix via TheWrap", alt: "Leanne Morgan e Kristen Johnston em cena da segunda temporada de Leanne, da Netflix" },
+  "1000xresist-gratis-epic-games-ate-domingo": { credit: "Arte: divulgação/sunset visitor e Fellow Traveller via GameTimes", alt: "Arte de 1000xRESIST com a protagonista Watcher de cabelo roxo e óculos" },
+  "naruto-shadow-rising-kishimoto-manga-2027": { credit: "Arte: divulgação/Shueisha via ComicBook.com", alt: "Esboços de Sasuke, Naruto e Sakura adultos na arte de anúncio de Naruto: Shadow Rising" },
+  "kagurabachi-anime-trailer-estreia-abril-2027": { credit: "Imagem: thumbnail do primeiro trailer oficial/CyberAgent ANIME Global (YouTube)", alt: "Chihiro Rokuhira de olhos vermelhos no primeiro trailer oficial de Kagurabachi" },
+  "the-vanishing-tour-trailer-terror-amber-benson": { credit: "Imagem: divulgação/Level 33 Entertainment via Rue Morgue", alt: "Personagem mascarado sob luz vermelha em cena de The Vanishing Tour" },
+  "meta-muse-glimmer-1-5-modelo-aberto-30b": { credit: "Imagem: divulgação/Meta via On The Wire", alt: "Ilustração de um computador de mesa com gráficos e papéis saindo da tela, arte do Muse Glimmer 1.5" },
+  "spotify-arquivos-locais-sincroniza-compartilha": { credit: "Imagem: divulgação/Spotify via AlternativeTo", alt: "Arte do Spotify com arquivos de áudio pessoais listados sobre fundo rosa e roxo" },
   "my-hero-academia-novo-filme-horikoshi-produtor-executivo": { credit: "Ilustração: Kōhei Horikoshi/Shueisha, divulgada na Jump Festa 2027", alt: "Ilustração de Kōhei Horikoshi com Deku, Bakugo, Uraraka e Todoroki anunciando o novo filme de My Hero Academia" },
   "jujutsu-kaisen-4-temporada-outubro-2027-trailer": { credit: "Imagem: thumbnail do trailer oficial/TOHO animation (YouTube)", alt: "Cena do primeiro trailer da 4ª temporada de Jujutsu Kaisen, Jogo do Abate – Parte 2" },
   "calamities-kate-hudson-xerife-prime-video": { credit: "Foto: Emma McIntyre/Getty Images via TheWrap", alt: "Kate Hudson em evento em Los Angeles, em outubro de 2026" },
