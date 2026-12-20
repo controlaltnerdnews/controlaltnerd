@@ -1,4 +1,5 @@
 import { DEMO_LAUNCHES } from "./demo-data";
+import { dedupeLaunches } from "./launches";
 import { getPodcastEpisodes } from "./podcast";
 import { LOCAL_ARTICLES } from "./local-articles";
 import { CATEGORIES, stripHtml } from "./site";
@@ -224,8 +225,8 @@ export async function getRelatedArticles(article: Article, limit = 3): Promise<A
 
 export async function getLaunches(): Promise<Launch[]> {
   const items = await wpFetch<WpPost[]>(`/wp/v2/lancamentos?per_page=50&_embed=1&orderby=date&order=asc`);
-  if (!items?.length) return DEMO_LAUNCHES;
-  return items.map((item) => ({
+  if (!items?.length) return dedupeLaunches(DEMO_LAUNCHES);
+  return dedupeLaunches(items.map((item) => ({
     id: item.id,
     slug: item.slug,
     title: stripHtml(item.title.rendered),
@@ -234,7 +235,7 @@ export async function getLaunches(): Promise<Launch[]> {
     date: metaString(item.meta, "can_data_lancamento"),
     type: metaString(item.meta, "can_tipo"),
     platform: metaString(item.meta, "can_plataforma"),
-  }));
+  })));
 }
 
 export async function getEpisodes(): Promise<Episode[]> {

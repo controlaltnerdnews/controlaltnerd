@@ -43,6 +43,7 @@ export default function NewsletterBox() {
       <p className="mt-4 font-bold text-ink">
         Depois confirma no seu e-mail (olha o spam!) — sem confirmar, a newsletter não chega.
       </p>
+      <p className="mt-2 text-sm text-ink">Usamos seu e-mail só para enviar a newsletter (via Buttondown). <a href="/privacidade" className="font-bold underline">Política de privacidade</a></p>
     </section>
   );
 }

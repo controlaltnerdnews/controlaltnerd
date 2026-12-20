@@ -40,6 +40,7 @@ export default function NewsletterForm() {
       <p id="newsletter-feedback" className="mt-3 text-sm font-bold text-ink/80">
         A confirmação abre em uma nova aba e pode chegar um e-mail para você confirmar a inscrição.
       </p>
+      <p className="mt-2 text-sm text-ink/80">Usamos seu e-mail só para enviar a newsletter (via Buttondown). <a href="/privacidade" className="font-bold underline">Política de privacidade</a></p>
     </form>
   );
 }

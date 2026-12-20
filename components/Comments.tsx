@@ -135,7 +135,7 @@ export default function Comments({ slug }: { slug: string }) {
           {busy ? "Enviando…" : "Enviar comentário"}
         </button>
         <p className="mt-3 text-sm text-zinc-600">
-          Anti-spam + moderação: comentário com link ou palavra barrada fica aguardando aprovação da equipe.
+          Anti-spam + moderação: comentário com link ou palavra barrada fica aguardando aprovação da equipe. Nome e comentário ficam públicos na matéria. <a href="/privacidade" className="font-bold underline">Política de privacidade</a>
         </p>
       </form>
     </section>

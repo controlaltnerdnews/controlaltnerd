@@ -4,7 +4,7 @@ import { getArticles } from "@/lib/wordpress";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const articles = await getArticles(100);
-  const staticPages = ["", "/podcast", "/lancamentos", "/sobre", "/contato"].map((path) => ({
+  const staticPages = ["", "/podcast", "/lancamentos", "/sobre", "/contato", "/privacidade"].map((path) => ({
     url: `${SITE_URL}${path}`,
     changeFrequency: "daily" as const,
     priority: path === "" ? 1 : 0.8,

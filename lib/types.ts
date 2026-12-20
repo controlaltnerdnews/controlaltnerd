@@ -66,6 +66,10 @@ export interface Launch {
   excerpt: string;
   imageUrl?: string;
   date?: string;
+  /** Precisão real da data: dia, mês, estação, ano ou desconhecida. */
+  datePrecision?: "day" | "month" | "season" | "year" | "unknown";
+  /** Rótulo exibido para datas imprecisas (ex.: "Verão japonês de 2027"). */
+  dateLabel?: string;
   type?: string;
   platform?: string;
   category?: string;

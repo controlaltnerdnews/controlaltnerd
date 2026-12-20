@@ -75,6 +75,7 @@ export default function ContactForm() {
         <textarea id="contato-mensagem" name="message" required rows={6} className={inputClass} />
       </div>
       <input name="website" type="text" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <p className="text-sm text-zinc-600">Usamos nome, e-mail e mensagem só para responder você. <a href="/privacidade" className="font-bold underline">Política de privacidade</a></p>
       <button type="submit" disabled={state.status === "sending"} className="rounded-full bg-ink px-8 py-3 font-black uppercase text-brand disabled:opacity-60">
         {state.status === "sending" ? "Enviando..." : "Enviar mensagem"}
       </button>

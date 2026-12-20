@@ -17,13 +17,15 @@ import { useCallback, useEffect, useState } from "react";
  * Nenhum dado pessoal é enviado: só a chave da opção escolhida.
  */
 
-const POLL_ID = "enquete-20261215";
+// Enquete anterior (Vingadores x Duna) encerrada: os dois já estrearam
+// em 16-17/12/2026. Nova enquete só com estreias futuras (20/12/2026).
+const POLL_ID = "enquete-20261220";
 const NAMESPACE = "ctrlaltnerd.vercel.app";
 const STORAGE_KEY = `can-${POLL_ID}`;
 
 const OPTIONS = [
-  { id: "vingadores", label: "Vingadores: Doutor Destino" },
-  { id: "duna3", label: "Duna: Parte 3" },
+  { id: "harry-potter", label: "Série de Harry Potter (25/12)" },
+  { id: "emily-paris", label: "Emily em Paris: temporada final (24/12)" },
 ] as const;
 
 type OptionId = (typeof OPTIONS)[number]["id"];
@@ -51,18 +53,17 @@ export default function WeeklyPoll() {
   const [error, setError] = useState<string | null>(null);
 
   const loadCounts = useCallback(async () => {
-    const [vingadores, duna3] = await Promise.all([
-      fetchCount("get", "vingadores"),
-      fetchCount("get", "duna3"),
-    ]);
-    setCounts({ vingadores, duna3 });
+    const entries = await Promise.all(
+      OPTIONS.map(async (o) => [o.id, await fetchCount("get", o.id)] as const),
+    );
+    setCounts(Object.fromEntries(entries) as Counts);
   }, []);
 
   useEffect(() => {
     try {
       const saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === "vingadores" || saved === "duna3") {
-        setVotedFor(saved);
+      if (OPTIONS.some((o) => o.id === saved)) {
+        setVotedFor(saved as OptionId);
         loadCounts().catch(() =>
           setError("Seu voto já está registrado, mas o resultado não carregou agora. Tente de novo em instantes."),
         );
@@ -84,14 +85,11 @@ export default function WeeklyPoll() {
         // Voto contado mesmo sem conseguir salvar neste navegador.
       }
       setVotedFor(selected);
-      const otherId: OptionId = selected === "vingadores" ? "duna3" : "vingadores";
       try {
-        const other = await fetchCount("get", otherId);
-        setCounts(
-          selected === "vingadores"
-            ? { vingadores: mine, duna3: other }
-            : { vingadores: other, duna3: mine },
+        const entries = await Promise.all(
+          OPTIONS.map(async (o) => [o.id, o.id === selected ? mine : await fetchCount("get", o.id)] as const),
         );
+        setCounts(Object.fromEntries(entries) as Counts);
       } catch {
         setError("Voto registrado! O resultado completo não carregou agora — atualize a página em instantes.");
       }
@@ -102,7 +100,7 @@ export default function WeeklyPoll() {
     }
   }
 
-  const total = counts ? counts.vingadores + counts.duna3 : 0;
+  const total = counts ? OPTIONS.reduce((sum, o) => sum + (counts[o.id] ?? 0), 0) : 0;
 
   return (
     <section

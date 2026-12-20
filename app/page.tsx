@@ -8,6 +8,7 @@ import WeeklyPoll from "@/components/WeeklyPoll";
 import { CATEGORIES, formatDate, readingTimeLabel } from "@/lib/site";
 import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
+import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 
 // Destaque fixado a pedido de Lufe: a crítica do Bruno segue no hero
 // da home até sexta, 2026-12-18 às 12h (America/Sao_Paulo).
@@ -120,14 +121,14 @@ export default async function HomePage() {
           <section aria-label="Próximos lançamentos" className="rounded-3xl border-2 border-ink p-5">
             <SectionHeading title="Lançamentos" href="/lancamentos" />
             <ul className="space-y-4">
-              {launches.slice(0, 4).map((l) => (
+              {splitLaunches(launches).upcoming.slice(0, 4).map((l) => (
                 <li key={l.slug} className="border-b border-zinc-200 pb-3 last:border-0">
                   <p className="flex flex-wrap items-center gap-2 font-black leading-snug">
                     {l.articleSlug ? <Link href={`/noticia/${l.articleSlug}`} className="hover:underline">{l.title}</Link> : <span>{l.title}</span>}
                     {l.isDemo && <DemoBadge />}
                   </p>
                   <p className="mt-1 text-xs uppercase text-zinc-500">
-                    {[l.type, l.platform, l.date ? formatDate(l.date) : "Data a confirmar"].filter(Boolean).join(" · ")}
+                    {[l.type, l.platform, formatLaunchDate(l)].filter(Boolean).join(" · ")}
                   </p>
                 </li>
               ))}
