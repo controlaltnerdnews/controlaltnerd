@@ -85,6 +85,306 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "excerpt": "Estimativas apontam US$ 365 milhões nos EUA/Canadá e US$ 975 milhões no mundo na estreia de Vingadores: Doutor Destino, com US$ 27,5 milhões só no Brasil.",
+  "imageAlt": "Doutor Destino de capuz e máscara em imagem de divulgação de Vingadores: Doutor Destino",
+  "isRumor": false,
+  "paragraphs": [
+    "A Marvel voltou a parar o planeta. As estimativas deste domingo (20) apontam que Vingadores: Doutor Destino deve fechar o fim de semana de estreia com cerca de US$ 975 milhões no mundo todo — US$ 365 milhões nos Estados Unidos e Canadá e US$ 610 milhões no restante do planeta. Se os números se confirmarem, é a segunda maior abertura global da história, atrás apenas dos US$ 1,22 bilhão de Vingadores: Ultimato.",
+    "O recorde doméstico ainda está em disputa: a marca anterior, de Homem-Aranha: Um Novo Dia, fica entre US$ 357 milhões e US$ 360,9 milhões dependendo da fonte, e os números finais, divulgados na segunda-feira, é que vão decidir se Doutor Destino realmente quebrou o recorde. Por enquanto, o correto é tratar tudo como estimativa — projeção de domingo, não fato fechado.",
+    "Para o Brasil, o fim de semana já é histórico: foram US$ 27,5 milhões por aqui, e a estreia foi a maior de todos os tempos na América Latina, superando a de Ultimato, segundo o TheWrap. No total, os cinemas somaram cerca de US$ 465 milhões no fim de semana, o maior da história sem ajuste de inflação — com Duna: Parte Três fazendo US$ 78 milhões nos EUA e US$ 181 milhões no mundo.",
+    "Nem tudo é festa: o CinemaScore B e a nota 3/5 no PostTrak indicam um boca a boca mais morno que o dos Vingadores anteriores, o que pode pesar nas próximas semanas. Você já assistiu? Conta nos comentários, sem spoilers, se o filme merece esse tamanho todo."
+  ],
+  "publishedAt": "2026-12-20T15:47:00-03:00",
+  "slug": "vingadores-doutor-destino-bilheteria-estreia-975-milhoes",
+  "sources": [
+    {
+      "nome": "TheWrap — Doutor Destino mira US$ 975 milhões na estreia global",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    },
+    {
+      "nome": "JoBlo — Doutor Destino e Duna: Parte Três batem recorde de bilheteria",
+      "url": "https://www.joblo.com/avengers-doomsday-dune-3-box-office-record/"
+    }
+  ],
+  "subtitle": "Estimativas de domingo colocam o filme como a 2ª maior abertura global de todos os tempos, atrás só de Ultimato; recorde doméstico ainda depende dos números finais",
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel",
+    "bilheteria",
+    "Robert Downey Jr.",
+    "cinema"
+  ],
+  "title": "Vingadores: Doutor Destino mira US$ 975 milhões na estreia mundial — e o Brasil fez história",
+  "imageSlug": "vingadores-doutor-destino-bilheteria-estreia-975-milhoes"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "One Piece Film: God Valley estreia nos cinemas japoneses em 6 de agosto de 2027; o primeiro teaser oficial saiu neste domingo na Jump Festa 2027.",
+  "imageAlt": "Cartaz de One Piece Film: God Valley com Luffy de costas sob céu azul e a data 2027.8.6",
+  "isRumor": false,
+  "paragraphs": [
+    "O próximo filme de One Piece já tem nome, teaser e data. Neste domingo (20), no encerramento do palco da franquia na Jump Festa 2027, foi revelado One Piece Film: God Valley, que estreia nos cinemas japoneses em 6 de agosto de 2027. O primeiro teaser oficial, que você assiste aqui na matéria, veio junto com o anúncio.",
+    "É o quinto filme da linha “FILM” com Eiichiro Oda como produtor geral, com animação da Toei Animation. A história volta ao Incidente de God Valley, ocorrido 38 anos antes da trama principal, envolvendo os Piratas Rocks, os Piratas Roger, a Marinha e os nobres mundiais — um dos eventos mais misteriosos de toda a obra.",
+    "O teaser é feito de esboços e painéis do mangá, com Roger, Garp e Rocks, ainda sem designs finalizados nem elenco de voz revelado, e fecha com o jovem Roger de chapéu de palha. Oda afirmou que o mangá contou só o “contorno” do incidente e que o filme trará cenas novas. A estreia cai cinco anos depois de Film: Red, no ano dos 30 anos do mangá.",
+    "Ainda não há data internacional nem confirmação para o Brasil. Conta nos comentários: God Valley é o filme que você mais queria ver ou preferia uma aventura inédita dos Chapéus de Palha?"
+  ],
+  "publishedAt": "2026-12-20T15:46:00-03:00",
+  "slug": "one-piece-film-god-valley-teaser-agosto-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — One Piece Film: God Valley estreia em 6 de agosto de 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/one-piece-film-god-valley-opens-in-japan-on-august-6-2027/.245051"
+    },
+    {
+      "nome": "Polygon — One Piece Film: God Valley",
+      "url": "https://www.polygon.com/one-piece-film-god-valley/"
+    },
+    {
+      "nome": "ONE PIECE Official no YouTube — teaser oficial de God Valley",
+      "url": "https://www.youtube.com/watch?v=civowa4OAF8"
+    }
+  ],
+  "subtitle": "Anúncio fechou o palco de One Piece na Jump Festa 2027, com Eiichiro Oda como produtor geral e o Incidente de God Valley no centro da história",
+  "tags": [
+    "One Piece",
+    "God Valley",
+    "Jump Festa 2027",
+    "Eiichiro Oda",
+    "Toei Animation",
+    "anime"
+  ],
+  "title": "One Piece Film: God Valley ganha teaser e data: estreia em 6 de agosto de 2027 no Japão",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=civowa4OAF8",
+  "imageSlug": "one-piece-film-god-valley-teaser-agosto-2027"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "O teste gratuito de Call of Duty: Modern Warfare 4 vai até segunda-feira (21), às 15h de Brasília, com campanha, multiplayer e DMZ completo.",
+  "imageAlt": "Esquadrão em operação na floresta em imagem de divulgação de Call of Duty: Modern Warfare 4",
+  "isRumor": false,
+  "paragraphs": [
+    "Corre que é por tempo curtíssimo: Call of Duty: Modern Warfare 4 está com teste gratuito até esta segunda-feira (21), às 15h no horário de Brasília. Dá para jogar no PS5, Xbox Series X|S, PC e Nintendo Switch 2 — e o conteúdo liberado é bem generoso para um teste.",
+    "Na campanha, são as duas primeiras missões, “Mayhem” e “Out in the Cold”. No multiplayer, entra uma playlist selecionada com sete modos. E o modo DMZ está completo, incluindo Hajin e X01 — em Hajin, dá para escolher entre a opção Neutral, focada em PvE, e a Contested, com PvP. O trailer oficial do DMZ da 1ª temporada, do canal de Call of Duty, você assiste aqui na matéria.",
+    "As regras mudam por plataforma: no Xbox, o teste faz parte do Free Play Days For All e não exige Game Pass; no Switch 2, pede Nintendo Switch Online; e no PS5, o online exige PS Plus, segundo as listagens citadas pelas fontes.",
+    "Um ponto segue sem confirmação: a Activision não disse se o progresso do teste será transferido para o jogo completo. Mesmo assim, para conhecer o MW4 sem gastar nada, o fim de semana está aí. Vai testar em qual plataforma? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T15:45:00-03:00",
+  "slug": "call-of-duty-modern-warfare-4-gratis-ate-segunda",
+  "sources": [
+    {
+      "nome": "2nd Shift — teste gratuito de Modern Warfare 4",
+      "url": "https://www.2ndshift.gg/mw4-free-trial/"
+    },
+    {
+      "nome": "GameGeeks — como jogar o teste gratuito de Modern Warfare 4",
+      "url": "https://gamegeeks.net/news/modern-warfare-4-free-trial-how-to-play/"
+    },
+    {
+      "nome": "Call of Duty no YouTube — trailer oficial do DMZ da 1ª temporada",
+      "url": "https://www.youtube.com/watch?v=bIqyYMTN0aA"
+    }
+  ],
+  "subtitle": "Teste libera duas missões da campanha, multiplayer selecionado e o modo DMZ completo no PS5, Xbox Series, PC e Switch 2",
+  "tags": [
+    "Call of Duty",
+    "Modern Warfare 4",
+    "Activision",
+    "jogo grátis",
+    "DMZ",
+    "PS5",
+    "Xbox"
+  ],
+  "title": "Call of Duty: Modern Warfare 4 está grátis para testar — mas só até segunda, às 15h",
+  "youtubeAfterParagraph": 1,
+  "youtubeUrl": "https://www.youtube.com/watch?v=bIqyYMTN0aA",
+  "imageSlug": "call-of-duty-modern-warfare-4-gratis-ate-segunda"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Harry Potter: The Official Series Podcast teve trailer divulgado e vai acompanhar semanalmente a nova série da HBO, que estreia em 25 de dezembro.",
+  "imageAlt": "Arte do trailer de Harry Potter: The Official Series Podcast, com o logo da HBO Max e o H com raízes",
+  "isRumor": false,
+  "paragraphs": [
+    "A nova série de Harry Potter vai chegar acompanhada de um podcast oficial. Harry Potter: The Official Series Podcast teve o trailer divulgado nesta semana — você assiste aqui na matéria, direto do canal oficial da franquia — e promete acompanhar a exibição episódio a episódio.",
+    "A apresentação fica com Rhianna Dhillon, Law Sharma e Matt Edmondson. A proposta é publicar um episódio semanal após cada capítulo da série, com análises, entrevistas com elenco e equipe e material de bastidores da produção.",
+    "O podcast estará disponível na HBO Max e nas principais plataformas de podcast, segundo as fontes. A série estreia em 25 de dezembro, com dois episódios — mas atenção: essa é a data da série; o trailer do podcast já está no ar, e o ritmo dele é o de acompanhar a exibição semanal.",
+    "Para quem ouve o Ctrl+Alt+Nerd, o episódio 073 já debateu se a nova série vai fazer justiça aos livros. E você: vai ouvir o podcast oficial junto com a série? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T15:44:00-03:00",
+  "slug": "harry-potter-podcast-oficial-hbo-serie",
+  "sources": [
+    {
+      "nome": "Screen Rant — trailer do podcast oficial da série Harry Potter",
+      "url": "https://screenrant.com/hbo-harry-potter-the-official-series-podcast-trailer/"
+    },
+    {
+      "nome": "CBR — HBO confirma novidade de Harry Potter para a próxima semana",
+      "url": "https://www.cbr.com/hbo-confirms-new-harry-potter-release-next-week/"
+    },
+    {
+      "nome": "Harry Potter no YouTube — trailer do podcast oficial da série",
+      "url": "https://www.youtube.com/watch?v=sat39TUh8x8"
+    }
+  ],
+  "subtitle": "Trailer já está no ar; programa terá análises, entrevistas com elenco e equipe e bastidores após cada capítulo, na HBO Max e nas plataformas de podcast",
+  "tags": [
+    "Harry Potter",
+    "HBO",
+    "podcast",
+    "HBO Max",
+    "série"
+  ],
+  "title": "Harry Potter ganha podcast oficial da HBO para acompanhar a nova série episódio a episódio",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=sat39TUh8x8",
+  "imageSlug": "harry-potter-podcast-oficial-hbo-serie"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "O episódio final de Secret Service, minissérie de espionagem com Gemma Arterton, vai ao ar neste domingo (20) no MGM+ nos Estados Unidos.",
+  "imageAlt": "Gemma Arterton como Kate Henderson em foto de divulgação de Secret Service",
+  "isRumor": false,
+  "paragraphs": [
+    "Domingo de despedida para quem acompanha espionagem na TV: Secret Service exibe hoje (20) o episódio final da minissérie, às 20h no horário da costa leste dos Estados Unidos, no MGM+. A produção tem 5 episódios e estreou em 22 de novembro.",
+    "Gemma Arterton interpreta Kate Henderson, oficial sênior do MI6 em caça a um agente russo infiltrado, ao lado de Rafe Spall e Mark Stanley. A série adapta o romance de Tom Bradby, que neste domingo deu entrevista ao TV Insider junto com Arterton sobre a reviravolta final — sem spoilers por aqui, pode ficar tranquilo.",
+    "Apesar de existirem outros livros da série de Bradby, uma 2ª temporada não foi encomendada até este domingo. Também não há confirmação de exibição oficial no Brasil até o momento — se aparecer em algum streaming por aqui, a gente atualiza.",
+    "Você curte thriller de espionagem mais pé no chão, estilo MI6, ou prefere o exagero de James Bond? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T15:43:00-03:00",
+  "slug": "secret-service-final-minisserie-gemma-arterton",
+  "sources": [
+    {
+      "nome": "TV Insider — Gemma Arterton e Tom Bradby falam do final de Secret Service",
+      "url": "https://www.tvinsider.com/1344353/secret-service-finale-gemma-arterton-tom-bradby-exclusive/"
+    },
+    {
+      "nome": "Memorable TV — Secret Service, episódio 5 da 1ª temporada",
+      "url": "https://www.memorabletv.com/news/secret-service-season-1-episode-5/"
+    }
+  ],
+  "subtitle": "Thriller de 5 episódios do MGM+ encerra a caça de Kate Henderson ao agente russo; 2ª temporada e exibição no Brasil não foram confirmadas",
+  "tags": [
+    "Secret Service",
+    "Gemma Arterton",
+    "MGM+",
+    "espionagem",
+    "minissérie"
+  ],
+  "title": "Secret Service chega ao episódio final hoje: minissérie de espionagem com Gemma Arterton se despede",
+  "imageSlug": "secret-service-final-minisserie-gemma-arterton"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A OpenAI publicou uma prova formal ligada à conjectura de Birch e Swinnerton-Dyer; matemático do MIT confirmou a prova em Lean, mas não é a fórmula completa.",
+  "imageAlt": "Mão segurando o símbolo da OpenAI sobre tecido preto, em foto do Wikimedia Commons",
+  "isRumor": false,
+  "paragraphs": [
+    "A OpenAI publicou, na noite de sábado (19), um documento de quase 1.000 páginas acompanhado de uma prova formal em Lean sobre a conjectura de Birch e Swinnerton-Dyer — um dos sete Problemas do Milênio, cada um associado a um prêmio de US$ 1 milhão do Clay Mathematics Institute.",
+    "Segundo a Scientific American, Andrew Sutherland, matemático do MIT, confirmou de forma independente, já na madrugada de domingo, que a prova em Lean está correta. É um marco para o uso de IA em matemática de ponta: não é um palpite, é uma prova formal verificável por computador.",
+    "A ressalva importa: o resultado não demonstra a fórmula completa da conjectura, mas resolve o problema na formulação escrita pelo Clay Institute, ainda segundo a Scientific American. Ou seja, nada de afirmar que a OpenAI “ganhou o prêmio” — a história é grande o bastante sem exagero.",
+    "Se uma IA já encara um Problema do Milênio, o que vem a seguir para a ciência? Conta nos comentários o que você acha."
+  ],
+  "publishedAt": "2026-12-20T15:42:00-03:00",
+  "slug": "openai-prova-problema-matematico-1-milhao",
+  "sources": [
+    {
+      "nome": "Scientific American — OpenAI e o problema de US$ 1 milhão de Birch e Swinnerton-Dyer",
+      "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+    },
+    {
+      "nome": "UOL Tilt — OpenAI resolve problema matemático de US$ 1 milhão com IA",
+      "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/20/openai-resolve-problema-matematico-de-us-1-milhao-com-ia.ghtm"
+    }
+  ],
+  "subtitle": "Documento de quase 1.000 páginas e prova formal em Lean tratam da conjectura de Birch e Swinnerton-Dyer, um dos Problemas do Milênio",
+  "tags": [
+    "OpenAI",
+    "inteligência artificial",
+    "matemática",
+    "Problemas do Milênio"
+  ],
+  "title": "IA da OpenAI produz prova de problema matemático de US$ 1 milhão — com uma ressalva importante",
+  "imageSlug": "openai-prova-problema-matematico-1-milhao"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Everybody Wants to Kill Deadshot nº 1, Vixen nº 1 e Starfire nº 1 chegam às comic shops dos EUA em 28 de abril de 2027 pela DC Next Level.",
+  "imageAlt": "Capa de Everybody Wants to Kill Deadshot nº 1, arte de Otto Schmidt, com o Pistoleiro caindo em chamas",
+  "isRumor": false,
+  "paragraphs": [
+    "A DC reservou um dia inteiro para a linha Next Level: em 28 de abril de 2027 chegam às comic shops dos Estados Unidos três estreias de uma vez — Everybody Wants to Kill Deadshot nº 1, Vixen nº 1 e Starfire nº 1.",
+    "A série do Deadshot, o Pistoleiro, é de Gerry Duggan com arte de Otto Schmidt e deriva de Next Level: One Shot. Na trama, clones criados pela Cadmus Industrial e infectados por parasitas Starro colocam um alvo nas costas do mercenário — daí o título, “todo mundo quer matar o Deadshot”.",
+    "No mesmo dia, Vixen ganha série de Stephanie Williams e Khary Randolph, e Starfire, a Estelar, estreia com Alyssa Wong e Belén Ortega. É uma aposta clara da DC em dar palco próprio a personagens que costumam viver de participações em equipes.",
+    "Ainda não há anúncio de publicação no Brasil. Qual dos três você pegaria primeiro: Deadshot, Vixen ou Estelar? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T15:41:00-03:00",
+  "slug": "dc-deadshot-vixen-starfire-abril-2027",
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Everybody Wants to Kill Deadshot nº 1, de Duggan e Schmidt",
+      "url": "https://bleedingcool.com/comics/everybody-wants-to-kill-deadshot-1-by-gerry-duggan-otto-schmidt/"
+    },
+    {
+      "nome": "Power of Pop — Deadshot enfrenta caçada mortal em nova HQ",
+      "url": "https://www.powerofpop.com/deadshot-faces-a-deadly-manhunt-in-new-comic-from-gerry-duggan-and-otto-schmidt/"
+    }
+  ],
+  "subtitle": "Everybody Wants to Kill Deadshot, de Gerry Duggan e Otto Schmidt, lidera a leva da linha DC Next Level ao lado de Vixen e Starfire",
+  "tags": [
+    "DC Comics",
+    "Deadshot",
+    "Vixen",
+    "Starfire",
+    "Estelar",
+    "DC Next Level",
+    "quadrinhos"
+  ],
+  "title": "DC marca o mesmo dia para Deadshot, Vixen e Starfire: três estreias em 28 de abril de 2027",
+  "imageSlug": "dc-deadshot-vixen-starfire-abril-2027"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Marked, série de terror sobrenatural com 8 episódios de 30 minutos, estreou na Tubi neste fim de semana; o trailer oficial está na matéria.",
+  "imageAlt": "Rosto demoníaco de boca aberta e mão com corte no pôster de Marked, série de terror da Tubi",
+  "isRumor": false,
+  "paragraphs": [
+    "Terror novo para maratonar de graça: Marked estreou na Tubi neste fim de semana. A série roteirizada tem 8 episódios de 30 minutos, foi criada e dirigida pelo criador digital canadense Andreas Eskander, com produção da Eskape Studios, dentro do programa Tubi for Creators. O trailer oficial você assiste aqui na matéria.",
+    "Na história, Theo, Ivey e Nora fazem vídeos de terror na cidade de Ashgrove — até libertarem uma entidade ligada a desaparecimentos e à família de Nora. O elenco traz Josh Kemp, Marissa Harder e Anna Kuzmin.",
+    "Um detalhe curioso: as fontes divergem na data exata da estreia. Bloody Disgusting, The Futon Critic e o site oficial indicam 20 de dezembro, enquanto a descrição do trailer oficial no YouTube fala em 18 de dezembro. De um jeito ou de outro, a série já está no ar na plataforma.",
+    "A Tubi ainda não é um streaming comum no Brasil, mas vale ficar de olho: criadores de internet fazendo série de terror é uma tendência que só cresce. Você assistiria? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T15:40:00-03:00",
+  "slug": "marked-serie-terror-tubi-estreia",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — trailer de Marked, nova série da Tubi",
+      "url": "https://bloody-disgusting.com/news/3978636/marked-trailer-tubi-streaming-andreas-eskander/"
+    },
+    {
+      "nome": "The Futon Critic — trailer oficial de Marked",
+      "url": "http://www.thefutoncritic.com/video/2026/12/18/video-marked-official-trailer-tubi-presents-215410/20261218tubi01/"
+    },
+    {
+      "nome": "MARKED no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=5C40NcYGa8Q"
+    }
+  ],
+  "subtitle": "Série de 8 episódios de Andreas Eskander, do programa Tubi for Creators, já estreou neste fim de semana — trailer oficial você assiste aqui",
+  "tags": [
+    "Marked",
+    "Tubi",
+    "terror",
+    "série",
+    "Andreas Eskander"
+  ],
+  "title": "Marked: criadores de vídeos de terror libertam uma entidade em nova série da Tubi",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=5C40NcYGa8Q",
+  "imageSlug": "marked-serie-terror-tubi-estreia"
+},
+{
   "categorySlug": "animes",
   "excerpt": "Chainsaw Man – Assassins Arc será anime de TV, estreia no verão japonês de 2027 e ganhou o terceiro trailer oficial no Jump Festa 2027.",
   "imageAlt": "Personagem de cabelo escuro e olhos verdes em cena do trailer oficial de Chainsaw Man – Assassins Arc",

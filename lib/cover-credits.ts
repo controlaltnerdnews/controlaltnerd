@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "vingadores-doutor-destino-bilheteria-estreia-975-milhoes": { credit: "Imagem: divulgação/Marvel Studios via TheWrap", alt: "Doutor Destino de capuz e máscara em imagem de divulgação de Vingadores: Doutor Destino" },
+  "one-piece-film-god-valley-teaser-agosto-2027": { credit: "Arte: divulgação/© Eiichiro Oda, 2027 “One Piece” Production Committee, via Anime News Network", alt: "Cartaz de One Piece Film: God Valley com Luffy de costas sob céu azul e a data 2027.8.6" },
+  "call-of-duty-modern-warfare-4-gratis-ate-segunda": { credit: "Imagem: divulgação/Activision via Steam", alt: "Esquadrão em operação na floresta em imagem de divulgação de Call of Duty: Modern Warfare 4" },
+  "harry-potter-podcast-oficial-hbo-serie": { credit: "Imagem: thumbnail do trailer oficial/Harry Potter (YouTube)", alt: "Arte do trailer de Harry Potter: The Official Series Podcast, com o logo da HBO Max e o H com raízes" },
+  "secret-service-final-minisserie-gemma-arterton": { credit: "Foto: divulgação/Potboiler Productions e All3Media International via TV Insider", alt: "Gemma Arterton como Kate Henderson em foto de divulgação de Secret Service" },
+  "openai-prova-problema-matematico-1-milhao": { credit: "Foto: Wikimedia Commons", alt: "Mão segurando o símbolo da OpenAI sobre tecido preto, em foto do Wikimedia Commons" },
+  "dc-deadshot-vixen-starfire-abril-2027": { credit: "Capa: Otto Schmidt/DC Comics, divulgação via Bleeding Cool", alt: "Capa de Everybody Wants to Kill Deadshot nº 1, arte de Otto Schmidt, com o Pistoleiro caindo em chamas" },
+  "marked-serie-terror-tubi-estreia": { credit: "Pôster: divulgação/Tubi via Bloody Disgusting", alt: "Rosto demoníaco de boca aberta e mão com corte no pôster de Marked, série de terror da Tubi" },
   "chainsaw-man-assassins-arc-verao-2027-trailer": { credit: "Imagem: thumbnail do trailer oficial 3/MAPPA CHANNEL (YouTube)", alt: "Personagem de cabelo escuro e olhos verdes em cena do trailer oficial de Chainsaw Man – Assassins Arc" },
   "haikyu-vs-little-giant-filme-4-junho-2027-teaser": { credit: "Imagem: thumbnail do teaser oficial/TOHO animation (YouTube)", alt: "Hinata e Hoshiumi frente a frente no teaser oficial de Haikyu!! VS The Little Giant" },
   "bleach-dont-bleach-my-fist-manga-primavera-2027": { credit: "Arte: divulgação/Shueisha via Anime Corner", alt: "Ichigo e colegas de uniforme escolar na arte de anúncio de DON'T BLEACH MY FIST" },
