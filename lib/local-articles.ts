@@ -85,6 +85,389 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "animes",
+  "excerpt": "Chainsaw Man – Assassins Arc será anime de TV, estreia no verão japonês de 2027 e ganhou o terceiro trailer oficial no Jump Festa 2027.",
+  "imageAlt": "Personagem de cabelo escuro e olhos verdes em cena do trailer oficial de Chainsaw Man – Assassins Arc",
+  "imageSlug": "chainsaw-man-assassins-arc-verao-2027-trailer",
+  "isRumor": false,
+  "paragraphs": [
+    "Acabou o mistério: o próximo capítulo de Chainsaw Man não é outro filme. Neste domingo (20), no palco da franquia no Jump Festa 2027, a MAPPA confirmou que Chainsaw Man – Assassins Arc será uma série de TV e estreia no verão japonês de 2027. O terceiro trailer oficial, que você assiste aqui na matéria, veio junto com o anúncio.",
+    "A nova fase continua a história depois do filme do arco da Reze e adapta a saga dos assassinos internacionais: caçadores de vários países chegam ao Japão atrás do coração do Denji. Tatsuya Yoshihara, diretor do filme da Reze, volta ao comando na MAPPA, com Hiroshi Seko nos roteiros e Kensuke Ushio na música.",
+    "O elenco ganhou cinco nomes de peso: Yuma Uchida como Hirofumi Yoshida, o guarda-costas do Denji; Yu Kobayashi como Quanxi, a caçadora da China; Jin Urayama como o Papai Noel, o assassino da Alemanha; Ryotaro Okiayu como o Irmão Mais Velho, do trio americano; e Mamiko Noto como a Mestra. Kikunosuke Toya, Tomori Kusunoki, Shogo Sakata e Fairouz Ai retornam como Denji, Makima, Aki e Power.",
+    "Ainda não há data exata dentro do verão de 2027, número de episódios nem confirmação de streaming fora do Japão. A MAPPA terá um 2027 lotado: Chainsaw Man no verão e Jujutsu Kaisen em outubro. Conta nos comentários: você prefere o arco dos assassinos em série semanal ou queria outro filme?"
+  ],
+  "publishedAt": "2026-12-20T08:34:00-03:00",
+  "slug": "chainsaw-man-assassins-arc-verao-2027-trailer",
+  "sources": [
+    {
+      "nome": "Anime News Network — Assassins Arc revela estreia no verão de 2027 e novo elenco",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/chainsaw-man-assassins-arc-anime-reveals-summer-2027-debut-more-cast-in-teaser-trailer/.245035"
+    },
+    {
+      "nome": "Screen Rant — Chainsaw Man confirma 2ª temporada no verão de 2027",
+      "url": "https://screenrant.com/chainsaw-man-season-2-summer-2027-release-date-trailer/"
+    },
+    {
+      "nome": "MAPPA CHANNEL no YouTube — trailer oficial 3 de Assassins Arc",
+      "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
+    }
+  ],
+  "subtitle": "MAPPA confirma o formato no Jump Festa 2027, apresenta cinco vozes novas e coloca Quanxi e Papai Noel no encalço do Denji",
+  "tags": [
+    "Chainsaw Man",
+    "MAPPA",
+    "Jump Festa 2027",
+    "Assassins Arc",
+    "Denji",
+    "anime"
+  ],
+  "title": "Chainsaw Man volta como série de TV: Assassins Arc estreia no verão de 2027 e ganha trailer novo",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=FN42T38Ok4k"
+},
+{
+  "categorySlug": "filmes",
+  "excerpt": "Haikyu!! VS The Little Giant estreia nos cinemas japoneses em 4 de junho de 2027; o teaser oficial saiu neste domingo no Jump Festa 2027.",
+  "imageAlt": "Hinata e Hoshiumi frente a frente no teaser oficial de Haikyu!! VS The Little Giant",
+  "imageSlug": "haikyu-vs-little-giant-filme-4-junho-2027-teaser",
+  "isRumor": false,
+  "paragraphs": [
+    "O Karasuno já tem dia e hora para voltar à quadra. Neste domingo (20), no palco de Haikyu!! no Jump Festa 2027, foi revelado que Haikyu!! VS The Little Giant estreia nos cinemas japoneses em 4 de junho de 2027. O anúncio veio com o primeiro teaser feito de cenas definitivas do filme, que você assiste aqui na matéria.",
+    "É o segundo filme do projeto final do anime e continua direto de A Batalha do Lixão. Depois do Nekoma, o adversário é o Kamomedai, time de bloqueio sufocante liderado por Korai Hoshiumi — o outro Pequeno Gigante, rival espelhado do Hinata. O teaser coloca os dois frente a frente na rede e mostra a muralha do Kamomedai em ação.",
+    "Susumu Mitsunaka volta a dirigir e escrever, com animação da Production I.G e distribuição da Toho. Cinco vozes novas do Kamomedai foram anunciadas no palco. Junto do filme, um episódio especial de TV, Bakemono-tachi no Iku Tokoro, mostra Fukurodani contra Mujinazaka e também ganhou teaser e elenco novo.",
+    "Ainda não há data fora do Japão. Por aqui, A Batalha do Lixão chegou aos cinemas em 2024 pela Crunchyroll com a Sony e depois entrou no catálogo da Crunchyroll — caminho provável, mas não confirmado, para o novo filme. Quem leva essa: Hinata ou Hoshiumi? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:33:00-03:00",
+  "slug": "haikyu-vs-little-giant-filme-4-junho-2027-teaser",
+  "sources": [
+    {
+      "nome": "Anime News Network — filme de Haikyu!! revela estreia em 4 de junho e novo vídeo",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/2nd-haikyu-anime-sequel-film-new-video-reveals-june-4-opening/.245034"
+    },
+    {
+      "nome": "TOHO animation no YouTube — teaser oficial de VS The Little Giant",
+      "url": "https://www.youtube.com/watch?v=S3iBRgoDH9g"
+    }
+  ],
+  "subtitle": "Segundo filme do projeto final coloca o Karasuno contra o Kamomedai de Hoshiumi, com cenas prontas no primeiro teaser de verdade",
+  "tags": [
+    "Haikyu",
+    "Jump Festa 2027",
+    "Production I.G",
+    "Hinata",
+    "Hoshiumi",
+    "filme de anime"
+  ],
+  "title": "Haikyu!! VS The Little Giant ganha data e teaser: o filme estreia em 4 de junho de 2027 no Japão",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=S3iBRgoDH9g"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "DON'T BLEACH MY FIST, spin-off escolar oficial de Bleach, vira mangá na primavera de 2027 no Shonen Jump+, com supervisão de Tite Kubo.",
+  "imageAlt": "Ichigo e colegas de uniforme escolar na arte de anúncio de DON'T BLEACH MY FIST",
+  "imageSlug": "bleach-dont-bleach-my-fist-manga-primavera-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Bleach está de volta aos quadrinhos — de uniforme escolar. Neste domingo (20), no Jump Festa 2027, a Shueisha anunciou que DON'T BLEACH MY FIST, o spin-off oficial que reimagina Ichigo e os rivais como estudantes brigões, vai virar mangá. A serialização começa na primavera japonesa de 2027 no aplicativo Shonen Jump+.",
+    "A trajetória do projeto é das mais improváveis: nasceu como brincadeira de 1º de abril, com ilustrações dos personagens de uniforme, fez tanto sucesso que virou romance de Ryohgo Narita, autor de Baccano! e Durarara!!, e agora completa o ciclo como mangá. Quem desenha é Kento Matsuura, de Phantom Seer e Harukaze Mound, com Tite Kubo creditado como criador original e supervisor.",
+    "Na história, Ichigo é aluno do primeiro ano da Escola Gotei e tenta levar uma vida escolar tranquila, até lutadores da Academia Star Cross começarem a fechar o cerco contra ele. Um vídeo promocional e uma ilustração prévia acompanharam o anúncio no evento.",
+    "Ainda não há data exata nem confirmação de lançamento fora do Japão. O anúncio veio no embalo dos 25 anos do mangá original: a exposição BLEACH EX.II, com arte inédita de Kubo, abre em Tóquio em 17 de julho de 2027. Você leria Bleach em versão escola? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:32:00-03:00",
+  "slug": "bleach-dont-bleach-my-fist-manga-primavera-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — romance DON'T BLEACH MY FIST ganha mangá na primavera de 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/ryohgo-narita-dont-bleach-my-fist-novel-in-bleach-franchise-gets-manga-in-spring-2027/.245047"
+    },
+    {
+      "nome": "Anime Corner — spin-off escolar de Bleach ganha adaptação em mangá",
+      "url": "https://animecorner.me/bleach-high-school-spin-off-dont-bleach-my-fist-gets-manga-adaptation-in-spring-2027/"
+    }
+  ],
+  "subtitle": "Spin-off que nasceu como pegadinha de 1º de abril e virou romance agora ganha mangá com arte de Kento Matsuura e supervisão de Tite Kubo",
+  "tags": [
+    "Bleach",
+    "Tite Kubo",
+    "Shonen Jump+",
+    "Jump Festa 2027",
+    "mangá",
+    "Ichigo"
+  ],
+  "title": "Bleach vira mangá de escola: DON'T BLEACH MY FIST estreia na primavera de 2027 no Shonen Jump+"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Tagah chega a Avatar Legends: The Fighting Game no Patch 5.0, nesta segunda (21), e pode ser resgatado de graça até 27 de dezembro.",
+  "imageAlt": "Tagah em arte do trailer de revelação de Avatar Legends: The Fighting Game",
+  "imageSlug": "avatar-legends-tagah-gratis-21-27-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "Presente de Natal para quem joga Avatar Legends: The Fighting Game. O Patch 5.0 chega nesta segunda-feira (21) e adiciona Tagah ao elenco — e quem resgatar o personagem entre 21 e 27 de dezembro fica com ele para sempre, sem pagar nada. O trailer de revelação você assiste aqui na matéria.",
+    "Tagah é o antagonista de Avatar Aang: The Last Airbender, filme animado lançado neste ano, um dobrador de ar libertado depois de 5 mil anos. O pacote inclui o lutador, 10 cores alternativas, um HUD exclusivo e a voz do próprio Tagah como locutor das lutas. Depois da janela gratuita, ele vira DLC pago, então vale marcar na agenda.",
+    "O patch também traz conteúdo pago: o cenário Templo Jharana, inspirado no filme, e dois pacotes de skins de personagens de suporte, Winter Support e Baby Support, além de uma versão atualizada da Ilha do Templo do Ar.",
+    "Avatar Legends: The Fighting Game está disponível para PlayStation 5, Xbox Series X|S, PC, Nintendo Switch e Switch 2, com animação 2D desenhada à mão. Vai resgatar o Tagah na segunda ou deixar para a última hora? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:31:00-03:00",
+  "slug": "avatar-legends-tagah-gratis-21-27-dezembro",
+  "sources": [
+    {
+      "nome": "Nintendo Life — Avatar Legends ganha novo lutador de DLC",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter"
+    },
+    {
+      "nome": "The Sixth Axis — Tagah revelado como personagem grátis por tempo limitado",
+      "url": "https://www.thesixaxis.com/2026/12/20/tagah-revealed-for-avatar-legends-the-fighting-game-as-a-free-character/"
+    },
+    {
+      "nome": "AvatarFighters no YouTube — trailer oficial de revelação do Tagah",
+      "url": "https://www.youtube.com/watch?v=hF62IQPJxJQ"
+    }
+  ],
+  "subtitle": "Patch 5.0 chega nesta segunda com o vilão do filme do Aang, 10 cores, HUD próprio e voz de locutor do personagem",
+  "tags": [
+    "Avatar Legends",
+    "Tagah",
+    "jogo de luta",
+    "DLC grátis",
+    "Paramount Games",
+    "Patch 5.0"
+  ],
+  "title": "Avatar Legends libera Tagah de graça por uma semana: resgate de 21 a 27 de dezembro e fique com ele para sempre",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=hF62IQPJxJQ"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "O final da 4ª temporada de A Idade Dourada estreia neste domingo (20), às 22h de Brasília, na HBO Max e no canal HBO.",
+  "imageAlt": "George e Bertha Russell em foto de divulgação do episódio final da 4ª temporada de A Idade Dourada",
+  "imageSlug": "idade-dourada-final-4-temporada-hoje-hbo-max",
+  "isRumor": false,
+  "paragraphs": [
+    "Domingo de despedida na Nova York dos anos 1880. O episódio final da 4ª temporada de A Idade Dourada, intitulado Break the Glass, estreia hoje (20), às 22h no horário de Brasília, com exibição simultânea na HBO Max e no canal HBO. São 8 episódios no ano, lançados semanalmente aos domingos.",
+    "Segundo a sinopse oficial, a partida secreta de Marian para a Filadélfia deixa as famílias van Rhijn e Russell em polvorosa, enquanto George busca a atenção de John Rockefeller e Peggy se prepara para um discurso decisivo. O episódio ainda encena a inauguração da Estátua da Liberdade, em 28 de outubro de 1886, um dos maiores eventos históricos já mostrados na série.",
+    "Um detalhe chamou a atenção dos fãs: nas 34 fotos oficiais do episódio divulgadas pela HBO, Marian não aparece em nenhuma. A ausência é justamente o centro da trama do final, então a emissora guardou o destino dela a sete chaves.",
+    "Não é um adeus definitivo: a HBO já renovou A Idade Dourada para a 5ª temporada, ainda sem data de estreia. A série é criada por Julian Fellowes, de Downton Abbey, e tem Carrie Coon, Christine Baranski e Cynthia Nixon no elenco. Você acompanha? Conta nos comentários o que espera do final."
+  ],
+  "publishedAt": "2026-12-20T08:30:00-03:00",
+  "slug": "idade-dourada-final-4-temporada-hoje-hbo-max",
+  "sources": [
+    {
+      "nome": "JWave — A Idade Dourada encerra a quarta temporada neste domingo na HBO Max",
+      "url": "https://www.jwave.com.br/2026/12/a-idade-dourada-encerra-quarta-temporada-neste-domingo-na-hbo-max/"
+    },
+    {
+      "nome": "Parade — HBO divulga fotos do final da 4ª temporada",
+      "url": "https://parade.com/tv/the-gilded-age-season-4-finale-hbo-releases-new-photos-but-one-major-character-is-missing"
+    }
+  ],
+  "subtitle": "Episódio Break the Glass fecha o ano com a ausência de Marian mexendo com as duas famílias e a inauguração da Estátua da Liberdade",
+  "tags": [
+    "A Idade Dourada",
+    "The Gilded Age",
+    "HBO Max",
+    "Julian Fellowes",
+    "final de temporada"
+  ],
+  "title": "A Idade Dourada encerra a 4ª temporada hoje, às 22h, na HBO Max — e a 5ª já está confirmada"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Hang, folk horror britânico ambientado nos julgamentos de bruxas do século 17, ganhou trailer oficial e estreia em Londres em 19 de janeiro.",
+  "imageAlt": "Rosto dividido de duas mulheres no pôster de Hang, folk horror britânico",
+  "imageSlug": "hang-folk-horror-trailer-janeiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Vingança tem um preço — e ele é mortal. Hang, folk horror britânico de Jonny Finnis, ganhou trailer oficial e data: estreia em Londres em 19 de janeiro de 2027, no Vue West End, com tapete vermelho e debate com a equipe, e entra em cartaz a partir de 22 de janeiro. O trailer você assiste aqui na matéria.",
+    "Ambientado nos julgamentos de bruxas do século 17, o filme acompanha Arabella, filha de um vigário que engravida fora do casamento e procura ajuda da temida mulher da floresta, apontada como bruxa pela vila. O roteiro é de Jade Asha, que também produz e atua ao lado de Chloë Adlerstein.",
+    "Hang chega com moral de festival: venceu Melhor Filme no Romford Horror Film Festival 2026, e Finnis levou o prêmio de melhor diretor estreante no London Night Film Festival. São 93 minutos de terror de época sobre opressão, casamento forçado e o que acontece quando as mulheres são silenciadas.",
+    "A distribuição é da London Independent Pictures, com lançamento digital previsto para fevereiro. Ainda não há data confirmada para o Brasil. Folk horror de bruxa é a sua praia? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:29:00-03:00",
+  "slug": "hang-folk-horror-trailer-janeiro-2027",
+  "sources": [
+    {
+      "nome": "Rue Morgue — folk horror Hang marca estreia em Londres",
+      "url": "https://rue-morgue.com/grim-folk-horror-hang-sets-london-premiere/"
+    },
+    {
+      "nome": "Flickering Myth — trailer do folk horror britânico Hang",
+      "url": "https://www.flickeringmyth.com/vengeance-has-a-deadly-deal-in-trailer-for-folk-horror-hang/"
+    },
+    {
+      "nome": "Indie Film Worldwide | BritFlicks no YouTube — trailer oficial de Hang",
+      "url": "https://www.youtube.com/watch?v=h7gIecrZQJI"
+    }
+  ],
+  "subtitle": "Premiado em festivais, o filme de Jonny Finnis coloca uma jovem grávida pedindo ajuda à mulher da floresta que todos chamam de bruxa",
+  "tags": [
+    "Hang",
+    "folk horror",
+    "terror britânico",
+    "bruxas",
+    "trailer",
+    "London Independent Pictures"
+  ],
+  "title": "Hang: folk horror britânico de caça às bruxas ganha trailer e estreia nos cinemas em janeiro",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=h7gIecrZQJI"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Google fechou acordo de US$ 1 bilhão com a FTC dos EUA pelo Gemini em contas de crianças e terá que oferecer busca sem IA.",
+  "imageAlt": "Logo do Gemini do Google em tela, em imagem de divulgação",
+  "imageSlug": "google-acordo-ftc-1-bilhao-gemini-criancas",
+  "isRumor": false,
+  "paragraphs": [
+    "A conta chegou para o Google: a empresa concordou em pagar US$ 1 bilhão para encerrar o processo da FTC, a agência de defesa do consumidor dos Estados Unidos, sobre o Gemini em contas de crianças. É a maior multa já obtida por violação da lei americana de privacidade infantil, a COPPA, superando o acordo de US$ 400 milhões do TikTok.",
+    "Segundo a FTC, o Google liberou em maio de 2025 uma versão do Gemini feita para adolescentes também para menores de 13 anos, sem avisar direito os pais nem pedir consentimento — e sem os cuidados extras que a própria empresa reconhecia serem necessários. Para piorar, a IA embutida na Busca não podia ser desligada por pais e escolas.",
+    "Com o acordo, que ainda depende de aprovação de um juiz, o Google terá que oferecer uma versão da Busca sem recursos de IA — sem AI Overviews, sem Modo IA e sem Lens — para escolas e contas de crianças, sem cobrar mais por isso. Também terá que apagar dados pessoais coletados de crianças pelo Gemini, salvo com consentimento dos pais.",
+    "O Google anunciou que administradores de escolas no mundo todo poderão escolher essa versão enxuta da Busca nos próximos meses, e pais terão o mesmo controle pelo Family Link. Você deixaria a IA ligada na conta de uma criança? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:28:00-03:00",
+  "slug": "google-acordo-ftc-1-bilhao-gemini-criancas",
+  "sources": [
+    {
+      "nome": "The Register — Google paga US$ 1 bilhão após ligar o Gemini para crianças",
+      "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278"
+    },
+    {
+      "nome": "The Hacker News — acordo recorde de US$ 1 bilhão com a FTC",
+      "url": "http://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    }
+  ],
+  "subtitle": "Acordo recorde com a FTC americana mira o Gemini liberado para menores de 13 anos sem consentimento dos pais",
+  "tags": [
+    "Google",
+    "Gemini",
+    "FTC",
+    "privacidade infantil",
+    "inteligência artificial",
+    "COPPA"
+  ],
+  "title": "Google pagará US$ 1 bilhão e terá que deixar escolas e pais desligarem a IA da busca"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Os 15 maiores anunciantes de podcast dos EUA gastaram US$ 72,6 milhões em novembro, o maior valor de 2026, segundo a Magellan AI.",
+  "imageAlt": "Arte oficial da Magellan AI com o ranking dos 15 maiores anunciantes de podcast",
+  "imageSlug": "podcast-anuncios-novembro-recorde-2026-magellan",
+  "isRumor": false,
+  "paragraphs": [
+    "O dinheiro está falando alto nos podcasts. Os 15 maiores anunciantes do meio nos Estados Unidos gastaram juntos US$ 72,6 milhões em novembro, segundo estimativas da Magellan AI — o maior valor mensal de 2026, acima do pico anterior, de setembro. No acumulado de 11 meses, o grupo soma cerca de US$ 693 milhões.",
+    "A varejista Quince seguiu no topo, com US$ 8,4 milhões, seguida por T-Mobile, com US$ 5,9 milhões, e BetterHelp, com US$ 5,6 milhões. Dez dos 15 maiores aumentaram o investimento em relação a outubro, empurrados pelas campanhas de fim de ano. Coca-Cola e Lowe's entraram no ranking.",
+    "O gênero que mais recebe é esportes: foi o foco principal de 12 dos 15 anunciantes. Na contramão, as casas de apostas puxaram o freio — DraftKings caiu do 4º para o 10º lugar e FanDuel, do 3º para o 13º. Entre os que mais cresceram, a Aura Frames saltou de US$ 25 mil em outubro para mais de US$ 3 milhões em novembro.",
+    "Os números são estimativas de um modelo da Magellan que analisa os 3 mil podcasts mais ouvidos dos EUA, não valores oficiais das plataformas. Mesmo assim, o recado para quem faz podcast é claro: anunciante grande está apostando cada vez mais no formato. Você pula os anúncios ou ouve até o fim? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T08:27:00-03:00",
+  "slug": "podcast-anuncios-novembro-recorde-2026-magellan",
+  "sources": [
+    {
+      "nome": "Podcast News Daily — anúncios de fim de ano levam novembro ao recorde de 2026",
+      "url": "https://www.podcastnewsdaily.com/news/holiday-ads-lift-november-podcast-spending-to-2026-high/article_e28ec458-cb1d-4b18-98c2-518508f10a05.html"
+    },
+    {
+      "nome": "Magellan AI — ranking dos maiores anunciantes de podcast",
+      "url": "https://www.magellan.ai/research/top-podcast-advertisers"
+    }
+  ],
+  "subtitle": "Estimativa da Magellan AI mostra o mês mais forte de 2026, com esportes dominando e casas de apostas recuando",
+  "tags": [
+    "podcast",
+    "publicidade",
+    "Magellan AI",
+    "monetização",
+    "anunciantes"
+  ],
+  "title": "Anúncio em podcast bate recorde em novembro: os 15 maiores anunciantes gastaram US$ 72,6 milhões"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "Reunimos 8 furos e inconsistências de Vingadores: Doutor Destino já amplamente discutidos pelos fãs, tratados de forma vaga para não estragar o filme.",
+  "imageAlt": "Doutor Destino de capuz diante de janela verde em imagem oficial de Vingadores: Doutor Destino",
+  "imageSlug": "furos-roteiro-vingadores-doutor-destino",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Reed Richards, o homem do plano mais ousado do filme (Imagem: reprodução/Marvel Studios via Looper)",
+      "imageSlug": "doomsday-furo-plano-reed"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "A AVT, a burocracia fora do tempo de Loki (Imagem: thumbnail do trailer oficial/Marvel Entertainment no YouTube)",
+      "imageSlug": "doomsday-furo-thor-avt"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Steve Rogers entregando o escudo a Sam Wilson em Ultimato (Imagem: divulgação/Marvel Studios)",
+      "imageSlug": "capitao-america-fato-10"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "Steve Rogers antes do soro do supersoldado (Imagem: divulgação/Marvel Studios)",
+      "imageSlug": "capitao-america-fato-3"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "O multiverso em colisão, tema de Doutor Estranho 2 (Imagem: thumbnail do trailer oficial/Marvel Entertainment no YouTube)",
+      "imageSlug": "doomsday-furo-incursoes"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "America Chavez, a viajante entre universos (Imagem: reprodução/Marvel Studios via 9to5Marvel)",
+      "imageSlug": "doomsday-furo-america-chavez"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Kang, o vilão que era para comandar a saga (Imagem: thumbnail do trailer oficial/Marvel Entertainment no YouTube)",
+      "imageSlug": "doomsday-furo-kang"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Doutor Destino, o rosto de toda a divulgação do filme (Imagem: divulgação/Marvel Studios via Screen Rant)",
+      "imageSlug": "vingadores-doutor-destino-nota-rotten-tomatoes-50"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Aviso de spoilers: esta lista fala de pontos da trama de Vingadores: Doutor Destino que já estão sendo amplamente discutidos desde a estreia, mas tratamos cada item de forma vaga, sem revelar reviravoltas centrais, mortes ou cenas pós-créditos. Se você ainda não assistiu, salve para depois. Dito isso: o filme é gigante, e filme gigante deixa costura. Abaixo, os 8 furos mais debatidos pelos fãs — com o outro lado de cada um.",
+    "1. O plano de empurrar planetas. A solução dos heróis para o choque de mundos envolve equipamentos gigantescos instalados em mais de um planeta, disparando ao mesmo tempo. Fãs apontam que ninguém discute o básico: o que acontece com as luas, as marés e a órbita de um planeta que acabou de ser empurrado para longe do seu sol? O outro lado: nos quadrinhos de incursão, planetas prestes a colidir nem sequer exercem gravidade um sobre o outro. A física de gibi salva — em parte.",
+    "2. Thor chegando à AVT de Bifrost. A Autoridade de Variância Temporal sempre foi vendida como um lugar fora do tempo, acessível só com a tecnologia certa. No novo filme, há quem chegue lá com uma facilidade que faria qualquer funcionário da AVT pedir demissão. O outro lado: depois de tudo que aconteceu em Loki, as regras daquele lugar já não são as mesmas. Mas o filme não para para explicar a mudança.",
+    "3. E o Steve Rogers idoso de Ultimato? A despedida mais emocionante do MCU mostrava um Rogers velhinho passando o escudo adiante. O novo filme mexe tanto na linha do tempo do personagem que muita gente saiu do cinema perguntando onde aquela cena se encaixa agora. O outro lado: dá para teorizar que tudo se reconcilia depois dos eventos deste filme. Só que teoria de fã não é explicação de roteiro.",
+    "4. A conta da idade do Steve não fecha. Em uma cena, dizem que Rogers tem 126 anos. Só que ele nasceu em 1918, Ultimato se passa em 2023 e ele viveu cerca de 12 anos na nova vida — a conta dá perto de 117, não 126. O outro lado: talvez contem os anos congelado no gelo de um jeito diferente. Mesmo assim, é o tipo de detalhe que a Marvel costumava acertar de olhos fechados.",
+    "5. As regras das incursões mudam a cada filme. Já foi presença de impostor em outra linha do tempo, remoção de ser âncora, uso de artefato cósmico — agora, são planetas se chocando. Cada produção explicou o fenômeno de um jeito, e Doutor Destino não amarra as versões anteriores. O outro lado: a ideia de Terras colidindo vem direto dos quadrinhos de Jonathan Hickman. O problema não é a regra nova, é ela nunca ser dita em voz alta no filme.",
+    "6. Procura-se America Chavez. A personagem cujo poder é literalmente viajar entre universos ficou de fora do filme sobre universos colidindo. Ela não aparece nem para avisar os conhecidos do que está vindo. O outro lado: elenco já estava lotado e nem todo mundo cabia. Mas, de todas as ausências, a dela é a mais difícil de justificar dentro da história.",
+    "7. Kang simplesmente some. O Conselho de Kangs foi apresentado como a grande ameaça da saga, e aqui o assunto é encerrado sem uma cena sequer dedicada a ele. Quem acompanhou Quantumania e Loki ficou esperando uma explicação. O outro lado: todo mundo sabe que os planos mudaram nos bastidores. Ainda assim, dentro do filme, o silêncio é ensurdecedor.",
+    "8. O marketing entregou o mistério. A divulgação vendeu o filme inteiro em cima do Doutor Destino como vilão — pôster, trailer, entrevista. Dentro da trama, porém, a identidade e as intenções dele são tratadas como grande revelação. O outro lado: sem o nome do Destino, o filme talvez não vendesse o mesmo tanto. Mas o efeito colateral é o público assistir já sabendo o que os heróis demoram a descobrir. E aí, qual desses furos mais te incomodou? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-20T07:50:00-03:00",
+  "slug": "furos-roteiro-vingadores-doutor-destino",
+  "sources": [
+    {
+      "nome": "Omelete — 5 furos de roteiro difíceis de ignorar",
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-5-furos-de-roteiro-dificeis-de-ignorar"
+    },
+    {
+      "nome": "Screen Rant — os maiores furos de Doutor Destino",
+      "url": "https://screenrant.com/avengers-doomsday-plot-holes-confusing-moments/"
+    },
+    {
+      "nome": "Looper — furos de Doutor Destino que todo mundo ignorou",
+      "url": "https://www.looper.com/2348788/avengers-doomsday-plot-holes/"
+    }
+  ],
+  "subtitle": "Da conta da idade do Steve Rogers às regras das incursões que mudam a cada filme: reunimos os pontos mais debatidos, sem estragar as surpresas",
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel",
+    "furos de roteiro",
+    "Doutor Destino",
+    "curiosidades"
+  ],
+  "title": "Os 8 furos de roteiro de Vingadores: Doutor Destino que os fãs não param de discutir"
+},
+{
   "categorySlug": "filmes",
   "excerpt": "Xbox e Skydance anunciaram o primeiro filme de Halo e uma série de TV de Warcraft com Jonathan Nolan, Lisa Joy e Athena Wickham, da Kilter Films, como produtores executivos.",
   "imageAlt": "Master Chief em arte de divulgação de Halo, com a armadura verde e o visor dourado",
