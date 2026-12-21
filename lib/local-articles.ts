@@ -85,6 +85,299 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "excerpt": "Premiado com Melhor Direção em Cannes 2026, o longa acompanha pai e filha atravessando de carro a Alemanha em ruínas do verão de 1949.",
+  "imageAlt": "Cena do trailer oficial de A Terra do Meu Pai, de Pawel Pawlikowski",
+  "imageSlug": "a-terra-do-meu-pai-mubi-25-dezembro-trailer",
+  "isRumor": false,
+  "paragraphs": [
+    "Programa de Natal para quem gosta de cinema de autor: A Terra do Meu Pai, novo longa de Pawel Pawlikowski, estreia na MUBI nesta sexta-feira (25), dia de Natal. A plataforma divulgou o trailer e o pôster oficiais do filme, que teve estreia mundial na competição oficial do Festival de Cannes 2026, onde Pawlikowski recebeu o prêmio de Melhor Direção. O trailer oficial você assiste aqui na matéria.",
+    "Escrito pelo diretor com Henk Handloegten, o filme é estrelado por Sandra Hüller e Hanns Zischler, com August Diehl, Devid Striesow e Anna Madeley no elenco. A história se passa no verão de 1949, no auge do início da Guerra Fria, e acompanha o escritor Thomas Mann, papel de Zischler, e sua filha Erika, vivida por Hüller — atriz, escritora e piloto de rali.",
+    "Pai e filha embarcam numa viagem de carro pela Alemanha em ruínas, de Frankfurt, dominada pelos Estados Unidos, até Weimar, controlada pela União Soviética. Depois de 16 anos de exílio nos EUA, Thomas Mann volta à terra natal e precisa encarar não só uma pátria dividida, mas também uma ruptura profunda dentro da própria família.",
+    "Pawlikowski é o diretor de Ida, vencedor do Oscar de Melhor Filme Estrangeiro em 2015, e de Guerra Fria, que lhe rendeu o prêmio de Melhor Diretor em Cannes em 2018. Ou seja: é o tipo de estreia que transforma o feriado em sessão de festival em casa. Você encara no Natal ou deixa para depois da ceia? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:14:00-03:00",
+  "slug": "a-terra-do-meu-pai-mubi-25-dezembro-trailer",
+  "sources": [
+    {
+      "nome": "Omelete — A Terra do Meu Pai ganha data de estreia na MUBI",
+      "url": "https://www.omelete.com.br/filmes/a-terra-do-meu-pai-ganha-data-de-estreia-na-mubi"
+    },
+    {
+      "nome": "Trailer oficial no YouTube",
+      "url": "https://www.youtube.com/watch?v=kDcDKmLVyvM"
+    }
+  ],
+  "subtitle": "Novo filme de Pawel Pawlikowski, de Ida e Guerra Fria, traz Sandra Hüller como a filha de Thomas Mann numa Alemanha dividida; trailer e pôster oficiais já saíram",
+  "tags": [
+    "A Terra do Meu Pai",
+    "Pawel Pawlikowski",
+    "Sandra Hüller",
+    "MUBI",
+    "Cannes",
+    "cinema"
+  ],
+  "title": "A Terra do Meu Pai, vencedor em Cannes, estreia na MUBI no dia de Natal",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kDcDKmLVyvM",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Quinze episódios semanais, estrutura em tempo real e um hospital sob pressão administrativa: o plantão mais tenso da TV está de volta.",
+  "imageAlt": "Noah Wyle como o Dr. Robby no trailer da 3ª temporada de The Pitt",
+  "imageSlug": "the-pitt-3-temporada-trailer-completo-hbo-max",
+  "isRumor": false,
+  "paragraphs": [
+    "O plantão vai recomeçar. Nesta segunda-feira (21), a HBO Max divulgou o trailer completo da 3ª temporada de The Pitt, que marca o retorno do Dr. Robby, papel de Noah Wyle, ao pronto-socorro do hospital de Pittsburgh depois do período sabático. Recebido com entusiasmo pela enfermeira Dana, de Katherine LaNasa, ele logo percebe que a ausência mudou a dinâmica da equipe. O trailer oficial você assiste aqui na matéria.",
+    "A Dra. Al-Hashimi, vivida por Sepideh Moafi, conquistou a confiança dos colegas durante o afastamento, a ponto de Javadi, de Shabana Azeez, recorrer à orientação dela em vez de procurar o antigo chefe. Outra surpresa da prévia é a aparente superação da rivalidade entre Langdon, de Patrick Ball, e Santos, de Isa Briones, iniciada na 1ª temporada com a descoberta do desvio de medicamentos pelo médico.",
+    "Além das emergências, o trailer introduz uma ameaça administrativa: o hospital receberá uma inspeção da Joint Commission, instituição responsável pela acreditação de serviços de saúde nos Estados Unidos, com possíveis consequências para o funcionamento e para os empregos da equipe. O criador R. Scott Gemmill já havia antecipado que a temporada abordaria as mudanças nos programas públicos Medicare e Medicaid e seus efeitos sobre hospitais e pacientes.",
+    "A série mantém a estrutura narrativa em tempo real: desta vez, a ação acontece em 12 de novembro de 2026, pouco mais de quatro meses depois dos eventos da temporada anterior. Serão 15 episódios, com lançamento semanal a partir de 7 de janeiro na HBO Max. A principal ausência é Supriya Ganesh, a Dra. Samira Mohan das duas primeiras temporadas; em contrapartida, Ayesha Harris, a Dra. Parker Ellis, foi promovida ao elenco fixo. Preparado para outro plantão? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:13:00-03:00",
+  "slug": "the-pitt-3-temporada-trailer-completo-hbo-max",
+  "sources": [
+    {
+      "nome": "Omelete — The Pitt: 3ª temporada ganha trailer completo",
+      "url": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-trailer-completo"
+    },
+    {
+      "nome": "Pipoca Moderna — Trailer de The Pitt traz Robby de volta ao pronto-socorro",
+      "url": "https://pipocamoderna.com.br/2026/12/the-pitt-trailer-3-temporada-robby-retorno/"
+    },
+    {
+      "nome": "Trailer oficial no YouTube",
+      "url": "https://www.youtube.com/watch?v=ggoZGCQ5d98"
+    }
+  ],
+  "subtitle": "Prévia divulgada nesta segunda (21) mostra o retorno do período sabático, inspeção que ameaça o hospital e estreia marcada para 7 de janeiro na HBO Max",
+  "tags": [
+    "The Pitt",
+    "Noah Wyle",
+    "HBO Max",
+    "trailer",
+    "série médica"
+  ],
+  "title": "The Pitt: trailer completo da 3ª temporada traz Robby de volta ao pronto-socorro",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ggoZGCQ5d98",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Menos de sete meses depois da estreia, o Bond dos games já tem continuação em desenvolvimento, separada dos filmes da franquia.",
+  "imageAlt": "Arte de divulgação de 007 First Light, da IO Interactive",
+  "imageSlug": "007-first-light-sequencia-confirmada-patrick-gibson",
+  "isRumor": false,
+  "paragraphs": [
+    "James Bond voltará aos videogames. A IO Interactive e a Amazon MGM Studios confirmaram que uma sequência de 007 First Light já está em desenvolvimento, com o estúdio de Copenhague novamente desenvolvendo e publicando o jogo em parceria com a dona dos direitos da franquia. Ainda não há título, plataformas nem janela de lançamento anunciados.",
+    "O anúncio veio embalado pelos números do primeiro jogo: lançado em 27 de maio de 2026 para PlayStation 5, Xbox Series X|S e PC, 007 First Light passou de 5 milhões de cópias vendidas até 15 de dezembro, tornando-se o lançamento mais rápido da história da IO Interactive e o jogo mais bem avaliado do estúdio no Metacritic e no OpenCritic, segundo a empresa. O título chegou depois ao Amazon Luna, em 14 de dezembro, e tem versão de Nintendo Switch 2 marcada para 18 de março de 2027.",
+    "Segundo a IO, a sequência vai expandir o que os jogadores amaram na primeira aventura: história cinematográfica pelo mundo, personagens marcantes, cenas de ação, gadgets e a abordagem criativa no coração da jogabilidade. E pode esquecer a troca de rosto: o chefão do estúdio, Hakan Abrak, confirmou que Patrick Gibson retorna como Bond — ou seja, nada de Robert Pattinson, que viverá o 007 nos cinemas, assumindo o papel nos games.",
+    "Enquanto a sequência não ganha nome nem data, o primeiro jogo segue recebendo conteúdo: a DLC Crown of Aleph chega em fevereiro de 2027, com o retorno de Lenny Kravitz como Bawma. Você jogou o First Light ou vai esperar a sequência? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:12:00-03:00",
+  "slug": "007-first-light-sequencia-confirmada-patrick-gibson",
+  "sources": [
+    {
+      "nome": "Hypebeast — IO Interactive and Amazon MGM confirm 007 First Light sequel",
+      "url": "https://hypebeast.com/2026/12/io-interactive-amazon-mgm-studios-james-bond-007-first-light-video-game-sequel-in-development-announcement"
+    },
+    {
+      "nome": "NME — Robert Pattinson won’t replace Patrick Gibson as James Bond in game sequel",
+      "url": "https://www.nme.com/news/gaming-news/robert-pattinson-patrick-gibson-james-bond-007-first-light-sequel-3979506"
+    },
+    {
+      "nome": "Dot Esports — 007 First Light sequel confirmed",
+      "url": "https://dotesports.com/general/news/007-first-light-sequel-confirmed"
+    }
+  ],
+  "subtitle": "IO Interactive e Amazon MGM confirmaram o novo jogo após 5 milhões de cópias vendidas; ainda não há título, plataformas nem janela de lançamento",
+  "tags": [
+    "007 First Light",
+    "James Bond",
+    "IO Interactive",
+    "Amazon MGM",
+    "Patrick Gibson",
+    "games"
+  ],
+  "title": "007 First Light vai ganhar sequência — e Patrick Gibson continua como Bond"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A prévia oficial saiu nesta segunda (21): Diana e a família defendem as praias de Themyscira da ameaça definitiva.",
+  "imageAlt": "Arte de divulgação de Wonder Woman nº 40, da DC Comics",
+  "imageSlug": "mulher-maravilha-40-fim-era-tom-king-dc",
+  "isRumor": false,
+  "paragraphs": [
+    "Uma das fases mais comentadas da DC nos últimos anos chega ao fim nesta semana. Wonder Woman nº 40, que sai nesta quarta-feira (23) nas comic shops e plataformas digitais dos EUA, é a edição final da passagem de Tom King e Daniel Sampere pela Mulher-Maravilha — e a prévia oficial foi divulgada nesta segunda-feira (21).",
+    "A sinopse oficial promete a conclusão monumental da Guerra das Maravilhas: a Matriarca e seu pai, o Soberano, reuniram um grupo de vilões violentos para destruir a Mulher-Maravilha e tudo o que ela representa. Cabe a Diana e à sua família se manterem firmes e proteger as praias de Themyscira da ameaça definitiva.",
+    "A edição tem 40 páginas e custa US$ 4,99 nos Estados Unidos, com capas variantes também disponíveis. É o encerramento de uma fase que a DC trata como histórica: King é vencedor do Eisner, e Sampere virou um dos desenhistas mais elogiados da editora justamente desenhando Diana.",
+    "Para quem acompanha em português, resta esperar a publicação no Brasil — por enquanto, não há data anunciada por aqui. Você leu a fase do Tom King ou vai esperar o encadernado? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:11:00-03:00",
+  "slug": "mulher-maravilha-40-fim-era-tom-king-dc",
+  "sources": [
+    {
+      "nome": "Comic Book Club — DC Comics Preview: Wonder Woman #40",
+      "url": "https://comicbookclublive.com/2026/12/21/dc-comics-preview-wonder-woman-40/"
+    },
+    {
+      "nome": "Comic Watch — Wonder Woman #40 Preview",
+      "url": "https://comic-watch.com/news/comic-book-news/wonder-woman-40-preview-witness-the-monumental-conclusion-of-the-wonder-war-and-tom-kings-historic-run"
+    }
+  ],
+  "subtitle": "Edição final da fase de Tom King e Daniel Sampere chega nesta quarta (23) nos EUA, com a Matriarca e o Soberano reunindo vilões contra Themyscira",
+  "tags": [
+    "Mulher-Maravilha",
+    "Wonder Woman",
+    "Tom King",
+    "Daniel Sampere",
+    "DC Comics",
+    "quadrinhos"
+  ],
+  "title": "Mulher-Maravilha nº 40 fecha a era Tom King com o fim da Guerra das Maravilhas"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Quase quatro anos depois da estreia, o anime de terror volta adaptando os volumes 9 a 17 do mangá de Kenichi Kondo.",
+  "imageAlt": "Cena do teaser oficial da 2ª temporada de Dark Gathering",
+  "imageSlug": "dark-gathering-2-temporada-julho-2027-teaser",
+  "isRumor": false,
+  "paragraphs": [
+    "O terror de Dark Gathering tem mês para voltar: a 2ª temporada estreia em julho de 2027 no Japão. O anúncio foi feito no palco da série na Jump Festa 2027, neste fim de semana em Chiba, junto do primeiro teaser oficial — que você assiste aqui na matéria — e da entrada de Akira Ishida no elenco, como a voz do misterioso Homem do Santuário.",
+    "A nova temporada se chama Dark Gathering: Kyoto Operation Bellflower Regicide Arc e adapta o mangá de Kenichi Kondo do capítulo 34, no volume 9, até o capítulo 66, no volume 17. Koji Yusa também entra como Kyusaku Tamura, e as vozes dos dois personagens já aparecem no teaser, ao lado dos designs atualizados de Yayoi, Keitarou e Ai.",
+    "A produção continua no estúdio OLM, com a equipe principal retornando. O que ainda não foi anunciado: o dia exato da estreia em julho, as emissoras japonesas e onde a temporada passa fora do Japão — a primeira temporada foi exibida pela HIDIVE no exterior. Quem cravar qualquer uma dessas coisas hoje está chutando.",
+    "Julho de 2027, aliás, está virando o mês mais disputado do anime recente, com várias estreias de peso na mesma temporada. Dark Gathering entra na sua lista ou terror em anime não é para você? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:10:00-03:00",
+  "slug": "dark-gathering-2-temporada-julho-2027-teaser",
+  "sources": [
+    {
+      "nome": "Anime.com — Dark Gathering Season 2 Airs July 2027",
+      "url": "https://www.anime.com/news/dark-gathering-season-2-july-2027-teaser-pv"
+    },
+    {
+      "nome": "Sakura Index — Dark Gathering Season 2 Premiere Set for July 2027",
+      "url": "https://www.sakuraindex.jp/press-releases/dark-gathering-season-2-premiere-set-for-july-2027/"
+    },
+    {
+      "nome": "Teaser oficial da Pony Canyon no YouTube",
+      "url": "https://www.youtube.com/watch?v=tbMEC689ZVI"
+    }
+  ],
+  "subtitle": "Arco de Kyoto foi apresentado na Jump Festa 2027 com vídeo oficial e Akira Ishida entrando para o elenco como o Homem do Santuário",
+  "tags": [
+    "Dark Gathering",
+    "Jump Festa",
+    "anime de terror",
+    "OLM",
+    "Akira Ishida",
+    "teaser"
+  ],
+  "title": "Dark Gathering: 2ª temporada estreia em julho de 2027 e ganha primeiro teaser",
+  "youtubeUrl": "https://www.youtube.com/watch?v=tbMEC689ZVI",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Um casal compra um rancho barato demais em Idaho e descobre que a terra está viva — e cobra rituais a cada estação.",
+  "imageAlt": "Arte de divulgação de Seasons, novo terror de Drew Hancock",
+  "imageSlug": "seasons-teaser-drew-hancock-terror-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "O inverno começou — pelo menos no hemisfério norte, onde esta segunda-feira (21) marca o solstício. E foi exatamente nessa data que a Amazon MGM Studios divulgou, discretamente no Reddit, o primeiro teaser de Seasons, novo filme de terror de Drew Hancock, diretor de Acompanhante Perfeita. A escolha da plataforma não é acaso: a história nasceu como um conto viral de terror no Reddit, escrito por Matt e Harrison Query.",
+    "O projeto foi anunciado originalmente em 2020 com o título My Wife and I Bought a Ranch. A trama acompanha Harry e Sasha, que acham ter encontrado a casa dos sonhos num rancho em Idaho. Ele é um fuzileiro tentando retomar a vida, os dois oferecem o que podem pagar, a proposta baixa vence — e então eles descobrem que não estão sozinhos.",
+    "A terra está viva, habitada por espíritos antigos, e sobreviver vai significar se submeter a rituais cada vez mais perturbadores a cada virada de estação. Jack Reynor e Lily James protagonizam, com Ron Perlman, Elizabeth McGovern, Wes Studi e Dane DiLiegro no elenco. Na produção, nomes pesados: Shawn Levy e Dan Levine, da 21 Laps, e James Wan e Michael Clear, da Blumhouse Atomic Monster.",
+    "Seasons estreia nos cinemas em 12 de novembro de 2027 — data dos Estados Unidos; o Brasil ainda não tem estreia anunciada. O teaser, por enquanto, só saiu no Reddit, sem versão oficial no YouTube. Você compraria um rancho barato demais sabendo dessa história? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:09:00-03:00",
+  "slug": "seasons-teaser-drew-hancock-terror-2027",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Seasons gets wintry first teaser",
+      "url": "https://bloody-disgusting.com/movie/3979272/companion-director-drew-hancocks-next-horror-movie-seasons-gets-wintry-first-teaser/"
+    }
+  ],
+  "subtitle": "Filme da Amazon MGM com Jack Reynor e Lily James adapta a história viral do Reddit e estreia nos cinemas em 12 de novembro de 2027",
+  "tags": [
+    "Seasons",
+    "Drew Hancock",
+    "Amazon MGM",
+    "Jack Reynor",
+    "Lily James",
+    "terror",
+    "teaser"
+  ],
+  "title": "Seasons: diretor de Acompanhante Perfeita solta o primeiro teaser do novo terror no solstício de inverno"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "Produtos e serviços críticos da empresa vão migrar para criptografia híbrida, e o roteiro detalhado sai no fim de janeiro de 2027.",
+  "imageAlt": "Imagem de divulgação sobre a transição da Microsoft para criptografia pós-quântica",
+  "imageSlug": "microsoft-criptografia-pos-quantica-2027-ia",
+  "isRumor": false,
+  "paragraphs": [
+    "A Microsoft resolveu correr. A empresa antecipou de 2029 para o fim de 2027 a meta de migrar seus produtos e serviços críticos para a criptografia híbrida, que combina os algoritmos clássicos atuais com os pós-quânticos. A mudança foi anunciada na sexta-feira (18) por Mark Russinovich, diretor de tecnologia do Azure, no blog oficial de segurança da companhia.",
+    "O motivo não é só o computador quântico do futuro: segundo a Microsoft, descobertas recentes de laboratórios de IA de fronteira — que ela não nomeia — mostram que a inteligência artificial consegue encontrar novas formas de atacar a matemática por trás da criptografia clássica, aumentando o risco de uma fraqueza séria nos algoritmos que protegem praticamente tudo hoje. A agência de segurança nacional dos EUA, a NSA, também recomendou acelerar a transição.",
+    "Na prática, a empresa entrou para a Post-Quantum Cryptography Alliance, projeto da Linux Foundation, para ajudar a criar um padrão que permita trocar algoritmos por configuração, sem reescrever aplicativos. A Microsoft também assinou uma declaração conjunta com Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI e Oracle defendendo a adoção acelerada da criptografia pós-quântica. A biblioteca SymCrypt, usada em Windows, Azure Linux e .NET, já traz capacidades pós-quânticas.",
+    "O que ainda falta: a lista de quais produtos contam como críticos e os prazos de cada um. A Microsoft promete o plano e o roteiro detalhados no fim de janeiro de 2027. Importante: nada disso significa que a criptografia atual tenha sido quebrada — é uma corrida preventiva. Você já tinha ouvido falar em criptografia pós-quântica? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:08:00-03:00",
+  "slug": "microsoft-criptografia-pos-quantica-2027-ia",
+  "sources": [
+    {
+      "nome": "Microsoft Security Blog — Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+      "nome": "Infosecurity Magazine — Microsoft Moves Post-Quantum Target to 2027",
+      "url": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/"
+    }
+  ],
+  "subtitle": "Meta que era 2029 caiu para o fim de 2027 após laboratórios de IA de fronteira mostrarem novas formas de atacar os algoritmos atuais",
+  "tags": [
+    "Microsoft",
+    "criptografia pós-quântica",
+    "inteligência artificial",
+    "segurança",
+    "Azure"
+  ],
+  "title": "Microsoft antecipa para 2027 a troca da criptografia — porque a IA aprendeu a atacar a matemática dela"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Nada de conversa fiada: só histórias seriadas para ouvir do começo ao fim, com exportação da biblioteca para outros apps.",
+  "imageAlt": "Tela de divulgação do aplicativo The End, de podcasts de ficção",
+  "imageSlug": "the-end-app-podcasts-ficcao-maratona",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem gosta de audiodrama sabe o problema: nos apps de podcast comuns, a ficção seriada fica enterrada entre notícias e entrevistas, com episódios fora de ordem. É esse buraco que o The End tenta tapar. O aplicativo, destacado pelo Podnews nesta segunda-feira (21) como pedida para o Natal, é um player feito só para podcasts de ficção maratonáveis.",
+    "O The End é o app do diretório theend.fyi e reúne cerca de 2.500 podcasts de ficção pesquisáveis por título ou gênero, todos com história completa para ouvir do primeiro episódio ao último. Os episódios aparecem do mais antigo para o mais novo, com seletor de temporadas — o contrário da ordem pensada para programa de notícia.",
+    "O modelo também foge do padrão: sem conta, sem anúncios e sem rastreamento, com o histórico de escuta guardado no próprio aparelho. E, se um dia você quiser sair, dá para exportar qualquer coleção ou a biblioteca inteira em arquivo OPML para outros aplicativos de podcast.",
+    "Por enquanto, o The End está disponível para iPhone, na App Store, e requer iOS 16 ou superior. Para quem quer trocar a maratona de série por uma maratona de audiodrama nas férias, é um bom ponto de partida. Você ouve podcast de ficção ou só conversa? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T20:07:00-03:00",
+  "slug": "the-end-app-podcasts-ficcao-maratona",
+  "sources": [
+    {
+      "nome": "App Store — The End: Fiction Podcasts",
+      "url": "https://apps.apple.com/za/app/the-end-fiction-podcasts/id6840495745"
+    },
+    {
+      "nome": "AppleVis — The End: Fiction Podcasts",
+      "url": "https://www.applevis.com/comment/225283"
+    }
+  ],
+  "subtitle": "Destacado pelo Podnews nesta segunda (21), o aplicativo reúne cerca de 2.500 audiodramas completos, do primeiro episódio ao último, sem conta nem anúncios",
+  "tags": [
+    "The End",
+    "podcast de ficção",
+    "audiodrama",
+    "Podnews",
+    "aplicativo",
+    "iPhone"
+  ],
+  "title": "The End: app feito só para maratonar podcast de ficção ganha destaque de Natal"
+},
+{
   "categorySlug": "terror",
   "excerpt": "A Universal divulgou o segundo trailer de O Exorcista: Mártires, de Mike Flanagan, com Scarlett Johansson como uma detetive obrigada a revisitar o caso que a consagrou.",
   "imageAlt": "Cena do trailer 2 oficial de O Exorcista: Mártires, com Scarlett Johansson",

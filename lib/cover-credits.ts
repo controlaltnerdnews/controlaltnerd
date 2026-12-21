@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "a-terra-do-meu-pai-mubi-25-dezembro-trailer": { credit: "Imagem: thumbnail do trailer oficial/MUBI (YouTube)", alt: "Cena do trailer oficial de A Terra do Meu Pai, de Pawel Pawlikowski" },
+  "the-pitt-3-temporada-trailer-completo-hbo-max": { credit: "Imagem: thumbnail do trailer oficial/HBO Max (YouTube)", alt: "Noah Wyle como o Dr. Robby no trailer da 3ª temporada de The Pitt" },
+  "007-first-light-sequencia-confirmada-patrick-gibson": { credit: "Imagem: divulgação/IO Interactive via Hypebeast", alt: "Arte de divulgação de 007 First Light, da IO Interactive" },
+  "mulher-maravilha-40-fim-era-tom-king-dc": { credit: "Arte: divulgação/DC Comics via Comic Book Club", alt: "Arte de divulgação de Wonder Woman nº 40, da DC Comics" },
+  "dark-gathering-2-temporada-julho-2027-teaser": { credit: "Imagem: thumbnail do teaser oficial/Pony Canyon (YouTube)", alt: "Cena do teaser oficial da 2ª temporada de Dark Gathering" },
+  "seasons-teaser-drew-hancock-terror-2027": { credit: "Imagem: divulgação/Amazon MGM Studios via Bloody Disgusting", alt: "Arte de divulgação de Seasons, novo terror de Drew Hancock" },
+  "microsoft-criptografia-pos-quantica-2027-ia": { credit: "Imagem: divulgação via Infosecurity Magazine", alt: "Imagem de divulgação sobre a transição da Microsoft para criptografia pós-quântica" },
+  "the-end-app-podcasts-ficcao-maratona": { credit: "Imagem: divulgação/The End (App Store)", alt: "Tela de divulgação do aplicativo The End, de podcasts de ficção" },
   "o-exorcista-martires-trailer-2-scarlett-johansson-11-marco": { credit: "Imagem: thumbnail do trailer 2 oficial/Universal Pictures Brasil (YouTube)", alt: "Cena do trailer 2 oficial de O Exorcista: Mártires, com Scarlett Johansson" },
   "interligados-trailer-final-illumination-chalamet-gomez": { credit: "Imagem: thumbnail do trailer final oficial/Universal Pictures Brasil (YouTube)", alt: "Cena do trailer final de Interligados, animação da Illumination" },
   "spy-x-family-4-temporada-outubro-2027-filme-2-inverno": { credit: "Arte: divulgação/TOHO Animation (via ComicBook.com)", alt: "Arte oficial da 4ª temporada de SPY x FAMILY divulgada na Jump Festa 2027" },
