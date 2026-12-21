@@ -86,6 +86,319 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "A conta oficial do filme no Weibo cancelou os eventos de 21 e 22 de dezembro citando ajustes de agenda, dias depois de a figurinista citar o Dalai Lama como inspiração.",
+  "imageAlt": "Cena do trailer final de Duna: Parte Três, de Denis Villeneuve",
+  "imageSlug": "duna-parte-tres-china-pre-estreia-cancelada",
+  "isRumor": false,
+  "paragraphs": [
+    "A passagem de Duna: Parte Três pela China desandou neste fim de semana. A conta oficial do filme no Weibo anunciou no sábado (19) o cancelamento da pré-estreia e dos eventos relacionados, marcados para segunda (21) e terça-feira (22), citando ajustes na programação. O diretor Denis Villeneuve era esperado nos eventos e, segundo o Deadline, não deve mais viajar ao país.",
+    "Sessões antecipadas do fim de semana, em cidades como Pequim, Xangai e Shenzhen, também foram canceladas, com reembolsos aos espectadores, segundo a Variety e a CNN. O ponto importante: o que caiu até agora foram as prévias e a pré-estreia — não, oficialmente, o lançamento nacional, marcado para 31 de dezembro, cujos ingressos seguiam à venda.",
+    "O episódio gira em torno de uma entrevista da figurinista Jacqueline West à revista W, publicada em 11 de dezembro, em que ela descreveu o manto de Paul Atreides, personagem de Timothée Chalamet, como inspirado numa peça que viu o Dalai Lama usar. Referências ao Dalai Lama são tabu na China continental, e fãs nas redes sociais ligaram os cancelamentos à declaração — mas nenhum cinema ou distribuidora confirmou oficialmente essa relação.",
+    "Neste domingo (20), a BBC ainda corrigiu a própria reportagem: a notícia de que a distribuidora chinesa Legendary East teria pedido desculpas se baseava numa carta cuja autenticidade não pôde ser verificada. Ou seja, por enquanto o fato confirmado é o cancelamento dos eventos; a estreia de 31 de dezembro é a pergunta em aberto. No Brasil, Duna: Parte Três já está em cartaz."
+  ],
+  "publishedAt": "2026-12-20T20:14:00-03:00",
+  "slug": "duna-parte-tres-china-pre-estreia-cancelada",
+  "sources": [
+    {
+      "nome": "Athenews — China premiere cancelled amid Dalai Lama remarks (com a correção da BBC)",
+      "url": "https://www.athenews.com/2026/12/dune-part-three-china-premiere-cancelled-dalai-lama-remarks.html"
+    },
+    {
+      "nome": "Daily Journal — Duna: Parte 3, a polêmica na China",
+      "url": "https://dailyjournal.news/topics/duna-parte-3"
+    }
+  ],
+  "subtitle": "Sessões antecipadas foram canceladas e Villeneuve não deve viajar; motivo oficial não foi confirmado e a BBC corrigiu neste domingo a notícia de um pedido de desculpas",
+  "tags": [
+    "Duna: Parte Três",
+    "Denis Villeneuve",
+    "China",
+    "Timothée Chalamet",
+    "cinema",
+    "bilheteria"
+  ],
+  "title": "Duna: Parte Três perde a pré-estreia na China — e a estreia de 31 de dezembro vira dúvida"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Ingressos esgotados, nave de 400 kg e mais de 30 músicas: a noite carioca da turnê já tem até data de retorno ao estádio, em novembro de 2027.",
+  "imageAlt": "Xuxa em imagem de divulgação da turnê O Último Voo da Nave",
+  "imageSlug": "xuxa-ultimo-voo-da-nave-maracana-ao-vivo-globoplay",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem cresceu com a Rainha dos Baixinhos tem programa neste domingo (20) à noite: Xuxa Meneghel apresenta O Último Voo da Nave no Maracanã, no Rio de Janeiro, com ingressos esgotados. A transmissão ao vivo começou às 19h45 (horário de Brasília) pelo Multishow, no Globoplay, com o sinal aberto também para quem não é assinante — e apresentação de Dedé Teicher.",
+    "A estrela da noite é a nave: segundo o UOL, ela pesa 400 kg, é movida por dez motores e foi construída em Amsterdã pela Airworks, empresa que já fez projetos para Beyoncé e Taylor Swift. O espetáculo tem cerca de duas horas e mais de 30 músicas, revisitando fases como Xou da Xuxa, Xuxa Hits e Planeta Xuxa, com clima de Natal por causa da data.",
+    "A turnê estreou em julho, em São Paulo, para 50 mil pessoas, e passou por Curitiba e Belo Horizonte antes de fechar o ano no Rio. Apesar do nome de despedida, o voo continua: há novas apresentações anunciadas para 2027, incluindo o retorno ao próprio Maracanã em 13 de novembro.",
+    "Perdeu o ao vivo? A TV Globo exibe um especial com os melhores momentos no domingo seguinte, 27 de dezembro, depois de Em Família com Eliana. É a chance de ver a nave pousar sem sair do sofá — e de cantar junto sem vergonha nenhuma."
+  ],
+  "publishedAt": "2026-12-20T20:13:00-03:00",
+  "slug": "xuxa-ultimo-voo-da-nave-maracana-ao-vivo-globoplay",
+  "sources": [
+    {
+      "nome": "UOL Splash — Com Maracanã esgotado, Xuxa quer recriar o Natal de quem cresceu com ela",
+      "url": "https://www.uol.com.br/splash/noticias/2026/12/20/com-maracana-esgotado-xuxa-quer-recriar-o-natal-de-quem-cresceu-com-ela.ghtm"
+    },
+    {
+      "nome": "Viva — Quer assistir a Xuxa: O Último Voo da Nave? Show será exibido ao vivo",
+      "url": "https://viva.com.br/cultura-e-lazer/quer-assistir-xuxa-o-ultimo-voo-da-nave-show-sera-exibido-ao-vivo.html"
+    },
+    {
+      "nome": "7D — Show da Xuxa no Maracanã hoje: horário e onde assistir ao vivo",
+      "url": "https://7d.com.br/show-xuxa-maracana-horario-onde-assistir/"
+    }
+  ],
+  "subtitle": "Show deste domingo (20) começou às 19h45 no Multishow e no Globoplay, com sinal aberto para não assinantes; melhores momentos vão à TV Globo no dia 27",
+  "tags": [
+    "Xuxa",
+    "O Último Voo da Nave",
+    "Maracanã",
+    "Globoplay",
+    "Multishow",
+    "show ao vivo"
+  ],
+  "title": "É hoje: Xuxa pousa a nave no Maracanã lotado, com transmissão ao vivo e grátis no Globoplay"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "A cidade das águas tem 12 distritos, mais de 15 mil NPCs e um chefe que luta de leque — tudo sem pagar nada a mais.",
+  "imageAlt": "Cena do trailer oficial da expansão Jiangnan, de Where Winds Meet, com os canais de Hangzhou",
+  "imageSlug": "where-winds-meet-jiangnan-expansao-gratis-25-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "O presente de Natal de Where Winds Meet já tem data: a expansão Jiangnan, a maior do jogo desde o lançamento, chega de graça para todos os jogadores em 25 de dezembro (UTC), no PC, PS5, Xbox Series X|S, iOS e Android. O trailer oficial de gameplay você assiste aqui na matéria.",
+    "A porta de entrada é Hangzhou, cidade construída sobre as águas na era Song: são 12 distritos e mais de um milhão de metros quadrados ao lado do Lago Oeste, com mais de 15 mil NPCs reativos, centenas de barcos nos canais, mais de 50 atividades regionais e promessa de mais de 100 horas de exploração, segundo a NetEase. O visual teve consultoria de Tim Yip, diretor de arte premiado por O Tigre e o Dragão.",
+    "No conteúdo, o dia um traz o capítulo principal Memories of Jiangnan e a campanha Blood and Silk, um mistério de terror folclórico sobre o massacre de um clã vinte anos atrás, ligado a lendas do bicho-da-seda. De quebra, há o chefe de campo Chen Zixi, que luta usando um leque com a calma de um erudito.",
+    "Jiangnan é um plano de ano inteiro: em 14 de janeiro de 2027 chegam a arma Panlong Staff, codesenhada com o coreógrafo de lutas Yuen Woo-ping, e a campanha Into the Green, na floresta de bambu. Outras duas sub-regiões, Gusu e Jinling, vêm depois, ainda sem data. Para quem abandonou o jogo, o dia 25 é o momento de voltar."
+  ],
+  "publishedAt": "2026-12-20T20:12:00-03:00",
+  "slug": "where-winds-meet-jiangnan-expansao-gratis-25-dezembro",
+  "sources": [
+    {
+      "nome": "SavePoint — Where Winds Meet details Hangzhou, arriving December 25",
+      "url": "https://savepointmag.com/2026/12/18/where-winds-meet-hangzhou-free-jiangnan-expansion-december-25/"
+    },
+    {
+      "nome": "GamingBolt — Jiangnan gets new trailer showcasing exploration and combat",
+      "url": "https://gamingbolt.com/where-winds-meets-jiagnan-expansion-gets-new-trailer-showcasing-exploration-and-combat-gameplay"
+    },
+    {
+      "nome": "PlayStation no YouTube — trailer oficial de gameplay de Jiangnan",
+      "url": "https://www.youtube.com/watch?v=8wonJxyZZVw"
+    }
+  ],
+  "subtitle": "Maior expansão do jogo desde o lançamento chega em 25 de dezembro (UTC) para PC, PS5, Xbox e mobile; segunda leva vem em 14 de janeiro",
+  "tags": [
+    "Where Winds Meet",
+    "Jiangnan",
+    "NetEase",
+    "Everstone",
+    "expansão gratuita",
+    "wuxia"
+  ],
+  "title": "Where Winds Meet abre Jiangnan de graça no Natal: Hangzhou, campanha de terror folclórico e 100 horas de exploração",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8wonJxyZZVw",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Cada blind bag de US$ 9,99 traz uma capa foil exclusiva, com versões raras prateadas e ultrarraras douradas — e sketches únicos inseridos ao acaso.",
+  "imageAlt": "Arte de divulgação das capas blind bag de Absolute Justice nº 1, da DC Comics",
+  "imageSlug": "absolute-justice-blind-bags-jim-lee-capas-foil",
+  "isRumor": false,
+  "paragraphs": [
+    "A DC mostrou nesta semana mais cartas do programa de blind bags de Absolute Justice nº 1, incluindo a primeira olhada nos lápis de Jim Lee para a capa foil colorida da Mulher-Maravilha Absoluta, ainda em andamento. A arte é uma de três capas que se conectam num tríptico: as outras duas, com Batman e Superman Absolutos, serão reveladas nas redes sociais do próprio Lee nos próximos dias.",
+    "Também foram exibidas as capas de Kaare Andrews, Mark Brooks e Álvaro Martínez Bueno, cada uma em três tratamentos: foil colorida, foil prateada (rara) e foil dourada (ultrarrara) — somando-se à arte de Dan Mora, já anunciada. Todas são exclusivas dos blind bags: cada pacotinho lacrado, vendido a US$ 9,99, traz uma capa foil que não sai em nenhuma outra edição.",
+    "O item de caça ao tesouro são os sketches: mais de 500 capas prateadas em branco receberam arte original desenhada diretamente nelas, incluindo desenhos dos artistas dos títulos do Universo Absoluto e do próprio Jim Lee, inseridas aleatoriamente nos pacotes. Quem abrir um desses leva para casa uma peça única.",
+    "Absolute Justice é o primeiro evento do Universo Absoluto: minissérie em cinco edições de Jason Aaron e Juan Ferreyra que reúne os heróis dessa linha pela primeira vez. O nº 1 chega às comic shops dos EUA em 7 de abril de 2027 — a edição normal custa US$ 5,99, para quem prefere saber exatamente o que está comprando."
+  ],
+  "publishedAt": "2026-12-20T20:11:00-03:00",
+  "slug": "absolute-justice-blind-bags-jim-lee-capas-foil",
+  "sources": [
+    {
+      "nome": "ICv2 — Preview: Absolute Justice #1 blind bag covers (including Lee pencils)",
+      "url": "https://icv2.com/articles/previews/view/64125/preview-absolute-justice-1-blind-bag-covers-including-lee-pencils"
+    },
+    {
+      "nome": "Comics Beat — DC unveils Absolute Justice blind bag program",
+      "url": "https://www.comicsbeat.com/dc-unveils-absolute-justice-blind-bag-program/"
+    },
+    {
+      "nome": "Bleeding Cool — Absolute Justice blind bags with Jim Lee, Dan Mora, Mark Brooks & more",
+      "url": "https://bleedingcool.com/comics/absolute-justice-blind-bags-with-jim-lee-dan-mora-mark-brooks-more/"
+    }
+  ],
+  "subtitle": "DC revelou os lápis da Mulher-Maravilha de Jim Lee e as capas foil de Andrews, Brooks e Martínez Bueno; edição chega em 7 de abril de 2027 nos EUA",
+  "tags": [
+    "Absolute Justice",
+    "DC Comics",
+    "Jim Lee",
+    "blind bag",
+    "Jason Aaron",
+    "Juan Ferreyra",
+    "quadrinhos"
+  ],
+  "title": "Absolute Justice nº 1 esconde mais de 500 capas desenhadas à mão em blind bags — e Jim Lee assina o tríptico"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A Science SARU segue no comando: Tetsuya Wakano dirige a temporada, e Fūga Yamashiro fica com o longa, que adapta o arco a partir do volume 16.",
+  "imageAlt": "Arte oficial de Dandadan divulgada na Jump Festa 2027",
+  "imageSlug": "dandadan-3-temporada-julho-2027-filme-2028",
+  "isRumor": false,
+  "paragraphs": [
+    "A Jump Festa 2027 fechou neste domingo (20), no Japão, com notícia em dobro para os fãs de Dandadan: a 3ª temporada do anime estreia em julho de 2027 e o primeiro filme da franquia chega aos cinemas em 2028. Os dois projetos ganharam artes oficiais no palco do evento — trailer, por enquanto, nenhum dos dois.",
+    "A temporada continua na Science SARU, agora com direção de Tetsuya Wakano, que já tinha dirigido episódios das temporadas anteriores. A história retoma do volume 9 do mangá, logo depois do gancho do fim da 2ª temporada. Entre as novidades do elenco, Konomi Kohara, a Chika de Kaguya-sama, dubla a garota alienígena Vamola, e Yū Kobayashi, a Sasha de Attack on Titan, vive Reiko Kashima, a Mulher da Boca Cortada das lendas urbanas, destaque da arte nova.",
+    "Já o longa adapta o arco Zuma, que começa no volume 16 do mangá, em que parte do grupo fica presa dentro de um jogo e precisa lutar para sair. A direção é de Fūga Yamashiro, que comandou as temporadas anteriores. O autor Yukinobu Tatsu admitiu surpresa por um arco em que Okarun, Aira e Jiji aparecem pouco virar filme, mas disse confiar na magia de Yamashiro.",
+    "Resumo da ópera, nas palavras do próprio Yamashiro: a 3ª temporada começa no volume 9, o filme começa no volume 16. Ainda não há dia exato de estreia nem confirmação de onde a temporada passa fora do Japão; as duas primeiras estão na Netflix e na Crunchyroll para maratonar enquanto julho não chega."
+  ],
+  "publishedAt": "2026-12-20T20:10:00-03:00",
+  "slug": "dandadan-3-temporada-julho-2027-filme-2028",
+  "sources": [
+    {
+      "nome": "Polygon — Dan Da Dan will officially receive the feature film treatment in 2028",
+      "url": "https://www.polygon.com/dan-da-dan-movie-season-3/"
+    },
+    {
+      "nome": "Gizmodo — Dan Da Dan is getting a third season and a movie",
+      "url": "https://gizmodo.com/dan-da-dan-anime-season-3-release-date-movie-announcement-science-saru-2000854165"
+    },
+    {
+      "nome": "Animation Magazine — Third season slated for July 2027, stand-alone movie for 2028",
+      "url": "https://www.animationmagazine.net/2026/12/third-season-of-dan-da-dan-slated-for-july-2027-stand-alone-movie-also-in-the-works-for-28/"
+    }
+  ],
+  "subtitle": "Anúncios da Jump Festa 2027 trouxeram arte nova, diretor novo na temporada e as vozes de Vamola e Reiko Kashima — mas ainda sem trailer",
+  "tags": [
+    "Dandadan",
+    "Science SARU",
+    "Jump Festa",
+    "anime",
+    "Yukinobu Tatsu",
+    "filme"
+  ],
+  "title": "Dandadan em dose dupla: 3ª temporada em julho de 2027 e primeiro filme, do arco Zuma, em 2028"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Seis episódios de Gremlins encontra Chumbo Grosso: um festival de turismo desperta a Rainha Gnomo e a cidadezinha de Nompton vira campo de batalha.",
+  "imageAlt": "Cena do trailer oficial de Gnomes, com os gnomos de jardim assassinos",
+  "imageSlug": "gnomes-trailer-shudder-gnomos-assassinos-23-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "O Shudder divulgou o trailer oficial de Gnomes, e a premissa é exatamente o que o título promete: enfeites de jardim homicidas. A comédia de terror australiana, em seis episódios, estreia nos Estados Unidos em 23 de dezembro, no Shudder e no AMC+ — bem a tempo de estragar o Natal de alguém. Assista ao trailer aqui na matéria.",
+    "Na cidadezinha em crise de Nompton, o sargento Arnold Kipps, papel de Asa Butterfield, de Sex Education, já tem problemas demais: a ex-parceira e ex-namorada Ellie, vivida por Megan Smart, voltou para fechar a delegacia dele. Aí o festival de turismo da comunidade desperta uma entidade antiga, a Rainha Gnomo, e a coleção de gnomos de jardim da cidade parte para uma onda de assassinatos.",
+    "O Shudder vende a série como Gremlins encontra Chumbo Grosso, e o trailer entrega o tom: festa de interior virando cerco, com incêndios, sangue e repórteres locais tentando explicar por que as decorações ficaram homicidas. A criação é de Joel Kohn, com roteiros de Tegan Higginbotham e Paul F. Verhoeven e direção principal de Matthias Hoene.",
+    "Gnomes estreou na Austrália em outubro, pelo streaming Stan. Por aqui, ainda não há plataforma nem data anunciadas para o Brasil — assim que houver, a gente atualiza. Até lá, fica o aviso: desconfie do gnomo do vizinho."
+  ],
+  "publishedAt": "2026-12-20T20:09:00-03:00",
+  "slug": "gnomes-trailer-shudder-gnomos-assassinos-23-dezembro",
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Horror-comedy series Gnomes heads to Shudder",
+      "url": "https://bloody-disgusting.com/tv/3976623/horror-comedy-series-gnomes-described-as-gremlins-meets-hot-fuzz-heads-to-shudder-next-month/"
+    },
+    {
+      "nome": "Let's Scream — Shudder's Gnomes trailer unleashes evil garden ornaments",
+      "url": "https://letsscream.com/gnomes-trailer-shudder/"
+    },
+    {
+      "nome": "Shudder no YouTube — Gnomes, trailer oficial",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g"
+    }
+  ],
+  "subtitle": "Comédia de terror australiana com Asa Butterfield estreia nos EUA em 23 de dezembro no Shudder e no AMC+; ainda sem data no Brasil",
+  "tags": [
+    "Gnomes",
+    "Shudder",
+    "Asa Butterfield",
+    "comédia de terror",
+    "trailer",
+    "série"
+  ],
+  "title": "Gnomes: trailer oficial solta um exército de enfeites de jardim assassinos para o Natal",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O centro de computação avançada faz parte do Plano Brasileiro de IA e mira um modelo fundacional em língua portuguesa, com transferência de tecnologia.",
+  "imageAlt": "Fotomontagem de divulgação do supercomputador que o Rio receberá em 2027",
+  "imageSlug": "rio-supercomputador-ia-12-bilhao-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "O Rio de Janeiro entrou no mapa da inteligência artificial pesada: a Prefeitura e o governo federal assinaram na quinta-feira (17), em Brasília, um Acordo de Cooperação Técnica para instalar um supercomputador na cidade em 2027, com investimento federal de R$ 1,2 bilhão. O equipamento será adquirido pela Rede Nacional de Ensino e Pesquisa, a RNP, junto à Huawei, em cooperação com a China.",
+    "A ideia não é só ter máquina grande: o projeto, parte do Plano Brasileiro de Inteligência Artificial, associa o supercomputador à transferência de tecnologia e ao desenvolvimento de um modelo fundacional de IA em língua portuguesa — ou seja, treinar modelos brasileiros aqui, em vez de depender de processamento no exterior.",
+    "Na divisão de tarefas, a Prefeitura assume a hospedagem da infraestrutura e o fornecimento de energia renovável para o funcionamento, com potência de até 4 megawatts e disponibilidade mínima de 99,9%, por dez anos, segundo o TI Rio. Endereço do centro, especificações técnicas e data exata de entrada em operação ainda não foram detalhados.",
+    "A máquina do Rio é uma de três rotas tecnológicas do plano nacional, que incluem outro supercomputador no Rio Grande do Norte, de R$ 1,06 bilhão, e o desenvolvimento de chips aceleradores de IA de arquitetura aberta. Para quem cria tecnologia no Brasil, é o tipo de infraestrutura que muda o jogo — agora é acompanhar se sai do papel no prazo."
+  ],
+  "publishedAt": "2026-12-20T20:08:00-03:00",
+  "slug": "rio-supercomputador-ia-12-bilhao-2027",
+  "sources": [
+    {
+      "nome": "MCTI/Gov.br — MCTI e Prefeitura do Rio firmam acordo para instalação de supercomputador",
+      "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-e-prefeitura-do-rio-de-janeiro-firmam-acordo-para-viabilizar-instalacao-de-supercomputador-na-cidade"
+    },
+    {
+      "nome": "Invest.Rio — Rio receberá supercomputador de IA em projeto de R$ 1,2 bilhão",
+      "url": "https://invest.rio/2026/12/18/rio-recebera-supercomputador-de-inteligencia-artificial-em-projeto-de-r-12-bilhao/"
+    },
+    {
+      "nome": "TI Rio — Supercomputador de R$ 1,2 bilhão chega ao Rio em 2027",
+      "url": "https://www.ti.rio/supercomputador-de-r-12-bilhao-chega-ao-rio-em-2027-para-desenvolver-ia-brasileira/"
+    }
+  ],
+  "subtitle": "Acordo entre Prefeitura e governo federal prevê a máquina na cidade em 2027, adquirida pela RNP junto à Huawei, com energia renovável bancada pelo município",
+  "tags": [
+    "inteligência artificial",
+    "Rio de Janeiro",
+    "supercomputador",
+    "Huawei",
+    "RNP",
+    "tecnologia brasileira"
+  ],
+  "title": "Rio vai receber supercomputador de R$ 1,2 bilhão para criar IA brasileira em português"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "Com 54 anos de história nos carnavais de Minas, o grupo quer contar a história, os personagens e os bastidores da festa o ano inteiro.",
+  "imageAlt": "Integrantes da Bartucada em imagem de divulgação do novo podcast de Carnaval",
+  "imageSlug": "bartucada-podcast-carnaval-bh-estreia-21-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "O Carnaval de Belo Horizonte ganha, a partir desta segunda-feira (21), um programa para chamar de seu: a Bartucada estreia às 18h, no canal oficial do grupo no YouTube, o primeiro podcast dedicado à folia da capital mineira. Serão dois programas por mês, em ritmo quinzenal, com grandes convidados ligados à história e à organização da festa.",
+    "O episódio de estreia reúne diretores e coordenadores da própria Bartucada numa retrospectiva das atividades do grupo ao longo de 2026. A próxima convidada já está anunciada: Polly Paixão, ex-presidente da Liga Belorizontina de Blocos de Rua e idealizadora da Casa do Carnaval.",
+    "A proposta é manter a conversa sobre o Carnaval viva fora do período dos desfiles: história, personagens e bastidores da folia de BH, contados por quem faz a festa acontecer. E bagagem não falta — são 54 anos de Bartucada nos carnavais de Minas Gerais.",
+    "Por enquanto, a divulgação confirma a exibição no YouTube; a chegada do programa às plataformas de áudio ainda não foi detalhada. Para quem vive de bloco em bloco, é um esquenta perfeito para o Carnaval de 2027."
+  ],
+  "publishedAt": "2026-12-20T20:07:00-03:00",
+  "slug": "bartucada-podcast-carnaval-bh-estreia-21-dezembro",
+  "sources": [
+    {
+      "nome": "Cenário Minas — Bartucada lança projeto inédito sobre o Carnaval",
+      "url": "https://cenariominas.com.br/carnaval2027/bartucada-lanca-projeto-inedito-sobre-o-carnaval/"
+    },
+    {
+      "nome": "Podcasts Brasil — Bartucada cria podcast para contar a história do Carnaval de BH",
+      "url": "https://podcastsbrasil.com.br/cultura/bartucada-podcast-carnaval-belo-horizonte"
+    },
+    {
+      "nome": "Agenda BH — Bartucada lança projeto inédito sobre o Carnaval de BH",
+      "url": "https://agendabh.com.br/materia_especial/bartucada-lanca-projeto-inedito-sobre-o-carnaval-de-bh-21-12/"
+    }
+  ],
+  "subtitle": "Programa quinzenal começa nesta segunda (21), às 18h, no YouTube do grupo, com retrospectiva de 2026 e convidados da folia mineira",
+  "tags": [
+    "Bartucada",
+    "podcast",
+    "Carnaval",
+    "Belo Horizonte",
+    "YouTube",
+    "estreia"
+  ],
+  "title": "Bartucada estreia amanhã o primeiro podcast dedicado ao Carnaval de Belo Horizonte"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Estimativas apontam US$ 365 milhões nos EUA/Canadá e US$ 975 milhões no mundo na estreia de Vingadores: Doutor Destino, com US$ 27,5 milhões só no Brasil.",
   "imageAlt": "Doutor Destino de capuz e máscara em imagem de divulgação de Vingadores: Doutor Destino",
   "isRumor": false,
