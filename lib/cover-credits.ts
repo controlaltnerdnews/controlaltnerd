@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "duna-parte-tres-china-pre-estreia-cancelada": { credit: "Imagem: thumbnail do trailer final oficial/Warner Bros. Pictures (YouTube)", alt: "Cena do trailer final de Duna: Parte Três, de Denis Villeneuve" },
+  "xuxa-ultimo-voo-da-nave-maracana-ao-vivo-globoplay": { credit: "Imagem: divulgação/Globo via Viva", alt: "Xuxa em imagem de divulgação da turnê O Último Voo da Nave" },
+  "where-winds-meet-jiangnan-expansao-gratis-25-dezembro": { credit: "Imagem: thumbnail do trailer oficial de gameplay/PlayStation (YouTube)", alt: "Cena do trailer oficial da expansão Jiangnan, de Where Winds Meet, com os canais de Hangzhou" },
+  "absolute-justice-blind-bags-jim-lee-capas-foil": { credit: "Arte: divulgação/DC Comics via ICv2", alt: "Arte de divulgação das capas blind bag de Absolute Justice nº 1, da DC Comics" },
+  "dandadan-3-temporada-julho-2027-filme-2028": { credit: "Arte: Yukinobu Tatsu/Shueisha/DAN DA DAN Production Committee via Gizmodo", alt: "Arte oficial de Dandadan divulgada na Jump Festa 2027" },
+  "gnomes-trailer-shudder-gnomos-assassinos-23-dezembro": { credit: "Imagem: thumbnail do trailer oficial/Shudder (YouTube)", alt: "Cena do trailer oficial de Gnomes, com os gnomos de jardim assassinos" },
+  "rio-supercomputador-ia-12-bilhao-2027": { credit: "Imagem: fotomontagem/divulgação da Prefeitura do Rio via TI Rio", alt: "Fotomontagem de divulgação do supercomputador que o Rio receberá em 2027" },
+  "bartucada-podcast-carnaval-bh-estreia-21-dezembro": { credit: "Imagem: divulgação da Bartucada via Cenário Minas", alt: "Integrantes da Bartucada em imagem de divulgação do novo podcast de Carnaval" },
   "vingadores-doutor-destino-bilheteria-estreia-975-milhoes": { credit: "Imagem: divulgação/Marvel Studios via TheWrap", alt: "Doutor Destino de capuz e máscara em imagem de divulgação de Vingadores: Doutor Destino" },
   "one-piece-film-god-valley-teaser-agosto-2027": { credit: "Arte: divulgação/© Eiichiro Oda, 2027 “One Piece” Production Committee, via Anime News Network", alt: "Cartaz de One Piece Film: God Valley com Luffy de costas sob céu azul e a data 2027.8.6" },
   "call-of-duty-modern-warfare-4-gratis-ate-segunda": { credit: "Imagem: divulgação/Activision via Steam", alt: "Esquadrão em operação na floresta em imagem de divulgação de Call of Duty: Modern Warfare 4" },
