@@ -85,6 +85,379 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "animes",
+  "excerpt": "A chama da Última Vontade reacendeu: Reborn! ganhou um novo projeto de anime, anunciado na Jump Festa com ilustração inédita de Akira Amano.",
+  "imageAlt": "Ilustração nova de Akira Amano com Tsuna em modo Última Vontade e Reborn, feita para o anúncio do novo anime",
+  "imageSlug": "katekyo-hitman-reborn-novo-anime-jump-festa",
+  "isRumor": false,
+  "paragraphs": [
+    "Tsuna vai ter que sair da zona de conforto de novo. Neste domingo (20), no palco Jump Studio da Jump Festa 2027, em Chiba, foi anunciado oficialmente um novo projeto de anime de Katekyo Hitman Reborn!, mangá de Akira Amano. O vídeo oficial do anúncio você assiste aqui na matéria.",
+    "É um retorno e tanto: o anime original foi ao ar de outubro de 2006 a setembro de 2010, com 203 episódios, e nunca adaptou a reta final do mangá, publicado na Weekly Shonen Jump de 2004 a 2012. O palco da Jump Festa foi o primeiro programa oficial da série no evento em 17 anos, com as vozes originais de Reborn, Tsuna, Gokudera e Yamamoto.",
+    "Amano desenhou uma ilustração nova para comemorar e deixou um recado manuscrito agradecendo aos fãs — mas também avisando que o projeto ainda precisa de bastante preparação e vai levar um tempo. Ou seja: por enquanto não há formato confirmado (série de TV, filme ou remake), nem estúdio, elenco ou data de estreia. Quem prometer qualquer uma dessas coisas hoje está chutando.",
+    "Para segurar a ansiedade, a franquia anunciou o REBORN! THE PARTY, primeiro evento de talk e show ao vivo da série, marcado para 4 de setembro de 2027 em Tóquio. E o MANGA Plus liberou os capítulos 1 a 143 do mangá em inglês. Você prefere remake do zero ou continuação de onde o anime parou? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T08:14:00-03:00",
+  "slug": "katekyo-hitman-reborn-novo-anime-jump-festa",
+  "sources": [
+    {
+      "nome": "ORICON NEWS — New REBORN! Anime Project Announced",
+      "url": "https://oricon-group.com/news/9663/"
+    },
+    {
+      "nome": "Anime News Network — Reborn! Manga Gets New Anime Project",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/akira-amano-reborn-manga-gets-new-anime-project/.245032"
+    }
+  ],
+  "subtitle": "Anúncio saiu no palco da Jump Festa 2027, com ilustração nova de Akira Amano e vídeo oficial; formato, estúdio e data ainda não foram revelados",
+  "tags": [
+    "Katekyo Hitman Reborn",
+    "Akira Amano",
+    "Jump Festa",
+    "anime",
+    "Shonen Jump"
+  ],
+  "title": "Katekyo Hitman Reborn! vai voltar: novo anime é anunciado 16 anos depois do fim da série original",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=-uqLbcCgKdo"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Pouco mais de um ano depois da estreia, o Destiny mobile da NetEase anunciou o fim: servidores desligam em 21 de fevereiro de 2027.",
+  "imageAlt": "Arte oficial de Destiny: Rising, com Lightbearers em cenário de ficção científica",
+  "imageSlug": "destiny-rising-encerra-fevereiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "A luz vai apagar no celular. A NetEase anunciou, pelo quadro de notícias dentro do próprio jogo, que Destiny: Rising encerra as operações em 21 de fevereiro de 2027. E o corte já começou: desde domingo (20), novos cadastros e compras dentro do jogo foram desligados, e o título saiu das lojas de aplicativos. Quem nunca jogou, não joga mais.",
+    "O spin-off gratuito, licenciado pela Bungie e ambientado numa linha do tempo alternativa da franquia, estreou em agosto de 2025 com campanha cooperativa, PvP e narrativa solo. A recepção foi boa — indicação a Melhor Jogo Mobile no The Game Awards 2025 e mais de um milhão de downloads só nos aparelhos da Apple na primeira semana —, mas o dinheiro não acompanhou: segundo estimativas da AppMagic citadas pelo mobilegamer.biz, foram cerca de US$ 14 milhões em compras dentro do jogo, com 4,9 milhões de downloads.",
+    "Nem a reformulação apelidada pelos fãs de “Rising 2.0”, em abril, salvou o projeto. O fechamento chega num momento delicado para a franquia como um todo: a Bungie já tinha anunciado o fim do desenvolvimento ativo de Destiny 2, sem nenhum outro jogo da série no horizonte próximo, enquanto concentra esforços em Marathon.",
+    "Quem já tem conta pode continuar jogando até 21 de fevereiro. Depois disso, como acontece com todo jogo que depende de servidor, Destiny: Rising simplesmente deixa de existir — mais um lembrete de que, no modelo de serviço, a gente não compra um jogo: aluga o acesso a ele."
+  ],
+  "publishedAt": "2026-12-21T08:13:00-03:00",
+  "slug": "destiny-rising-encerra-fevereiro-2027",
+  "sources": [
+    {
+      "nome": "Insider Gaming — Destiny: Rising Will Be Shut Down In Two Months",
+      "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027/"
+    },
+    {
+      "nome": "mobilegamer.biz — NetEase-Bungie collab Destiny: Rising is shutting down",
+      "url": "https://mobilegamer.biz/netease-bungie-collab-destiny-rising-is-shutting-down/"
+    },
+    {
+      "nome": "Critical Hits — NetEase encerra Destiny: Rising em fevereiro de 2027",
+      "url": "https://criticalhits.com.br/games/netease-encerra-destiny-rising-em-fevereiro-de-2027/"
+    }
+  ],
+  "subtitle": "Novos cadastros e compras já foram desligados neste domingo (20); quem já joga tem até o fim de fevereiro para se despedir",
+  "tags": [
+    "Destiny: Rising",
+    "NetEase",
+    "Bungie",
+    "jogo mobile",
+    "fim de serviço"
+  ],
+  "title": "Destiny: Rising vai fechar: NetEase encerra o jogo mobile em 21 de fevereiro de 2027"
+},
+{
+  "categorySlug": "filmes",
+  "excerpt": "O trailer de Mysaa mostra Rashmika Mandanna como uma mulher do povo Gond que entra para a polícia para encontrar o pai que sumiu na infância dela.",
+  "imageAlt": "Rashmika Mandanna em cena do trailer oficial de Mysaa",
+  "imageSlug": "mysaa-trailer-rashmika-mandanna-1-janeiro",
+  "isRumor": false,
+  "paragraphs": [
+    "O ano novo vai começar com porrada e coração. Neste domingo (20) saiu o trailer oficial de Mysaa, drama de ação estrelado por Rashmika Mandanna — você assiste aqui na matéria. O filme estreia nos cinemas do mundo todo em 1º de janeiro de 2027, em telugu, hindi, tâmil, canarês e malaiala, depois de ser adiado da data original, 27 de novembro.",
+    "A história acompanha Mysaa, uma mulher do povo tribal Gond cujo pai, artista popular, desapareceu quando ela era criança e nunca voltou para casa. Enquanto todo mundo ao redor desiste da busca, ela faz o caminho contrário: entra para a polícia e transforma a procura numa obsessão, batendo de frente com forças políticas e criminosas locais.",
+    "Escrito e dirigido por Rawindra Pulle, o filme tem ainda Eshwari Rao, Samuthirakani, Shiva Kandukuri e Rahul Ravindran no elenco, fotografia de Shreyaas Krishna e trilha de Jakes Bejoy. O trailer mistura o vínculo pai e filha com sequências de ação em florestas, cachoeiras e cenários iluminados por fogo.",
+    "Ainda não há confirmação de estreia no Brasil, nem em cinema nem em streaming. Mas, pelo tamanho de Rashmika hoje, é o tipo de lançamento que costuma pingar por aqui depois. Ficamos de olho."
+  ],
+  "publishedAt": "2026-12-21T08:12:00-03:00",
+  "slug": "mysaa-trailer-rashmika-mandanna-1-janeiro",
+  "sources": [
+    {
+      "nome": "Cinema Express — Mysaa trailer: Rashmika Mandanna's obsessive search for her father",
+      "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/20/mysaa-trailer-rashmika-mandannas-obsessive-search-for-her-father-pits-her-against-larger-evil-forces"
+    },
+    {
+      "nome": "Bollywood Hungama — Mysaa trailer out",
+      "url": "https://www.bollywoodhungama.com/news/south-cinema/mysaa-trailer-out-rashmika-mandanna-fights-for-justice-in-gritty-action-drama/"
+    },
+    {
+      "nome": "T-Series no YouTube — trailer oficial de Mysaa",
+      "url": "https://www.youtube.com/watch?v=gEAcPM_d3kw"
+    }
+  ],
+  "subtitle": "Drama de ação indiano estreia nos cinemas do mundo todo em 1º de janeiro de 2027, em cinco idiomas",
+  "tags": [
+    "Mysaa",
+    "Rashmika Mandanna",
+    "cinema indiano",
+    "trailer",
+    "Rawindra Pulle"
+  ],
+  "title": "Mysaa ganha trailer: Rashmika Mandanna vira policial em busca do pai desaparecido",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=gEAcPM_d3kw"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Sudip Sharma troca o crime sombrio pela comédia: o trailer de Pushpak Vimaan junta um policial sem dinheiro, um político e um CEO num sequestro desastroso.",
+  "imageAlt": "Abhishek Banerjee, Jaideep Ahlawat e Barun Sobti em imagem de divulgação de Pushpak Vimaan",
+  "imageSlug": "pushpak-vimaan-trailer-netflix-6-janeiro",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem conhece Sudip Sharma de Paatal Lok e Kohrra, duas das séries policiais mais sombrias da Netflix, vai estranhar — no bom sentido. Nesta segunda-feira (21), a Netflix India soltou o trailer oficial de Pushpak Vimaan, comédia de crime que estreia na plataforma em 6 de janeiro de 2027. O trailer está aqui na matéria.",
+    "A trama junta três homens que querem alguma coisa da vida, mas não têm plano nenhum para conseguir: Daulat (Jaideep Ahlawat), um policial falido que adora dar lição de honestidade; Bhupinder (Barun Sobti), um político improvável preso num casamento infeliz; e Gaurav Sikka (Abhishek Banerjee), CEO de um aplicativo de caronas no meio de um divórcio. Quando um cliente do aplicativo é sequestrado, o pedido de resgate só aumenta — e os três mundos colidem.",
+    "Sharma criou e escreveu a série com Abhishek Banerjee, e diz que a história é baseada num caso real, tão engraçado e bizarro quanto o que vai para a tela. Depois do peso de Kohrra, ele descreve Pushpak Vimaan como uma mudança de ritmo alegre, com dinâmica de dupla policial e comédia de família no coração.",
+    "A série teve estreia mundial no Festival Internacional de Cinema da Índia, em Goa, em novembro. Para quem maratona série indiana na Netflix, o dia 6 de janeiro já tem programa."
+  ],
+  "publishedAt": "2026-12-21T08:11:00-03:00",
+  "slug": "pushpak-vimaan-trailer-netflix-6-janeiro",
+  "sources": [
+    {
+      "nome": "Cinema Express — Pushpak Vimaan trailer",
+      "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/21/pushpak-vimaan-trailer-a-ceo-a-cop-and-a-politician-deal-with-a-kidnapping-in-sudip-sharmas-caper"
+    },
+    {
+      "nome": "Hollywood Reporter India — Netflix Unveils 'Pushpak Vimaan' Trailer",
+      "url": "https://www.hollywoodreporterindia.com/features/insight/pushpak-vimaan-trailer-jaideep-ahlawat-barun-sobti-abhishek-banerjee-and-a-kidnapping-gone-wrong"
+    },
+    {
+      "nome": "Netflix India no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=xA8PqJ5xa8M"
+    }
+  ],
+  "subtitle": "Nova série do criador de Paatal Lok e Kohrra estreia em 6 de janeiro de 2027, com policial falido, político improvável e CEO de aplicativo",
+  "tags": [
+    "Pushpak Vimaan",
+    "Netflix",
+    "Sudip Sharma",
+    "série indiana",
+    "comédia"
+  ],
+  "title": "Pushpak Vimaan ganha trailer na Netflix: um sequestro que dá errado vira comédia de erros",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=xA8PqJ5xa8M"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O unicórnio laranja que mata as crianças do próprio programa infantil ganhou data no streaming: Buddy chega ao Shudder no dia 1º de janeiro de 2027.",
+  "imageAlt": "Buddy, o unicórnio laranja, em imagem de divulgação do filme de terror",
+  "imageSlug": "buddy-shudder-1-janeiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "O ano novo vai começar com um amigo perigoso. Buddy, um dos sucessos surpresa do terror em 2026, estreia no streaming em 1º de janeiro de 2027, com exclusividade no Shudder. O serviço adquiriu os direitos depois da passagem do filme pelos cinemas, onde ele arrecadou cerca de US$ 27 milhões só nos Estados Unidos, contra um orçamento estimado em US$ 3 milhões.",
+    "A premissa é daquelas que grudam na cabeça: Buddy é o unicórnio laranja de pelúcia que apresenta It's Buddy!, um programa infantil no estilo dos anos 90, cheio de músicas grudentas, lições alegres e cenários coloridos. As crianças do programa vivem presas naquele mundo aparentemente perfeito — e, quando uma delas se recusa a entrar na brincadeira, as rachaduras aparecem e a fofura vira carnificina.",
+    "É a estreia de Casper Kelly, de Too Many Cooks, na direção de um longa para os cinemas, com roteiro dele e de Jamie King. Keegan-Michael Key faz a voz do Buddy, num elenco que ainda tem Cristin Milioti, Topher Grace, Clint Howard, Delaney Quinn, Patton Oswalt e Michael Shannon. Kelly comemorou a casa nova dizendo que o Shudder abriga muitos dos filmes favoritos dele.",
+    "O filme estreou no Festival de Sundance e virou fenômeno de boca a boca ao longo do ano. Para o fã de terror, o dia 1º já tem sessão marcada — só não deixe as crianças assistirem junto."
+  ],
+  "publishedAt": "2026-12-21T08:10:00-03:00",
+  "slug": "buddy-shudder-1-janeiro-2027",
+  "sources": [
+    {
+      "nome": "Dread Central — 'Buddy' Sets Exclusive Shudder Streaming Date for January 1",
+      "url": "https://www.dreadcentral.com/streaming-home-video/601543/buddy-shudder-streaming-date/"
+    },
+    {
+      "nome": "Bloody Disgusting — 'Buddy' Arrives Exclusively on Shudder in January",
+      "url": "https://bloody-disgusting.com/movie/3979029/buddy-streaming-release-date-shudder/"
+    },
+    {
+      "nome": "Screen Rant — Shudder Rings In The New Year With An Exclusive Horror Movie Premiere",
+      "url": "https://screenrant.com/buddy-exclusive-shudder-streaming-premiere-january-1-2027/"
+    }
+  ],
+  "subtitle": "Sucesso surpresa do terror em 2026, filme de Casper Kelly transforma programa infantil dos anos 90 em pesadelo sangrento",
+  "tags": [
+    "Buddy",
+    "Shudder",
+    "Casper Kelly",
+    "terror",
+    "streaming"
+  ],
+  "title": "Buddy, o unicórnio assassino, estreia no streaming em 1º de janeiro no Shudder"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Mais um serviço legal de leitura de mangá anuncia o fim: o Mangamo fecha em 31 de dezembro e quem comprou capítulos pode perder o acesso a eles.",
+  "imageAlt": "Tela do aplicativo Mangamo, serviço de assinatura de mangá que será encerrado",
+  "imageSlug": "mangamo-fecha-31-dezembro-biblioteca",
+  "isRumor": false,
+  "paragraphs": [
+    "Mais uma prateleira digital vai sumir. O Mangamo, aplicativo de assinatura de mangá, anunciou que encerra o serviço em 31 de dezembro de 2026. Compras novas, moedas e assinaturas (incluindo renovações) já foram interrompidas, e a empresa diz estar encerrando as operações de vez.",
+    "O ponto que mais dói é o de sempre nessas histórias: depois do dia 31, o aplicativo, a conta e o conteúdo podem ficar inacessíveis — incluindo capítulos e volumes que o leitor desbloqueou pagando com moedas. A recomendação oficial é terminar de ler tudo o que está na biblioteca antes do fechamento. Sobre moedas não usadas, a empresa promete informações futuras, se necessário, e diz que vai preservar os registros de conta e compras.",
+    "Lançado em 2020 como uma opção barata de leitura legal, com mais de 300 séries por US$ 4,99 ao mês na época, o Mangamo entra para a lista de serviços de leitura que fecharam ou anunciaram fechamento neste ano, ao lado de nomes como Tapas, Manga Planet e Manga Mirai.",
+    "O recado para quem lê quadrinhos no digital é incômodo, mas claro: biblioteca em serviço de assinatura não é biblioteca, é acesso temporário. Enquanto isso, os aplicativos oficiais das próprias editoras — como MANGA Plus, da Shueisha, e K MANGA, da Kodansha — seguem como o caminho legal mais estável. Você já perdeu alguma coleção digital assim? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T08:09:00-03:00",
+  "slug": "mangamo-fecha-31-dezembro-biblioteca",
+  "sources": [
+    {
+      "nome": "The Beat — Mangamo app announces shutdown",
+      "url": "https://www.comicsbeat.com/mangamo-app-announces-shutdown/"
+    },
+    {
+      "nome": "Anime News Network — Mangamo Manga Subscription App Ends Service After December 31",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/mangamo-manga-subscription-app-ends-service-after-december-31/.244931"
+    }
+  ],
+  "subtitle": "App de assinatura de mangá encerra o serviço no fim do ano; capítulos desbloqueados com moedas podem ficar inacessíveis",
+  "tags": [
+    "Mangamo",
+    "mangá",
+    "quadrinhos digitais",
+    "streaming de mangá"
+  ],
+  "title": "Mangamo vai fechar em 31 de dezembro — e a biblioteca dos leitores vai junto"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A Anthropic anunciou que o próximo Claude Opus vai bloquear pesquisa de pré-treinamento de modelos de linguagem — e que já treina os modelos públicos para melhorar mais devagar nessa área.",
+  "imageAlt": "Logo do Claude, assistente de IA da Anthropic, em ilustração",
+  "imageSlug": "anthropic-claude-bloqueia-pesquisa-pretraining",
+  "isRumor": false,
+  "paragraphs": [
+    "É uma daquelas notícias que parecem ficção científica: a Anthropic anunciou que, a partir do próximo modelo Opus, o Claude vai recusar pedidos de ajuda com pesquisa de pré-treinamento de grandes modelos de linguagem — justamente a etapa inicial de construir uma IA como ele. O anúncio foi feito na sexta-feira (18) por Sam McCandlish, cofundador e responsável por escalonamento responsável da empresa.",
+    "O bloqueio cobre dados de pré-treinamento, tokenizadores, arquiteturas de modelo, otimizadores e escalonamento, em qualquer tamanho de modelo, e vale para todos os usuários por padrão. Quando um pedido for bloqueado, isso será visível, e o trabalho cai automaticamente para um modelo Claude anterior nos aplicativos da empresa; na API, desenvolvedores podem optar por esse retorno. A própria Anthropic admite que os bloqueios não serão perfeitos e podem pegar trabalho legítimo no caminho.",
+    "Não é só o bloqueio: desde o Claude Fable 5.2, lançado em novembro, a empresa diz que mudou o treinamento dos modelos públicos para que cada geração melhore mais devagar em métodos de pré-treinamento, arquiteturas e kernels. A meta declarada é impedir que os modelos lançados avancem muito além do Claude Opus 5.5 nessa área específica. Os modelos internos de pesquisa da Anthropic, porém, não têm esses limites — ponto que já virou o centro da polêmica.",
+    "O argumento da empresa gira em torno dos chamados multiplicadores de computação: truques algorítmicos que permitem treinar um modelo igual gastando menos chips. Como são ideias, elas se espalham rápido e não podem ser recolhidas depois de publicadas. A Anthropic também atrasou seu próximo grande pré-treinamento em pelo menos seis semanas e defende leis que obriguem todos os laboratórios de ponta a fazer o mesmo. Concordando ou não, é a primeira vez que uma IA de ponta é programada para não ajudar a criar a próxima geração dela mesma."
+  ],
+  "publishedAt": "2026-12-21T08:08:00-03:00",
+  "slug": "anthropic-claude-bloqueia-pesquisa-pretraining",
+  "sources": [
+    {
+      "nome": "Reuters — Anthropic expands Claude safeguards on AI research",
+      "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/19/anthropic-expands-claude-safeguards-to-block-pretraining-research/1563639/?refer-section=business"
+    },
+    {
+      "nome": "Meerkat Updates — Anthropic will block LLM pretraining research starting with its next Opus model",
+      "url": "https://meerkatupdates.com/en/posts/anthropic-block-llm-pretraining-research/"
+    }
+  ],
+  "subtitle": "A partir do próximo Opus, pedidos sobre pré-treinamento de LLMs serão bloqueados para todos os usuários, com retorno visível a um modelo anterior",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "inteligência artificial",
+    "segurança de IA"
+  ],
+  "title": "Anthropic vai fazer o Claude recusar ajuda para criar novos modelos de IA"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "A Disney anunciou o Star Wars: Ahsoka Official Podcast, que estreia em janeiro no Disney+ acompanhando a segunda temporada da série, episódio a episódio.",
+  "imageAlt": "Cartaz da segunda temporada de Ahsoka, do Disney+",
+  "imageSlug": "ahsoka-podcast-oficial-disney-plus-janeiro",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem gosta de bastidor vai ter programa dobrado em janeiro. A Disney anunciou o Star Wars: Ahsoka Official Podcast, podcast oficial que estreia no Disney+ junto com a segunda temporada de Ahsoka. Os dois primeiros episódios chegam em 20 e 27 de janeiro de 2027, e os seguintes saem sempre às quartas-feiras, acompanhando a série.",
+    "É o mesmo formato que a Disney vem testando com outras produções, como o podcast oficial de VisionQuest, lançado em novembro ao lado da série da Marvel: um programa de acompanhamento, com bastidores da produção, mergulho nas tramas e, com frequência, o elenco falando da experiência. Os apresentadores do podcast de Ahsoka ainda não foram anunciados.",
+    "O detalhe curioso é o endereço: em vez de ir para os aplicativos de podcast de sempre, o programa mora dentro do próprio Disney+, com exclusividade. É a estratégia de transformar cada série grande num pacotão de conteúdo — episódio, bastidor e conversa, tudo na mesma assinatura.",
+    "Para o fã de Star Wars, janeiro já tem data marcada na agenda. E fica a pergunta: você ouve podcast oficial de série ou prefere a conversa dos fãs, sem roteiro da casa? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T08:07:00-03:00",
+  "slug": "ahsoka-podcast-oficial-disney-plus-janeiro",
+  "sources": [
+    {
+      "nome": "WDW News Today — 'Star Wars: Ahsoka Official Podcast' to Premiere in January on Disney+",
+      "url": "https://wdwnt.com/2026/12/star-wars-ahsoka-official-podcast-to-premiere-in-january-on-disney/"
+    }
+  ],
+  "subtitle": "Episódios saem às quartas, junto com a série; os dois primeiros chegam em 20 e 27 de janeiro de 2027",
+  "tags": [
+    "Ahsoka",
+    "Star Wars",
+    "Disney+",
+    "podcast oficial"
+  ],
+  "title": "Ahsoka ganha podcast oficial no Disney+ para acompanhar a 2ª temporada"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "Do menino esquecido em casa ao demônio do folclore alpino, reunimos 8 clássicos de Natal com DNA geek para maratonar nesta semana.",
+  "imageAlt": "Cartaz de O Grinch, com o personagem sobre a cidade de Quemlândia",
+  "imageSlug": "classicos-geek-natal-para-rever",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cartaz de Esqueceram de Mim (1990) (Imagem: divulgação/20th Century Fox)",
+      "imageSlug": "natal-geek-1"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Cartaz de O Estranho Mundo de Jack (1993) (Imagem: divulgação/Disney)",
+      "imageSlug": "natal-geek-2"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Cartaz de Gremlins (1984), arte de John Alvin (Imagem: divulgação/Warner Bros.)",
+      "imageSlug": "natal-geek-3"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "Cartaz de Duro de Matar (1988) (Imagem: divulgação/20th Century Fox)",
+      "imageSlug": "natal-geek-4"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Cartaz de Edward Mãos de Tesoura (1990) (Imagem: divulgação/20th Century Fox)",
+      "imageSlug": "natal-geek-5"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Cartaz de O Grinch (2000) (Imagem: divulgação/Universal Pictures)",
+      "imageSlug": "natal-geek-6"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Cartaz de Tokyo Godfathers (2003) (Imagem: divulgação/Madhouse)",
+      "imageSlug": "natal-geek-7"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Cartaz de Krampus (2015) (Imagem: divulgação/Universal Pictures)",
+      "imageSlug": "natal-geek-8"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Natal também é temporada oficial do geek: tem stop-motion, monstrinho, demônio do folclore e o debate mais repetido da internet. Reunimos 8 clássicos para rever nesta semana, um para cada humor — e queremos saber nos comentários qual é o seu ritual de todo ano.",
+    "1. Esqueceram de Mim (1990) — Kevin McCallister, de 8 anos, é esquecido em casa na viagem de Natal da família e precisa defender a casa de dois ladrões com armadilhas caseiras. Dirigido por Chris Columbus e escrito por John Hughes, virou o filme de Natal de uma geração inteira — e a pose do grito no cartaz é referência direta a O Grito, de Edvard Munch.",
+    "2. O Estranho Mundo de Jack (1993) — Jack Esqueleto, rei da Cidade do Halloween, descobre a Cidade do Natal e resolve comandar a festa do seu jeito. O musical em stop-motion dirigido por Henry Selick, a partir de uma história de Tim Burton, resolveu de uma vez a dúvida eterna: é filme de Halloween E de Natal, e pode ser revisto nos dois.",
+    "3. Gremlins (1984) — Um pai compra um bichinho exótico de presente de Natal para o filho, com três regras simples: nada de luz forte, nada de água e nunca alimentar depois da meia-noite. Joe Dante mistura comédia e terror com os animatrônicos mais carismáticos dos anos 80 — e o cartaz de John Alvin esconde até uma referência ao logo da Amblin, produtora de Steven Spielberg.",
+    "4. Duro de Matar (1988) — Sim, ele entra na lista, e sim, a gente sabe da discussão. John McClane passa a véspera de Natal tentando salvar a esposa e os reféns de uma festa de empresa tomada por terroristas. Lançado originalmente no verão americano, o filme virou presença obrigatória nas maratonas de dezembro — a festa é de Natal, a trilha tem sino, e o resto é história.",
+    "5. Edward Mãos de Tesoura (1990) — Tim Burton conta o conto de fadas do rapaz com tesouras no lugar das mãos, acolhido por uma família do subúrbio justamente na época do Natal. É o filme que explica, dentro da própria história, por que neva naquela cidade todo ano — e um dos papéis mais delicados de Johnny Depp.",
+    "6. O Grinch (2000) — Jim Carrey debaixo de quilos de maquiagem verde como o rabugento que resolve roubar o Natal de Quemlândia. Dirigido por Ron Howard a partir do livro de Dr. Seuss, o filme virou ritual de dezembro para muita gente — inclusive para quem, no fundo, se identifica um pouquinho com o Grinch.",
+    "7. Tokyo Godfathers (2003) — Para quem quer chorar um pouco: na véspera de Natal, três pessoas em situação de rua encontram um bebê abandonado no lixo e atravessam Tóquio para devolvê-lo à família. É Satoshi Kon, diretor de Perfect Blue e Paprika, fazendo seu filme mais humano — uma joia que muita gente ainda não conhece.",
+    "8. Krampus (2015) — E para fechar no terror: quando o jovem Max perde a fé no Natal no meio de uma família que só briga, quem aparece não é o Papai Noel, e sim o Krampus, o parceiro sombrio de São Nicolau no folclore alpino, que pune as crianças malcriadas. Michael Dougherty entrega a comédia de terror natalina perfeita para quem já cansou de filme fofinho.",
+    "E aí: qual desses é presença garantida no seu dezembro — e qual você acha que ficou faltando na lista? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-21T07:50:00-03:00",
+  "slug": "classicos-geek-natal-para-rever",
+  "sources": [
+    {
+      "nome": "Wikipedia — List of theatrical Christmas films",
+      "url": "https://en.wikipedia.org/wiki/List_of_theatrical_Christmas_films"
+    },
+    {
+      "nome": "Wikipedia — Home Alone",
+      "url": "https://en.wikipedia.org/wiki/Home_Alone"
+    },
+    {
+      "nome": "Wikipedia — Tokyo Godfathers",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Godfathers"
+    }
+  ],
+  "subtitle": "Esqueceram de Mim, Gremlins, Krampus e até o debate eterno sobre Duro de Matar: a maratona perfeita para a semana do Natal",
+  "tags": [
+    "Natal",
+    "clássicos",
+    "maratona",
+    "filmes de Natal",
+    "curiosidades"
+  ],
+  "title": "8 clássicos geek de Natal para rever nesta semana (do fofo ao sangrento)"
+},
+{
   "categorySlug": "filmes",
   "excerpt": "A conta oficial do filme no Weibo cancelou os eventos de 21 e 22 de dezembro citando ajustes de agenda, dias depois de a figurinista citar o Dalai Lama como inspiração.",
   "imageAlt": "Cena do trailer final de Duna: Parte Três, de Denis Villeneuve",
