@@ -23,82 +23,157 @@ export type Quiz = {
 };
 
 export const CURRENT_QUIZ: Quiz = {
-  id: "qual-chapeu-de-palha-voce-e-20261218",
-  title: "Qual Chapéu de Palha você é?",
+  id: "qual-casa-de-hogwarts-e-a-sua-20261221",
+  title: "Qual casa de Hogwarts é a sua?",
   intro:
-    "Içe as velas! Responda 5 perguntas e descubra qual membro da tripulação de One Piece combina com você. Quiz novo a cada 3 dias!",
+    "O Chapéu Seletor já está na sua cabeça! Responda 5 perguntas e descubra se o seu lugar é Grifinória, Sonserina, Corvinal ou Lufa-Lufa. Quiz novo a cada 3 dias!",
   questions: [
     {
-      question: "O navio avistou uma ilha desconhecida. Você...",
+      question: "Primeiro dia em Hogwarts. O que você faz primeiro?",
       options: [
-        { label: "Já estou pulando pra explorar — e caçar comida!", resultId: "luffy" },
-        { label: "Confiro o mapa, o clima e quanto isso vai custar", resultId: "nami" },
-        { label: "Fico de guarda: se tiver encrenca, eu resolvo", resultId: "zoro" },
-        { label: "Preparo um banquete pra comemorar a chegada", resultId: "sanji" },
+        { label: "Exploro o castelo — escada que se mexe não me assusta", resultId: "grifinoria" },
+        { label: "Observo quem são as pessoas influentes do meu ano", resultId: "sonserina" },
+        { label: "Procuro a biblioteca e já pego três livros emprestados", resultId: "corvinal" },
+        { label: "Ajudo quem está perdido a achar o Salão Principal", resultId: "lufa-lufa" },
       ],
     },
     {
-      question: "Na tripulação, seu papel natural é...",
+      question: "Escolha uma matéria para virar a sua favorita:",
       options: [
-        { label: "O cérebro estratégico (e dona do cofre)", resultId: "nami" },
-        { label: "Quem alimenta todo mundo e mantém o moral alto", resultId: "sanji" },
-        { label: "O capitão que inspira todo mundo a seguir em frente", resultId: "luffy" },
-        { label: "O braço-direito silencioso em quem todos confiam", resultId: "zoro" },
+        { label: "Poções: precisão, estratégia e um toque de ambição", resultId: "sonserina" },
+        { label: "Feitiços: quero entender como cada magia funciona", resultId: "corvinal" },
+        { label: "Herbologia: cuidar das plantas e de quem está por perto", resultId: "lufa-lufa" },
+        { label: "Defesa Contra as Artes das Trevas: ação de verdade", resultId: "grifinoria" },
       ],
     },
     {
-      question: "Escolha seu tesouro ideal:",
+      question: "Seu grupo está em apuros numa prova difícil. Você...",
       options: [
-        { label: "Ser o maior espadachim do mundo", resultId: "zoro" },
-        { label: "Um mar lendário cheio de ingredientes raros", resultId: "sanji" },
-        { label: "Um mapa completo de todos os mares", resultId: "nami" },
-        { label: "Liberdade pra viver a maior aventura de todas", resultId: "luffy" },
+        { label: "Estudo com todo mundo até a última página virar", resultId: "lufa-lufa" },
+        { label: "Encaro a prova de frente e puxo o grupo junto", resultId: "grifinoria" },
+        { label: "Bolo um plano esperto pra gente sair na frente", resultId: "sonserina" },
+        { label: "Reviso a teoria e acho a resposta que ninguém viu", resultId: "corvinal" },
       ],
     },
     {
-      question: "Um inimigo forte apareceu! Seu primeiro movimento:",
+      question: "Qual qualidade você mais admira em alguém?",
       options: [
-        { label: "Avaliar o terreno e bolar a melhor rota de ataque", resultId: "nami" },
-        { label: "Partir pra cima sorrindo: quanto maior o desafio, melhor", resultId: "luffy" },
-        { label: "Proteger os companheiros sem usar as mãos — elas são pra cozinhar", resultId: "sanji" },
-        { label: "Sacar as espadas: ninguém mexe com a minha tripulação", resultId: "zoro" },
+        { label: "Criatividade pra pensar fora da caixa", resultId: "corvinal" },
+        { label: "Lealdade que não abandona ninguém", resultId: "lufa-lufa" },
+        { label: "Coragem pra fazer o que é certo", resultId: "grifinoria" },
+        { label: "Determinação pra chegar onde quer", resultId: "sonserina" },
       ],
     },
     {
-      question: "Num dia de folga no navio, você está...",
+      question: "Numa tarde livre em Hogsmeade, você está...",
       options: [
-        { label: "Dormindo no convés depois de treinar até cair", resultId: "zoro" },
-        { label: "Comendo alguma coisa — ou procurando o que comer", resultId: "luffy" },
-        { label: "Testando uma receita nova pra tripulação provar", resultId: "sanji" },
-        { label: "Atualizando mapas e de olho em qualquer nuvem estranha", resultId: "nami" },
+        { label: "Provando todas as novidades da Dedosdemel com a turma", resultId: "grifinoria" },
+        { label: "Escolhendo a melhor mesa do Três Vassouras pra conversar", resultId: "sonserina" },
+        { label: "Num canto tranquilo, com um livro e uma cerveja amanteigada", resultId: "corvinal" },
+        { label: "Dividindo meus doces com todo mundo, sem deixar ninguém de fora", resultId: "lufa-lufa" },
       ],
     },
   ],
   results: [
     {
-      id: "luffy",
-      name: "Monkey D. Luffy",
-      text: "Você é o coração da tripulação: liberdade acima de tudo, lealdade absoluta aos amigos e um apetite (por comida e por aventura) que ninguém segura. Se alguém que você ama está em perigo, não existe imperador que te pare.",
+      id: "grifinoria",
+      name: "Grifinória",
+      text: "Coragem é o seu sobrenome! Você encara o perigo de frente, defende os amigos sem pensar duas vezes e tem aquele coração de leão que não aceita ver injustiça. O Chapéu Seletor nem precisou pensar muito.",
     },
     {
-      id: "zoro",
-      name: "Roronoa Zoro",
-      text: "Calado, focado e absurdamente confiável. Você treina enquanto todo mundo dorme, encara qualquer desafio de frente e só tem um ponto fraco: senso de direção. Alguém, por favor, acompanhe essa pessoa até a esquina.",
+      id: "sonserina",
+      name: "Sonserina",
+      text: "Ambicioso, esperto e dono de uma estratégia afiada. Você sabe exatamente onde quer chegar e encontra o caminho — de preferência o mais inteligente. Sonserina não é sobre ser vilão: é sobre saber o seu valor.",
     },
     {
-      id: "nami",
-      name: "Nami",
-      text: "Inteligência afiada, olho pra dinheiro e um radar interno pra encrenca (e pra tempestade). Sem você, a tripulação estaria perdida — literalmente. Você é quem transforma aventura maluca em plano que funciona.",
+      id: "corvinal",
+      name: "Corvinal",
+      text: "Mente curiosa, criatividade de sobra e amor por aprender. Você é quem resolve o enigma que ninguém mais entendeu e ainda explica sorrindo. A águia da Corvinal voa alto — igualzinho às suas ideias.",
     },
     {
-      id: "sanji",
-      name: "Sanji",
-      text: "Elegância, coração gigante e a certeza de que ninguém passa fome perto de você. Você cuida de todo mundo do seu jeito — geralmente com um prato incrível — e luta com estilo quando a situação aperta.",
+      id: "lufa-lufa",
+      name: "Lufa-Lufa",
+      text: "Leal, paciente e o amigo que todo mundo quer por perto. Você trabalha duro, trata todo mundo com justiça e nunca deixa ninguém pra trás. Pode não fazer alarde, mas é o coração de Hogwarts.",
     },
   ],
 };
 
 export const PAST_QUIZZES: Quiz[] = [
+  {
+    id: "qual-chapeu-de-palha-voce-e-20261218",
+    title: "Qual Chapéu de Palha você é?",
+    intro:
+      "Içe as velas! Responda 5 perguntas e descubra qual membro da tripulação de One Piece combina com você. Quiz novo a cada 3 dias!",
+    questions: [
+      {
+        question: "O navio avistou uma ilha desconhecida. Você...",
+        options: [
+          { label: "Já estou pulando pra explorar — e caçar comida!", resultId: "luffy" },
+          { label: "Confiro o mapa, o clima e quanto isso vai custar", resultId: "nami" },
+          { label: "Fico de guarda: se tiver encrenca, eu resolvo", resultId: "zoro" },
+          { label: "Preparo um banquete pra comemorar a chegada", resultId: "sanji" },
+        ],
+      },
+      {
+        question: "Na tripulação, seu papel natural é...",
+        options: [
+          { label: "O cérebro estratégico (e dona do cofre)", resultId: "nami" },
+          { label: "Quem alimenta todo mundo e mantém o moral alto", resultId: "sanji" },
+          { label: "O capitão que inspira todo mundo a seguir em frente", resultId: "luffy" },
+          { label: "O braço-direito silencioso em quem todos confiam", resultId: "zoro" },
+        ],
+      },
+      {
+        question: "Escolha seu tesouro ideal:",
+        options: [
+          { label: "Ser o maior espadachim do mundo", resultId: "zoro" },
+          { label: "Um mar lendário cheio de ingredientes raros", resultId: "sanji" },
+          { label: "Um mapa completo de todos os mares", resultId: "nami" },
+          { label: "Liberdade pra viver a maior aventura de todas", resultId: "luffy" },
+        ],
+      },
+      {
+        question: "Um inimigo forte apareceu! Seu primeiro movimento:",
+        options: [
+          { label: "Avaliar o terreno e bolar a melhor rota de ataque", resultId: "nami" },
+          { label: "Partir pra cima sorrindo: quanto maior o desafio, melhor", resultId: "luffy" },
+          { label: "Proteger os companheiros sem usar as mãos — elas são pra cozinhar", resultId: "sanji" },
+          { label: "Sacar as espadas: ninguém mexe com a minha tripulação", resultId: "zoro" },
+        ],
+      },
+      {
+        question: "Num dia de folga no navio, você está...",
+        options: [
+          { label: "Dormindo no convés depois de treinar até cair", resultId: "zoro" },
+          { label: "Comendo alguma coisa — ou procurando o que comer", resultId: "luffy" },
+          { label: "Testando uma receita nova pra tripulação provar", resultId: "sanji" },
+          { label: "Atualizando mapas e de olho em qualquer nuvem estranha", resultId: "nami" },
+        ],
+      },
+    ],
+    results: [
+      {
+        id: "luffy",
+        name: "Monkey D. Luffy",
+        text: "Você é o coração da tripulação: liberdade acima de tudo, lealdade absoluta aos amigos e um apetite (por comida e por aventura) que ninguém segura. Se alguém que você ama está em perigo, não existe imperador que te pare.",
+      },
+      {
+        id: "zoro",
+        name: "Roronoa Zoro",
+        text: "Calado, focado e absurdamente confiável. Você treina enquanto todo mundo dorme, encara qualquer desafio de frente e só tem um ponto fraco: senso de direção. Alguém, por favor, acompanhe essa pessoa até a esquina.",
+      },
+      {
+        id: "nami",
+        name: "Nami",
+        text: "Inteligência afiada, olho pra dinheiro e um radar interno pra encrenca (e pra tempestade). Sem você, a tripulação estaria perdida — literalmente. Você é quem transforma aventura maluca em plano que funciona.",
+      },
+      {
+        id: "sanji",
+        name: "Sanji",
+        text: "Elegância, coração gigante e a certeza de que ninguém passa fome perto de você. Você cuida de todo mundo do seu jeito — geralmente com um prato incrível — e luta com estilo quando a situação aperta.",
+      },
+    ],
+  },
   {
     id: "qual-vingador-voce-e-20261215",
     title: "Qual Vingador você é?",
