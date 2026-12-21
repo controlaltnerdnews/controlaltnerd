@@ -22,6 +22,10 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
 const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();
+// Card fixado a pedido de Lufe (2026-12-21): Curiosidades de Natal entre
+// o destaque e "Últimas notícias", até o fim de 24/12/2026 (Brasília).
+const PINNED_CARD_SLUG = "classicos-geek-natal-para-rever";
+const PINNED_CARD_UNTIL = new Date("2026-12-24T23:59:59-03:00").getTime();
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
@@ -46,7 +50,11 @@ export default async function HomePage() {
       ? byRecency.find((a) => a.slug === PINNED_HERO_SLUG && !isEvergreen(a))
       : undefined;
   const hero = pinnedHero ?? byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
-  const rest = byRecency.filter((a) => a.slug !== hero?.slug);
+  const pinnedCard =
+    Date.now() <= PINNED_CARD_UNTIL
+      ? byRecency.find((a) => a.slug === PINNED_CARD_SLUG && a.slug !== hero?.slug)
+      : undefined;
+  const rest = byRecency.filter((a) => a.slug !== hero?.slug && a.slug !== pinnedCard?.slug);
   // Com o destaque fixado (matéria de outro dia), "Últimas notícias" segue
   // priorizando as notícias do dia mais recente, não o dia do hero.
   const heroDay = pinnedHero
@@ -86,6 +94,25 @@ export default async function HomePage() {
             </h1>
             <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
             <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
+          </div>
+        </section>
+      )}
+
+      {pinnedCard && (
+        <section aria-label="Curiosidades em destaque" className="group mt-8 grid overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 sm:grid-cols-2">
+          <Link href={`/noticia/${pinnedCard.slug}`} className="block aspect-video overflow-hidden">
+            <CoverArt article={pinnedCard} large />
+          </Link>
+          <div className="flex flex-col justify-center p-6 sm:p-8">
+            <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
+              <span className="rounded bg-brand px-2 py-1 text-ink">Curiosidades</span>
+              <span className="rounded bg-ink px-2 py-1 text-brand">Especial de Natal</span>
+            </div>
+            <h2 className="mt-4 font-display text-2xl leading-tight sm:text-4xl">
+              <Link href={`/noticia/${pinnedCard.slug}`} className="hover:underline">{pinnedCard.title}</Link>
+            </h2>
+            <p className="mt-3 text-zinc-600">{pinnedCard.subtitle || pinnedCard.excerpt}</p>
+            <p className="mt-5 text-sm text-zinc-500">{pinnedCard.author} · {formatDate(pinnedCard.publishedAt)} · {readingTimeLabel(pinnedCard.contentHtml)}</p>
           </div>
         </section>
       )}
