@@ -3,6 +3,7 @@ import ProductCard, { type Product } from "./ProductCard";
 import { STORE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/loja" },
   title: "Loja — Camisetas",
   description:
     "Camisetas oficiais do CTRL+ALT+NERD: estampas de RPG, games, anime e cultura pop, produzidas sob demanda pela UmaPenca.",

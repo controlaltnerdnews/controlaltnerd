@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const category = categoryBySlug(slug);
   if (!category) return { title: "Categoria não encontrada" };
   return {
+    alternates: { canonical: `/categoria/${category.slug}` },
     title: category.name,
     description: category.description,
     openGraph: { title: `${category.name} | CTRL+ALT+NERD`, description: category.description },

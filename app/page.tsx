@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
 import ArticleCard, { CoverArt, DemoBadge } from "@/components/ArticleCard";
@@ -16,6 +17,8 @@ import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 // do hero a pedido de Lufe em 2026-12-20 e volta à ordem normal.
 // O revalidate abaixo garante a regeneração periódica da página.
 export const revalidate = 300;
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
 const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();

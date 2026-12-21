@@ -7,6 +7,7 @@ import type { Launch } from "@/lib/types";
 import { getLaunches } from "@/lib/wordpress";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/lancamentos" },
   title: "Agenda de lançamentos",
   description: "Próximos lançamentos de filmes, séries, games, animes e quadrinhos acompanhados pelo CTRL+ALT+NERD.",
 };

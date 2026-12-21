@@ -5,6 +5,7 @@ import { SITE_URL, SPOTIFY_SHOW_URL, formatDate } from "@/lib/site";
 import { getEpisodes } from "@/lib/wordpress";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/podcast" },
   title: "Podcast",
   description: "Ouça os episódios do podcast CTRL+ALT+NERD no Spotify: cultura pop sem precisar reiniciar.",
   openGraph: { title: "Podcast CTRL+ALT+NERD", description: "Episódios de cultura pop no Spotify." },

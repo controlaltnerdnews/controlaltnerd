@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacidade" },
   title: "Política de privacidade",
   description: "Quais dados o CTRL+ALT+NERD coleta, para quê, com quais serviços e como pedir acesso ou exclusão.",
 };

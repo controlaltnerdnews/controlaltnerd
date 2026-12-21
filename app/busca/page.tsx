@@ -4,7 +4,7 @@ import ArticleCard from "@/components/ArticleCard";
 import { CATEGORIES } from "@/lib/site";
 import { getSearchSuggestions, searchArticles } from "@/lib/wordpress";
 
-export const metadata: Metadata = { title: "Busca", description: "Busque notícias no portal CTRL+ALT+NERD." };
+export const metadata: Metadata = { title: "Busca", description: "Busque notícias no portal CTRL+ALT+NERD.", alternates: { canonical: "/busca" }, robots: { index: false, follow: true } };
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const { q = "" } = await searchParams;

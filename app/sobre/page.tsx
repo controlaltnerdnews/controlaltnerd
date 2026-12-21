@@ -4,6 +4,7 @@ import Link from "next/link";
 import { INSTAGRAM_URL, SITE_DESCRIPTION, SPOTIFY_SHOW_URL, YOUTUBE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sobre" },
   title: "Sobre",
   description: SITE_DESCRIPTION,
 };

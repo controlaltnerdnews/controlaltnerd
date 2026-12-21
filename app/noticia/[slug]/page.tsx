@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!article) return { title: "Matéria não encontrada" };
   const description = article.subtitle || article.excerpt;
   return {
+    alternates: { canonical: `/noticia/${article.slug}` },
     title: article.title,
     description,
     openGraph: {
