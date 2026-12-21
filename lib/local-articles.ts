@@ -373,7 +373,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 },
 {
   "categorySlug": "curiosidades",
-  "excerpt": "Do menino esquecido em casa ao demônio do folclore alpino, reunimos 8 clássicos de Natal com DNA geek para maratonar nesta semana.",
+  "excerpt": "Do menino esquecido em casa ao demônio do folclore alpino, reunimos 10 clássicos de Natal para maratonar nesta semana.",
   "imageAlt": "Cartaz de O Grinch, com o personagem sobre a cidade de Quemlândia",
   "imageSlug": "classicos-geek-natal-para-rever",
   "inlineImages": [
@@ -417,10 +417,20 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "caption": "Cartaz de Krampus (2015) (Imagem: divulgação/Universal Pictures)",
       "imageSlug": "natal-geek-8"
     }
+    ,{
+      "afterParagraph": 9,
+      "caption": "Cartaz de Um Herói de Brinquedo (1996) (Imagem: divulgação/20th Century Fox)",
+      "imageSlug": "natal-classicos-9"
+    },
+    {
+      "afterParagraph": 10,
+      "caption": "Cartaz de Um Duende em Nova York (2003) (Imagem: divulgação/New Line Cinema)",
+      "imageSlug": "natal-classicos-10"
+    }
   ],
   "isRumor": false,
   "paragraphs": [
-    "Natal também é temporada oficial do geek: tem stop-motion, monstrinho, demônio do folclore e o debate mais repetido da internet. Reunimos 8 clássicos para rever nesta semana, um para cada humor — e queremos saber nos comentários qual é o seu ritual de todo ano.",
+    "Natal é temporada oficial de maratona: tem stop-motion, monstrinho, demônio do folclore e o debate mais repetido da internet. Reunimos 10 clássicos para rever nesta semana, um para cada humor — e queremos saber nos comentários qual é o seu ritual de todo ano.",
     "1. Esqueceram de Mim (1990) — Kevin McCallister, de 8 anos, é esquecido em casa na viagem de Natal da família e precisa defender a casa de dois ladrões com armadilhas caseiras. Dirigido por Chris Columbus e escrito por John Hughes, virou o filme de Natal de uma geração inteira — e a pose do grito no cartaz é referência direta a O Grito, de Edvard Munch.",
     "2. O Estranho Mundo de Jack (1993) — Jack Esqueleto, rei da Cidade do Halloween, descobre a Cidade do Natal e resolve comandar a festa do seu jeito. O musical em stop-motion dirigido por Henry Selick, a partir de uma história de Tim Burton, resolveu de uma vez a dúvida eterna: é filme de Halloween E de Natal, e pode ser revisto nos dois.",
     "3. Gremlins (1984) — Um pai compra um bichinho exótico de presente de Natal para o filho, com três regras simples: nada de luz forte, nada de água e nunca alimentar depois da meia-noite. Joe Dante mistura comédia e terror com os animatrônicos mais carismáticos dos anos 80 — e o cartaz de John Alvin esconde até uma referência ao logo da Amblin, produtora de Steven Spielberg.",
@@ -428,7 +438,9 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "5. Edward Mãos de Tesoura (1990) — Tim Burton conta o conto de fadas do rapaz com tesouras no lugar das mãos, acolhido por uma família do subúrbio justamente na época do Natal. É o filme que explica, dentro da própria história, por que neva naquela cidade todo ano — e um dos papéis mais delicados de Johnny Depp.",
     "6. O Grinch (2000) — Jim Carrey debaixo de quilos de maquiagem verde como o rabugento que resolve roubar o Natal de Quemlândia. Dirigido por Ron Howard a partir do livro de Dr. Seuss, o filme virou ritual de dezembro para muita gente — inclusive para quem, no fundo, se identifica um pouquinho com o Grinch.",
     "7. Tokyo Godfathers (2003) — Para quem quer chorar um pouco: na véspera de Natal, três pessoas em situação de rua encontram um bebê abandonado no lixo e atravessam Tóquio para devolvê-lo à família. É Satoshi Kon, diretor de Perfect Blue e Paprika, fazendo seu filme mais humano — uma joia que muita gente ainda não conhece.",
-    "8. Krampus (2015) — E para fechar no terror: quando o jovem Max perde a fé no Natal no meio de uma família que só briga, quem aparece não é o Papai Noel, e sim o Krampus, o parceiro sombrio de São Nicolau no folclore alpino, que pune as crianças malcriadas. Michael Dougherty entrega a comédia de terror natalina perfeita para quem já cansou de filme fofinho.",
+    "8. Krampus (2015) — Para quem quer terror: quando o jovem Max perde a fé no Natal no meio de uma família que só briga, quem aparece não é o Papai Noel, e sim o Krampus, o parceiro sombrio de São Nicolau no folclore alpino, que pune as crianças malcriadas. Michael Dougherty entrega a comédia de terror natalina perfeita para quem já cansou de filme fofinho.",
+    "9. Um Herói de Brinquedo (1996) — Arnold Schwarzenegger é Howard Langston, um pai workaholic que promete ao filho o boneco Turbo-Man de Natal, mas deixa para comprar na véspera — quando o brinquedo já esgotou em todas as lojas. A caçada desesperada pela cidade, disputando a última unidade com o carteiro Myron (Sinbad), virou o retrato mais engraçado da loucura das compras de fim de ano.",
+    "10. Um Duende em Nova York (2003) — Buddy (Will Ferrell) foi criado pelos duendes do Papai Noel no Polo Norte e, já adulto, viaja a Nova York para conhecer o pai biológico, um editor rabugento que nem sabe que ele existe. Dirigido por Jon Favreau, o filme mistura o peixe fora d\'água mais inocente do cinema com o espírito natalino em dose máxima — e virou clássico instantâneo de dezembro.",
     "E aí: qual desses é presença garantida no seu dezembro — e qual você acha que ficou faltando na lista? Conta nos comentários."
   ],
   "publishedAt": "2026-12-21T07:50:00-03:00",
@@ -446,8 +458,16 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "nome": "Wikipedia — Tokyo Godfathers",
       "url": "https://en.wikipedia.org/wiki/Tokyo_Godfathers"
     }
+    ,{
+      "nome": "Wikipedia — Jingle All the Way",
+      "url": "https://en.wikipedia.org/wiki/Jingle_All_the_Way"
+    },
+    {
+      "nome": "Wikipedia — Elf (film)",
+      "url": "https://en.wikipedia.org/wiki/Elf_(film)"
+    }
   ],
-  "subtitle": "Esqueceram de Mim, Gremlins, Krampus e até o debate eterno sobre Duro de Matar: a maratona perfeita para a semana do Natal",
+  "subtitle": "Esqueceram de Mim, Gremlins, Um Herói de Brinquedo, Um Duende em Nova York e até o debate eterno sobre Duro de Matar: a maratona perfeita para a semana do Natal",
   "tags": [
     "Natal",
     "clássicos",
@@ -455,7 +475,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "filmes de Natal",
     "curiosidades"
   ],
-  "title": "8 clássicos geek de Natal para rever nesta semana (do fofo ao sangrento)"
+  "title": "10 clássicos de Natal para rever"
 },
 {
   "categorySlug": "filmes",

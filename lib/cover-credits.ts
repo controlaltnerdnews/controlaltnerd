@@ -239,4 +239,6 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "natal-geek-6": { credit: "Imagem: cartaz de divulgação/Universal Pictures", alt: "Cartaz de O Grinch (2000)" },
   "natal-geek-7": { credit: "Imagem: cartaz de divulgação/Madhouse", alt: "Cartaz de Tokyo Godfathers (2003)" },
   "natal-geek-8": { credit: "Imagem: cartaz de divulgação/Universal Pictures", alt: "Cartaz de Krampus (2015)" },
+  "natal-classicos-9": { credit: "Imagem: cartaz de divulgação/20th Century Fox", alt: "Cartaz de Um Herói de Brinquedo (1996)" },
+  "natal-classicos-10": { credit: "Imagem: cartaz de divulgação/New Line Cinema", alt: "Cartaz de Um Duende em Nova York (2003)" },
 };
