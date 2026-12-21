@@ -1,4 +1,12 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "o-exorcista-martires-trailer-2-scarlett-johansson-11-marco": { credit: "Imagem: thumbnail do trailer 2 oficial/Universal Pictures Brasil (YouTube)", alt: "Cena do trailer 2 oficial de O Exorcista: Mártires, com Scarlett Johansson" },
+  "interligados-trailer-final-illumination-chalamet-gomez": { credit: "Imagem: thumbnail do trailer final oficial/Universal Pictures Brasil (YouTube)", alt: "Cena do trailer final de Interligados, animação da Illumination" },
+  "spy-x-family-4-temporada-outubro-2027-filme-2-inverno": { credit: "Arte: divulgação/TOHO Animation (via ComicBook.com)", alt: "Arte oficial da 4ª temporada de SPY x FAMILY divulgada na Jump Festa 2027" },
+  "megabonk-criador-vedinad-era-youtuber-dani": { credit: "Imagem: captura de Megabonk/vedinad (via iXBT Games)", alt: "Arte oficial de Megabonk na Steam" },
+  "detective-hole-2-temporada-netflix-o-redentor": { credit: "Imagem: divulgação/Netflix (via What's on Netflix)", alt: "Tobias Santelmann como Harry Hole em imagem de divulgação da Netflix" },
+  "deathstroke-adeline-kane-assume-manto-dc": { credit: "Arte: capa variante de Dexter Soy para Deathstroke: The Terminator nº 11/DC Comics (via Bleeding Cool)", alt: "Adeline Kane segurando a máscara do Deathstroke na capa variante de Dexter Soy" },
+  "openai-desliga-eim1-agentes-casamento-virtual-filha": { credit: "Imagem: Getty Images (via CNN)", alt: "Imagem de divulgação relacionada à OpenAI" },
+  "in-the-scott-seat-podcast-vespera-natal-christmas-story": { credit: "Imagem: divulgação/In the Scott Seat (via The Business Journal)", alt: "Scott Austalosh com Scott Schwartz e Zack Ward na gravação do primeiro episódio" },
   "duna-parte-tres-china-pre-estreia-cancelada": { credit: "Imagem: thumbnail do trailer final oficial/Warner Bros. Pictures (YouTube)", alt: "Cena do trailer final de Duna: Parte Três, de Denis Villeneuve" },
   "xuxa-ultimo-voo-da-nave-maracana-ao-vivo-globoplay": { credit: "Imagem: divulgação/Globo via Viva", alt: "Xuxa em imagem de divulgação da turnê O Último Voo da Nave" },
   "where-winds-meet-jiangnan-expansao-gratis-25-dezembro": { credit: "Imagem: thumbnail do trailer oficial de gameplay/PlayStation (YouTube)", alt: "Cena do trailer oficial da expansão Jiangnan, de Where Winds Meet, com os canais de Hangzhou" },
