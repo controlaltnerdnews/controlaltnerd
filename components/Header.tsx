@@ -26,7 +26,7 @@ export default function Header() {
         <Link href="/" aria-label="CTRL+ALT+NERD — página inicial" className="block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/api/capas/banner-topo?v=20261217b"
+            src="/api/capas/banner-topo?v=20261221"
             alt="CTRL+ALT+NERD — Cultura pop sem precisar reiniciar"
             className="block h-auto w-full object-contain"
           />
