@@ -18,6 +18,9 @@ export type Quiz = {
   id: string;
   title: string;
   intro: string;
+  imageSlug?: string;
+  imageAlt?: string;
+  imageCredit?: string;
   questions: QuizQuestion[];
   results: QuizResult[];
 };
@@ -25,6 +28,9 @@ export type Quiz = {
 export const CURRENT_QUIZ: Quiz = {
   id: "qual-casa-de-hogwarts-e-a-sua-20261221",
   title: "Qual casa de Hogwarts é a sua?",
+  imageSlug: "quiz-chapeu-seletor",
+  imageAlt: "O Chapéu Seletor durante a cerimônia de seleção em Hogwarts",
+  imageCredit: "Imagem: Warner Bros. Pictures / divulgação",
   intro:
     "O Chapéu Seletor já está na sua cabeça! Responda 5 perguntas e descubra se o seu lugar é Grifinória, Sonserina, Corvinal ou Lufa-Lufa. Quiz novo a cada 3 dias!",
   questions: [

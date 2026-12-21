@@ -60,23 +60,12 @@ export default function Quiz() {
     <section className="mt-8 rounded-3xl bg-ink p-6 text-white sm:p-10" aria-label="Quiz da vez">
       <p className="text-xs font-black uppercase tracking-widest text-brand">Quiz nerd · novo a cada 3 dias</p>
       <h2 className="mt-3 font-display text-3xl uppercase leading-tight sm:text-4xl">{quiz.title}</h2>
-      {PAST_QUIZZES.length > 0 && (
-        <div className="mt-4 flex flex-wrap gap-2">
-          {[CURRENT_QUIZ, ...PAST_QUIZZES].map((q, i) => (
-            <button
-              key={q.id}
-              type="button"
-              onClick={() => selectQuiz(q.id)}
-              className={
-                q.id === quiz.id
-                  ? "rounded-full bg-brand px-4 py-2 text-sm font-black text-ink"
-                  : "rounded-full border-2 border-zinc-600 px-4 py-2 text-sm font-black text-zinc-300 hover:border-brand hover:text-brand"
-              }
-            >
-              {i === 0 ? "Quiz da vez" : `Anterior: ${q.title}`}
-            </button>
-          ))}
-        </div>
+      {quiz.imageSlug && (
+        <figure className="mt-5">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`/api/capas/${quiz.imageSlug}`} alt={quiz.imageAlt ?? ""} width={1280} height={720} className="aspect-video w-full rounded-2xl object-cover" />
+          {quiz.imageCredit && <figcaption className="mt-2 text-xs text-zinc-400">{quiz.imageCredit}</figcaption>}
+        </figure>
       )}
 
       {!finished ? (
@@ -125,6 +114,18 @@ export default function Quiz() {
             </button>
           </div>
           <p className="mt-4 text-sm text-zinc-400">Para o Instagram: copie o resultado e cole no story ou na legenda.</p>
+          {[CURRENT_QUIZ, ...PAST_QUIZZES].filter((q) => q.id !== quiz.id).length > 0 && (
+            <div className="mt-8 border-t border-zinc-700 pt-6">
+              <p className="font-black text-zinc-200">Quer continuar? Jogue também os quizzes anteriores:</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {[CURRENT_QUIZ, ...PAST_QUIZZES].filter((q) => q.id !== quiz.id).map((q) => (
+                  <button key={q.id} type="button" onClick={() => selectQuiz(q.id)} className="rounded-full border-2 border-zinc-600 px-4 py-2 text-sm font-black text-zinc-300 hover:border-brand hover:text-brand">
+                    {q.id === CURRENT_QUIZ.id ? `Quiz da vez: ${q.title}` : `Anterior: ${q.title}`}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </>
       ) : null}
     </section>
