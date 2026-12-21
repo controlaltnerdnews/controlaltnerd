@@ -37,15 +37,15 @@ export default function Header() {
         <SearchForm inputId="busca-topo-mobile" className="flex w-full items-center" />
       </div>
       <nav aria-label="Categorias" className="sticky top-0 z-40 bg-brand">
-        <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-2 py-1">
-          <Link href="/" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Início</Link>
+        <div className="no-scrollbar mx-auto flex max-w-[1400px] gap-1 overflow-x-auto px-2 py-1 min-[1200px]:justify-between min-[1200px]:overflow-x-visible">
+          <Link href="/" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand min-[1200px]:px-2 min-[1200px]:text-[13px] xl:px-2.5 xl:text-sm">Início</Link>
           {CATEGORIES.map((c) => (
-            <Link key={c.slug} href={`/categoria/${c.slug}`} className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">
+            <Link key={c.slug} href={`/categoria/${c.slug}`} className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand min-[1200px]:px-2 min-[1200px]:text-[13px] xl:px-2.5 xl:text-sm">
               {c.name}
             </Link>
           ))}
-          <Link href="/loja" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Loja</Link>
-          <Link href="/lancamentos" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand">Lançamentos</Link>
+          <Link href="/loja" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand min-[1200px]:px-2 min-[1200px]:text-[13px] xl:px-2.5 xl:text-sm">Loja</Link>
+          <Link href="/lancamentos" className="whitespace-nowrap rounded px-3 py-2 text-sm font-black uppercase text-ink hover:bg-ink hover:text-brand min-[1200px]:px-2 min-[1200px]:text-[13px] xl:px-2.5 xl:text-sm">Lançamentos</Link>
         </div>
       </nav>
     </header>

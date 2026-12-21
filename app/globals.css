@@ -5,6 +5,10 @@
 html { scroll-behavior: smooth; }
 body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 
+/* Rolagem horizontal sem barra visível (menu de categorias) */
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
 .article-body { font-size: 1.125rem; line-height: 1.8; color: #27272a; }
 .article-body p { margin: 1.25rem 0; }
 .article-body h2 { font-size: 1.75rem; font-weight: 900; line-height: 1.25; margin: 2rem 0 0.75rem; color: #0a0a0a; }
