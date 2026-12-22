@@ -9,6 +9,18 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
   {
+    id: "launch-a-lenda-de-zelda",
+    slug: "a-lenda-de-zelda",
+    title: "A Lenda de Zelda",
+    excerpt: "Live-action de The Legend of Zelda, dirigido por Wes Ball, com Benjamin Evan Ainsworth como Link e Bo Bragason como a princesa Zelda.",
+    imageUrl: "/api/capas/zelda-live-action-primeiro-trailer-nintendo-direct?v=20261222",
+    date: "2027-04-29T12:00:00-03:00",
+    type: "Filme",
+    platform: "Cinemas",
+    category: "Filmes",
+    articleSlug: "zelda-live-action-primeiro-trailer-nintendo-direct",
+  },
+  {
     id: "launch-ahsoka-2-temporada",
     slug: "ahsoka-2-temporada",
     title: "Ahsoka — 2ª temporada",

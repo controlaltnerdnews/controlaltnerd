@@ -1,4 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "zelda-live-action-primeiro-trailer-nintendo-direct": { credit: "Imagem: Nintendo/Sony Pictures (divulgação)", alt: "Link de túnica verde em floresta de Hyrule em imagem de divulgação do filme live-action de The Legend of Zelda" },
   "justiceiro-12-previa-1": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle e a árvore de Natal" },
   "justiceiro-12-previa-2": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle vestindo o uniforme branco" },
   "dungeon-crawler-carl-filme-taika-waititi-universal": { credit: "Foto: Peacock/NBCUniversal (Matt Dinniman na San Diego Comic-Con)", alt: "Matt Dinniman em painel da San Diego Comic-Con" },

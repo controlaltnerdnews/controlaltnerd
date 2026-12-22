@@ -86,6 +86,54 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "O Nintendo Direct desta terça (22) revelou o trailer oficial do live-action de Zelda, com Link, a princesa, Ganondorf e novos nomes no elenco. Estreia no Brasil em 29 de abril de 2027.",
+  "imageAlt": "Link de túnica verde em floresta de Hyrule em imagem de divulgação do filme live-action de The Legend of Zelda",
+  "imageSlug": "zelda-live-action-primeiro-trailer-nintendo-direct",
+  "isRumor": false,
+  "paragraphs": [
+    "Hyrule finalmente se mexeu. No Nintendo Direct especial desta terça-feira (22), apresentado por Shigeru Miyamoto, a Nintendo revelou o primeiro trailer oficial do filme live-action de The Legend of Zelda — no Brasil, A Lenda de Zelda. É a primeira vez que o público vê o reino, os heróis e o vilão em movimento, depois de meses só com fotos de divulgação.",
+    "O trailer atravessa paisagens que qualquer fã reconhece: montanhas tomadas pela névoa, florestas antigas, cachoeiras, o interior de um castelo e uma árvore colossal coberta de musgo que lembra a Grande Árvore Deku. Há ainda uma caverna escura iluminada por uma luz azul, como uma fada dos jogos, uma lua vermelha sobre o castelo no espírito da Lua de Sangue de Breath of the Wild, inimigos esqueletos de olhos brilhantes e um confronto em cenário vulcânico. A sensação é de mistura de eras: o filme bebe de Ocarina of Time, Breath of the Wild e Tears of the Kingdom sem se prender a um único jogo. E um detalhe que todo mundo reparou: Link não fala no trailer.",
+    "Junto com as cenas, a Nintendo confirmou novos nomes do elenco. Benjamin Evan Ainsworth é Link, de túnica e capuz verdes, e Bo Bragason vive a princesa Zelda, vista também empunhando um arco. Uli Latukefu será Ganondorf, Dichen Lachman interpreta Impa, Simon Helberg faz o comerciante Beedle e o saudoso Sam Neill aparece como o rei Rhoam, num de seus últimos papéis.",
+    "A direção é de Wes Ball, de Planeta dos Macacos: O Reinado, com produção de Miyamoto e Avi Arad e distribuição mundial da Sony Pictures. Segundo Miyamoto, o longa já está nas etapas finais de edição. O Direct foi dedicado só ao filme, sem anúncios de jogos, no ano em que a franquia completa 40 anos.",
+    "A Lenda de Zelda estreia nos cinemas brasileiros em 29 de abril de 2027, um dia antes dos Estados Unidos, de acordo com a lista oficial de datas divulgada pela Nintendo. E aí: o que você achou de Hyrule em carne e osso? Deixa nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-22T11:25:00-03:00",
+  "slug": "zelda-live-action-primeiro-trailer-nintendo-direct",
+  "sources": [
+    {
+      "nome": "Nintendo — Official Trailer Revealed and Additional Cast Announced for the Live-Action Film, The Legend of Zelda",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261222.html"
+    },
+    {
+      "nome": "Polygon — Nintendo Reveals First Trailer for 2027 The Legend of Zelda Movie",
+      "url": "https://www.polygon.com/legend-of-zelda-movie-first-trailer-nintendo/"
+    },
+    {
+      "nome": "Legião dos Heróis — A Lenda de Zelda ganha primeiro trailer do filme live-action",
+      "url": "https://www.legiaodosherois.com.br/2026/a-lenda-de-zelda-ganha-primeiro-trailer-do-filme-live-action-assista.html"
+    },
+    {
+      "nome": "Gematsu — The Legend of Zelda live-action movie debut trailer",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+    }
+  ],
+  "subtitle": "Direct especial com Miyamoto mostrou Hyrule em movimento, confirmou Ganondorf, Impa, Beedle e o rei Rhoam — e Link segue sem falar",
+  "tags": [
+    "The Legend of Zelda",
+    "A Lenda de Zelda",
+    "Nintendo",
+    "Nintendo Direct",
+    "live-action",
+    "trailer",
+    "Wes Ball",
+    "Sony Pictures"
+  ],
+  "title": "A Lenda de Zelda ganha primeiro trailer no Nintendo Direct — veja Hyrule em live-action",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=nij2SeF120M"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Fenômeno do LitRPG com 27,5 milhões de cópias nos EUA, a saga ganha duas telas ao mesmo tempo, sem data nem Carl escalado por enquanto.",
   "imageAlt": "Matt Dinniman em painel da San Diego Comic-Con",
   "imageSlug": "dungeon-crawler-carl-filme-taika-waititi-universal",
