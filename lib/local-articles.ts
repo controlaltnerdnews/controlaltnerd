@@ -86,6 +86,344 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "Fenômeno do LitRPG com 27,5 milhões de cópias nos EUA, a saga ganha duas telas ao mesmo tempo, sem data nem Carl escalado por enquanto.",
+  "imageAlt": "Matt Dinniman em painel da San Diego Comic-Con",
+  "imageSlug": "dungeon-crawler-carl-filme-taika-waititi-universal",
+  "isRumor": false,
+  "paragraphs": [
+    "O dungeon ficou maior. Nesta segunda-feira (21), Variety, Deadline e The Hollywood Reporter noticiaram quase ao mesmo tempo que a NBCUniversal vai expandir a adaptação de Dungeon Crawler Carl, série de livros de Matt Dinniman: além da série já encomendada pelo Peacock, agora haverá um filme para os cinemas da Universal Pictures, dirigido por Taika Waititi, vencedor do Oscar por Jojo Rabbit. O próprio Dinniman confirmou a novidade no Instagram no mesmo dia.",
+    "O desenho é incomum: não é um filme substituindo a série, nem o contrário. Segundo a Variety, a história de Carl e da gata falante Princesa Donut será desenvolvida como filme — com potencial para continuações —, enquanto a série do Peacock, produzida por Seth MacFarlane e sua Fuzzy Door, explora o Dungeon Crawler World mais amplo. A equipe ainda discute quais tramas combinam com cada tela.",
+    "Para quem não conhece: uma invasão alienígena dizima a maior parte da humanidade, e os sobreviventes são forçados a lutar por suas vidas num game show intergaláctico sádico transmitido para a galáxia. Carl, veterano da Guarda Costeira, entra na masmorra acompanhado da gata premiada da ex-namorada. É LitRPG — ficção com mecânicas visíveis de videogame, níveis e loot — em tom de comédia brutal e sátira de reality show.",
+    "Os números explicam a aposta dupla: segundo o Deadline, a série vendeu mais de 27,5 milhões de cópias nos Estados Unidos, é publicada em 33 idiomas e tem os oito livros na lista de mais vendidos do New York Times. Jeff Hays, narrador dos audiolivros, já está escalado como a voz da Princesa Donut na série e também fará a gata no filme. O que ainda não existe: data de estreia, orçamento, roteirista do filme e o nome de quem viverá Carl. Você já leu ou vai conhecer pelo filme? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:14:00-03:00",
+  "slug": "dungeon-crawler-carl-filme-taika-waititi-universal",
+  "sources": [
+    {
+      "nome": "ReelBuzzUSA — Dungeon Crawler Carl movie: Taika Waititi to direct",
+      "url": "https://reelbuzzusa.com/articles/dungeon-crawler-carl-movie-taika-waititi-universal-peacock-seth-macfarlane"
+    }
+  ],
+  "subtitle": "NBCUniversal expande a adaptação dos livros de Matt Dinniman: filme da Universal com Carl e a gata Princesa Donut, série do Peacock explorando o mundo maior",
+  "tags": [
+    "Dungeon Crawler Carl",
+    "Taika Waititi",
+    "Universal",
+    "Peacock",
+    "Matt Dinniman",
+    "LitRPG"
+  ],
+  "title": "Dungeon Crawler Carl vai virar filme com Taika Waititi — e a série continua de pé"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A um mês da estreia, em 20 de janeiro, a Lucasfilm liberou no Disney+ uma sequência sem cortes que termina em duelo de sabres de luz.",
+  "imageAlt": "Lokan com seu sabre duplo na prévia especial da 2ª temporada de Ahsoka",
+  "imageSlug": "ahsoka-2-temporada-special-look-anakin-lokan-disney-plus",
+  "isRumor": false,
+  "paragraphs": [
+    "Falta um mês para Ahsoka voltar, e a Lucasfilm resolveu adiantar um gostinho generoso. Nesta segunda-feira (21), o Disney+ liberou “Ahsoka Season 2 | A Special Look”, uma prévia especial de quatro minutos e meio apresentada por Rosario Dawson, a Ahsoka Tano, e Hayden Christensen, o Anakin Skywalker. Os dois recapitulam os eventos da 1ª temporada — Ezra, Sabine e Thrawn — e então apresentam uma sequência nova, sem cortes, de cerca de três minutos.",
+    "A cena é um flashback das Guerras Clônicas: Anakin e sua então Padawan Ahsoka, vivida na versão jovem por Ariana Greenblatt, são enviados para capturar — ou matar — Lokan, um Mestre Jedi que abandonou a Ordem, interpretado por Andy Lister. Antes do duelo, Lokan solta uma frase enigmática sobre o aprendiz dele, que um dia “andará pelo caminho dos deuses e iluminará o caminho” — o que fãs já ligam a Baylan Skoll e à busca pelos deuses de Mortis, embora a Lucasfilm não tenha confirmado nada.",
+    "E tem brinquedo novo: na luta, Lokan revela que o sabre duplo dele esconde uma terceira lâmina entre os cabos, usada para bloquear os golpes dos dois. É o tipo de invenção meio absurda que Star Wars adora — e que já virou o assunto da prévia nas redes.",
+    "A 2ª temporada de Ahsoka estreia em 20 de janeiro de 2027 no Disney+, com dois dos oito episódios de uma vez. A prévia especial está no Disney+ (e, nos EUA, também no Hulu, que recebeu a 1ª temporada). O sabre de três lâminas é genial ou exagero? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:13:00-03:00",
+  "slug": "ahsoka-2-temporada-special-look-anakin-lokan-disney-plus",
+  "sources": [
+    {
+      "nome": "Polygon — Ahsoka season 2 gets new extended clip with uncut saber battle",
+      "url": "https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/"
+    },
+    {
+      "nome": "Laughing Place — Disney+ debuts new first look at Ahsoka season 2",
+      "url": "https://www.laughingplace.com/disney-entertainment/disney-plus-ahsoka-s2-first-look/"
+    },
+    {
+      "nome": "Star Wars News Net — Ahsoka season 2 gets special look on Disney Plus",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-gets-special-look-on-disney-plus.html"
+    }
+  ],
+  "subtitle": "Vídeo de quatro minutos e meio traz Rosario Dawson e Hayden Christensen recapitulando a 1ª temporada e uma cena completa das Guerras Clônicas contra o Jedi Lokan",
+  "tags": [
+    "Ahsoka",
+    "Star Wars",
+    "Disney+",
+    "Hayden Christensen",
+    "Rosario Dawson",
+    "Lucasfilm"
+  ],
+  "title": "Ahsoka: Disney+ solta prévia especial da 2ª temporada com duelo de Anakin e sabre de três lâminas"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "Schuyler White veste a máscara de hóquei e promete violência extrema com efeitos práticos, sem CGI.",
+  "imageAlt": "Primeira imagem oficial de Jason, novo filme da franquia Sexta-Feira 13",
+  "imageSlug": "jason-primeiras-imagens-sexta-feira-13-steve-miner",
+  "isRumor": false,
+  "paragraphs": [
+    "Ele voltou — e, desta vez, humano. Nesta segunda-feira (21), a Entertainment Weekly divulgou as primeiras imagens oficiais de Jason, o 13º filme da franquia Sexta-Feira 13 e o primeiro nos cinemas em 18 anos, desde o reboot de 2009. A estreia está marcada para 13 de agosto de 2027, uma sexta-feira 13, é claro.",
+    "Quem dirige é Steve Miner, o cineasta que apresentou Jason Voorhees como assassino em Sexta-Feira 13 Parte 2 e lhe deu a máscara de hóquei na Parte 3. “Isto não é um Sexta-Feira 13 Parte-alguma. Isto é Jason, o primeiro”, disse Miner à EW. O produtor Robbie Barsamian reforça: não é reboot, é uma história olhando para a frente, no clima dos filmes 2, 3 e 4 — e com um Jason mais humano, que ele considera mais assustador que o Jason morto-vivo.",
+    "Sob a máscara está Schuyler White, que já tinha vivido o personagem no curta Sweet Revenge, do Jason Universe, e ganhou massa para ficar ainda mais intimidador. A promessa dele é direta: “Este vai ser o Jason mais assustador que já existiu. Muito, muito, muito violento. Sangrento, tudo com efeitos práticos, sem CGI.” Natalie Alyn Lind protagoniza como Lauren, com Matt Cornett como Asher e Lilia Buckingham como Madison.",
+    "O filme foi rodado em Atlanta a partir de agosto, de forma independente pela Horror Inc., da família Barsamian, que controla a franquia — de volta às raízes indie da série. Detalhes da trama seguem guardados. Jason humano ou Jason zumbi: qual te dá mais medo? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:12:00-03:00",
+  "slug": "jason-primeiras-imagens-sexta-feira-13-steve-miner",
+  "sources": [
+    {
+      "nome": "Entertainment Weekly — First look at the 13th Friday the 13th movie",
+      "url": "https://ew.com/jason-first-look-13th-friday-the-13th-movie-scariest-jason-has-ever-been-exclusive-12392755"
+    },
+    {
+      "nome": "Bloody Disgusting — The first images from Jason promise the scariest Jason yet",
+      "url": "https://bloody-disgusting.com/movie/3979130/jason-first-look/"
+    },
+    {
+      "nome": "JoBlo — Jason: first look at Steve Miner’s new Friday the 13th movie",
+      "url": "https://www.joblo.com/jason-first-look/"
+    }
+  ],
+  "subtitle": "Steve Miner, diretor das partes 2 e 3, volta para o primeiro filme da franquia nos cinemas em 18 anos, com estreia marcada para 13 de agosto de 2027",
+  "tags": [
+    "Jason",
+    "Sexta-Feira 13",
+    "Steve Miner",
+    "Schuyler White",
+    "terror",
+    "slasher"
+  ],
+  "title": "Jason: primeiras imagens do 13º Sexta-Feira 13 prometem o Jason mais assustador de todos"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Gosho Aoyama troca o detetive pelo samurai: Yaiba e Onimaru vão ter que se unir contra Kaguya, que acordou depois de mil anos.",
+  "imageAlt": "Cena do trailer do arco Kaguya de Yaiba: Samurai Legend",
+  "imageSlug": "yaiba-samurai-legend-arco-kaguya-9-janeiro-netflix",
+  "isRumor": false,
+  "paragraphs": [
+    "O samurai de Gosho Aoyama, o criador de Detective Conan, tem data para voltar. Nesta segunda-feira (21), a VIZ Media anunciou que a 2ª temporada de Yaiba: Samurai Legend, o arco Kaguya, estreia em 9 de janeiro de 2027, junto com a estreia japonesa, com o episódio 25. O anúncio veio com trailer novo — que você assiste aqui na matéria — ao som da abertura “CHASE!”, de CHiCO with HoneyWorks.",
+    "A rivalidade entre Yaiba e Onimaru vai ficar pequena diante da nova ameaça: Kaguya, a autoproclamada governante da Lua, que desperta de um sono de mil anos decidida a invadir a Terra. O trailer mostra a batalha a três entre Yaiba, Onimaru e a rainha lunar, e apresenta Gekkō, o coelho que já foi o braço direito de Kaguya e foi preso depois de liderar uma rebelião para tomar a Lua, com voz de Yūma Uchida.",
+    "A produção continua no WIT Studio, com direção de Takahiro Hasui. O mangá original de Aoyama foi publicado de 1988 a 1993, em 24 volumes, e tem mais de 17 milhões de cópias em circulação — um clássico que ganhou nova geração de fãs com este remake.",
+    "Nos Estados Unidos, a temporada passa no Hulu a partir de 9 de janeiro, com dublagem em fevereiro; todos os episódios chegam à Netflix em 15 de maio de 2027, com legendas e dublagens — e relatos indicam que a América Latina está no pacote, com opções em português. Você é time Conan ou time Yaiba? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:11:00-03:00",
+  "slug": "yaiba-samurai-legend-arco-kaguya-9-janeiro-netflix",
+  "sources": [
+    {
+      "nome": "Anime News Network — VIZ Media announces Yaiba: Samurai Legend premiere dates",
+      "url": "https://www.animenewsnetwork.com/press-release/2026-12-22/viz-media-announces-hulu-and-netflix-premiere-dates-for-new-episodes-of-gosho-aoyama-yaiba-samurai-/.245117"
+    },
+    {
+      "nome": "Trailer oficial da VIZ Media no YouTube",
+      "url": "https://www.youtube.com/watch?v=FF2CrC1g-Bk"
+    }
+  ],
+  "subtitle": "Anime do criador de Detective Conan entra na 2ª temporada contra a rainha da Lua; Netflix recebe todos os episódios em 15 de maio de 2027",
+  "tags": [
+    "Yaiba",
+    "Gosho Aoyama",
+    "WIT Studio",
+    "VIZ Media",
+    "Netflix",
+    "anime"
+  ],
+  "title": "Yaiba: Samurai Legend marca a volta para 9 de janeiro com o arco Kaguya — e trailer novo",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FF2CrC1g-Bk",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "excerpt": "O trailer de revelação mostra criaturas brilhantes, uma fazenda aquática e algo crescendo debaixo da jangada.",
+  "imageAlt": "Cena do trailer de Raft: The Deep, com o sino de mergulho",
+  "imageSlug": "raft-the-deep-primeira-expansao-inicio-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Quem achava que Raft tinha ficado à deriva pode comemorar: o jogo de sobrevivência no oceano vai ganhar sua primeira expansão. A Redbeet Interactive anunciou Raft: The Deep num post oficial na Steam, com janela de lançamento para o início de 2027. O trailer de revelação — que você assiste aqui na matéria — mostra os sobreviventes entrando num sino de mergulho e descendo por criaturas marinhas brilhantes até uma cidade submersa.",
+    "A premissa oficial é direta: deixar o sino de mergulho levar você a águas cheias de histórias não contadas, quebra-cabeças perigosos e as ruínas submersas de um passado cheio de esperança. O vídeo ainda mostra uma fazenda aquática e algo crescendo debaixo da jangada — sinal de que a expansão mexe também na superfície.",
+    "O anúncio chega cerca de quatro anos e meio depois de Raft sair do acesso antecipado, com o lançamento 1.0 em 20 de junho de 2022. Nesse tempo, a Redbeet ficou praticamente em silêncio, o que torna este o primeiro grande anúncio do estúdio desde o lançamento. E público não falta: o SteamDB registrou mais de 14 mil jogadores simultâneos em 19 de dezembro.",
+    "O que ainda não foi dito: data exata, preço da expansão e como o conteúdo subaquático se encaixa no ciclo de construir e sobreviver na jangada. Por enquanto, Raft segue só no PC, via Steam. Você ainda joga ou vai voltar para o mergulho? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:10:00-03:00",
+  "slug": "raft-the-deep-primeira-expansao-inicio-2027",
+  "sources": [
+    {
+      "nome": "Gamereactor — Raft finally gets its first expansion: The Deep",
+      "url": "https://www.gamereactor.eu/raft-the-deep-expansion-early-2027/"
+    },
+    {
+      "nome": "Trailer oficial da Redbeet Interactive no YouTube",
+      "url": "https://www.youtube.com/watch?v=v_J1i9PC65k"
+    }
+  ],
+  "subtitle": "Quatro anos e meio depois do lançamento 1.0, a Redbeet Interactive anuncia sino de mergulho, cidade submersa e janela para o início de 2027",
+  "tags": [
+    "Raft",
+    "Raft: The Deep",
+    "Redbeet Interactive",
+    "Steam",
+    "sobrevivência",
+    "expansão"
+  ],
+  "title": "Raft finalmente ganha a primeira expansão: The Deep leva a jangada para o fundo do mar",
+  "youtubeUrl": "https://www.youtube.com/watch?v=v_J1i9PC65k",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "História silenciosa de fim de ano: sem diálogos, é a arte de Shalvey que conta a violência e a vingança.",
+  "imageAlt": "Capa de Punisher nº 12, da Marvel Comics",
+  "imageSlug": "justiceiro-12-edicao-silenciosa-nevasca-natal",
+  "isRumor": false,
+  "paragraphs": [
+    "Nem o Justiceiro escapa do espírito natalino — do jeito dele. Punisher nº 12, que chega às comic shops e plataformas digitais dos Estados Unidos nesta quarta-feira (23), é uma edição especial de fim de ano completamente silenciosa: nenhuma palavra, nenhum balão. A prévia oficial foi divulgada nesta segunda-feira (21).",
+    "A equipe é Benjamin Percy no roteiro e Declan Shalvey na arte. A sinopse oficial da Marvel promete uma nevasca sem precedentes soterrando Nova York e uma história de violência e vingança — com direito a um uniforme novo para Frank Castle: branco, para sumir na neve. A edição tem classificação indicativa para adultos, como manda o personagem.",
+    "O formato sem diálogos coloca tudo nas costas da arte: é Shalvey quem conduz ritmo, tensão e impacto, página a página. A capa principal é de David Marquez, com variantes do próprio Shalvey e de Martin Simmonds. São 32 páginas por US$ 4,99 nos Estados Unidos.",
+    "Para quem lê em português, ainda não há data de publicação no Brasil. Edição silenciosa funciona para o Justiceiro ou você prefere o Frank narrando a própria guerra? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:09:00-03:00",
+  "slug": "justiceiro-12-edicao-silenciosa-nevasca-natal",
+  "sources": [
+    {
+      "nome": "Four Color Binder — Punisher #12 preview sends Frank Castle into a silent snowstorm",
+      "url": "https://fourcolorbinder.com/blog/punisher-12-preview-sends-frank-castle-into-a-silent-snowstorm-7c3df221"
+    },
+    {
+      "nome": "Marvel — December 23’s new Marvel comics: the full list",
+      "url": "https://www.marvel.com/articles/comics/december-23-2026-new-marvel-comics-collections-releases-full-list"
+    }
+  ],
+  "subtitle": "Benjamin Percy e Declan Shalvey colocam o Justiceiro de uniforme branco numa Nova York soterrada de neve, em edição que sai nesta quarta (23) nos EUA",
+  "tags": [
+    "Justiceiro",
+    "Punisher",
+    "Marvel Comics",
+    "Benjamin Percy",
+    "Declan Shalvey",
+    "quadrinhos"
+  ],
+  "title": "Justiceiro nº 12 é uma edição de Natal sem uma única palavra — Frank Castle contra a nevasca"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "Sem preço, sem data para o público: a fronteira da IA agora tem duas velocidades.",
+  "imageAlt": "Imagem de divulgação sobre o programa Voyager da OpenAI",
+  "imageSlug": "openai-voyager-gpt-ada-modelo-so-convidados",
+  "isRumor": false,
+  "paragraphs": [
+    "A IA mais capaz da OpenAI não vai chegar para todo mundo ao mesmo tempo — na verdade, talvez nem chegue. Nesta segunda-feira (21), a empresa apresentou o Voyager, um programa que dá a um grupo pequeno de empresas e organizações de pesquisa acesso antecipado aos seus modelos mais avançados, os mesmos usados internamente para desenvolver chips e software. O primeiro modelo do programa é o GPT-Ada, batizado em homenagem a Ada Lovelace, em prévia somente para convidados.",
+    "O acesso é por candidatura e avaliação: as organizações precisam ter um problema específico de alto valor, passar por verificações de elegibilidade e aceitar termos de prévia além das políticas de uso habituais. A OpenAI cita AMD, Shopify, Higgsfield, Epic Games, Diode Computers e Mazda entre as organizações com quem já trabalhou. Os resultados relatados são medições da própria empresa e dos parceiros — de projetos de chips RISC-V a ajuda a físicos em problemas antigos de cosmologia.",
+    "O motivo do cadeado está no system card do GPT-Ada, também de 21 de dezembro: a OpenAI classifica o modelo no limiar “Crítico” em cibersegurança e “Alto” em capacidades biológicas e químicas e em autoaperfeiçoamento de IA, segundo seu Preparedness Framework. Limitar o acesso a empresas avaliadas, diz a empresa, reduz o risco de uso indevido, incluindo jailbreaks e destilação não autorizada.",
+    "O que não foi divulgado: preços, países elegíveis e qualquer data para disponibilidade mais ampla. Na prática, o Voyager transforma o acesso antecipado em programa permanente — alguns parceiros recebem as capacidades mais avançadas primeiro e ajudam a moldá-las, e as lições seriam incorporadas a modelos futuros para o público. Clube fechado de IA é prudência ou privilégio? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T08:08:00-03:00",
+  "slug": "openai-voyager-gpt-ada-modelo-so-convidados",
+  "sources": [
+    {
+      "nome": "TinyOffice — Voyager: OpenAI libera GPT-Ada a poucas empresas",
+      "url": "https://tinyoffice.cloud/pt/news/openai-voyager-gpt-ada-poucas-empresas"
+    },
+    {
+      "nome": "Laboratório do Fusco — Boletim de 22 de dezembro de 2026",
+      "url": "https://labdofusco.com.br/boletim/2026-12-22"
+    }
+  ],
+  "subtitle": "Programa anunciado nesta segunda (21) dá acesso antecipado a poucas empresas e pesquisadores; modelo é classificado como risco “Crítico” em cibersegurança pela própria OpenAI",
+  "tags": [
+    "OpenAI",
+    "Voyager",
+    "GPT-Ada",
+    "inteligência artificial",
+    "cibersegurança"
+  ],
+  "title": "OpenAI cria clube fechado para sua IA mais forte: Voyager libera o GPT-Ada só para convidados"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "A pedido de vocês: as aparições mais lendárias do bom velhinho nas HQs, da Era de Ouro ao Batman.",
+  "imageAlt": "Capa de Superman’s Christmas Adventure, com Superman e Papai Noel",
+  "imageSlug": "papai-noel-aparicoes-quadrinhos-marvel-dc",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa de Superman’s Christmas Adventure (1940) (Arte: DC Comics)",
+      "imageSlug": "papai-noel-hq-1"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Capa de Nick Fury, Agent of S.H.I.E.L.D. nº 10 (1969) (Arte: Marvel Comics)",
+      "imageSlug": "papai-noel-hq-2"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Capa de Sensational She-Hulk nº 8 (1988) (Arte: Marvel Comics)",
+      "imageSlug": "papai-noel-hq-3"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "Capa do Marvel Holiday Special (1991) (Arte: Marvel Comics)",
+      "imageSlug": "papai-noel-hq-4"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Capa de Lobo’s Paramilitary Christmas Special (1991) (Arte: DC Comics)",
+      "imageSlug": "papai-noel-hq-5"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Capa de JLA nº 60 (2002) (Arte: DC Comics)",
+      "imageSlug": "papai-noel-hq-6"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Capa de Green Lantern: Larfleeze Christmas Special (2010) (Arte: DC Comics)",
+      "imageSlug": "papai-noel-hq-7"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Capa de Batman/Santa Claus: Silent Knight (2023) (Arte: DC Comics)",
+      "imageSlug": "papai-noel-hq-8"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Ele sabe se você foi bonzinho ou malvado — e, nos quadrinhos, isso é literalmente um superpoder. O Papai Noel é personagem canônico tanto na Marvel quanto na DC, com quase um século de aparições ao lado dos maiores heróis das duas editoras. Reunimos oito das mais lendárias, em ordem cronológica.",
+    "1. O Superman puxou o trenó (1940). A estreia do bom velhinho na DC foi em Superman’s Christmas Adventure, história de Jerry Siegel, cocriador do Superman, com arte de Jack Burnley. Os vilões Dr. Grouch e Mr. Meaney sequestram as renas e ainda as deixam fora de combate com gás — então o Homem de Aço assume o trenó e entrega os presentes ele mesmo, ao lado do Noel.",
+    "2. Ele impediu um atentado na véspera de Natal (1969). Em Nick Fury, Agent of S.H.I.E.L.D. nº 10, o Papai Noel ajuda Nick Fury a frustrar o plano terrorista de véspera de Natal do Hate-Monger. Anos depois, a Marvel ainda contou que Hitler chegou a sequestrar o Noel na Segunda Guerra para abalar o moral americano — e Capitão América, Bucky e o próprio Fury foram resgatá-lo.",
+    "3. O maior detetive do mundo (1988). Fora de época natalina, Sensational She-Hulk nº 8, de John Byrne, revela o que o Noel faz no resto do ano: ele é Nick St. Christopher, o maior detetive do mundo, que “sempre sabe quem foi malvado… e bonzinho”. A Mulher-Hulk, quebrando a quarta parede, comenta que quer ver como vão escrever isso no manual oficial da Marvel.",
+    "4. O mutante mais poderoso da Terra (1991). No Marvel Holiday Special daquele ano, o Cérebro detecta um mutante de poder sem precedentes perto do Rockefeller Center, em Nova York. X-Men e a Irmandade de Mutantes correm para recrutar — e encontram o Papai Noel, registrado como o mutante mais poderoso já detectado. Ele encerra a briga transformando a Irmandade em brinquedos, apaga a memória dos X-Men e ainda garante um Natal branco para a cidade.",
+    "5. O Coelho da Páscoa mandou matar o Noel (1991). No mesmo ano, a DC soltou Lobo’s Paramilitary Christmas Special, de Keith Giffen, Alan Grant e Simon Bisley: com ciúmes de ser sempre ofuscado, o Coelho da Páscoa contrata o Lobo para assassinar o Papai Noel. O resultado é uma das histórias natalinas mais violentas e engraçadas já publicadas — com um Noel bem menos bonzinho do que o do shopping.",
+    "6. Ele entrou para a Liga da Justiça — e usou visão de calor (2002). Em JLA nº 60, o Homem-Borracha conta para uma criança uma história imaginária em que o Papai Noel é “recrutado” pela Liga e ajuda Superman, Batman e companhia a enfrentar o demônio Neron no Inferno, disparando visão de calor. O truque: no epílogo, o Noel de verdade aparece rindo da história — confirmando que ele existe no universo DC.",
+    "7. Larfleeze foi tirar satisfação (2010). Em Green Lantern: Larfleeze Christmas Special, de Geoff Johns, o Lanterna Laranja mais ganancioso do universo descobre que não ganhou presente nenhum e sai caçando o Papai Noel para cobrar. Ele sequestra um Noel falso antes de confrontar o verdadeiro no Polo Norte — e aprende, do jeito difícil, o que significa estar na lista dos malvados.",
+    "8. Ele virou parceiro do Batman (2023). Em Batman/Santa Claus: Silent Knight, minissérie em quatro edições de Jeff Parker e Michele Bandini, o Noel luta ao lado do Cavaleiro das Trevas e de outros heróis da DC — com direito a passado de mentor do jovem Bruce Wayne. E um bônus que não pode faltar: todo Natal, segundo DCU Holiday Bash nº 2, ele atravessa as defesas de Apokolips e entrega pessoalmente um pedaço de carvão para o Darkseid. Qual dessas aparições é a sua favorita? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-22T07:50:00-03:00",
+  "slug": "papai-noel-aparicoes-quadrinhos-marvel-dc",
+  "sources": [
+    {
+      "nome": "Polygon — Santa is canon in the Marvel and DC comic universes",
+      "url": "https://www.polygon.com/comics/2020/12/24/22193929/santa-in-marvel-dc-universe-comics-canon"
+    },
+    {
+      "nome": "Screen Rant — 10 best Santa Claus appearances in Marvel & DC Comics",
+      "url": "https://screenrant.com/best-santa-appearances-marvel-dc-comics-christmas/"
+    },
+    {
+      "nome": "ComicBook.com — The top five Santa Clauses in comics",
+      "url": "https://comicbook.com/comicbook/news/the-top-five-santa-clauses-in-comics/"
+    }
+  ],
+  "subtitle": "Ele é cânone na Marvel e na DC: já salvou o Natal com o Superman, enfrentou o Lobo, foi o maior detetive do mundo e entrega carvão em Apokolips todo ano",
+  "tags": [
+    "Papai Noel",
+    "quadrinhos",
+    "Marvel",
+    "DC Comics",
+    "Natal",
+    "curiosidades"
+  ],
+  "title": "8 vezes em que o Papai Noel apareceu nos quadrinhos — de mutante ômega a carvão para o Darkseid"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Premiado com Melhor Direção em Cannes 2026, o longa acompanha pai e filha atravessando de carro a Alemanha em ruínas do verão de 1949.",
   "imageAlt": "Cena do trailer oficial de A Terra do Meu Pai, de Pawel Pawlikowski",
   "imageSlug": "a-terra-do-meu-pai-mubi-25-dezembro-trailer",
