@@ -161,6 +161,28 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "excerpt": "Schuyler White veste a máscara de hóquei e promete violência extrema com efeitos práticos, sem CGI.",
   "imageAlt": "Primeira imagem oficial de Jason, novo filme da franquia Sexta-Feira 13",
   "imageSlug": "jason-primeiras-imagens-sexta-feira-13-steve-miner",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Schuyler White como Jason Voorhees em primeira imagem oficial de Jason (Imagem: divulgação/Horror Inc. via Entertainment Weekly)",
+      "imageSlug": "jason-first-look-1"
+    },
+    {
+      "afterParagraph": 1,
+      "caption": "Jason Voorhees em primeira imagem oficial do novo filme (Imagem: divulgação/Horror Inc. via Entertainment Weekly)",
+      "imageSlug": "jason-first-look-2"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Natalie Alyn Lind como Lauren em primeira imagem oficial de Jason (Imagem: divulgação/Horror Inc. via Entertainment Weekly)",
+      "imageSlug": "jason-first-look-lauren"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Matt Cornett como Asher em primeira imagem oficial de Jason (Imagem: divulgação/Horror Inc. via Entertainment Weekly)",
+      "imageSlug": "jason-first-look-asher"
+    }
+  ],
   "isRumor": false,
   "paragraphs": [
     "Ele voltou — e, desta vez, humano. Nesta segunda-feira (21), a Entertainment Weekly divulgou as primeiras imagens oficiais de Jason, o 13º filme da franquia Sexta-Feira 13 e o primeiro nos cinemas em 18 anos, desde o reboot de 2009. A estreia está marcada para 13 de agosto de 2027, uma sexta-feira 13, é claro.",
