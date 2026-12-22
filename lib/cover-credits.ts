@@ -1,7 +1,9 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "justiceiro-12-previa-1": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle e a árvore de Natal" },
+  "justiceiro-12-previa-2": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle vestindo o uniforme branco" },
   "dungeon-crawler-carl-filme-taika-waititi-universal": { credit: "Foto: Peacock/NBCUniversal (Matt Dinniman na San Diego Comic-Con)", alt: "Matt Dinniman em painel da San Diego Comic-Con" },
   "ahsoka-2-temporada-special-look-anakin-lokan-disney-plus": { credit: "Imagem: divulgação/Lucasfilm (cena da prévia especial)", alt: "Lokan com seu sabre duplo na prévia especial da 2ª temporada de Ahsoka" },
-  "jason-primeiras-imagens-sexta-feira-13-steve-miner": { credit: "Imagem: divulgação/Horror Inc. via Entertainment Weekly e Bloody Disgusting", alt: "Primeira imagem oficial de Jason, novo filme da franquia Sexta-Feira 13" },
+  "jason-primeiras-imagens-sexta-feira-13-steve-miner": { credit: "Imagem: divulgação/Horror Inc. via Entertainment Weekly", alt: "Natalie Alyn Lind como Lauren em primeira imagem oficial de Jason" },
   "jason-first-look-1": { credit: "Imagem: divulgação/Horror Inc. via Entertainment Weekly", alt: "Schuyler White como Jason Voorhees em primeira imagem oficial de Jason" },
   "jason-first-look-2": { credit: "Imagem: divulgação/Horror Inc. via Entertainment Weekly", alt: "Jason Voorhees em primeira imagem oficial do novo filme da franquia Sexta-Feira 13" },
   "jason-first-look-lauren": { credit: "Imagem: divulgação/Horror Inc. via Entertainment Weekly", alt: "Natalie Alyn Lind como Lauren em primeira imagem oficial de Jason" },

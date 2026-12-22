@@ -100,8 +100,12 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "slug": "dungeon-crawler-carl-filme-taika-waititi-universal",
   "sources": [
     {
-      "nome": "ReelBuzzUSA — Dungeon Crawler Carl movie: Taika Waititi to direct",
-      "url": "https://reelbuzzusa.com/articles/dungeon-crawler-carl-movie-taika-waititi-universal-peacock-seth-macfarlane"
+      "nome": "Entertainment Weekly — Dungeon Crawler Carl expands franchise with Taika Waititi-directed film",
+      "url": "https://ew.com/dungeon-crawler-carl-expands-franchise-taika-waititi-directed-film-12403817"
+    },
+    {
+      "nome": "Polygon — Dungeon Crawler Carl officially gets a movie from director Taika Waititi",
+      "url": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/"
     }
   ],
   "subtitle": "NBCUniversal expande a adaptação dos livros de Matt Dinniman: filme da Universal com Carl e a gata Princesa Donut, série do Peacock explorando o mundo maior",
@@ -159,7 +163,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "terror",
   "excerpt": "Schuyler White veste a máscara de hóquei e promete violência extrema com efeitos práticos, sem CGI.",
-  "imageAlt": "Primeira imagem oficial de Jason, novo filme da franquia Sexta-Feira 13",
+  "imageAlt": "Natalie Alyn Lind como Lauren em primeira imagem oficial de Jason",
   "imageSlug": "jason-primeiras-imagens-sexta-feira-13-steve-miner",
   "inlineImages": [
     {
@@ -296,9 +300,21 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "excerpt": "História silenciosa de fim de ano: sem diálogos, é a arte de Shalvey que conta a violência e a vingança.",
   "imageAlt": "Capa de Punisher nº 12, da Marvel Comics",
   "imageSlug": "justiceiro-12-edicao-silenciosa-nevasca-natal",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Página da prévia oficial de Punisher nº 12 (Arte: Declan Shalvey/Marvel Comics)",
+      "imageSlug": "justiceiro-12-previa-1"
+    },
+    {
+      "afterParagraph": 1,
+      "caption": "Frank Castle vestindo o uniforme branco na prévia oficial (Arte: Declan Shalvey/Marvel Comics)",
+      "imageSlug": "justiceiro-12-previa-2"
+    }
+  ],
   "isRumor": false,
   "paragraphs": [
-    "Nem o Justiceiro escapa do espírito natalino — do jeito dele. Punisher nº 12, que chega às comic shops e plataformas digitais dos Estados Unidos nesta quarta-feira (23), é uma edição especial de fim de ano completamente silenciosa: nenhuma palavra, nenhum balão. A prévia oficial foi divulgada nesta segunda-feira (21).",
+    "Nem o Justiceiro escapa do espírito natalino — do jeito dele. Punisher nº 12, que chega às comic shops e plataformas digitais dos Estados Unidos nesta quarta-feira (23), é uma edição especial de fim de ano completamente silenciosa: nenhuma palavra, nenhum balão. A prévia oficial foi divulgada nesta segunda-feira (21) — e você confere as páginas aqui na matéria.",
     "A equipe é Benjamin Percy no roteiro e Declan Shalvey na arte. A sinopse oficial da Marvel promete uma nevasca sem precedentes soterrando Nova York e uma história de violência e vingança — com direito a um uniforme novo para Frank Castle: branco, para sumir na neve. A edição tem classificação indicativa para adultos, como manda o personagem.",
     "O formato sem diálogos coloca tudo nas costas da arte: é Shalvey quem conduz ritmo, tensão e impacto, página a página. A capa principal é de David Marquez, com variantes do próprio Shalvey e de Martin Simmonds. São 32 páginas por US$ 4,99 nos Estados Unidos.",
     "Para quem lê em português, ainda não há data de publicação no Brasil. Edição silenciosa funciona para o Justiceiro ou você prefere o Frank narrando a própria guerra? Conta nos comentários."
