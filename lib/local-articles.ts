@@ -86,6 +86,332 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "vingadores-doutor-destino-com-spoilers-final-explicado",
+  "title": "Vingadores: Doutor Destino com spoilers: o final explicado, quem morre e a cena pós-créditos",
+  "subtitle": "ALERTA DE SPOILERS: o vilão vence, o multiverso vira um planeta só e só um herói lembra de tudo — só continue se você já viu o filme",
+  "excerpt": "Com spoilers assumidos: Destino sacrifica James Rogers, mata Thor, cria o Mundo Bélico e termina como Deus Imperador. Entenda o final e a cena depois dos créditos.",
+  "paragraphs": [
+    "ALERTA DE SPOILERS — este texto revela o final inteiro de Vingadores: Doutor Destino, incluindo mortes e a cena pós-créditos. Se você ainda não viu o filme, pare aqui e volte depois da sessão. Dito isso, vamos ao que interessa: desta vez, o vilão vence. E vence feio.",
+    "O plano de Victor von Doom gira em torno do Coração do Mundo, peça que ele arranca da Árvore do Mundo depois de matar Loki, que segurava os ramos do tempo desde o fim da série Loki. Sem o Coração, as realidades começam a colidir. No terceiro ato, sobram basicamente dois mundos em rota de choque: a Terra-616, dos Vingadores, e a Terra-828, do Quarteto Fantástico e da Latvéria. Os heróis invadem Doomstadt para recuperar o Coração antes da colisão, enquanto Magneto, Namor e Bob Reynolds tentam segurar os planetas separados na marra.",
+    "É na sala do trono que o filme entrega sua cena mais brutal. Thor, turbinado pela Força de Odin, enfrenta Destino ao lado de Steve Rogers e consegue o que ninguém conseguiu: arrancar a máscara do vilão. Por baixo dela está o rosto de Tony Stark. Thor hesita por um segundo — e é o suficiente para Destino atravessar o peito dele com magia. O Deus do Trovão morre agarrado ao Rompe-Tormentas, lembrando da promessa de voltar para casa. O filme não confirma se Destino é uma variante de Tony ou só compartilha o rosto, e essa dúvida é proposital.",
+    "O motivo do ódio de Destino por Steve também é revelado: ao voltar ao passado para viver com Peggy Carter, Steve acabou provocando, sem saber, a explosão que matou Valeria e Malachi, a mulher e o filho de Victor. A vingança vem no ritual final. Para costurar os pedaços dos universos num planeta só, Destino precisa do sacrifício de alguém puro de coração — e escolhe James, o filho de Steve e Peggy, diante dos pais paralisados. É com essa morte que nasce o Mundo Bélico, o Battleworld dos quadrinhos de Guerras Secretas.",
+    "No mundo novo, Destino governa como Deus Imperador, com uma versão sombria do Quarteto Fantástico ao lado do trono — Sue de vestido preto, no espírito da Malícia dos quadrinhos, o Coisa de pedra negra e Johnny Storm em chamas. Os heróis sobreviventes ganham memórias e vidas falsas, como se sempre tivessem vivido ali. Todos, menos um: Steve Rogers, agora gladiador nas arenas do Mundo Bélico, é o único que lembra de tudo. Antes dos créditos, uma nave da Stark Solutions cai no planeta com um Tony Stark mais jovem dentro — a provável esperança para Guerras Secretas. E a cena pós-créditos, única, mostra Hulks Vermelhos montados em dinossauros; no Brasil, na estreia, ela só passou nas sessões Infinity Vision, então se você não viu, não foi distração sua.",
+    "Reveja no player acima o trailer final oficial, do canal Marvel Brasil no YouTube, agora com outros olhos depois de saber o desfecho. E aí: o vilão vencer era o final que você esperava? Deixa nos comentários da matéria — mas avisa os coleguinhas antes de soltar spoiler."
+  ],
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel",
+    "spoilers",
+    "final explicado",
+    "Mundo Bélico",
+    "Guerras Secretas"
+  ],
+  "sources": [
+    {
+      "nome": "Cinepoca — Vingadores: Doutor Destino, o final explicado e as cenas pós-créditos",
+      "url": "https://cinepoca.com.br/vingadores-doomsday-final-explicado/"
+    },
+    {
+      "nome": "Observatório do Cinema — Vingadores: Doutor Destino final explicado",
+      "url": "https://observatoriodocinema.com.br/filmes/vingadores-doutor-destino-final-explicado/"
+    },
+    {
+      "nome": "GeekZilla — Descrição e análise das cenas finais de Vingadores: Doutor Destino",
+      "url": "https://www.geekzilla.com.br/vingadores-doutor-destino-descricao-e-analise-das-cenas-finais-do-filme/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vingadores-doutor-destino-com-spoilers-final-explicado",
+  "imageAlt": "Doutor Destino de capuz e máscara de metal em imagem do trailer oficial de Vingadores: Doutor Destino",
+  "publishedAt": "2026-12-22T20:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=bJFPNaWsKXo",
+  "youtubeAfterParagraph": 4
+},
+{
+  "categorySlug": "series",
+  "slug": "rauls-2-temporada-netflix-renovada",
+  "title": "Rauls é renovada: Netflix confirma a 2ª temporada 13 dias depois da estreia",
+  "subtitle": "Série brasileira de KondZilla passou de 6 milhões de visualizações na primeira semana, liderou o ranking global de língua não inglesa e anunciou a volta enganando o próprio CEO da Netflix",
+  "excerpt": "A Netflix renovou Rauls para a 2ª temporada nesta terça (22), com vídeo em que a Tropa dos 7 aplica um golpe em Ted Sarandos. Ainda não há data de estreia.",
+  "paragraphs": [
+    "A Netflix confirmou nesta terça-feira (22) a 2ª temporada de Rauls, só 13 dias depois da estreia da série brasileira, em 9 de dezembro. E o anúncio foi feito do jeito que a trama pediria: num vídeo bem-humorado, Samuel Naor, Giovanna Cremonezi e Traplaudo, da Tropa dos 7, aplicam um golpe em Ted Sarandos, co-CEO da plataforma, e fazem o executivo assinar uma pilha de documentos no escritório dele em Los Angeles — incluindo a autorização dos novos episódios. Veja o vídeo oficial da Netflix Brasil abaixo.",
+    "A renovação rápida tem explicação nos números. Rauls somou mais de 6 milhões de visualizações na primeira semana e chegou ao 1º lugar do ranking global de séries de língua não inglesa da Netflix, entrando no Top 10 em 38 países. Isso com apenas cinco dias de catálogo na primeira semana de contagem, já que a estreia foi numa quarta-feira.",
+    "Criada por Kaíque Alves, Felipe Braga e Konrad Dantas, o KondZilla, a série acompanha Biel, jovem da periferia paulistana que, endividado e ameaçado de perder a casa onde mora com a mãe, se aproxima da Tropa dos 7, grupo que encontra nos golpes virtuais um caminho para dinheiro, status e vida de luxo. São oito episódios na primeira temporada, desenvolvida por KondZilla e LB Entertainment, com produção da Manas Filmes.",
+    "Para a segunda temporada, o criador e diretor-geral Kaíque Alves adiantou que a história vai mostrar as consequências das escolhas dos personagens e até onde cada um está disposto a ir quando o sistema cobra o preço. A Netflix ainda não divulgou data de estreia, janela de gravações, número de episódios nem o elenco confirmado — por enquanto, só os três nomes do vídeo estão garantidos no anúncio. E aí, a Tropa dos 7 merece a volta? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Rauls",
+    "Netflix",
+    "KondZilla",
+    "série brasileira",
+    "2ª temporada"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — RAULS: Netflix renova série brasileira para a 2ª temporada",
+      "url": "https://www.omelete.com.br/series-tv/rauls-netflix-renova-serie-brasileira-2a-temporada"
+    },
+    {
+      "nome": "UOL Splash — Após liderar ranking global, série brasileira RAULS terá 2ª temporada",
+      "url": "https://www.uol.com.br/splash/noticias/2026/12/22/elenco-de-rauls-anuncia-2-temporada-com-esquete-em-que-engana-ceo-da-netflix.ghtm"
+    },
+    {
+      "nome": "What's on Netflix — Grifters renewed for season 2 after No. 1 debut",
+      "url": "https://www.whats-on-netflix.com/news/grifters-renewed-for-season-2-at-netflix-after-no-1-debut/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "rauls-2-temporada-netflix-renovada",
+  "imageAlt": "Biel, de Rauls, de fone de ouvido diante de um microfone em imagem do vídeo de anúncio da Netflix Brasil",
+  "publishedAt": "2026-12-22T20:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ijVFiMGrax0",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "slug": "saturday-am-battle-manga-ps5-2027",
+  "title": "Saturday AM: Battle Manga ganha versão de PS5 e chega em 2027",
+  "subtitle": "Jogo de luta 2v2 reúne heróis de Apple Black, Clock Striker, Soul Beat e Hammer — e o trailer novo já mostra dublagem, supers cinematográficos e personagens inéditos",
+  "excerpt": "A Son Studios anunciou que Saturday AM: Battle Manga sai para PlayStation 5 e PC via Steam em 2027. Veja o trailer oficial do anúncio.",
+  "paragraphs": [
+    "Saturday AM: Battle Manga, o jogo de luta que coloca os heróis da editora de mangás Saturday AM para se enfrentarem, ganhou versão de PlayStation 5. A desenvolvedora Son Studios anunciou que o game chega ao PS5 e ao PC, via Steam, em 2027 — a versão de console é a novidade, já que até aqui só o PC estava confirmado. O anúncio veio com trailer novo, que você confere abaixo, direto do canal oficial da Son Studios.",
+    "O jogo é um fighter 2.5D de duplas, no esquema tag team 2v2: dá para começar um combo com um lutador, trocar no meio do golpe e finalizar com o parceiro. O elenco mistura séries da editora, como Apple Black, Clock Striker, Soul Beat e Hammer, com confrontos do tipo Sano contra Cast e duplas como Stud e Dante. Os supers cinematográficos são desenhados a partir dos quadros dos próprios mangás.",
+    "O trailer novo mostra o salto de produção desde a primeira apresentação: animações aprimoradas, dublagem, expressões faciais novas, sons de impacto refeitos e personagens adicionais. A página do jogo já está na PlayStation Store para entrar na lista de desejos, e a versão de Steam segue de pé.",
+    "Ainda não há data exata, preço nem outros consoles anunciados — por enquanto, a janela é 2027, sem assumir mês nenhum. Para quem acompanha os mangás da Saturday AM, é o primeiro crossover jogável da editora. E aí: qual dupla você montaria primeiro? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Saturday AM: Battle Manga",
+    "PS5",
+    "jogo de luta",
+    "Son Studios",
+    "Steam"
+  ],
+  "sources": [
+    {
+      "nome": "Gematsu — Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+      "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027"
+    },
+    {
+      "nome": "PlayStation LifeStyle — Saturday AM: Battle Manga gets PS5 release window",
+      "url": "https://www.playstationlifestyle.net/2026/12/22/saturday-am-battle-manga-ps5-release-window-2027"
+    },
+    {
+      "nome": "Son Studios (release) — Saturday AM: Battle Manga comes to PlayStation 5 in 2027",
+      "url": "https://pressreleasefeed.org/releases/saturday-am-battle-manga-4e1120cd"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "saturday-am-battle-manga-ps5-2027",
+  "imageAlt": "Personagem de Saturday AM: Battle Manga em pose de luta ao lado do logo do jogo, em arte do trailer oficial",
+  "publishedAt": "2026-12-22T20:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=tNGEZSkKslk",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "deadpool-days-of-future-pest-31-marco-2027",
+  "title": "Deadpool invade Dias de um Futuro Esquecido em nova edição única da Marvel",
+  "subtitle": "Deadpool: Days of Future Pest reúne Gerry Duggan e Scott Koblish, traz a assassina Kurami de volta e chega às lojas em 31 de março de 2027, na véspera do April Pool's Day",
+  "excerpt": "A Marvel anunciou Deadpool: Days of Future Pest nº 1, edição única de 40 páginas que revela o que Wade Wilson fazia durante a clássica saga dos X-Men.",
+  "paragraphs": [
+    "O Deadpool vai aprontar dentro de uma das histórias mais sagradas dos X-Men. A Marvel anunciou nesta terça (22) Deadpool: Days of Future Pest nº 1, edição única que reúne o roteirista Gerry Duggan e o desenhista Scott Koblish — dupla clássica do personagem — para revelar o que Wade Wilson estava fazendo durante Dias de um Futuro Esquecido, a saga de 1981 de Chris Claremont, John Byrne e Terry Austin.",
+    "A edição também traz de volta Kurami, a assassina altamente treinada por quem Wade está apaixonado — e que, naturalmente, quer matar ele. A capa principal, desenhada pelo próprio Koblish, você confere logo abaixo, creditada à Marvel.",
+    "Koblish contou que não parou de pensar no Deadpool desde que deixou o personagem e que está animado para explorar o estilo daquela era dos X-Men, depois de já ter brincado com Kirby, Ditko e as décadas de 70, 80 e 90 nos flashbacks da fase dele. Duggan, por sua vez, brincou que sempre quis escrever um pouquinho de Deadpool e agradeceu a chance de riscar mais um item da lista de desejos.",
+    "Deadpool: Days of Future Pest nº 1 chega às lojas em 31 de março de 2027, como parte da celebração do April Pool's Day, a versão do Dia da Mentira com o Mercenário Tagarela. São 40 páginas, com capas de Koblish, Matteo Lolli e Mike Hawthorne, e a Marvel promete mais novidades da data, incluindo produtos e conteúdo digital. E aí: Wade combina com o futuro sombrio dos Sentinelas? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Deadpool",
+    "Marvel",
+    "X-Men",
+    "Gerry Duggan",
+    "Scott Koblish",
+    "quadrinhos"
+  ],
+  "sources": [
+    {
+      "nome": "Marvel — Deadpool: Days of Future Pest reunites Gerry Duggan and Scott Koblish",
+      "url": "https://www.marvel.com/articles/comics/deadpool-days-of-future-pest-gerry-duggan-scott-koblish-april-pools-day-2027"
+    },
+    {
+      "nome": "The Beat — Duggan, Koblish reunite on Deadpool: Days of Future Pest",
+      "url": "https://www.comicsbeat.com/deadpool-days-of-future-pest/"
+    },
+    {
+      "nome": "ICv2 — Duggan and Koblish return to Deadpool",
+      "url": "https://icv2.com/articles/news/view/64153/duggan-koblish-return-deadpool"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "deadpool-days-of-future-pest-31-marco-2027",
+  "imageAlt": "Capa de Deadpool: Days of Future Pest nº 1, arte de Scott Koblish, com Deadpool cercado de cartazes de procurado",
+  "publishedAt": "2026-12-22T20:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "deadpool-days-of-future-pest-capa-oficial",
+      "caption": "Capa oficial de Deadpool: Days of Future Pest nº 1, arte de Scott Koblish. Imagem: divulgação/Marvel Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "aoashi-2-temporada-parte-2-abril-2027-trailer",
+  "title": "Aoashi: parte 2 da 2ª temporada ganha trailer e estreia em abril de 2027",
+  "subtitle": "Depois do fim da primeira metade, no domingo (20), o anime de futebol confirmou a volta para abril, com o Tokyo City Esperion encarando o Funabashi Gakuin e streaming na Crunchyroll",
+  "excerpt": "Aoashi revelou o trailer da parte 2 da 2ª temporada, que estreia em abril de 2027. Veja o vídeo oficial e o que esperar do confronto com o Funabashi Gakuin.",
+  "paragraphs": [
+    "Aoashi já tem data para voltar a campo. A parte 2 da 2ª temporada do anime de futebol estreia em abril de 2027 — sem dia exato anunciado por enquanto — e ganhou trailer novo logo depois do episódio final da primeira metade, exibido no domingo (20). A ShoPro também confirmou que o anime segue na Crunchyroll. Confira o vídeo oficial abaixo.",
+    "Na nova metade, o Tokyo City Esperion encara o Funabashi Gakuin High School, e o trailer traz aparições de Noriko, mãe de Ashito, além de Haruhisa Kuribayashi e Taira Nakamura. A temporada completa terá 24 episódios divididos em duas partes, com animação do estúdio TMS Entertainment, que assumiu a produção no lugar da Production I.G.",
+    "A direção é de Kazuki Yokoyama, com composição de série de Masahiro Yokotani e Kouki Osuzu de volta como a voz de Ashito Aoi. O mangá original, de Yugo Kobayashi, foi publicado na Weekly Big Comic Spirits de 2015 a 2025, fechando com 40 volumes, venceu o Prêmio de Mangá Shogakukan na categoria geral e passou de 27 milhões de cópias em circulação.",
+    "A primeira temporada foi ao ar de abril a setembro de 2022, e a segunda começou em 4 de outubro de 2026. Para quem acompanha pela Crunchyroll, é só esperar abril chegar. E aí: o Esperion passa pelo Funabashi? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Aoashi",
+    "anime",
+    "Crunchyroll",
+    "futebol",
+    "2ª temporada"
+  ],
+  "sources": [
+    {
+      "nome": "Anime Corner — Aoashi Season 2 Part 2 reveals trailer ahead of April 2027 release",
+      "url": "https://animecorner.me/aoashi-season-2-part-2-reveals-trailer-ahead-of-april-2027-release/"
+    },
+    {
+      "nome": "AnimeTV — AOASHI Season 2 second cour set for April 2027",
+      "url": "https://animetv-jp.net/aoashi-season-2-second-cour-set-for-april-2027/"
+    },
+    {
+      "nome": "AnimeNagi — Aoashi Season 2 Part 2 trailer sets April 2027 premiere",
+      "url": "https://animenagi.com/aoashi-season-2-part-2-trailer-april-2027-premiere/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "aoashi-2-temporada-parte-2-abril-2027-trailer",
+  "imageAlt": "Ashito Aoi, de Aoashi, de olhos arregalados em cena do anime",
+  "publishedAt": "2026-12-22T20:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2jdS8F4WujI",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "anything-but-ghosts-poster-trailer-7-maio-2027",
+  "title": "Anything But Ghosts, do diretor de Obsession, revela o primeiro pôster — trailer sai amanhã",
+  "subtitle": "Comédia de terror de Curry Barker coloca caçadores de fantasmas picaretas diante de espíritos de verdade, com Aaron Paul, David Harbour e Matthew Lillard no elenco; estreia em 7 de maio de 2027",
+  "excerpt": "A Focus Features divulgou o primeiro pôster de Anything But Ghosts, novo filme de Curry Barker. O trailer chega nesta quarta (23) e a estreia é em 7 de maio de 2027.",
+  "paragraphs": [
+    "Curry Barker, diretor de Obsession, já tem o próximo filme na rua. A Focus Features divulgou nesta terça (22) o primeiro pôster de Anything But Ghosts, comédia de terror que estreia nos cinemas em 7 de maio de 2027. O trailer oficial chega amanhã, quarta-feira (23) — ou seja, por enquanto o que temos é o pôster, que você confere na íntegra logo abaixo.",
+    "A arte mostra três caçadores de fantasmas de jaqueta de trabalho na mata, à noite, ao lado de uma van surrada com o nome Polterguys, sob o slogan em inglês que avisa que eles não são bem o que foi anunciado. O verde neon entrega a referência: é impossível não lembrar de Os Caça-Fantasmas, e a pose do trio reforça a homenagem.",
+    "Na história, Barker e o parceiro Cooper Tomlinson vivem dois investigadores paranormais picaretas, Eddy e Mouse, que enganam clientes com truques e equipamentos falsos — até cruzarem com espíritos de verdade e a brincadeira sair do controle. O elenco de apoio é pesado: Aaron Paul, Bryce Dallas Howard, Matthew Lillard, David Harbour, Violet McGraw e Chris Reinacher. Lillard e Harbour entraram nas filmagens adicionais, feitas depois do sucesso de Obsession.",
+    "Barker, que escreveu o roteiro com Tomlinson, já avisou que o filme mantém a marca dele: comédia com os pés no chão, num mundo em que fantasmas não existem — até existirem. Anything But Ghosts é da Focus Features com a Blumhouse e chega exclusivamente aos cinemas em 7 de maio de 2027. Amanhã, com o trailer no ar, a gente mostra aqui. E aí, curtiu o pôster? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Anything But Ghosts",
+    "Curry Barker",
+    "terror",
+    "Focus Features",
+    "Blumhouse"
+  ],
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — Anything But Ghosts reveals first poster",
+      "url": "https://bloody-disgusting.com/movie/3979232/anything-but-ghosts-poster-curry-barker/"
+    },
+    {
+      "nome": "Dread Central — Anything But Ghosts poster arrives before new trailer",
+      "url": "https://www.dreadcentral.com/images/601978/anything-but-ghosts-first-poster/"
+    },
+    {
+      "nome": "Rue Morgue — First poster for Curry Barker's Anything But Ghosts emerges",
+      "url": "https://rue-morgue.com/first-poster-for-curry-barkers-anything-but-ghosts-emerges-trailer-to-come/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "anything-but-ghosts-poster-trailer-7-maio-2027",
+  "imageAlt": "Pôster oficial de Anything But Ghosts, com três caçadores de fantasmas diante da van Polterguys em verde neon",
+  "publishedAt": "2026-12-22T20:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "anything-but-ghosts-poster-oficial",
+      "caption": "Primeiro pôster oficial de Anything But Ghosts. Imagem: divulgação/Focus Features e Blumhouse"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "claude-opus-sonnet-5-6-anthropic",
+  "title": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 — e o Sonnet vira o padrão gratuito",
+  "subtitle": "Novos modelos chegam pelo mesmo preço dos anteriores, com salto em código, visão e raciocínio espacial, recurso de criar modelos 3D e limites de uso dobrados nas festas",
+  "excerpt": "A Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, disponíveis em todas as plataformas. O Sonnet 5.6 virou o modelo padrão do plano gratuito.",
+  "paragraphs": [
+    "A Anthropic lançou o Claude Opus 5.6 e o Claude Sonnet 5.6, dois modelos novos voltados a programação, análise e design, já disponíveis em todas as plataformas — aplicativos, API da Claude Platform, Amazon Web Services, Google Cloud e Microsoft Foundry. O detalhe que interessa para todo mundo: o Sonnet 5.6 virou o modelo padrão do plano gratuito do claude.ai, então quem usa sem pagar já recebe o upgrade.",
+    "Segundo a empresa, o Opus 5.6 é um salto substancial em relação ao Opus 5.5: lê fontes mais a fundo, confere melhor o próprio trabalho e evoluiu especialmente em visão e noção espacial, o que ajuda a montar simulações, visualizações, interfaces web, ler gráficos e documentos densos e até criar modelos 3D. Essa habilidade alimenta o Claude 3D Builds, novo tipo de artefato em que o Claude cria e refina objetos 3D a partir de instruções, prontos para exportar e imprimir.",
+    "O preço não mudou: o Opus 5.6 custa US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída, e o Sonnet 5.6, US$ 2 e US$ 10, respectivamente — os mesmos valores da geração 5.5. Nos testes divulgados pela Anthropic, o Opus 5.6 lidera o índice de inteligência geral citado pela empresa, à frente dos concorrentes listados na tabela oficial.",
+    "O lançamento vem com salvaguardas reforçadas em áreas de alto risco, como biologia, cibersegurança, criptografia e pesquisa de pré-treinamento de modelos: pedidos nesses temas podem ser redirecionados para um modelo anterior, e a Anthropic admite que os filtros estão conservadores no começo. Para as festas, os limites de uso foram ampliados em até duas vezes nos planos pagos elegíveis, de 21 de dezembro a 3 de janeiro. E aí: você já testou o Sonnet novo no plano gratuito? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "inteligência artificial",
+    "Opus 5.6",
+    "Sonnet 5.6"
+  ],
+  "sources": [
+    {
+      "nome": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "nome": "MacRumors — Anthropic's new Claude models can design 3D objects",
+      "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "claude-opus-sonnet-5-6-anthropic",
+  "imageAlt": "Arte oficial de divulgação do Claude Opus 5.6 e do Claude Sonnet 5.6, lado a lado",
+  "publishedAt": "2026-12-22T20:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "hollywood-hellscapes-dollop-spin-off-25-dezembro",
+  "title": "The Dollop ganha o primeiro spin-off: Hollywood Hellscapes estreia no Natal",
+  "subtitle": "Podcast de comédia e história aplica o formato do Dollop às histórias mais absurdas de Hollywood, com Alex Byrnes contando e Corey Ryan Forrester reagindo; estreia em 25 de dezembro",
+  "excerpt": "Hollywood Hellscapes, primeiro spin-off do The Dollop, foi apresentado no episódio desta terça (22) e estreia em 25 de dezembro, com episódios semanais em feed próprio.",
+  "paragraphs": [
+    "O The Dollop, um dos podcasts de comédia e história mais queridos dos Estados Unidos, ganhou o primeiro spin-off da sua história. Hollywood Hellscapes foi apresentado oficialmente no episódio 765 do programa, publicado nesta terça-feira (22), e estreia no dia de Natal, 25 de dezembro, no feed do próprio Dollop — com um episódio bônus de Natal no feed novo no mesmo dia.",
+    "O formato é o mesmo que consagrou o original, só que aplicado ao cinema: toda semana, Alex Byrnes conta para o comediante Corey Ryan Forrester uma história real e extraordinária dos bastidores de Hollywood, das obras-primas amadas aos desastres lendários de bilheteria, passando por egos colossais e rivalidades amargas. No episódio de apresentação, Alex leu para Dave Anthony, Gareth Reynolds e Corey uma história sobre leões e pessoas que, nas palavras do programa, não termina bem.",
+    "Depois da estreia, o Hollywood Hellscapes passa a sair semanalmente em feed próprio, disponível nos aplicativos de podcast e também em vídeo no YouTube. Para quem curte cinema e história contada com humor, é um presente de Natal adiantado — e um bom exemplo de como podcast de nicho bem feito vira franquia.",
+    "O episódio de apresentação já está no Spotify, e o link está nas fontes desta matéria. E aí: qual desastre de Hollywood você quer ouvir contado nesse formato? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "podcast",
+    "The Dollop",
+    "Hollywood Hellscapes",
+    "comédia",
+    "história do cinema"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — The Dollop, episódio 765: Dollop Spin Off Hollywood Hellscapes",
+      "url": "https://open.spotify.com/episode/4zBbenRy6bcAx6oTDQy8Qg"
+    },
+    {
+      "nome": "Spotify — Introducing Hollywood Hellscapes: a Dollop Podcast",
+      "url": "https://open.spotify.com/episode/3aiZPnktHLqdNIjbkjRFae"
+    },
+    {
+      "nome": "Reason.fm — Hollywood Hellscapes, podcast episodes e descrição oficial",
+      "url": "https://reason.fm/podcast/hollywood-hellscapes/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "hollywood-hellscapes-dollop-spin-off-25-dezembro",
+  "imageAlt": "Arte do podcast The Dollop, com os apresentadores ilustrados em estilo de cartaz antigo",
+  "publishedAt": "2026-12-22T20:07:00-03:00"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "O Nintendo Direct desta terça (22) revelou o trailer oficial do live-action de Zelda, com Link, a princesa, Ganondorf e novos nomes no elenco. Estreia no Brasil em 29 de abril de 2027.",
   "imageAlt": "Link de túnica verde em floresta de Hyrule em imagem de divulgação do filme live-action de The Legend of Zelda",
   "imageSlug": "zelda-live-action-primeiro-trailer-nintendo-direct",
