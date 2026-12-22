@@ -340,7 +340,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "categorySlug": "curiosidades",
   "excerpt": "A pedido de vocês: as aparições mais lendárias do bom velhinho nas HQs, da Era de Ouro ao Batman.",
   "imageAlt": "Capa de Superman’s Christmas Adventure, com Superman e Papai Noel",
-  "imageSlug": "papai-noel-aparicoes-quadrinhos-marvel-dc",
+  "imageSlug": "papai-noel-aparicoes-quadrinhos-marvel-dc-v2",
   "inlineImages": [
     {
       "afterParagraph": 1,

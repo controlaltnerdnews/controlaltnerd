@@ -15,6 +15,7 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "papai-noel-hq-7": { credit: "Capa de Green Lantern: Larfleeze Christmas Special (2010) (Arte: DC Comics)", alt: "Capa de Green Lantern: Larfleeze Christmas Special (2010)" },
   "papai-noel-hq-8": { credit: "Capa de Batman/Santa Claus: Silent Knight (2023) (Arte: DC Comics)", alt: "Capa de Batman/Santa Claus: Silent Knight (2023)" },
   "papai-noel-aparicoes-quadrinhos-marvel-dc": { credit: "Arte: capa de Superman’s Christmas Adventure (1940), DC Comics", alt: "Capa de Superman’s Christmas Adventure, com Superman e Papai Noel" },
+  "papai-noel-aparicoes-quadrinhos-marvel-dc-v2": { credit: "Arte: capa de Superman’s Christmas Adventure (1940), DC Comics", alt: "Capa inteira de Superman’s Christmas Adventure, com Superman e Papai Noel" },
   "a-terra-do-meu-pai-mubi-25-dezembro-trailer": { credit: "Imagem: thumbnail do trailer oficial/MUBI (YouTube)", alt: "Cena do trailer oficial de A Terra do Meu Pai, de Pawel Pawlikowski" },
   "the-pitt-3-temporada-trailer-completo-hbo-max": { credit: "Imagem: thumbnail do trailer oficial/HBO Max (YouTube)", alt: "Noah Wyle como o Dr. Robby no trailer da 3ª temporada de The Pitt" },
   "007-first-light-sequencia-confirmada-patrick-gibson": { credit: "Imagem: divulgação/IO Interactive via Hypebeast", alt: "Arte de divulgação de 007 First Light, da IO Interactive" },
