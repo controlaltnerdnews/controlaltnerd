@@ -122,7 +122,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "imageSlug": "ahsoka-2-temporada-special-look-anakin-lokan-disney-plus",
   "isRumor": false,
   "paragraphs": [
-    "Falta um mês para Ahsoka voltar, e a Lucasfilm resolveu adiantar um gostinho generoso. Nesta segunda-feira (21), o Disney+ liberou “Ahsoka Season 2 | A Special Look”, uma prévia especial de quatro minutos e meio apresentada por Rosario Dawson, a Ahsoka Tano, e Hayden Christensen, o Anakin Skywalker. Os dois recapitulam os eventos da 1ª temporada — Ezra, Sabine e Thrawn — e então apresentam uma sequência nova, sem cortes, de cerca de três minutos.",
+    "Falta um mês para Ahsoka voltar, e a Lucasfilm resolveu adiantar um gostinho generoso. Nesta segunda-feira (21), o Disney+ liberou “Ahsoka Season 2 | A Special Look”, uma prévia especial de quatro minutos e meio apresentada por Rosario Dawson, a Ahsoka Tano, e Hayden Christensen, o Anakin Skywalker. Os dois recapitulam os eventos da 1ª temporada — Ezra, Sabine e Thrawn — e então apresentam uma sequência nova, sem cortes, de cerca de três minutos. A prévia completa não saiu no YouTube oficial — ela está só no Disney+; abaixo você confere o trailer oficial dublado da temporada.",
     "A cena é um flashback das Guerras Clônicas: Anakin e sua então Padawan Ahsoka, vivida na versão jovem por Ariana Greenblatt, são enviados para capturar — ou matar — Lokan, um Mestre Jedi que abandonou a Ordem, interpretado por Andy Lister. Antes do duelo, Lokan solta uma frase enigmática sobre o aprendiz dele, que um dia “andará pelo caminho dos deuses e iluminará o caminho” — o que fãs já ligam a Baylan Skoll e à busca pelos deuses de Mortis, embora a Lucasfilm não tenha confirmado nada.",
     "E tem brinquedo novo: na luta, Lokan revela que o sabre duplo dele esconde uma terceira lâmina entre os cabos, usada para bloquear os golpes dos dois. É o tipo de invenção meio absurda que Star Wars adora — e que já virou o assunto da prévia nas redes.",
     "A 2ª temporada de Ahsoka estreia em 20 de janeiro de 2027 no Disney+, com dois dos oito episódios de uma vez. A prévia especial está no Disney+ (e, nos EUA, também no Hulu, que recebeu a 1ª temporada). O sabre de três lâminas é genial ou exagero? Conta nos comentários."
@@ -152,7 +152,9 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "Rosario Dawson",
     "Lucasfilm"
   ],
-  "title": "Ahsoka: Disney+ solta prévia especial da 2ª temporada com duelo de Anakin e sabre de três lâminas"
+  "title": "Ahsoka: Disney+ solta prévia especial da 2ª temporada com duelo de Anakin e sabre de três lâminas",
+  "youtubeUrl": "https://www.youtube.com/watch?v=VM1WftlTgaE",
+  "youtubeAfterParagraph": 0
 },
 {
   "categorySlug": "terror",
