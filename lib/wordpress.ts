@@ -120,19 +120,26 @@ function mapPost(post: WpPost): Article {
   };
 }
 
+const BRUNO_ARTICLE_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
+/** Regra editorial (Lufe, 2026-12-23): autor geral Lufe; Bruno só na crítica dele. */
+export function withEditorialAuthor(article: Article): Article {
+  return { ...article, author: article.slug === BRUNO_ARTICLE_SLUG ? "Bruno" : "Lufe" };
+}
+const withAuthors = (articles: Article[]) => articles.map(withEditorialAuthor);
+
 export async function getArticles(limit = 24): Promise<Article[]> {
   const posts = await wpFetch<WpPost[]>(`/wp/v2/posts?per_page=${limit}&_embed=1`);
-  if (!posts?.length) return LOCAL_ARTICLES;
-  return posts.map(mapPost);
+  if (!posts?.length) return withAuthors(LOCAL_ARTICLES);
+  return withAuthors(posts.map(mapPost));
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
   const posts = await wpFetch<WpPost[]>(`/wp/v2/posts?slug=${encodeURIComponent(slug)}&_embed=1`);
-  if (posts?.length) return mapPost(posts[0]);
+  if (posts?.length) return withEditorialAuthor(mapPost(posts[0]));
   // Se a API respondeu (mesmo vazia), ela é a fonte da verdade para o slug.
   // O fallback local entra apenas sem WordPress configurado ou com falha da API.
   if (posts) return null;
-  return LOCAL_ARTICLES.find((a) => a.slug === slug) ?? null;
+  const found = LOCAL_ARTICLES.find((a) => a.slug === slug); return found ? withEditorialAuthor(found) : null;
 }
 
 export async function getArticlesByCategory(slug: string): Promise<Article[]> {
@@ -142,10 +149,10 @@ export async function getArticlesByCategory(slug: string): Promise<Article[]> {
       const posts = await wpFetch<WpPost[]>(
         `/wp/v2/posts?categories=${cats[0].id}&per_page=24&_embed=1`,
       );
-      if (posts) return posts.map(mapPost);
+      if (posts) return withAuthors(posts.map(mapPost));
     }
   }
-  return LOCAL_ARTICLES.filter((a) => a.categories.some((c) => c.slug === slug));
+  return withAuthors(LOCAL_ARTICLES.filter((a) => a.categories.some((c) => c.slug === slug)));
 }
 
 export function normalizeSearchText(text: string): string {
@@ -186,7 +193,7 @@ export async function searchArticles(query: string): Promise<Article[]> {
   const posts = await wpFetch<WpPost[]>(
     `/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=24&_embed=1`,
   );
-  const pool = posts ? posts.map(mapPost) : LOCAL_ARTICLES;
+  const pool = withAuthors(posts ? posts.map(mapPost) : LOCAL_ARTICLES);
   const terms = normalizeSearchText(q).split(" ").filter(Boolean);
   if (!terms.length) return [];
   return pool
