@@ -28,7 +28,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   if (!category) notFound();
   const articles = await getArticlesByCategory(slug);
   return (
-    <div className="py-8">
+    // Categoria larga no PC igual à home (Lufe, 2026-12-23): sem espaços
+    // laterais, quase ponta a ponta; cards crescem proporcionalmente.
+    <div className="py-8 lg:relative lg:left-1/2 lg:w-[min(1800px,calc(100vw-2rem))] lg:-translate-x-1/2">
       <header className="rounded-3xl bg-ink p-8 text-white sm:p-10">
         <p className="text-xs font-black uppercase tracking-widest text-brand">Categoria</p>
         <h1 className="mt-3 font-display text-4xl uppercase leading-tight sm:text-5xl">{category.name}</h1>
@@ -47,7 +49,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
       {slug === "quiz" && <Quiz />}
       {slug === "quiz" ? null : articles.length ? (
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {articles.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          {articles.map((a) => <ArticleCard key={a.slug} article={a} large />)}
         </div>
       ) : (
         <p className="mt-8 rounded-2xl bg-smoke p-6 font-medium">
