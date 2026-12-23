@@ -9,6 +9,8 @@ export interface Category {
   name: string;
   slug: string;
   description?: string;
+  /** Texto curto usado somente nos cards de categoria da home. */
+  cardDescription?: string;
   count?: number;
 }
 

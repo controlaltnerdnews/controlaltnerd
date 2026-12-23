@@ -12,17 +12,17 @@ export const SPOTIFY_SHOW_URL = "https://open.spotify.com/show/7b6c82H9hRwRsrf5Y
 export const SPOTIFY_EMBED_URL = "https://open.spotify.com/embed/show/7b6c82H9hRwRsrf5YpxS7h?utm_source=generator&theme=0";
 
 export const CATEGORIES: Category[] = [
-  { id: "filmes", name: "Filmes", slug: "filmes", description: "Cinema, estreias, trailers e bastidores da tela grande." },
-  { id: "series", name: "Séries", slug: "series", description: "Maratonas, temporadas, episódios e tudo do streaming e da TV." },
-  { id: "games", name: "Games", slug: "games", description: "Lançamentos, reviews e o universo dos jogos." },
-  { id: "quadrinhos", name: "Quadrinhos", slug: "quadrinhos", description: "HQs, mangás, editoras e os heróis das páginas." },
-  { id: "animes", name: "Animes", slug: "animes", description: "Temporadas, filmes e o melhor da animação japonesa." },
-  { id: "terror", name: "Terror", slug: "terror", description: "O lado sombrio da cultura pop: filmes, séries e livros de horror." },
-  { id: "tecnologia", name: "Tecnologia", slug: "tecnologia", description: "Gadgets, plataformas e tecnologia que muda o entretenimento." },
-  { id: "podcast", name: "Podcast", slug: "podcast", description: "Episódios e bastidores do podcast CTRL+ALT+NERD." },
-  { id: "criticas", name: "Críticas", slug: "criticas", description: "Críticas e primeiras impressões da equipe: vale a pena assistir, jogar ou ler?" },
-  { id: "quiz", name: "Quiz", slug: "quiz", description: "Testes nerds para descobrir quem você é na cultura pop. Quiz novo a cada 3 dias!" },
-  { id: "curiosidades", name: "Curiosidades", slug: "curiosidades", description: "Listas, fatos e segredos dos bastidores da cultura pop que você provavelmente não sabia." },
+  { id: "filmes", name: "Filmes", slug: "filmes", description: "Cinema, estreias, trailers e bastidores da tela grande.", cardDescription: "Cinema, estreias e bastidores da tela grande." },
+  { id: "series", name: "Séries", slug: "series", description: "Maratonas, temporadas, episódios e tudo do streaming e da TV.", cardDescription: "Maratonas e tudo do streaming e da TV." },
+  { id: "games", name: "Games", slug: "games", description: "Lançamentos, reviews e o universo dos jogos.", cardDescription: "Lançamentos, reviews e o universo dos jogos." },
+  { id: "quadrinhos", name: "Quadrinhos", slug: "quadrinhos", description: "HQs, mangás, editoras e os heróis das páginas.", cardDescription: "HQs, mangás e os heróis das páginas." },
+  { id: "animes", name: "Animes", slug: "animes", description: "Temporadas, filmes e o melhor da animação japonesa.", cardDescription: "Temporadas e o melhor da animação japonesa." },
+  { id: "terror", name: "Terror", slug: "terror", description: "O lado sombrio da cultura pop: filmes, séries e livros de horror.", cardDescription: "Filmes, séries e livros de horror." },
+  { id: "tecnologia", name: "Tecnologia", slug: "tecnologia", description: "Gadgets, plataformas e tecnologia que muda o entretenimento.", cardDescription: "Gadgets e tecnologia que muda o entretenimento." },
+  { id: "podcast", name: "Podcast", slug: "podcast", description: "Episódios e bastidores do podcast CTRL+ALT+NERD.", cardDescription: "Episódios e bastidores do CTRL+ALT+NERD." },
+  { id: "criticas", name: "Críticas", slug: "criticas", description: "Críticas e primeiras impressões da equipe: vale a pena assistir, jogar ou ler?", cardDescription: "Vale a pena assistir, jogar ou ler?" },
+  { id: "quiz", name: "Quiz", slug: "quiz", description: "Testes nerds para descobrir quem você é na cultura pop. Quiz novo a cada 3 dias!", cardDescription: "Descubra quem você é na cultura pop." },
+  { id: "curiosidades", name: "Curiosidades", slug: "curiosidades", description: "Listas, fatos e segredos dos bastidores da cultura pop que você provavelmente não sabia.", cardDescription: "Listas, fatos e segredos que você provavelmente não sabia." },
 ];
 
 export function categoryBySlug(slug: string): Category | undefined {

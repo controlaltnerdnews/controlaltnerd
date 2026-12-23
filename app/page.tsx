@@ -180,11 +180,23 @@ export default async function HomePage() {
 
       <section aria-label="Categorias" className="mt-14">
         <SectionHeading title="Navegue por categoria" />
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-4">
           {CATEGORIES.map((c) => (
-            <Link key={c.slug} href={`/categoria/${c.slug}`} className="rounded-2xl border-2 border-ink bg-brand p-5 shadow-hard transition hover:-translate-y-0.5 hover:bg-ink hover:text-brand">
-              <span className="font-display text-xl uppercase">{c.name}</span>
-              <span className="mt-2 block text-sm opacity-80">{c.description}</span>
+            <Link
+              key={c.slug}
+              href={`/categoria/${c.slug}`}
+              className={`group flex min-h-44 flex-col rounded-2xl border-2 border-ink bg-brand p-5 text-ink shadow-hard transition hover:-translate-y-0.5 hover:bg-ink hover:text-brand focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-ink/30 sm:min-h-52 sm:p-6 ${
+                c.slug === "curiosidades" ? "col-span-2" : ""
+              }`}
+            >
+              <span className="mb-3 block h-1 w-7 rounded-full bg-current" aria-hidden="true" />
+              <span className="break-words text-lg font-black uppercase leading-none sm:text-[1.65rem]">{c.name}</span>
+              <span className="mt-3 block text-sm leading-snug opacity-85 sm:text-base">
+                {c.cardDescription ?? c.description}
+              </span>
+              <span className="mt-auto self-end pt-5 text-2xl leading-none transition-transform group-hover:translate-x-1" aria-hidden="true">
+                →
+              </span>
             </Link>
           ))}
         </div>
