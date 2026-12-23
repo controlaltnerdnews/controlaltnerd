@@ -50,11 +50,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const others = allArticles.filter((a) => a.slug !== article.slug);
   const popular = (await getPopularArticles(others, 5)).map(({ article: a }) => a);
   const latest = [...others].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 4);
-  const accessDate = (() => {
-    const d = new Date(article.publishedAt);
-    const months = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
-    return Number.isNaN(d.getTime()) ? "" : `${d.getUTCDate()} ${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
-  })();
   const embed = youtubeEmbedUrl(article.youtubeUrl);
   // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
   const bodyParts = article.contentHtml.split(
@@ -108,10 +103,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
           <CoverArt article={article} large />
         </div>
-        <figcaption className="mt-2 text-center text-sm text-zinc-600">
-          Figura 1 – {article.title}
-          {article.imageCredit ? <span className="block text-xs">Fonte: {article.imageCredit}</span> : null}
-        </figcaption>
+        {article.imageCredit && (
+          <figcaption className="mt-2 text-right text-xs font-bold uppercase text-zinc-500">{article.imageCredit}</figcaption>
+        )}
       </figure>
 
 
@@ -164,15 +158,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
       <footer className="space-y-4 border-t-2 border-zinc-200 pt-6">
         {(article.sources?.length || article.source) && (
-          <section aria-label="Referências" className="text-left text-sm leading-normal text-zinc-700">
-            <h2 className="mb-3 font-display text-lg uppercase text-ink">Referências</h2>
+          <section aria-label="Fontes" className="text-sm text-zinc-700">
+            <h2 className="mb-2 font-display text-lg uppercase text-ink">Fontes</h2>
             {article.sources?.length ? (
-              <ul className="space-y-2">
+              <ul className="flex flex-wrap gap-x-4 gap-y-1">
                 {article.sources.map((source) => (
-                  <li key={source.url} className="break-words">
-                    <span className="font-bold uppercase">{source.nome}</span>. Disponível em:{" "}
-                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-bold text-amber-700 underline decoration-2 underline-offset-2 hover:text-ink">{source.url}</a>
-                    {accessDate ? `. Acesso em: ${accessDate}.` : "."}
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-bold text-amber-700 underline decoration-2 underline-offset-2 hover:text-ink">{source.nome}</a>
                   </li>
                 ))}
               </ul>

@@ -9,18 +9,18 @@ body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
-/* Formatação ABNT adaptada à web (Lufe, 2026-12-23): fonte atual do
-   portal, texto justificado, espaçamento 1,5 e recuo de 1,25 cm. */
-.article-body { font-size: 1.125rem; line-height: 1.5; color: #27272a; text-align: justify; hyphens: auto; counter-reset: can-figure 1; }
-.article-body p { margin: 0; text-indent: 1.25cm; }
-.article-body h2 { font-size: 1.75rem; font-weight: 900; line-height: 1.25; margin: 2rem 0 0.75rem; color: #0a0a0a; text-align: left; }
-.article-body h3 { font-size: 1.375rem; font-weight: 900; margin: 1.75rem 0 0.5rem; color: #0a0a0a; text-align: left; }
+/* Corpo da matéria: formato padrão do portal (ABNT revertida a pedido
+   de Lufe em 2026-12-23, mantendo o layout largo com lateral). */
+.article-body { font-size: 1.125rem; line-height: 1.75; color: #27272a; }
+.article-body p { margin: 0 0 1.25rem; }
+.article-body h2 { font-size: 1.75rem; font-weight: 900; line-height: 1.25; margin: 2rem 0 0.75rem; color: #0a0a0a; }
+.article-body h3 { font-size: 1.375rem; font-weight: 900; margin: 1.75rem 0 0.5rem; color: #0a0a0a; }
 .article-body a { color: #92400e; font-weight: 700; text-decoration: underline; }
 .article-body img { border-radius: 1rem; margin: 1.5rem auto; max-width: 100%; height: auto; }
-.article-body ul, .article-body ol { margin: 1rem 0 1rem 1.5rem; text-align: left; }
+.article-body ul, .article-body ol { margin: 1rem 0 1rem 1.5rem; }
 .article-body ul { list-style: disc; }
 .article-body ol { list-style: decimal; }
-.article-body blockquote { border-left: 6px solid #ffd400; padding-left: 1rem; font-style: italic; margin: 1.5rem 0 1.5rem 4cm; font-size: 0.9em; line-height: 1; text-align: justify; }
+.article-body blockquote { border-left: 6px solid #ffd400; padding-left: 1rem; font-style: italic; margin: 1.5rem 0; }
 .article-body iframe { max-width: 100%; border-radius: 1rem; }
 
 .article-body { overflow-wrap: break-word; }
@@ -28,7 +28,5 @@ body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 
 .article-body figure.article-inline-image { margin: 1.5rem auto; text-align: center; }
 .article-body figure.article-inline-image img { margin: 0 auto; max-width: 100%; max-height: 560px; width: auto; height: auto; border: 2px solid #0a0a0a; border-radius: 1rem; }
-.article-body figure.article-inline-image { counter-increment: can-figure; }
-.article-body figure.article-inline-image figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: #52525b; text-align: center; line-height: 1; }
-.article-body figure.article-inline-image figcaption::before { content: "Figura " counter(can-figure) " – "; }
+.article-body figure.article-inline-image figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: #52525b; text-align: center; }
 .article-body .fact-number { font-weight: 900; font-size: 1.35em; color: #0a0a0a; }
