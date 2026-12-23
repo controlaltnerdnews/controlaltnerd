@@ -11,6 +11,7 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "melhores-episodios-natal-series-friends-office-seinfeld": { credit: "Imagem: thumbnail do clipe oficial/TBS (YouTube)", alt: "Ross vestido de Tatu de Hanukkah em Friends" },
   "natal-series-simpsons": { credit: "Imagem: Fox/divulgação (cartão de título do especial)", alt: "Cartão de título do especial de Natal de Os Simpsons (1989)" },
   "natal-series-community": { credit: "Imagem: NBC/divulgação", alt: "O grupo de Community em stop-motion no episódio de Natal do Abed" },
+  "natal-series-doctor-who": { credit: "Imagem: BBC Studios/divulgação (thumbnail do canal oficial Doctor Who no YouTube)", alt: "O Doutor (Matt Smith) brinda na ceia de Natal com o jovem Kazran em A Christmas Carol" },
   "natal-series-black-mirror": { credit: "Imagem: Channel 4/divulgação", alt: "Matt (Jon Hamm) conversa com a cópia digital em White Christmas" },
   "clint-eastwood-morre-96-anos-homenagem-v2": { credit: "Imagem: divulgação (Três Homens em Conflito), em preto e branco", alt: "Clint Eastwood como o Pistoleiro sem Nome, de chapéu e poncho, em preto e branco, imagem inteira sem corte" },
   "clint-eastwood-morre-96-anos-homenagem": { credit: "Foto: divulgação via TMDB", alt: "Retrato de Clint Eastwood, inteiro e sem corte" },

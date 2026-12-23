@@ -324,7 +324,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "3. Friends — “The One with the Holiday Armadillo” (2000). Ross quer ensinar o filho Ben sobre o Hanukkah, mas todas as fantasias de Papai Noel da cidade acabaram — então ele aparece vestido de tatu, o “amigo meio judeu do Papai Noel”. Chandler entra de Papai Noel, Joey entra de Superman e a lição de tradições vira uma das cenas mais lembradas da série. Veja o clipe oficial da TBS:",
     "4. The Office — “Christmas Party” (2005). O amigo secreto de US$ 20 da Dunder Mifflin desanda quando Michael Scott, decepcionado com a luva de forno feita à mão pela Phyllis, transforma a brincadeira num Yankee Swap sem regras — todo mundo disputando o iPod de US$ 400 que ele comprou para o Ryan. No meio do caos, o bule que Jim preparou para Pam, com uma carta escondida, vira o coração do episódio. Abaixo, um clipe natalino do canal oficial de The Office:",
     "5. Community — “Abed's Uncontrollable Christmas” (2010). Abed acorda enxergando o mundo em stop-motion, como os especiais natalinos clássicos da Rankin/Bass, e arrasta o grupo de estudos numa jornada para descobrir o significado do Natal. Por baixo da fofura em massinha, é um episódio sobre a mãe que não vem para o Natal — e rendeu à série seu Emmy de animação. Na imagem, o grupo em versão stop-motion:",
-    "6. Doctor Who — “A Christmas Carol” (2010). Steven Moffat relê Dickens com viagem no tempo: para salvar uma nave com 4 mil passageiros, o Doutor precisa amolecer o coração do velho Kazran Sardick reescrevendo os Natais do passado dele — com direito a tubarões voadores puxando trenó e a cantora Katherine Jenkins. É o especial de Natal mais bonito da era moderna da série. Veja o trailer oficial da BBC America:",
+    "6. Doctor Who — “A Christmas Carol” (2010). Steven Moffat relê Dickens com viagem no tempo: para salvar uma nave com 4 mil passageiros, o Doutor precisa amolecer o coração do velho Kazran Sardick reescrevendo os Natais do passado dele — com direito a tubarões voadores puxando trenó e a cantora Katherine Jenkins. É o especial de Natal mais bonito da era moderna da série. Na imagem, o Doutor brinda na ceia com o jovem Kazran:",
     "7. Black Mirror — “White Christmas” (2014). O Natal para quem gosta do Natal sombrio: dois homens isolados numa cabana nevada contam três histórias que se conectam — um “coach” de paquera por realidade aumentada, cópias digitais de consciência escravizadas como assistentes e o bloqueio de pessoas levado para a vida real. Jon Hamm lidera o especial que fechou a fase Channel 4 da série, antes da mudança para a Netflix. Na imagem, Matt conversa com a cópia digital dentro do “cookie”:",
     "8. The Bear — “Fishes” (2023). Cinco anos antes dos eventos da série, Carmy volta para o jantar de Natal da família Berzatto: a mãe, Donna, cozinha entre drinks, ninguém tira as chaves da cozinha dela e a mesa vira uma trincheira de ressentimentos antigos. É tenso, engraçado e devastador — e talvez o melhor episódio de Natal já feito sobre família de verdade. Veja uma cena no canal oficial da FX:",
     "Pronto: oito Natais, oito jeitos de a TV falar da mesma data — do mastro de alumínio ao jantar que explode. Qual episódio de Natal é tradição aí na sua casa? Deixa nos comentários da matéria e boas festas da equipe CTRL+ALT+NERD!"
@@ -367,6 +367,11 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "caption": "O grupo de Community em stop-motion em “Abed's Uncontrollable Christmas”. (NBC/divulgação)"
     },
     {
+      "afterParagraph": 6,
+      "imageSlug": "natal-series-doctor-who",
+      "caption": "O Doutor (Matt Smith) brinda na ceia com o jovem Kazran em “A Christmas Carol”. (BBC Studios/divulgação)"
+    },
+    {
       "afterParagraph": 7,
       "imageSlug": "natal-series-black-mirror",
       "caption": "Matt (Jon Hamm) conversa com a cópia digital em “White Christmas”. (Channel 4/divulgação)"
@@ -384,10 +389,6 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     {
       "afterParagraph": 4,
       "youtubeUrl": "https://www.youtube.com/watch?v=p_IQe9-smD4"
-    },
-    {
-      "afterParagraph": 6,
-      "youtubeUrl": "https://www.youtube.com/watch?v=98x9FwsqzHQ"
     },
     {
       "afterParagraph": 8,
