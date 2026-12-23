@@ -358,13 +358,13 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "inlineImages": [
     {
       "afterParagraph": 1,
-      "imageSlug": "natal-series-simpsons",
-      "caption": "Cartão de título do especial de Natal de Os Simpsons (1989). (Fox/divulgação)"
+      "imageSlug": "natal-series-simpsons-v2",
+      "caption": "A família Simpson canta ao piano no especial de Natal de 1989, com Homer de Papai Noel. (Fox/divulgação)"
     },
     {
       "afterParagraph": 5,
-      "imageSlug": "natal-series-community",
-      "caption": "O grupo de Community em stop-motion em “Abed's Uncontrollable Christmas”. (NBC/divulgação)"
+      "imageSlug": "natal-series-community-v2",
+      "caption": "Abed, Troy e Pierce em stop-motion em “Abed's Uncontrollable Christmas”. (NBC/Peacock/divulgação)"
     },
     {
       "afterParagraph": 6,
@@ -373,7 +373,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     },
     {
       "afterParagraph": 7,
-      "imageSlug": "natal-series-black-mirror",
+      "imageSlug": "natal-series-black-mirror-v2",
       "caption": "Matt (Jon Hamm) conversa com a cópia digital em “White Christmas”. (Channel 4/divulgação)"
     }
   ],
