@@ -124,9 +124,6 @@ export async function listComments(slug: string): Promise<PortalComment[]> {
       .map(({ ipHash: _omit, ...c }) => c);
   }
   await ensureTable();
-  // Limpeza pontual autorizada por Lufe em 2026-12-23: comentário ofensivo
-  // aprovado antes do bloqueio de palavrões entrar no ar.
-  await sql()`DELETE FROM comments WHERE id = '706296aa-4ab9-49c8-b984-b25025061599'`;
   const rows = await sql()`SELECT id, slug, name, text, status, created_at
     FROM comments WHERE slug = ${slug} AND status = 'approved'
     ORDER BY created_at ASC LIMIT 100`;
