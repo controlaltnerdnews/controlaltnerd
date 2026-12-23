@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES, SITE_URL } from "@/lib/site";
 import { getArticles } from "@/lib/wordpress";
+import { AUTHORS } from "@/lib/authors";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const articles = await getArticles(100);
-  const staticPages = ["", "/podcast", "/lancamentos", "/sobre", "/contato", "/privacidade"].map((path) => ({
+  const articles = await getArticles(1000);
+  const staticPages = ["", "/podcast", "/lancamentos", "/sobre", "/contato", "/privacidade", "/termos", "/expediente", "/anuncie"].map((path) => ({
     url: `${SITE_URL}${path}`,
     changeFrequency: "daily" as const,
     priority: path === "" ? 1 : 0.8,
@@ -22,5 +23,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     }));
-  return [...staticPages, ...categoryPages, ...articlePages];
+  const authorPages = AUTHORS.map((a) => ({ url: `${SITE_URL}/autor/${a.slug}`, changeFrequency: "weekly" as const, priority: 0.6 }));
+  return [...staticPages, ...categoryPages, ...authorPages, ...articlePages];
 }

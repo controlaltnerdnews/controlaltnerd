@@ -28,7 +28,7 @@ export default function Header() {
           <img
             src="/api/capas/banner-topo?v=20261221noel"
             alt="CTRL+ALT+NERD — Cultura pop sem precisar reiniciar"
-            className="block h-auto w-full object-contain"
+            width={2560} height={488} fetchPriority="high" decoding="async" className="block h-auto w-full object-contain"
           />
         </Link>
         <SearchForm inputId="busca-topo" className="absolute bottom-3 left-[80%] hidden w-[420px] max-w-[42vw] -translate-x-1/2 items-center drop-shadow-lg sm:flex" />

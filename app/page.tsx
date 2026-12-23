@@ -87,7 +87,7 @@ export default async function HomePage() {
         <section aria-label="Destaques" className="grid items-stretch gap-5 lg:grid-cols-5">
           <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-ink shadow-hard transition hover:-translate-y-0.5 lg:col-span-3">
             <Link href={`/noticia/${hero.slug}`} className="relative block aspect-video overflow-hidden">
-              <CoverArt article={hero} large />
+              <CoverArt article={hero} large priority />
               <span className="absolute left-3 top-3 rounded-sm bg-brand px-2 py-1 text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
             </Link>
             <div className="flex flex-1 flex-col bg-ink p-4 text-white lg:p-6 xl:p-8">

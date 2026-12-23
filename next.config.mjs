@@ -2,7 +2,7 @@
 const nextConfig = {
   poweredByHeader: false,
   experimental: { webpackMemoryOptimizations: true },
-  images: {
+  images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 31536000,
     remotePatterns: [{ protocol: "https", hostname: "**" }, { protocol: "http", hostname: "**" }],
   },
   async redirects() {

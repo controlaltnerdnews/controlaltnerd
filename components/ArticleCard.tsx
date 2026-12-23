@@ -3,7 +3,7 @@ import Link from "next/link";
 import { formatDate, readingTimeLabel } from "@/lib/site";
 import type { Article } from "@/lib/types";
 
-export function CoverArt({ article, large = false }: { article: Article; large?: boolean }) {
+export function CoverArt({ article, large = false, priority = false }: { article: Article; large?: boolean; priority?: boolean }) {
   if (article.imageUrl) {
     return (
       <SafeImage
@@ -13,6 +13,7 @@ export function CoverArt({ article, large = false }: { article: Article; large?:
         height={large ? 675 : 360}
         className="h-full w-full object-cover"
         sizes={large ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
+        priority={priority}
       />
     );
   }

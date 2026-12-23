@@ -10,7 +10,10 @@ import ShareButtons from "@/components/ShareButtons";
 import InstagramEmbed from "@/components/InstagramEmbed";
 import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
-import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
+import { FavoriteButton } from "@/components/LibraryButtons";
+import { authorSlugForName } from "@/lib/authors";
+import { watchServices } from "@/lib/watch";
+import { SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
@@ -31,6 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     openGraph: {
       type: "article",
+      url: `/noticia/${article.slug}`,
       title: article.title,
       description,
       publishedTime: article.publishedAt,
@@ -38,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       authors: [article.author],
       images: article.imageUrl ? [{ url: article.imageUrl, alt: article.imageAlt || article.title }] : [{ url: "/images/logo.jpg" }],
     },
-    twitter: { card: "summary_large_image", title: article.title, description },
+    twitter: { card: "summary_large_image", title: article.title, description, images: article.imageUrl ? [article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`] : [`${SITE_URL}/images/logo.jpg`] },
   };
 }
 
@@ -64,18 +68,29 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     article.youtubeAfterParagraph === undefined &&
     !hasVideoMarker;
   const url = `${SITE_URL}/noticia/${article.slug}`;
+  const absoluteImage = article.imageUrl ? (article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`) : `${SITE_URL}/images/logo.jpg`;
+  const youtubeId = article.youtubeUrl?.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/)?.[1];
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    headline: article.title,
-    description: article.subtitle || article.excerpt,
-    datePublished: article.publishedAt,
-    dateModified: article.updatedAt || article.publishedAt,
-    author: { "@type": "Person", name: article.author },
-    publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logo.jpg` } },
-    mainEntityOfPage: url,
-    image: article.imageUrl ? [article.imageUrl] : [`${SITE_URL}/images/logo.jpg`],
+    "@graph": [
+      {
+        "@type": "NewsArticle", headline: article.title, description: article.subtitle || article.excerpt,
+        datePublished: article.publishedAt, dateModified: article.updatedAt || article.publishedAt,
+        author: article.author.startsWith("Equipe") ? { "@type": "Organization", name: article.author, url: `${SITE_URL}/autor/equipe` } : { "@type": "Person", name: article.author, url: `${SITE_URL}/autor/${authorSlugForName(article.author)}` },
+        publisher: { "@id": `${SITE_URL}/#organization` }, mainEntityOfPage: url, image: [absoluteImage],
+        articleSection: article.categories.map((c) => c.name), keywords: article.tags.join(", "),
+      },
+      {
+        "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Início", item: SITE_URL },
+          ...(article.categories[0] ? [{ "@type": "ListItem", position: 2, name: article.categories[0].name, item: `${SITE_URL}/categoria/${article.categories[0].slug}` }] : []),
+          { "@type": "ListItem", position: article.categories[0] ? 3 : 2, name: article.title, item: url },
+        ],
+      },
+      ...(youtubeId ? [{ "@type": "VideoObject", name: article.title, description: article.subtitle || article.excerpt, thumbnailUrl: [`https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`], uploadDate: article.publishedAt, embedUrl: `https://www.youtube-nocookie.com/embed/${youtubeId}`, contentUrl: article.youtubeUrl }] : []),
+    ],
   };
+  const services = watchServices(article);
 
   return (
     <article className="py-8 lg:relative lg:left-1/2 lg:w-[min(1800px,calc(100vw-2rem))] lg:-translate-x-1/2">
@@ -91,23 +106,31 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">{article.title}</h1>
       {article.subtitle && <p className="mt-4 text-xl text-zinc-600">{article.subtitle}</p>}
       <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y-2 border-zinc-200 py-4 text-sm text-zinc-600">
-        <p>Por <strong className="text-ink">{article.author}</strong> · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}
+        <p>Por <Link href={`/autor/${authorSlugForName(article.author)}`} className="font-black text-ink hover:underline">{article.author}</Link> · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}
           {article.updatedAt && article.updatedAt !== article.publishedAt ? ` · Atualizado em ${formatDate(article.updatedAt)}` : ""}
         </p>
-        <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
+        <div className="flex flex-wrap items-center gap-3"><FavoriteButton slug={article.slug} title={article.title} /><ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} /></div>
       </div>
 
       <div className="mt-6 grid items-start gap-10 lg:grid-cols-3">
       <div className="min-w-0 lg:col-span-2">
       <figure>
         <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
-          <CoverArt article={article} large />
+          <CoverArt article={article} large priority />
         </div>
         {article.imageCredit && (
           <figcaption className="mt-2 text-right text-xs font-bold uppercase text-zinc-500">{article.imageCredit}</figcaption>
         )}
       </figure>
 
+
+      {services.length > 0 && (
+        <section aria-label="Onde assistir ou ouvir" className="mt-6 rounded-3xl border-2 border-ink bg-brand p-5">
+          <h2 className="font-display text-xl uppercase">Onde assistir / ouvir</h2>
+          <p className="mt-1 text-sm font-medium">Serviço citado nesta matéria — confirme a disponibilidade atual no catálogo:</p>
+          <div className="mt-3 flex flex-wrap gap-2">{services.map((s) => <a key={s.name} href={s.url} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-4 py-2 text-sm font-black text-brand">{s.name} →</a>)}</div>
+        </section>
+      )}
 
       {showPodcastPlayer && (
         <section aria-label="Ouça o episódio" className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
@@ -173,7 +196,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
         {article.tags.length > 0 && (
           <p className="flex flex-wrap gap-2">
-            {article.tags.map((t) => <span key={t} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold">#{t}</span>)}
+            {article.tags.map((t) => <Link key={t} href={`/busca?q=${encodeURIComponent(t)}`} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold hover:bg-brand">#{t}</Link>)}
           </p>
         )}
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />

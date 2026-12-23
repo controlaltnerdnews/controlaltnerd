@@ -1,0 +1,8 @@
+import type {Metadata} from "next";import Link from "next/link";
+export const metadata:Metadata={alternates:{canonical:"/expediente"},title:"Expediente",description:"Equipe, responsáveis editoriais e contato do Ctrl+Alt+NERD.",openGraph:{title:"Expediente | CTRL+ALT+NERD",description:"Equipe, responsáveis editoriais e contato do Ctrl+Alt+NERD.",url:"/expediente"},twitter:{card:"summary",title:"Expediente",description:"Equipe, responsáveis editoriais e contato do Ctrl+Alt+NERD."}};
+export default function Page(){return <div className="mx-auto max-w-4xl py-10">
+<p className="text-xs font-black uppercase tracking-widest text-amber-700">Quem faz</p><h1 className="mt-2 font-display text-4xl uppercase sm:text-5xl">Expediente</h1>
+<div className="mt-8 grid gap-5 md:grid-cols-3">{[["Bruno","bruno","Cofundador, apresentador do podcast e editor-chefe de mídias sociais."],["Dani","dani","Cofundador e participante do podcast."],["Lufe","lufe","Cofundador, participante do podcast e editor-chefe do portal."]].map(([n,s,r])=><section key={s} className="rounded-3xl border-2 border-ink bg-brand p-6 shadow-hard"><h2 className="font-display text-3xl uppercase"><Link href={`/autor/${s}`}>{n}</Link></h2><p className="mt-2 font-medium">{r}</p></section>)}</div>
+<p className="mt-8 text-lg text-zinc-700">Pautas, correções, imprensa e parcerias: <a className="font-black underline" href="mailto:controlaltnerd@gmail.com">controlaltnerd@gmail.com</a> ou pelo <Link className="font-black underline" href="/contato">formulário de contato</Link>.</p>
+<p className="mt-3 text-zinc-700">Podcast novo toda sexta às 12h. Portal atualizado em rodadas diárias de notícias.</p>
+</div>}

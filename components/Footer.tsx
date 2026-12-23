@@ -25,6 +25,10 @@ export default function Footer() {
             <li><Link className="hover:text-brand" href="/lancamentos">Agenda de lançamentos</Link></li>
             <li><Link className="hover:text-brand" href="/contato">Contato</Link></li>
             <li><Link className="hover:text-brand" href="/privacidade">Política de privacidade</Link></li>
+            <li><Link className="hover:text-brand" href="/termos">Termos de uso</Link></li>
+            <li><Link className="hover:text-brand" href="/expediente">Expediente</Link></li>
+            <li><Link className="hover:text-brand" href="/anuncie">Anuncie</Link></li>
+            <li><Link className="hover:text-brand" href="/favoritos">Favoritos</Link></li>
           </ul>
         </nav>
         <div>
