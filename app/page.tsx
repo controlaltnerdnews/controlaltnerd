@@ -77,30 +77,34 @@ export default async function HomePage() {
   // JSON-LD (Organization + WebSite) fica no layout raiz.
 
   return (
-    <div className="py-6">
+    // Home larga no PC (Lufe, 2026-12-23): sem os espaços laterais do
+    // container padrão (max-w-7xl do layout), conteúdo quase ponta a
+    // ponta com respiro de 1rem de cada lado; os cards crescem junto.
+    // No celular/tablet, largura normal do container.
+    <div className="py-6 lg:relative lg:left-1/2 lg:w-[min(1800px,calc(100vw-2rem))] lg:-translate-x-1/2">
 
       {hero && (
-        <section aria-label="Destaques" className="grid gap-5 lg:grid-cols-3">
-          <article className="lg:col-span-2">
+        <section aria-label="Destaques" className="grid gap-5 lg:grid-cols-5">
+          <article className="lg:col-span-3">
             <Link href={`/noticia/${hero.slug}`} className="relative block aspect-video overflow-hidden">
               <CoverArt article={hero} large />
               <span className="absolute left-3 top-3 rounded-sm bg-brand px-2 py-1 text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
             </Link>
-            <div className="py-4 lg:bg-ink lg:p-6 lg:text-white">
+            <div className="py-4 lg:bg-ink lg:p-6 lg:text-white xl:p-8">
               <div className="hidden flex-wrap gap-2 text-xs font-black uppercase lg:flex">
                 <span className="rounded-sm bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
                 {hero.isRumor && <span className="rounded-sm bg-red-600 px-2 py-1 text-white">Rumor</span>}
                 {hero.isDemo && <DemoBadge />}
               </div>
-              <h1 className="font-display text-3xl leading-tight lg:mt-3 lg:text-4xl">
+              <h1 className="font-display text-3xl leading-tight lg:mt-3 lg:text-4xl xl:text-5xl">
                 <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
               </h1>
-              <p className="mt-3 text-zinc-600 lg:text-zinc-300">{hero.subtitle || hero.excerpt}</p>
+              <p className="mt-3 text-zinc-600 lg:text-zinc-300 xl:text-lg">{hero.subtitle || hero.excerpt}</p>
               <p className="mt-3 text-sm text-zinc-500 lg:text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
             </div>
           </article>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {featured.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          <div className="grid gap-6 sm:grid-cols-2 lg:col-span-2">
+            {featured.map((a) => <ArticleCard key={a.slug} article={a} large />)}
           </div>
         </section>
       )}
@@ -132,7 +136,7 @@ export default async function HomePage() {
         <section aria-label="Últimas notícias">
           <SectionHeading title="Últimas notícias" />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
+            {latest.map((a) => <ArticleCard key={a.slug} article={a} large />)}
           </div>
         </section>
 

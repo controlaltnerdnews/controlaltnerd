@@ -30,25 +30,27 @@ export function DemoBadge() {
   return <span className="rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-black uppercase text-white">Demonstração</span>;
 }
 
-export default function ArticleCard({ article }: { article: Article }) {
+export default function ArticleCard({ article, large = false }: { article: Article; large?: boolean }) {
+  // large = home larga no PC: card, fontes e respiros crescem junto,
+  // tudo proporcional ao alargamento (Lufe, 2026-12-23).
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5">
       <Link href={`/noticia/${article.slug}`} className="block aspect-video overflow-hidden">
-        <CoverArt article={article} />
+        <CoverArt article={article} large={large} />
       </Link>
-      <div className="flex flex-1 flex-col p-4">
-        <div className="flex flex-wrap items-center gap-2 text-xs font-black uppercase">
+      <div className={`flex flex-1 flex-col p-4 ${large ? "xl:p-6" : ""}`}>
+        <div className={`flex flex-wrap items-center gap-2 text-xs font-black uppercase ${large ? "xl:text-sm" : ""}`}>
           <Link href={`/categoria/${article.categories[0]?.slug}`} className="text-amber-700 hover:underline">
             {article.categories[0]?.name}
           </Link>
           {article.isRumor && <span className="rounded bg-red-600 px-2 py-0.5 text-white">Rumor</span>}
           {article.isDemo && <DemoBadge />}
         </div>
-        <h3 className="mt-2 text-lg font-black leading-snug">
+        <h3 className={`mt-2 text-lg font-black leading-snug ${large ? "xl:mt-3 xl:text-2xl" : ""}`}>
           <Link href={`/noticia/${article.slug}`} className="group-hover:underline">{article.title}</Link>
         </h3>
-        <p className="mt-2 line-clamp-3 text-sm text-zinc-600">{article.subtitle || article.excerpt}</p>
-        <p className="mt-auto pt-4 text-xs text-zinc-500">{article.author} · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}</p>
+        <p className={`mt-2 line-clamp-3 text-sm text-zinc-600 ${large ? "xl:mt-3 xl:text-base" : ""}`}>{article.subtitle || article.excerpt}</p>
+        <p className={`mt-auto pt-4 text-xs text-zinc-500 ${large ? "xl:pt-5 xl:text-sm" : ""}`}>{article.author} · {formatDate(article.publishedAt)} · {readingTimeLabel(article.contentHtml)}</p>
       </div>
     </article>
   );
