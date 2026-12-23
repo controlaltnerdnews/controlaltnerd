@@ -34,7 +34,7 @@ export default function ArticleCard({ article, large = false }: { article: Artic
   // large = home larga no PC: card, fontes e respiros crescem junto,
   // tudo proporcional ao alargamento (Lufe, 2026-12-23).
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5">
       <Link href={`/noticia/${article.slug}`} className="block aspect-video overflow-hidden">
         <CoverArt article={article} large={large} />
       </Link>
