@@ -86,6 +86,58 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "clint-eastwood-morre-96-anos-homenagem",
+  "title": "Clint Eastwood morre aos 96 anos: adeus ao Pistoleiro sem Nome e a Dirty Harry",
+  "subtitle": "Lenda do cinema morreu nesta terça-feira (22), em casa, em Carmel, na Califórnia; família confirmou ao The New York Times",
+  "excerpt": "Clint Eastwood morreu aos 96 anos. Relembre a carreira do ator e diretor de Três Homens em Conflito, Dirty Harry, Os Imperdoáveis e Menina de Ouro.",
+  "paragraphs": [
+    "O cinema perdeu um dos seus gigantes. Clint Eastwood morreu nesta terça-feira, 22 de dezembro, aos 96 anos, em sua casa em Carmel, na Califórnia. A notícia foi publicada pelo The New York Times e confirmada ao jornal por Susie Arons, porta-voz da família; a Reuters também repercutiu a confirmação. A causa da morte não foi divulgada.",
+    "Nascido Clinton Eastwood Jr. em 31 de maio de 1930, em São Francisco, ele começou na televisão, com a série Rawhide, e virou estrela mundial nos faroestes de Sergio Leone. Como o Pistoleiro sem Nome de Por um Punhado de Dólares (1964), Por uns Dólares a Mais (1965) e Três Homens em Conflito (1966), Eastwood criou um herói de poucas palavras, olhar apertado e presença imensa — uma imagem que o cinema nunca mais esqueceu.",
+    "Nos anos 1970, ele trocou o poncho pelo distintivo de Harry Callahan em Perseguidor Implacável (1971), o Dirty Harry que rendeu quatro sequências e definiu o policial durão de Hollywood. Na mesma época, Eastwood já dirigia os próprios filmes, estreando atrás das câmeras com Perversa Paixão (1971) e construindo, com a produtora Malpaso, uma das carreiras mais longevas e independentes da indústria.",
+    "Como diretor, alcançou o auge com Os Imperdoáveis (1992), faroeste melancólico que desmontava o mito que ele mesmo ajudou a criar e venceu os Oscars de Melhor Filme e Melhor Direção. Repetiu a dobradinha com Menina de Ouro (2004) e assinou ainda Sobre Meninos e Lobos, Cartas de Iwo Jima, A Troca, Gran Torino — em que também atuou —, Sniper Americano e Sully. Seu último trabalho como diretor foi Jurado Nº 2, de 2024.",
+    "Ao todo, foram mais de sete décadas de carreira, quatro Oscars e dezenas de personagens que atravessaram gerações: do caubói sem nome ao velho rabugento de Gran Torino, Eastwood envelheceu diante das câmeras sem perder a autoridade. Para quem ama cinema, fica a obra — imensa, seca, emocionante. Obrigado por tudo, Clint. Qual filme dele é o seu favorito? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Clint Eastwood",
+    "luto",
+    "cinema",
+    "Dirty Harry",
+    "Os Imperdoáveis",
+    "homenagem"
+  ],
+  "sources": [
+    {
+      "nome": "Reuters — Clint Eastwood has died, aged 96, New York Times reports",
+      "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-has-died-aged-96-new-york-times-reports-2026-12-23/"
+    },
+    {
+      "nome": "The New York Times — Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    },
+    {
+      "nome": "Critical Hits — Clint Eastwood morre aos 96 anos",
+      "url": "https://criticalhits.com.br/cinema-e-tv/clint-eastwood-morre-aos-96-anos/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "clint-eastwood-morre-96-anos-homenagem",
+  "imageAlt": "Retrato de Clint Eastwood, inteiro e sem corte, sobre fundo desfocado",
+  "publishedAt": "2026-12-22T23:05:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "clint-eastwood-imperdoaveis",
+      "caption": "Clint Eastwood em Os Imperdoáveis (1992), que lhe rendeu os Oscars de Melhor Filme e Melhor Direção."
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "clint-eastwood-gran-torino",
+      "caption": "Eastwood como Walt Kowalski em Gran Torino (2008), que ele também dirigiu."
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "vingadores-doutor-destino-com-spoilers-final-explicado",
   "title": "Vingadores: Doutor Destino com spoilers: o final explicado, quem morre e a cena pós-créditos",
   "subtitle": "ALERTA DE SPOILERS: o vilão vence, o multiverso vira um planeta só e só um herói lembra de tudo — só continue se você já viu o filme",

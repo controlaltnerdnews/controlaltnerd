@@ -1,4 +1,7 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "clint-eastwood-morre-96-anos-homenagem": { credit: "Foto: divulgação via TMDB", alt: "Retrato de Clint Eastwood, inteiro e sem corte" },
+  "clint-eastwood-imperdoaveis": { credit: "Imagem: Warner Bros. Pictures/divulgação via TMDB", alt: "Clint Eastwood como William Munny em Os Imperdoáveis" },
+  "clint-eastwood-gran-torino": { credit: "Imagem: Warner Bros. Pictures/divulgação", alt: "Clint Eastwood como Walt Kowalski em Gran Torino" },
   "zelda-live-action-primeiro-trailer-nintendo-direct": { credit: "Imagem: Nintendo/Sony Pictures (divulgação)", alt: "Link de túnica verde em floresta de Hyrule em imagem de divulgação do filme live-action de The Legend of Zelda" },
   "justiceiro-12-previa-1": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle e a árvore de Natal" },
   "justiceiro-12-previa-2": { credit: "Arte: Declan Shalvey/Marvel Comics (página da prévia oficial)", alt: "Página da prévia de Punisher nº 12, com Frank Castle vestindo o uniforme branco" },
