@@ -85,12 +85,12 @@ export default async function HomePage() {
 
       {hero && (
         <section aria-label="Destaques" className="grid items-stretch gap-5 lg:grid-cols-5">
-          <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 lg:col-span-3">
+          <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-ink shadow-hard transition hover:-translate-y-0.5 lg:col-span-3">
             <Link href={`/noticia/${hero.slug}`} className="relative block aspect-video overflow-hidden">
               <CoverArt article={hero} large />
               <span className="absolute left-3 top-3 rounded-sm bg-brand px-2 py-1 text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
             </Link>
-            <div className="flex flex-1 flex-col p-4 lg:bg-ink lg:p-6 lg:text-white xl:p-8">
+            <div className="flex flex-1 flex-col bg-ink p-4 text-white lg:p-6 xl:p-8">
               <div className="hidden flex-wrap gap-2 text-xs font-black uppercase lg:flex">
                 <span className="rounded-sm bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
                 {hero.isRumor && <span className="rounded-sm bg-red-600 px-2 py-1 text-white">Rumor</span>}
@@ -99,8 +99,8 @@ export default async function HomePage() {
               <h1 className="font-display text-3xl leading-tight lg:mt-3 lg:text-4xl xl:text-5xl">
                 <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
               </h1>
-              <p className="mt-3 text-zinc-600 lg:text-zinc-300 xl:text-lg">{hero.subtitle || hero.excerpt}</p>
-              <p className="mt-auto pt-3 text-sm text-zinc-500 lg:text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
+              <p className="mt-3 text-zinc-300 xl:text-lg">{hero.subtitle || hero.excerpt}</p>
+              <p className="mt-auto pt-3 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
             </div>
           </article>
           <div className="grid h-full gap-6 sm:grid-cols-2 lg:col-span-2 lg:grid-rows-2">
