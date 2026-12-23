@@ -86,6 +86,317 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "cliff-booth-estreia-hoje-netflix-critica-77",
+  "title": "É hoje: Cliff Booth estreia na Netflix com Brad Pitt, Fincher e Tarantino — e a crítica aprovou",
+  "subtitle": "As Novas Desventuras de Cliff Booth entra no catálogo nesta quarta (23), depois da janela IMAX; Rotten Tomatoes marca cerca de 77% e o público, perto de 90%",
+  "excerpt": "Brad Pitt volta ao dublê que lhe rendeu o Oscar em filme dirigido por David Fincher a partir de roteiro de Quentin Tarantino. Estreia hoje na Netflix, com recepção positiva da crítica.",
+  "paragraphs": [
+    "Chegou o dia: As Novas Desventuras de Cliff Booth estreia nesta quarta-feira (23) na Netflix, dois dias antes do Natal. Brad Pitt volta ao dublê de Era Uma Vez em... Hollywood — papel que lhe rendeu o Oscar de ator coadjuvante — num filme dirigido por David Fincher a partir de um roteiro novo de Quentin Tarantino. É o presente de Natal mais improvável do streaming: dois dos diretores mais autorais de Hollywood dividindo o mesmo filme, um escrevendo e o outro filmando. Veja o trailer oficial 2 da Netflix Brasil abaixo.",
+    "A história pula para o verão de 1977, oito anos depois do filme de Tarantino. Cliff agora é um faz-tudo dos bastidores de Hollywood — barman, projecionista e o cara que resolve os problemas que ninguém quer assinar. Ele cruza com a agente de talentos Karen Crosby (Elizabeth Debicki), o astro de TV Charlie Peters (Scott Caan), a esposa dele, Toni (Carla Gugino), e o jogador virado ator Roderick “Hot Rod” Harrison (Yahya Abdul-Mateen II), numa trama de assassinato, chantagem e roubo. A trilha é de Trent Reznor e Atticus Ross, do Nine Inch Nails.",
+    "Antes do streaming, o filme teve uma janela exclusiva de duas semanas em salas IMAX a partir de 25 de novembro — no Brasil, foram só duas salas, então para a maioria dos brasileiros a estreia de verdade é hoje. Quem já viu aprovou: o Rotten Tomatoes marcava cerca de 77% de críticas positivas às vésperas da estreia, com nota do público perto de 90%, e o Metacritic em 68 de 100. O consenso é que Pitt carrega o filme com o mesmo carisma relaxado de 2019, mesmo com um ritmo mais solto e contemplativo que o de Tarantino atrás das câmeras.",
+    "São cerca de 2h23 de filme, classificação adulta e aquele capricho visual típico de Fincher na recriação da Los Angeles de 1977. Se a ceia ainda não começou, é a sessão perfeita para a véspera da véspera. E aí: Fincher filmando Tarantino funcionou ou você prefere cada um no seu canto? Deixa nos comentários da matéria — sem spoiler, que tem gente que só vai ver no feriado."
+  ],
+  "tags": [
+    "Cliff Booth",
+    "Brad Pitt",
+    "David Fincher",
+    "Quentin Tarantino",
+    "Netflix"
+  ],
+  "sources": [
+    {
+      "nome": "ANTI/HYPE — Cliff Booth na Netflix: Brad Pitt e Fincher, dia 23/12",
+      "url": "https://antihype.com.br/c/cultura-digital/brad-pitt-filme-netflix-estreia-natal/"
+    },
+    {
+      "nome": "FilmBuzz — Cliff Booth Netflix release date is today, December 23, with reviews at 77 percent on Rotten Tomatoes",
+      "url": "http://filmbuzz.online/posts/cliff-booth-netflix-release-december-23-reviews-rotten-tomatoes"
+    },
+    {
+      "nome": "Filmtopp — Netflix-premiär för uppföljaren till Tarantinos hyllade storfilm",
+      "url": "https://www.filmtopp.se/nyhet/netflix-netflix-premiar-for-harliga-uppfoljaren-till-tarantinos-hyllade-storfilm"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "cliff-booth-estreia-hoje-netflix-critica-77",
+  "imageAlt": "Brad Pitt como Cliff Booth, de bigode e jaqueta marrom, atrás de uma mesa de escritório em imagem oficial da Netflix, inteira e sem corte",
+  "publishedAt": "2026-12-23T08:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=uCDRRKs3Ji0",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "series",
+  "slug": "south-park-29-temporadas-hbo-max-brasil",
+  "title": "South Park volta à HBO Max no Brasil com todas as 29 temporadas",
+  "subtitle": "Catálogo completo da animação de Trey Parker e Matt Stone, de 1997 até a temporada mais recente, entrou na plataforma nesta terça (22)",
+  "excerpt": "A HBO Max Brasil anunciou a chegada das 29 temporadas de South Park. A série completa 30 anos em 2027 e acabou de levar o sexto Emmy de animação.",
+  "paragraphs": [
+    "South Park está oficialmente de volta à HBO Max no Brasil. A plataforma anunciou nesta terça-feira (22) a chegada de todas as 29 temporadas da animação criada por Trey Parker e Matt Stone — do primeiro episódio, em 1997, até a temporada mais recente. Para quem só conhecia os cortes que circulam nas redes, é a chance de maratonar a série inteira num lugar só, a tempo do Natal. A HBO Max Brasil anunciou a novidade no X:",
+    "A chegada por aqui acontece depois que a série voltou ao catálogo americano da HBO Max, em 2 de dezembro, onde também está no Paramount+. No Brasil, a confirmação é especificamente das temporadas da animação: a distribuição de especiais e filmes da franquia varia de mercado para mercado, e a plataforma ainda não informou como será a distribuição da 30ª temporada.",
+    "O momento não poderia ser melhor para revisitar a cidadezinha do Colorado. South Park conquistou em 2026 seu sexto Emmy de Melhor Programa de Animação e completa três décadas de exibição em 2027 — quase 30 anos de Stan, Kyle, Cartman e Kenny comentando, sem filtro nenhum, política, religião, celebridades e tudo o que a cultura pop produziu nesse tempo. É uma cápsula do tempo da comédia americana, episódio a episódio.",
+    "Se for começar do zero, vá sem pressa: as primeiras temporadas são mais cruas e escatológicas, e a série vai ficando mais afiada e serializada com os anos. Se for revisitar, os episódios de Natal são um ótimo aquecimento para a ceia — com o aviso de que o humor não é para todo mundo, e definitivamente não é para a mesa com as crianças. Qual é o seu episódio favorito de South Park? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "South Park",
+    "HBO Max",
+    "animação",
+    "Cartman",
+    "streaming"
+  ],
+  "sources": [
+    {
+      "nome": "Super Hero Brasil — South Park chega à HBO Max Brasil com todas as 29 temporadas",
+      "url": "https://superherobrasil.com.br/2026/12/22/south-park-hbo-max-29-temporadas-brasil/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "south-park-29-temporadas-hbo-max-brasil",
+  "imageAlt": "Kyle, Stan, Eric Cartman e Kenny, de South Park, lado a lado em imagem de divulgação, inteira e sem corte",
+  "publishedAt": "2026-12-23T08:13:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "danganronpa-2x2-trailer-personagens-14-janeiro-2027",
+  "title": "Danganronpa 2x2 ganha trailer de personagens e chega em 14 de janeiro",
+  "subtitle": "Spike Chunsoft apresentou o elenco que volta para a ilha de Jabberwock, com Monokuma, Monomi e um novo estudante na turma",
+  "excerpt": "O novo trailer de Danganronpa 2x2 apresenta os personagens do jogo de dedução, que estreia em 14 de janeiro de 2027 no PS5, Xbox Series, Switch, Switch 2 e PC.",
+  "paragraphs": [
+    "A Spike Chunsoft divulgou nesta terça-feira (22) um novo trailer de Danganronpa 2x2, desta vez dedicado a apresentar os personagens. O vídeo mostra o elenco que volta para a ilha de Jabberwock, com Monokuma e Monomi na linha de frente — e uma surpresa que promete virar o jogo: um novo estudante, Sakutaro Higashi, entra para a turma do julgamento. Veja o trailer oficial de personagens abaixo.",
+    "Danganronpa 2x2 é descrito como um jogo de ação e dedução em ritmo acelerado, desenvolvido pela Gemdrops. A Spike Chunsoft já tinha mostrado os eventos de tempo livre e o Modo Ilha, e abriu as pré-vendas digitais da Edição Digital Deluxe. Antes mesmo da estreia, o jogo recebeu da Valve as classificações Steam Deck Verified e Steam Machine Verified — sinal de que roda redondo nos portáteis da casa.",
+    "O lançamento está marcado para 14 de janeiro de 2027 na América do Norte e na Europa, para PlayStation 5, Xbox Series X|S, Nintendo Switch 2, Nintendo Switch e PC, via Steam e Epic Games Store. Ou seja: faltam só três semanas para voltar a investigar, debater e apontar o dedo no tribunal mais estiloso dos games.",
+    "Para quem nunca jogou, a série mistura visual novel, investigação e julgamentos em que você precisa quebrar os argumentos dos colegas em tempo real para descobrir o assassino da rodada. E aí: o novo estudante é aliado ou o primeiro suspeito da sua lista? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Danganronpa 2x2",
+    "Spike Chunsoft",
+    "Monokuma",
+    "PS5",
+    "Nintendo Switch 2"
+  ],
+  "sources": [
+    {
+      "nome": "Critical Hits — Danganronpa 2x2 ganha trailer que apresenta personagens",
+      "url": "https://criticalhits.com.br/games/danganronpa-2x2-ganha-trailer-que-apresenta-personagens/"
+    },
+    {
+      "nome": "Games WebRádio — Danganronpa 2×2 ganha trailer de personagens",
+      "url": "https://games.webradio.radio.br/site/2026/12/23/danganronpa-2x2-ganha-trailer-de-personagens-elenco-completo-novo-estudante-e-lancamento-em-14-de-janeiro-de-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "danganronpa-2x2-trailer-personagens-14-janeiro-2027",
+  "imageAlt": "Elenco de Danganronpa 2x2 em mosaico de retratos do trailer oficial de personagens, imagem inteira e sem corte",
+  "publishedAt": "2026-12-23T08:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=VPWkBnkBF2w",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "marvel-max-volta-jessica-jones-alias",
+  "title": "A Marvel MAX voltou: selo adulto retorna com Jessica Jones: Alias nº 1, que sai hoje",
+  "subtitle": "Editora anunciou nesta terça (22) o retorno do selo que deu ao mundo Alias e o Justiceiro de Garth Ennis — 25 anos depois da estreia",
+  "excerpt": "“MAX is back”: a Marvel confirmou o retorno do seu selo adulto, relançado hoje (23) com Jessica Jones: Alias nº 1, de Brian Michael Bendis e Michael Gaydos.",
+  "paragraphs": [
+    "Três palavras que os leitores de quadrinhos esperavam há anos: a MAX voltou. Nesta terça-feira (22), a Marvel Comics anunciou o retorno do seu selo adulto, e a estreia é hoje, quarta-feira (23), com Jessica Jones: Alias nº 1, de Brian Michael Bendis e Michael Gaydos. Não é uma escolha qualquer: foi justamente Alias, em 2001, a primeira HQ do selo — e a que apresentou Jessica Jones ao mundo, 25 anos atrás.",
+    "Criada em 2001, a MAX era a casa das histórias adultas da Marvel, livres das amarras do Comics Code: foi lá que Garth Ennis fez sua fase definitiva do Justiceiro, que Luke Cage ganhou a minissérie Cage e que personagens como Wolverine, Nick Fury e Deadpool puderam ser tratados sem filtro, com temas como racismo sistêmico, traumas de guerra e violência urbana tratados de frente. Nos últimos anos, o selo aparecia só em retornos pontuais, como Punisher MAX: The Platoon, Punisher: Soviet e Get Fury, de 2024.",
+    "O anúncio vem num momento em que a Marvel vinha testando o público adulto com as edições Red Band, vendidas em embalagem lacrada. A diferença é de proposta: enquanto a Red Band aposta no choque explícito, a MAX sempre foi o espaço das histórias maduras de verdade — noir, sujas e centradas em personagem. A editora ainda não detalhou quais serão os próximos títulos do selo, e a linha Red Band segue sem anúncio de encerramento.",
+    "Começar com Bendis e Gaydos reunidos na personagem que criaram é a declaração de intenções perfeita: se a MAX voltou para ficar, o caminho é esse. E aí: qual personagem você quer ver ganhando uma série MAX agora — Justiceiro, Demolidor, Wolverine? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Marvel MAX",
+    "Jessica Jones",
+    "Alias",
+    "Brian Michael Bendis",
+    "quadrinhos"
+  ],
+  "sources": [
+    {
+      "nome": "ScreenRant — Marvel announces its R-rated MAX imprint is finally back",
+      "url": "https://screenrant.com/marvel-max-return/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "marvel-max-volta-jessica-jones-alias",
+  "imageAlt": "Capa de Jessica Jones: Alias nº 1, arte de David Mack, com a detetive em primeiro plano, inteira e sem corte",
+  "publishedAt": "2026-12-23T08:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "marvel-max-alias-capa",
+      "caption": "Capa de Jessica Jones: Alias nº 1 (2026), arte de David Mack — a HQ que marca o retorno do selo MAX."
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "medalist-filme-trailer-principal-tema-kytani-19-fevereiro",
+  "title": "Medalist: filme ganha trailer principal com tema de Tatsuya Kitani e visual novo",
+  "subtitle": "Longa que continua o anime de patinação estreia em 19 de fevereiro de 2027 no Japão; mangá passou de 10 milhões de cópias",
+  "excerpt": "A Kadokawa revelou nesta quarta (23) o trailer principal do filme de Medalist, com a música “Yakan Hiko”, de Tatsuya Kitani, e o visual oficial do longa.",
+  "paragraphs": [
+    "O filme de Medalist ganhou nesta quarta-feira (23) seu trailer principal, o visual oficial e a música-tema: “Yakan Hiko” (Voo Noturno), escrita, composta e arranjada por Tatsuya Kitani — o mesmo de temas de Jujutsu Kaisen e Bleach, e fã declarado do mangá. O longa estreia nos cinemas japoneses em 19 de fevereiro de 2027. Veja o trailer oficial abaixo.",
+    "A história continua de onde a 2ª temporada do anime parou e cobre o Campeonato Nacional Novice de patinação artística: Inori Yuitsuka e seu treinador Tsukasa Akeuraji encaram pela primeira vez, em competição direta, seus rivais Hikaru Kamisaki — a patinadora mais forte da geração — e o treinador Jun Yodaka. No trailer, Inori afia os sentidos antes da decisão enquanto Tsukasa grita o lema da dupla: no gelo, não existe absoluto. Também há especulação, nos bastidores do campeonato, de que Inori tente um salto quádruplo.",
+    "O visual principal coloca Inori e Tsukasa no centro, com Hikaru e Jun atrás e as rivais Suzuka Kamimoto e Miku Ahiru nas laterais, sob o slogan “a única medalha que eu quero é a de ouro”. O estúdio ENGI retorna na animação, com direção de Yasutaka Yamamoto, roteiro de Jukki Hanada e coreografia de patinação de Akiko Suzuki. Junto do anúncio, a Kadokawa confirmou que o mangá de Tsurumaikada, publicado na Monthly Afternoon, passou de 10 milhões de cópias em circulação.",
+    "Ainda não há data internacional anunciada para o filme. As duas temporadas do anime estão no Hulu nos Estados Unidos e no Disney+ em outros territórios — tempo de sobra para maratonar antes de fevereiro. E aí: Inori leva o ouro ou Hikaru segue inalcançável? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Medalist",
+    "anime",
+    "Tatsuya Kitani",
+    "patinação artística",
+    "Kadokawa"
+  ],
+  "sources": [
+    {
+      "nome": "Anime News Network — Medalist anime film's full trailer unveils Tatsuya Kitani's theme song",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161"
+    },
+    {
+      "nome": "Anime Corner — Medalist movie reveals main trailer, visual and theme song by Tatsuya Kitani",
+      "url": "https://animecorner.me/medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-kitani/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "medalist-filme-trailer-principal-tema-kytani-19-fevereiro",
+  "imageAlt": "Hikaru Kamisaki em cena do trailer principal do filme de Medalist, imagem inteira e sem corte",
+  "publishedAt": "2026-12-23T08:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vZ4RVDnM6OI",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "medalist-filme-visual-principal",
+      "caption": "Visual principal do filme de Medalist, com Inori e Tsukasa no centro e Hikaru atrás. (Divulgação/Kadokawa)"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "lm-studio-bionic-iphone-ipad-agentes-ia",
+  "title": "LM Studio lança o Bionic para iPhone e iPad: controle seus agentes de IA do bolso",
+  "subtitle": "App comanda pelo celular as tarefas que rodam no seu Mac ou PC — e também roda modelos de IA direto no aparelho, sem internet",
+  "excerpt": "O Bionic chegou ao iPhone e ao iPad nesta terça (22): dá para iniciar, acompanhar e aprovar sessões de agentes de IA do computador e conversar com modelos locais offline.",
+  "paragraphs": [
+    "O LM Studio lançou nesta terça-feira (22) a versão para iPhone e iPad do Bionic, seu aplicativo de agentes de IA. A ideia é simples e poderosa: as tarefas pesadas continuam rodando no seu Mac ou PC — programação, pesquisa, documentos — mas você comanda tudo do bolso, de qualquer lugar. Dá para retomar um projeto, iniciar outro, conferir as alterações em arquivos, ver documentos e imagens gerados e aprovar as ações do agente quando ele pede permissão.",
+    "A conexão entre o celular e o computador usa o LM Link, com criptografia de ponta a ponta pós-quântica fornecida pela Tailscale, sem precisar abrir portas na rede. O app aceita várias sessões simultâneas em computadores diferentes e manda notificação quando uma tarefa termina ou precisa da sua aprovação — aquele momento em que o agente fica parado esperando um “pode continuar” agora se resolve da fila do mercado.",
+    "E não é só controle remoto: o Bionic também baixa modelos compatíveis e conversa com eles direto no iPhone ou iPad, sem internet, dependendo das especificações do aparelho. Para quem quer mais força, há modelos na nuvem — GPT, da OpenAI, e Claude, da Anthropic, exigem a assinatura Bionic Pro — e a nuvem própria do LM Studio, com política de retenção zero de dados. O anúncio ainda destaca conectores para Gmail e Google Calendar e ditado por voz em tempo real. O app é nativo, escrito em Swift, e gratuito para baixar.",
+    "É mais um passo da IA saindo da janela do chat e virando ferramenta de trabalho de verdade: o computador de casa vira o servidor, e o celular, o controle. E aí: você deixaria um agente trabalhando no seu PC enquanto você está na rua? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "LM Studio",
+    "Bionic",
+    "inteligência artificial",
+    "iPhone",
+    "agentes de IA"
+  ],
+  "sources": [
+    {
+      "nome": "9to5Mac — LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+      "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+    },
+    {
+      "nome": "TechnologyNews — LM Studio lança o Bionic para iPhone e iPad",
+      "url": "https://technologynews.com.br/post?name=lm-studio-lanca-o-bionic-para-iphone"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lm-studio-bionic-iphone-ipad-agentes-ia",
+  "imageAlt": "Ícone do aplicativo Bionic, do LM Studio, em imagem de divulgação, inteira e sem corte",
+  "publishedAt": "2026-12-23T08:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "lm-studio-bionic-sessoes",
+      "caption": "Tela de sessões do Bionic no iPhone, com projetos rodando no computador. (Divulgação/LM Studio via 9to5Mac)"
+    }
+  ]
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "melhores-episodios-natal-series-friends-office-seinfeld",
+  "title": "8 melhores episódios de Natal de séries para rever antes da ceia",
+  "subtitle": "Do Tatu de Hanukkah de Friends ao Festivus de Seinfeld, passando pelo Natal mais sombrio de Black Mirror — com vídeo ou imagem em cada parada",
+  "excerpt": "Lista de Natal do CTRL+ALT+NERD: os episódios natalinos mais lendários da TV, de Os Simpsons a The Bear, para maratonar na véspera.",
+  "paragraphs": [
+    "Véspera de véspera, ceia amanhã e aquela vontade de rever um episódio de Natal que você já sabe de cor. Reunimos oito dos melhores episódios natalinos da história da TV — comédia, animação, drama e um Natal bem sombrio para equilibrar. Em ordem cronológica, para você montar a maratona do seu jeito.",
+    "1. Os Simpsons — “Simpsons Roasting on an Open Fire” (1989). O primeiro episódio da série já é um especial de Natal: Bart gasta a poupança da família removendo uma tatuagem, Homer perde o bônus de fim de ano, vira Papai Noel de shopping e aposta o pouco que ganhou num cachorro de corrida azarão. O resultado é a chegada do Ajudante de Papai Noel à família — e o começo da maior série animada de todos os tempos, já com o coração no lugar certo.",
+    "2. Seinfeld — “The Strike” (1997), o episódio do Festivus. Cansado do comercialismo do Natal, Frank Costanza inventa a própria festa: um mastro de alumínio sem enfeite, o Jantar do Festivus, a Lavagem de Roupa Suja em família e as Provas de Força. O Festivus, comemorado em 23 de dezembro — hoje! —, escapou da série e virou tradição de verdade para muita gente. Veja a história do Festivus no canal oficial de Seinfeld:",
+    "3. Friends — “The One with the Holiday Armadillo” (2000). Ross quer ensinar o filho Ben sobre o Hanukkah, mas todas as fantasias de Papai Noel da cidade acabaram — então ele aparece vestido de tatu, o “amigo meio judeu do Papai Noel”. Chandler entra de Papai Noel, Joey entra de Superman e a lição de tradições vira uma das cenas mais lembradas da série. Veja o clipe oficial da TBS:",
+    "4. The Office — “Christmas Party” (2005). O amigo secreto de US$ 20 da Dunder Mifflin desanda quando Michael Scott, decepcionado com a luva de forno feita à mão pela Phyllis, transforma a brincadeira num Yankee Swap sem regras — todo mundo disputando o iPod de US$ 400 que ele comprou para o Ryan. No meio do caos, o bule que Jim preparou para Pam, com uma carta escondida, vira o coração do episódio. Abaixo, um clipe natalino do canal oficial de The Office:",
+    "5. Community — “Abed's Uncontrollable Christmas” (2010). Abed acorda enxergando o mundo em stop-motion, como os especiais natalinos clássicos da Rankin/Bass, e arrasta o grupo de estudos numa jornada para descobrir o significado do Natal. Por baixo da fofura em massinha, é um episódio sobre a mãe que não vem para o Natal — e rendeu à série seu Emmy de animação. Na imagem, o grupo em versão stop-motion:",
+    "6. Doctor Who — “A Christmas Carol” (2010). Steven Moffat relê Dickens com viagem no tempo: para salvar uma nave com 4 mil passageiros, o Doutor precisa amolecer o coração do velho Kazran Sardick reescrevendo os Natais do passado dele — com direito a tubarões voadores puxando trenó e a cantora Katherine Jenkins. É o especial de Natal mais bonito da era moderna da série. Veja o trailer oficial da BBC America:",
+    "7. Black Mirror — “White Christmas” (2014). O Natal para quem gosta do Natal sombrio: dois homens isolados numa cabana nevada contam três histórias que se conectam — um “coach” de paquera por realidade aumentada, cópias digitais de consciência escravizadas como assistentes e o bloqueio de pessoas levado para a vida real. Jon Hamm lidera o especial que fechou a fase Channel 4 da série, antes da mudança para a Netflix. Na imagem, Matt conversa com a cópia digital dentro do “cookie”:",
+    "8. The Bear — “Fishes” (2023). Cinco anos antes dos eventos da série, Carmy volta para o jantar de Natal da família Berzatto: a mãe, Donna, cozinha entre drinks, ninguém tira as chaves da cozinha dela e a mesa vira uma trincheira de ressentimentos antigos. É tenso, engraçado e devastador — e talvez o melhor episódio de Natal já feito sobre família de verdade. Veja uma cena no canal oficial da FX:",
+    "Pronto: oito Natais, oito jeitos de a TV falar da mesma data — do mastro de alumínio ao jantar que explode. Qual episódio de Natal é tradição aí na sua casa? Deixa nos comentários da matéria e boas festas da equipe CTRL+ALT+NERD!"
+  ],
+  "tags": [
+    "Natal",
+    "Friends",
+    "The Office",
+    "Seinfeld",
+    "Black Mirror",
+    "episódios de Natal"
+  ],
+  "sources": [
+    {
+      "nome": "Parade — 40 best Christmas episodes and TV holiday specials",
+      "url": "https://parade.com/1311657/jessicasager/best-christmas-episodes/"
+    },
+    {
+      "nome": "TV Insider — TV holiday traditions from Seinfeld, The O.C., 30 Rock & more",
+      "url": "https://www.tvinsider.com/1307831/tv-holiday-traditions-festivus-chrismukkah-armadillo/"
+    },
+    {
+      "nome": "Wikipedia — White Christmas (Black Mirror)",
+      "url": "https://en.wikipedia.org/wiki/White_Christmas_(Black_Mirror)"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "melhores-episodios-natal-series-friends-office-seinfeld",
+  "imageAlt": "Ross vestido de Tatu de Hanukkah em Friends, imagem inteira e sem corte",
+  "publishedAt": "2026-12-23T07:50:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "natal-series-simpsons",
+      "caption": "Cartão de título do especial de Natal de Os Simpsons (1989). (Fox/divulgação)"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "natal-series-community",
+      "caption": "O grupo de Community em stop-motion em “Abed's Uncontrollable Christmas”. (NBC/divulgação)"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "natal-series-black-mirror",
+      "caption": "Matt (Jon Hamm) conversa com a cópia digital em “White Christmas”. (Channel 4/divulgação)"
+    }
+  ],
+  "inlineVideos": [
+    {
+      "afterParagraph": 2,
+      "youtubeUrl": "https://www.youtube.com/watch?v=1njzgXSzA-A"
+    },
+    {
+      "afterParagraph": 3,
+      "youtubeUrl": "https://www.youtube.com/watch?v=31Gk9p4mi70"
+    },
+    {
+      "afterParagraph": 4,
+      "youtubeUrl": "https://www.youtube.com/watch?v=p_IQe9-smD4"
+    },
+    {
+      "afterParagraph": 6,
+      "youtubeUrl": "https://www.youtube.com/watch?v=98x9FwsqzHQ"
+    },
+    {
+      "afterParagraph": 8,
+      "youtubeUrl": "https://www.youtube.com/watch?v=YTji8T74KhA"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "clint-eastwood-morre-96-anos-homenagem",
   "title": "Clint Eastwood morre aos 96 anos: adeus ao Pistoleiro sem Nome e a Dirty Harry",
   "subtitle": "Lenda do cinema morreu nesta terça-feira (22), em casa, em Carmel, na Califórnia; família confirmou ao The New York Times",

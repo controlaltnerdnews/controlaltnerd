@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
   {
+    id: "launch-danganronpa-2x2",
+    slug: "danganronpa-2x2",
+    title: "Danganronpa 2x2",
+    excerpt: "Novo jogo de dedução da Spike Chunsoft, com Monokuma e um novo estudante na ilha de Jabberwock.",
+    imageUrl: "/api/capas/danganronpa-2x2-trailer-personagens-14-janeiro-2027?v=20261223",
+    date: "2027-01-14T12:00:00-03:00",
+    type: "Game",
+    platform: "PS5, Xbox Series, Switch, Switch 2 e PC",
+    category: "Games",
+    articleSlug: "danganronpa-2x2-trailer-personagens-14-janeiro-2027",
+  },
+  {
+    id: "launch-medalist-filme",
+    slug: "medalist-filme",
+    title: "Medalist — filme",
+    excerpt: "Longa que continua o anime de patinação artística, com Inori e Tsukasa no Nacional Novice.",
+    imageUrl: "/api/capas/medalist-filme-trailer-principal-tema-kytani-19-fevereiro?v=20261223",
+    date: "2027-02-19T12:00:00-03:00",
+    type: "Filme",
+    platform: "Cinemas (Japão)",
+    category: "Animes",
+    articleSlug: "medalist-filme-trailer-principal-tema-kytani-19-fevereiro",
+  },
+  {
     id: "launch-deadpool-days-of-future-pest",
     slug: "deadpool-days-of-future-pest",
     title: "Deadpool: Days of Future Pest nº 1",
