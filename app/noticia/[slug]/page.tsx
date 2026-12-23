@@ -127,7 +127,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {services.length > 0 && (
         <section aria-label="Onde assistir ou ouvir" className="mt-6 rounded-3xl border-2 border-ink bg-brand p-5">
           <h2 className="font-display text-xl uppercase">Onde assistir / ouvir</h2>
-          <p className="mt-1 text-sm font-medium">Serviço citado nesta matéria — confirme a disponibilidade atual no catálogo:</p>
+          <p className="mt-1 text-sm font-medium">Clique para buscar o título direto no serviço citado — confirme a disponibilidade atual no catálogo:</p>
           <div className="mt-3 flex flex-wrap gap-2">{services.map((s) => <a key={s.name} href={s.url} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-4 py-2 text-sm font-black text-brand">{s.name} →</a>)}</div>
         </section>
       )}
