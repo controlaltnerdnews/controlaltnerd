@@ -72,28 +72,35 @@ export default async function HomePage() {
   );
   const older = rest.filter((a) => a.publishedAt.slice(0, 10) !== heroDay);
   const orderedLatest = [...hotToday, ...evergreenToday, ...older];
-  const latest = orderedLatest.slice(0, 6);
+  const featured = orderedLatest.slice(0, 4);
+  const latest = orderedLatest.slice(4, 10);
   // JSON-LD (Organization + WebSite) fica no layout raiz.
 
   return (
     <div className="py-6">
 
       {hero && (
-        <section aria-label="Matéria em destaque" className="grid overflow-hidden rounded-3xl border-2 border-ink bg-ink text-white shadow-hard lg:grid-cols-2">
-          <Link href={`/noticia/${hero.slug}`} className="block aspect-video self-center">
-            <CoverArt article={hero} large />
-          </Link>
-          <div className="flex flex-col justify-center p-6 sm:p-10">
-            <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
-              <span className="rounded bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
-              {hero.isRumor && <span className="rounded bg-red-600 px-2 py-1 text-white">Rumor</span>}
-              {hero.isDemo && <DemoBadge />}
+        <section aria-label="Destaques" className="grid gap-5 lg:grid-cols-3">
+          <article className="lg:col-span-2">
+            <Link href={`/noticia/${hero.slug}`} className="relative block aspect-video overflow-hidden">
+              <CoverArt article={hero} large />
+              <span className="absolute left-3 top-3 rounded-sm bg-brand px-2 py-1 text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
+            </Link>
+            <div className="py-4 lg:bg-ink lg:p-6 lg:text-white">
+              <div className="hidden flex-wrap gap-2 text-xs font-black uppercase lg:flex">
+                <span className="rounded-sm bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
+                {hero.isRumor && <span className="rounded-sm bg-red-600 px-2 py-1 text-white">Rumor</span>}
+                {hero.isDemo && <DemoBadge />}
+              </div>
+              <h1 className="font-display text-3xl leading-tight lg:mt-3 lg:text-4xl">
+                <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
+              </h1>
+              <p className="mt-3 text-zinc-600 lg:text-zinc-300">{hero.subtitle || hero.excerpt}</p>
+              <p className="mt-3 text-sm text-zinc-500 lg:text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
             </div>
-            <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">
-              <Link href={`/noticia/${hero.slug}`} className="hover:underline">{hero.title}</Link>
-            </h1>
-            <p className="mt-4 text-lg text-zinc-300">{hero.subtitle || hero.excerpt}</p>
-            <p className="mt-6 text-sm text-zinc-400">{hero.author} · {formatDate(hero.publishedAt)} · {readingTimeLabel(hero.contentHtml)}</p>
+          </article>
+          <div className="grid gap-6 sm:grid-cols-2">
+            {featured.map((a) => <ArticleCard key={a.slug} article={a} />)}
           </div>
         </section>
       )}
@@ -121,15 +128,15 @@ export default async function HomePage() {
 
       <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME} />
 
-      <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
+      <div className="mt-10">
         <section aria-label="Últimas notícias">
           <SectionHeading title="Últimas notícias" />
-          <div className="grid gap-6 sm:grid-cols-2">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
           </div>
         </section>
 
-        <aside className="space-y-10">
+        <aside className="mt-12 grid gap-8 lg:grid-cols-2">
           <section aria-label="Mais populares" className="rounded-3xl bg-smoke p-5">
             <SectionHeading title="Mais populares" />
             <ol className="space-y-4">
