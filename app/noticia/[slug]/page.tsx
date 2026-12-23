@@ -13,6 +13,7 @@ import ViewTracker from "@/components/ViewTracker";
 import { SITE_NAME, SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
+import { getPopularArticles } from "@/lib/views";
 
 export async function generateStaticParams() {
   const articles = await getArticles(50);
@@ -45,7 +46,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const article = await getArticleBySlug(slug);
   if (!article) notFound();
-  const related = await getRelatedArticles(article);
+  const [related, allArticles] = await Promise.all([getRelatedArticles(article, 4), getArticles(24)]);
+  const others = allArticles.filter((a) => a.slug !== article.slug);
+  const popular = (await getPopularArticles(others, 5)).map(({ article: a }) => a);
+  const latest = [...others].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 4);
+  const accessDate = (() => {
+    const d = new Date(article.publishedAt);
+    const months = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+    return Number.isNaN(d.getTime()) ? "" : `${d.getUTCDate()} ${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+  })();
   const embed = youtubeEmbedUrl(article.youtubeUrl);
   // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
   const bodyParts = article.contentHtml.split(
@@ -74,7 +83,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   };
 
   return (
-    <article className="mx-auto max-w-4xl py-8">
+    <article className="py-8 lg:relative lg:left-1/2 lg:w-[min(1800px,calc(100vw-2rem))] lg:-translate-x-1/2">
       <ViewTracker slug={article.slug} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="flex flex-wrap items-center gap-2 text-xs font-black uppercase">
@@ -93,15 +102,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </div>
 
-      <figure className="mt-6">
+      <div className="mt-6 grid items-start gap-10 lg:grid-cols-3">
+      <div className="min-w-0 lg:col-span-2">
+      <figure>
         <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
           <CoverArt article={article} large />
         </div>
-        {article.imageCredit && (
-          <figcaption className="mt-2 text-right text-xs font-bold uppercase tracking-wide text-zinc-500">
-            {article.imageCredit}
-          </figcaption>
-        )}
+        <figcaption className="mt-2 text-center text-sm text-zinc-600">
+          Figura 1 – {article.title}
+          {article.imageCredit ? <span className="block text-xs">Fonte: {article.imageCredit}</span> : null}
+        </figcaption>
       </figure>
 
 
@@ -153,26 +163,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
 
       <footer className="space-y-4 border-t-2 border-zinc-200 pt-6">
-        {article.sources?.length ? (
-          <div className="text-sm text-zinc-600">
-            <strong>{article.sources.length > 1 ? "Fontes:" : "Fonte:"}</strong>
-            <ul className="mt-1 list-disc space-y-1 pl-5">
-              {article.sources.map((source) => (
-                <li key={source.url}>
-                  <a
-                    href={source.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-bold text-amber-700 underline decoration-2 underline-offset-2 hover:text-ink"
-                  >
-                    {source.nome}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : (
-          article.source && <p className="text-sm text-zinc-600"><strong>Fonte:</strong> {article.source}</p>
+        {(article.sources?.length || article.source) && (
+          <section aria-label="Referências" className="text-left text-sm leading-normal text-zinc-700">
+            <h2 className="mb-3 font-display text-lg uppercase text-ink">Referências</h2>
+            {article.sources?.length ? (
+              <ul className="space-y-2">
+                {article.sources.map((source) => (
+                  <li key={source.url} className="break-words">
+                    <span className="font-bold uppercase">{source.nome}</span>. Disponível em:{" "}
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-bold text-amber-700 underline decoration-2 underline-offset-2 hover:text-ink">{source.url}</a>
+                    {accessDate ? `. Acesso em: ${accessDate}.` : "."}
+                  </li>
+                ))}
+              </ul>
+            ) : <p>{article.source}</p>}
+          </section>
         )}
         {article.tags.length > 0 && (
           <p className="flex flex-wrap gap-2">
@@ -181,16 +186,52 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </footer>
+      </div>
 
-      <NewsletterBox />
+      <aside className="space-y-8 lg:sticky lg:top-6">
+        <section aria-label="Mais lidas" className="rounded-3xl bg-smoke p-5">
+          <h2 className="mb-4 border-b-4 border-ink pb-2 font-display text-2xl uppercase">Mais lidas</h2>
+          <ol className="space-y-4">
+            {popular.map((a, i) => (
+              <li key={a.slug} className="flex gap-3">
+                <span className="font-display text-3xl leading-none text-brand-dark">{i + 1}</span>
+                <div>
+                  <Link href={`/noticia/${a.slug}`} className="font-black leading-snug hover:underline">{a.title}</Link>
+                  <p className="mt-1 text-xs uppercase text-zinc-500">{a.categories[0]?.name} · {formatDate(a.publishedAt)}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+        <section aria-label="Últimas notícias" className="rounded-3xl border-2 border-ink p-5">
+          <h2 className="mb-4 border-b-4 border-ink pb-2 font-display text-2xl uppercase">Últimas notícias</h2>
+          <ul className="space-y-4">
+            {latest.map((a) => (
+              <li key={a.slug}>
+                <Link href={`/noticia/${a.slug}`} className="flex gap-3">
+                  <span className="block aspect-video w-28 shrink-0 overflow-hidden rounded-xl border border-ink"><CoverArt article={a} /></span>
+                  <span>
+                    <span className="block text-xs font-black uppercase text-amber-700">{a.categories[0]?.name}</span>
+                    <span className="font-black leading-snug hover:underline">{a.title}</span>
+                    <span className="mt-1 block text-xs text-zinc-500">{formatDate(a.publishedAt)}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <div className="[&>section]:mt-0"><NewsletterBox /></div>
+      </aside>
+      </div>
+
 
       <Comments slug={article.slug} />
 
       {related.length > 0 && (
         <section aria-label="Matérias relacionadas" className="mt-12">
           <h2 className="mb-5 border-b-4 border-ink pb-2 font-display text-2xl uppercase">Leia também</h2>
-          <div className="grid gap-6 sm:grid-cols-3">
-            {related.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {related.map((a) => <ArticleCard key={a.slug} article={a} large />)}
           </div>
         </section>
       )}
