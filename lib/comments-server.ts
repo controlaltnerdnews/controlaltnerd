@@ -24,16 +24,56 @@ export interface PortalComment {
 const DATABASE_URL = process.env.DATABASE_URL || process.env.POSTGRES_URL || "";
 export const commentsEnabled = Boolean(DATABASE_URL) || process.env.NODE_ENV !== "production";
 
+// Termos que fazem o comentário nascer pendente de moderação (lista de Lufe,
+// 2026-12-23, somada aos termos anti-spam que já existiam). A comparação é
+// normalizada: ignora caixa, acentos, pontuação entre letras e grafias com
+// números no lugar de letras, e casa palavra/frase inteira (sem barrar uma
+// palavra maior que apenas contenha o termo).
 const BLOCKED = [
-  "casino", "cassino", "aposta", "bet365", "pix gratis", "pix grátis",
-  "ganhe dinheiro", "renda extra", "viagra", "porno", "pornô", "sexo gratis",
-  "onlyfans", "telegram.me", "whatsapp.com", "bit.ly", "tinyurl",
+  "casino", "cassino", "aposta", "apostas", "bet365", "pix gratis",
+  "ganhe dinheiro", "viagra", "porno", "sexo gratis", "bit.ly", "tinyurl",
+  "fdp", "filho da puta", "filha da puta", "puta", "puto", "pqp", "porra",
+  "caralho", "merda", "bosta", "cu", "arrombado", "arrombada", "babaca",
+  "otario", "otaria", "idiota", "imbecil", "retardado", "retardada", "burro",
+  "burra", "animal", "desgracado", "desgracada", "vagabundo", "vagabunda",
+  "lixo humano", "escroto", "escrota", "corno", "corna", "verme", "canalha",
+  "nojento", "nojenta", "vai tomar no cu", "vai se foder", "vai se ferrar",
+  "vai pra puta que pariu", "ninguem gosta de voce", "ninguem te suporta",
+  "morre", "se mata", "tomara que morra", "inutil", "fracassado",
+  "fracassada", "vergonha alheia", "cala a boca", "volta pro esgoto",
+  "racista", "macaco", "crioulo", "preto imundo", "viadinho", "bicha",
+  "traveco", "aberracao", "retardado mental", "mongoloide", "aleijado",
+  "doente mental", "sapatao", "judeu de merda", "nordestino imundo",
+  "podcast de merda", "site de merda", "jornalista de merda",
+  "apresentador lixo", "conteudo lixo", "podcast lixo", "amadores de merda",
+  "nao sabem nada", "incompetentes", "ganhe dinheiro facil", "renda extra",
+  "clique no link", "acesse meu perfil", "me chama no privado", "telegram",
+  "whatsapp", "invista agora", "trafego pago", "seguidores gratis",
+  "compre seguidores", "sorteio falso", "cassino online", "apostas gratis",
+  "onlyfans", "f d p", "fdpp", "krl", "vsf", "tnc",
 ];
 const LINK_RE = /(https?:\/\/|www\.|\b[a-z0-9-]+\.(com|net|org|io|me|br|xyz|top|click|bet)\b)/i;
 
+function normalizeForModeration(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/0/g, "o").replace(/1/g, "i").replace(/3/g, "e")
+    .replace(/4/g, "a").replace(/5/g, "s").replace(/7/g, "t")
+    .replace(/@/g, "a").replace(/\$/g, "s")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const BLOCKED_NORMALIZED = [...new Set(BLOCKED.map(normalizeForModeration))];
+
 export function needsModeration(name: string, text: string): boolean {
-  const hay = `${name} ${text}`.toLowerCase();
-  return LINK_RE.test(hay) || BLOCKED.some((w) => hay.includes(w));
+  const raw = `${name} ${text}`;
+  if (LINK_RE.test(raw.toLowerCase())) return true;
+  const hay = ` ${normalizeForModeration(raw)} `;
+  return BLOCKED_NORMALIZED.some((w) => hay.includes(` ${w} `));
 }
 
 export function clean(value: unknown, max: number): string {
