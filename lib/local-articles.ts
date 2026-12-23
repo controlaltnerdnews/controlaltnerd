@@ -120,8 +120,8 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     }
   ],
   "isRumor": false,
-  "imageSlug": "clint-eastwood-morre-96-anos-homenagem",
-  "imageAlt": "Retrato de Clint Eastwood, inteiro e sem corte, sobre fundo desfocado",
+  "imageSlug": "clint-eastwood-morre-96-anos-homenagem-v2",
+  "imageAlt": "Clint Eastwood como o Pistoleiro sem Nome, de chapéu e poncho, em preto e branco, imagem inteira sem corte sobre fundo desfocado",
   "publishedAt": "2026-12-22T23:05:00-03:00",
   "inlineImages": [
     {

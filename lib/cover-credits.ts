@@ -1,4 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "clint-eastwood-morre-96-anos-homenagem-v2": { credit: "Imagem: divulgação (Três Homens em Conflito), em preto e branco", alt: "Clint Eastwood como o Pistoleiro sem Nome, de chapéu e poncho, em preto e branco, imagem inteira sem corte" },
   "clint-eastwood-morre-96-anos-homenagem": { credit: "Foto: divulgação via TMDB", alt: "Retrato de Clint Eastwood, inteiro e sem corte" },
   "clint-eastwood-imperdoaveis": { credit: "Imagem: Warner Bros. Pictures/divulgação via TMDB", alt: "Clint Eastwood como William Munny em Os Imperdoáveis" },
   "clint-eastwood-gran-torino": { credit: "Imagem: Warner Bros. Pictures/divulgação", alt: "Clint Eastwood como Walt Kowalski em Gran Torino" },
