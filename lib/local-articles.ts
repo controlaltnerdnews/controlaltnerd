@@ -86,6 +86,290 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "judgment-day-primeiras-imagens-prime-video-12-marco-2027",
+  "title": "Judgment Day: primeiras imagens mostram Will Ferrell de juiz de TV e Zac Efron em busca de vingança",
+  "subtitle": "Comédia de Nicholas Stoller estreia no Prime Video em 12 de março de 2027, com Priyanka Chopra-Jonas, Regina Hall e Michael Peña no elenco",
+  "excerpt": "O Prime Video revelou as primeiras imagens de Judgment Day, comédia em que um ex-presidiário invade o estúdio do reality de tribunal que o condenou injustamente. Estreia em 12 de março de 2027.",
+  "paragraphs": [
+    "O Prime Video divulgou nesta quarta-feira (23) as primeiras imagens de Judgment Day e cravou a estreia: 12 de março de 2027, direto no streaming, no mundo todo. Na foto principal, Will Ferrell aparece de toga preta e cordão dourado, de braços abertos no cenário do programa que dá nome ao filme, com o dedo enfaixado e cara de quem já perdeu o controle da situação. É o primeiro olhar oficial sobre a comédia dirigida e escrita por Nicholas Stoller, de Vizinhos e Ressaca de Amor.",
+    "Ferrell vive Sean O'Malley, apresentador pomposo do reality show de tribunal número 1 dos Estados Unidos, viciado em bater o martelo para as câmeras. Do outro lado está Blaine Rivera, personagem de Zac Efron: recém-saído da prisão, ele invade o estúdio ao vivo para se vingar do homem que, segundo ele, o mandou injustamente para a cadeia. A segunda imagem divulgada, logo abaixo, mostra Blaine de regata e tatuagens ao lado de um comparsa, diante de um ônibus de transporte de presos virado e fumegando — sinal de que o plano de vingança começa bem antes do estúdio.",
+    "A sinopse oficial promete que o cerco solitário de Blaine explode num circo televisionado ao vivo para o país inteiro, que nenhum dos dois consegue parar, escapar ou vencer. O elenco de apoio é daqueles que roubam cena: Priyanka Chopra-Jonas, Jimmy Tatro, Michael Peña, Bill Camp, Billy Eichner, Fortune Feimster, Regina Hall e Heidi Gardner, entre outros. Stoller produz ao lado do próprio Ferrell, de Jessica Elbaum e de Alex Brown.",
+    "Ainda não há trailer — as imagens de hoje são o primeiro material oficial do filme, anunciado em fevereiro de 2025. Com Ferrell no modo apresentador de TV sem noção e Efron cada vez mais confortável na comédia física, Judgment Day tem tudo para ser o filme de sexta à noite de março. E aí: quem você acha que sai vencedor desse tribunal ao vivo? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Judgment Day",
+    "Will Ferrell",
+    "Zac Efron",
+    "Prime Video",
+    "Nicholas Stoller"
+  ],
+  "sources": [
+    {
+      "nome": "Prime Video, via BLUP/LineUP — data de estreia e primeiras imagens de Judgment Day",
+      "url": "https://blup.lineup.tv.br/prime-video-anuncia-data-de-estreia-e-revela-primeiras-imagens-de-judgment-day-estrelado-por-will-ferrell-e-zac-efron/"
+    },
+    {
+      "nome": "JoBlo — Prime Video previews Judgment Day",
+      "url": "https://www.joblo.com/judgment-day-images/"
+    },
+    {
+      "nome": "ComingSoon — Judgment Day first look e data no streaming",
+      "url": "https://www.comingsoon.net/movies/news/2251593-will-ferrell-zac-efron-judgment-day-movie-first-look-streaming-release-date"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "judgment-day-primeiras-imagens-prime-video-12-marco-2027",
+  "imageAlt": "Will Ferrell como Sean O'Malley, de toga de juiz, de braços abertos no cenário de Judgment Day",
+  "publishedAt": "2026-12-23T20:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "judgment-day-primeira-imagem-blaine",
+      "caption": "Zac Efron como Blaine Rivera em uma das primeiras imagens oficiais de Judgment Day. Imagem: divulgação/Prime Video"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "problema-3-corpos-2-temporada-trailer-completo-14-janeiro",
+  "title": "O Problema dos 3 Corpos: trailer completo da 2ª temporada prepara a guerra contra os San-Ti",
+  "subtitle": "Netflix divulgou a prévia nesta quarta (23); os seis episódios estreiam em 14 de janeiro de 2027, e a 3ª temporada já está confirmada",
+  "excerpt": "A Netflix soltou o trailer completo da 2ª temporada de O Problema dos 3 Corpos, que adapta A Floresta Sombria, de Cixin Liu, e estreia em 14 de janeiro de 2027 com seis episódios.",
+  "paragraphs": [
+    "A Netflix divulgou nesta quarta-feira (23) o trailer completo da 2ª temporada de O Problema dos 3 Corpos, e a escala mudou de patamar: sai o mistério de laboratório da primeira temporada, entra a preparação da humanidade para uma invasão que só chega daqui a séculos — mas que já está a caminho. A prévia oficial, do canal da Netflix Brasil no YouTube, você confere logo abaixo.",
+    "A nova temporada adapta A Floresta Sombria, segundo livro da trilogia de Cixin Liu. Sem poder discutir planos abertamente — os San-Ti escutam tudo —, a humanidade aposta em estratégias secretas para enganar uma civilização muito mais avançada, enquanto o tempo avança em saltos grandes. É a parte mais tensa e mais querida dos livros, e o trailer deixa claro que a série dos criadores de Game of Thrones, David Benioff e D.B. Weiss ao lado de Alexander Woo, vai abraçar essa ambição.",
+    "O elenco principal volta: Jess Hong como Jin Cheng, Eiza González como Auggie Salazar, Benedict Wong como Da Shi, Jovan Adepo como Saul Durand e Liam Cunningham como Thomas Wade. As novidades são Claudia Doumit, de The Boys, como a capitã Van Rijn, e Ellie de Lange como Ayla. Desta vez serão seis episódios, dois a menos que os oito da primeira temporada, lançados de uma vez.",
+    "O Problema dos 3 Corpos volta em 14 de janeiro de 2027, só na Netflix — e quem maratonar pode ficar tranquilo: a terceira e última temporada, que adapta O Fim da Morte, já está confirmada pela plataforma. Dá tempo de rever a primeira temporada entre o Natal e o Ano-Novo. E aí, você confiaria num plano que ninguém pode conhecer? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "O Problema dos 3 Corpos",
+    "Netflix",
+    "Cixin Liu",
+    "ficção científica"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — Netflix divulga trailer completo da 2ª temporada",
+      "url": "https://www.omelete.com.br/series-tv/o-problema-dos-3-corpos-netflix-divulga-trailer-completo-da-2a-temporada-assista"
+    },
+    {
+      "nome": "TudoCelular — trailer inédito da segunda temporada",
+      "url": "https://www.tudocelular.com/curiosidade/noticias/n270254/problema-3-corpos-netflix-trailer-temporada-2-novo.html"
+    },
+    {
+      "nome": "Netflix Brasil no YouTube — trailer oficial da 2ª temporada",
+      "url": "https://www.youtube.com/watch?v=dXfoUTGi9Ow"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "problema-3-corpos-2-temporada-trailer-completo-14-janeiro",
+  "imageAlt": "Rosto de personagem em close no thumbnail do trailer oficial da 2ª temporada de O Problema dos 3 Corpos",
+  "publishedAt": "2026-12-23T20:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dXfoUTGi9Ow",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "slug": "silksong-steelslayer-expansao-gratis-2027-sharpe",
+  "title": "Silksong não para: Steelslayer, segunda expansão gratuita, chega em 2027 com o Assassino de Aço Sharpe",
+  "subtitle": "Team Cherry anunciou a expansão dias depois de Sea of Sorrow, com novos chefões, ferramentas e música de Christopher Larkin — de graça para todo mundo",
+  "excerpt": "A Team Cherry revelou Steelslayer, segunda expansão gratuita de Hollow Knight: Silksong, prevista para 2027 com a esquadrilha do Assassino de Aço Sharpe descendo sobre Pharloom.",
+  "paragraphs": [
+    "Quem achou que a Team Cherry ia descansar depois de lançar Silksong pode esquecer. No post de fim de ano do estúdio, divulgado nesta quarta-feira (23), veio o anúncio de Steelslayer, a segunda expansão gratuita de Hollow Knight: Silksong, prevista para 2027. O anúncio chega só 12 dias depois de Sea of Sorrow, a primeira expansão, que saiu em 11 de dezembro também de graça. O teaser oficial você confere logo abaixo.",
+    "A promessa é direta: as lâminas adormecidas acordaram. Steelslayer traz novos chefões letais, novas ferramentas para o arsenal de Hornet e música nova de Christopher Larkin, compositor da série. Liderando a unidade de assassinos que desce sobre Pharloom está Steel Assassin Sharpe, o Assassino de Aço — personagem criado por Jaspal Boodram, apoiador da campanha original de Hollow Knight no Kickstarter, e aguardado pelos fãs há anos, desde que apareceu nos materiais antigos e ficou de fora do jogo final.",
+    "Como em Sea of Sorrow, a expansão será gratuita para todos os jogadores, em todas as plataformas onde Silksong está disponível. A Team Cherry ainda não deu mês nem dia dentro de 2027, nem explicou em que ponto da história o conteúdo novo se encaixa — então qualquer data mais específica circulando por aí, por enquanto, é chute. O que já está no ar é o segundo patch de Sea of Sorrow no PC, com a versão de consoles prevista para o começo de 2027, além da trilha sonora da primeira expansão liberada no YouTube.",
+    "Depois de anos de silêncio e memes sobre a espera por Silksong, a Team Cherry virou a máquina de conteúdo gratuito mais generosa dos games. E aí: Sharpe vai ser o chefão mais difícil de Pharloom ou Hornet resolve no fio da agulha? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Hollow Knight: Silksong",
+    "Team Cherry",
+    "Steelslayer",
+    "DLC gratuita"
+  ],
+  "sources": [
+    {
+      "nome": "Game Informer — segunda expansão gratuita de Silksong chega em 2027",
+      "url": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year"
+    },
+    {
+      "nome": "Kotaku — Steelslayer anunciado para 2027",
+      "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911"
+    },
+    {
+      "nome": "Gematsu — notícias de 23 de dezembro de 2026",
+      "url": "https://www.gematsu.com/2026/12/23"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "silksong-steelslayer-expansao-gratis-2027-sharpe",
+  "imageAlt": "Arte do teaser de Steelslayer com três assassinos de máscara e o logo de Hollow Knight: Silksong",
+  "publishedAt": "2026-12-23T20:11:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "mulher-hulk-forevergreen-especial-marvel-3-marco-2027",
+  "title": "Mulher-Hulk ganha especial Forevergreen em março, com Rainbow Rowell de volta a Jen Walters",
+  "subtitle": "Edição única da Marvel celebra o Mês da História das Mulheres com três histórias de épocas diferentes da advogada verde e capas variantes de Peach Momoko",
+  "excerpt": "A Marvel anunciou She-Hulk: Forevergreen nº 1 para 3 de março de 2027, antologia com Rainbow Rowell, Stephanie Williams e Celeste Bronfman contando três fases da vida de Jen Walters.",
+  "paragraphs": [
+    "A Marvel anunciou nesta quarta-feira (23) She-Hulk: Forevergreen nº 1, edição especial da Mulher-Hulk que chega às lojas dos Estados Unidos em 3 de março de 2027, para celebrar o Mês da História das Mulheres. A proposta é uma antologia: três histórias, três épocas da vida de Jennifer Walters, cada uma com uma equipe criativa diferente. A arte de divulgação que você vê abaixo, em aquarela, é de uma das capas variantes da edição.",
+    "A primeira história volta ao começo de tudo: o primeiro caso jurídico de Jen, defendendo o primo Bruce Banner antes mesmo de ela virar a Mulher-Hulk. A segunda dá à heroína um merecido dia de folga ao lado de Jack of Hearts — com pouquíssima sorte, como manda a tradição. E a terceira é o retorno mais aguardado: Rainbow Rowell, autora da elogiada série da Mulher-Hulk de 2022 a 2024, volta para visitar o futuro de Jen e a mulher que ela ainda vai se tornar.",
+    "As equipes são Rainbow Rowell com Frederica Croci, Stephanie Williams com Kasia Nie e Celeste Bronfman com Carola Borelli. A Marvel também revelou um conjunto de capas variantes, incluindo uma de Peach Momoko, artista querida dos colecionadores. Depois da fase recente de Planet She-Hulk, que levou Jen para o espaço para cuidar de Sakaar no lugar do primo, Forevergreen promete o retorno ao terreno onde a personagem brilha mais: tribunal, humor e coração.",
+    "She-Hulk: Forevergreen nº 1 sai em 3 de março de 2027 pela Marvel Comics nos Estados Unidos; edição brasileira ainda não foi anunciada. E aí: qual fase da Jen Walters você quer ver de novo, a advogada iniciante ou a do futuro? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Mulher-Hulk",
+    "She-Hulk: Forevergreen",
+    "Marvel Comics",
+    "Rainbow Rowell",
+    "Peach Momoko"
+  ],
+  "sources": [
+    {
+      "nome": "Screen Rant — Marvel anuncia o especial She-Hulk: Forevergreen",
+      "url": "https://screenrant.com/she-hulk-forevergreen-new-marvel-comic-rainbow-rowell/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "mulher-hulk-forevergreen-especial-marvel-3-marco-2027",
+  "imageAlt": "Mulher-Hulk em arte em aquarela de capa variante, de cabelo verde volumoso e uniforme branco e roxo",
+  "publishedAt": "2026-12-23T20:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "mulher-hulk-forevergreen-arte-variante",
+      "caption": "Detalhe da arte de capa variante de She-Hulk: Forevergreen. Imagem: divulgação/Marvel Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll",
+  "title": "Sekiro: No Defeat ganha trailer principal e estreia em 6 de janeiro, com Crunchyroll no Brasil",
+  "subtitle": "Anime de Sekiro: Shadows Die Twice terá oito episódios, abertura de KITAMI e encerramento de Ryuichi Sakamoto; dublagem brasileira foi anunciada",
+  "excerpt": "O anime Sekiro: No Defeat revelou o trailer principal nesta quarta (23) e estreia na TV japonesa em 6 de janeiro de 2027, com transmissão internacional pela Crunchyroll.",
+  "paragraphs": [
+    "O anime de Sekiro: Shadows Die Twice finalmente tem data e trailer principal. Nesta quarta-feira (23), a produção de Sekiro: No Defeat revelou o vídeo promocional principal e confirmou a estreia da série de TV para 6 de janeiro de 2027 no Japão, às 22h30 na Tokyo MX — 10h30 da manhã no horário de Brasília. Serão oito episódios, e fora do Japão a transmissão é da Crunchyroll, que incluiu a série na temporada de janeiro e já anunciou dublagem em português brasileiro, ainda sem dia e horário detalhados por aqui. O trailer oficial, do canal KADOKAWAanime, você confere logo abaixo.",
+    "A prévia apresenta um trecho de KIN-GYO, música de abertura de KITAMI, projeto solo de Reiji Okamoto, baterista do OKAMOTO'S — o single sai no Japão em 13 de janeiro. O encerramento usa Blu, de Ryuichi Sakamoto. No vídeo, neve, sangue e aço: o shinobi Lobo, o jovem mestre Kuro, Emma e Genichiro Ashina aparecem no traço 2D desenhado à mão do estúdio Qzil.la, com direção de Kenichi Kutsuna e design de personagens de Takahiro Kishida, de Haikyu!!.",
+    "A história adapta o jogo da FromSoftware de 2019: no Japão do período Sengoku, Lobo protege Kuro, garoto cujo sangue concede imortalidade — poder que também espalha uma doença mortal. Quando Kuro decide encerrar a própria linhagem, mesmo ao custo da vida, Lobo luta para mudar o destino do jovem mestre. A série de TV expande o filme exibido nos cinemas japoneses em setembro, com cenas e cortes novos; na terça (22), o comitê de produção pediu desculpas por não ter deixado claro antes que o filme era uma compilação da série.",
+    "Sekiro: No Defeat estreia em 6 de janeiro de 2027 no Japão e chega à Crunchyroll em janeiro, com dublagem brasileira anunciada. Quem sofreu com o Genichiro no jogo já sabe o que esperar — só que agora sem controle para quebrar. E aí, vai assistir legendado ou esperar a dublagem? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Sekiro: No Defeat",
+    "FromSoftware",
+    "Crunchyroll",
+    "anime"
+  ],
+  "sources": [
+    {
+      "nome": "Anime News Network — trailer principal, abertura e estreia em 6 de janeiro",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139"
+    },
+    {
+      "nome": "AnimeNew — Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "url": "https://wp.animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027/"
+    },
+    {
+      "nome": "GameHall — anime de Sekiro estreia em janeiro e ganha trailer",
+      "url": "https://gamehall.com.br/anime-de-sekiro-no-defeat-estreia-janeiro-trailer/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll",
+  "imageAlt": "Visual principal de Sekiro: No Defeat com Lobo e Kuro diante de figura gigante em meio a chamas rosas",
+  "publishedAt": "2026-12-23T20:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=oKWrL9A-F4E",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "tudo-menos-fantasmas-primeiro-trailer-7-maio-2027",
+  "title": "Tudo Menos Fantasmas: primeiro trailer mostra os caça-fantasmas picaretas do diretor de Obsessão",
+  "subtitle": "Comédia de terror de Curry Barker ganhou prévia oficial nesta quarta (23), com Aaron Paul, David Harbour e Bryce Dallas Howard; estreia em maio de 2027",
+  "excerpt": "A Universal divulgou o primeiro trailer de Tudo Menos Fantasmas, novo filme de Curry Barker, em que investigadores paranormais fraudulentos encontram espíritos de verdade.",
+  "paragraphs": [
+    "Um dia depois do primeiro pôster, chegou o trailer. A Universal Pictures divulgou nesta quarta-feira (23) a primeira prévia oficial de Tudo Menos Fantasmas, título brasileiro de Anything But Ghosts, novo filme de Curry Barker, diretor do fenômeno Obsessão. O vídeo, publicado pelos canais oficiais da Universal, você confere logo abaixo — e a cena do trio de jaquetas combinando diante da van, que aparece na imagem mais abaixo, já entrega o tom: comédia de terror com cara de anos 1980.",
+    "Barker estrela ao lado do parceiro Cooper Tomlinson como um dos falsos investigadores paranormais da empresa Polterguys: a dupla simula assombrações para enganar clientes e ficar famosa, até cruzar com um espírito maligno de verdade e ver o golpe sair completamente do controle. A sinopse oficial resume sem rodeios: um grupo de aspirantes a caçadores de fantasmas em busca de fama se mete num lugar fora de controle, e tudo desanda da forma mais assustadora possível.",
+    "O elenco de apoio é pesado: Aaron Paul, Bryce Dallas Howard, David Harbour, Matthew Lillard, Violet McGraw e Chris Reinacher. Barker e Tomlinson também assinam o roteiro, e o projeto nasceu antes do sucesso de Obsessão — que, segundo os números divulgados, arrecadou mais de US$ 524 milhões no mundo com um orçamento de cerca de US$ 750 mil. Ou seja: não é um filme feito às pressas para surfar o fenômeno, é o próximo passo de uma parceria antiga, agora com orçamento e elenco de outro tamanho.",
+    "Tudo Menos Fantasmas estreia nos cinemas em maio de 2027: dia 7 nos Estados Unidos, com veículos brasileiros citando 6 de maio para o lançamento por aqui. Depois de Obsessão, Barker virou um dos nomes mais quentes do terror — e o trailer sugere que ele sabe exatamente o que está fazendo. E aí, curtiu a prévia? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Tudo Menos Fantasmas",
+    "Anything But Ghosts",
+    "Curry Barker",
+    "terror",
+    "Universal Pictures"
+  ],
+  "sources": [
+    {
+      "nome": "O Vício — comédia de terror do diretor de Obsessão ganha primeiro trailer",
+      "url": "https://ovicio.com.br/tudo-menos-fantasmas-comedia-de-terror-do-diretor-de-obsessao-ganha-primeiro-trailer-assista/"
+    },
+    {
+      "nome": "Omelete — veja o trailer do novo filme do diretor de Obsessão",
+      "url": "https://www.omelete.com.br/filmes/tudo-menos-fantasmas-veja-trailer-do-novo-filme-do-diretor-de-obsessao"
+    },
+    {
+      "nome": "Pipoca Moderna — diretor de Obsessão explora caça-fantasmas em trailer",
+      "url": "https://pipocamoderna.com.br/2026/12/tudo-menos-fantasmas-trailer/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "tudo-menos-fantasmas-primeiro-trailer-7-maio-2027",
+  "imageAlt": "Três caçadores de fantasmas de jaqueta diante de uma van à noite, no thumbnail do trailer oficial de Tudo Menos Fantasmas",
+  "publishedAt": "2026-12-23T20:08:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=k00rQR-uvRw",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "tudo-menos-fantasmas-cena-trailer",
+      "caption": "O trio de falsos investigadores paranormais em cena do trailer. Imagem: divulgação/Universal Pictures"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "anpd-agenda-2027-2028-ia-generativa-chatbots",
+  "title": "ANPD coloca IA generativa e chatbots com menores no centro da agenda de 2027-2028",
+  "subtitle": "Agência publicou 21 ações regulatórias para os próximos dois anos, incluindo regras para treinar IA com dados pessoais e design seguro para crianças e adolescentes",
+  "excerpt": "A ANPD publicou a Agenda Regulatória 2027-2028 com 21 ações: IA generativa, chatbots que conversam com menores, deepfakes e reconhecimento facial entram no calendário de regras.",
+  "paragraphs": [
+    "A Agência Nacional de Proteção de Dados publicou no Diário Oficial da União de terça-feira (22) a Agenda Regulatória para 2027-2028, aprovada pela Resolução CD/ANPD nº 37, de 21 de dezembro. São 21 ações regulatórias em dois eixos — garantia de direitos de crianças e adolescentes e ambiente digital seguro, de um lado; privacidade e proteção de dados pessoais, do outro. Importante: a agenda é um plano de trabalho, não cria obrigações novas por si só. Cada tema passa por estudo de impacto, consulta à sociedade e envio da minuta ao Conselho Diretor, com metas por semestre.",
+    "A inteligência artificial atravessa os dois eixos. No primeiro, a ANPD quer estabelecer parâmetros para a interação de crianças e adolescentes com sistemas de IA generativa, como chatbots e companheiros de IA: transparência de que do outro lado há uma máquina, prevenção de manipulação comportamental e avaliação de riscos à segurança e à saúde desse público, dentro das regras de design seguro. A agenda também prevê salvaguardas contra o uso de IA para gerar ou modificar, sem autorização, conteúdo íntimo de terceiros — os deepfakes.",
+    "No segundo eixo, a agência vai regulamentar o uso de dados pessoais no treinamento, no desenvolvimento e na operação de sistemas de IA generativa: em quais condições o legítimo interesse pode servir de base legal para treinar modelos, quais salvaguardas valem para dados sensíveis e quais requisitos de transparência e governança serão exigidos. É o debate que opõe, de um lado, empresas que pedem o reconhecimento do legítimo interesse para treinar IA e, do outro, quem defende proibir o uso de dados pessoais nesse treinamento.",
+    "Pelo calendário, as propostas de design seguro para menores e de reconhecimento facial devem chegar ao Conselho Diretor no primeiro semestre de 2028, e a de IA generativa e proteção de dados, no segundo semestre de 2028 — sem garantia de aprovação nesses prazos, já que a agenda fixa o envio das minutas, não a votação. Para quem usa chatbot todo dia, o recado é claro: as regras do jogo da IA no Brasil vão ser escritas nos próximos dois anos. E aí, você acha que chatbot deveria avisar sempre que é uma máquina? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "ANPD",
+    "IA generativa",
+    "proteção de dados",
+    "chatbots",
+    "LGPD"
+  ],
+  "sources": [
+    {
+      "nome": "Mattos Filho — ANPD publica agenda regulatória 2027-2028",
+      "url": "https://www.mattosfilho.com.br/unico/anpd-agenda-regulatoria-2027-2028/"
+    },
+    {
+      "nome": "TeleSíntese — ANPD prevê regular a IA generativa em 2028",
+      "url": "https://telesintese.com.br/anpd-preve-regular-a-ia-generativa-em-2028/"
+    },
+    {
+      "nome": "Quem Pauta — agenda prevê regras para reconhecimento facial e IA generativa",
+      "url": "https://quempauta.com.br/avulsos/anpd-agenda-regulatoria-2027-2028-reconhecimento-facial-ia-generativa/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "anpd-agenda-2027-2028-ia-generativa-chatbots",
+  "imageAlt": "Logo metálico da ANPD em parede clara, imagem inteira sem corte",
+  "publishedAt": "2026-12-23T20:07:00-03:00"
+},
+{
+  "categorySlug": "filmes",
   "slug": "cliff-booth-estreia-hoje-netflix-critica-77",
   "title": "É hoje: Cliff Booth estreia na Netflix com Brad Pitt, Fincher e Tarantino — e a crítica aprovou",
   "subtitle": "As Novas Desventuras de Cliff Booth entra no catálogo nesta quarta (23), depois da janela IMAX; Rotten Tomatoes marca cerca de 77% e o público, perto de 90%",

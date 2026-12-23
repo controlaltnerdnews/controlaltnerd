@@ -8,6 +8,67 @@ import type { Episode, Launch } from "./types";
  */
 
 export const DEMO_LAUNCHES: Launch[] = [
+{
+  "id": "launch-judgment-day",
+  "slug": "judgment-day",
+  "title": "Judgment Day",
+  "excerpt": "Comédia de Nicholas Stoller com Will Ferrell como juiz de reality show e Zac Efron em busca de vingança.",
+  "imageUrl": "/api/capas/judgment-day-primeiras-imagens-prime-video-12-marco-2027?v=20261223",
+  "date": "2027-03-12T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Prime Video",
+  "category": "Filmes",
+  "articleSlug": "judgment-day-primeiras-imagens-prime-video-12-marco-2027"
+},
+{
+  "id": "launch-problema-3-corpos-2",
+  "slug": "o-problema-dos-3-corpos-2-temporada",
+  "title": "O Problema dos 3 Corpos — 2ª temporada",
+  "excerpt": "Seis episódios adaptando A Floresta Sombria, de Cixin Liu, com a humanidade se preparando para os San-Ti.",
+  "imageUrl": "/api/capas/problema-3-corpos-2-temporada-trailer-completo-14-janeiro?v=20261223",
+  "date": "2027-01-14T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Netflix",
+  "category": "Séries",
+  "articleSlug": "problema-3-corpos-2-temporada-trailer-completo-14-janeiro"
+},
+{
+  "id": "launch-silksong-steelslayer",
+  "slug": "silksong-steelslayer",
+  "title": "Hollow Knight: Silksong — Steelslayer",
+  "excerpt": "Segunda expansão gratuita de Silksong, com o Assassino de Aço Sharpe, novos chefões e ferramentas.",
+  "imageUrl": "/api/capas/silksong-steelslayer-expansao-gratis-2027-sharpe?v=20261223",
+  "date": "2027-06-01T12:00:00-03:00",
+  "datePrecision": "year",
+  "type": "Expansão",
+  "platform": "PC, PlayStation, Xbox e Nintendo Switch",
+  "category": "Games",
+  "articleSlug": "silksong-steelslayer-expansao-gratis-2027-sharpe"
+},
+{
+  "id": "launch-mulher-hulk-forevergreen",
+  "slug": "she-hulk-forevergreen-1",
+  "title": "She-Hulk: Forevergreen nº 1",
+  "excerpt": "Edição especial da Mulher-Hulk com três histórias de épocas diferentes de Jen Walters.",
+  "imageUrl": "/api/capas/mulher-hulk-forevergreen-especial-marvel-3-marco-2027?v=20261223",
+  "date": "2027-03-03T12:00:00-03:00",
+  "type": "Quadrinhos",
+  "platform": "Marvel Comics (EUA)",
+  "category": "Quadrinhos",
+  "articleSlug": "mulher-hulk-forevergreen-especial-marvel-3-marco-2027"
+},
+{
+  "id": "launch-sekiro-no-defeat",
+  "slug": "sekiro-no-defeat",
+  "title": "Sekiro: No Defeat",
+  "excerpt": "Anime de Sekiro: Shadows Die Twice com oito episódios do estúdio Qzil.la.",
+  "imageUrl": "/api/capas/sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll?v=20261223",
+  "date": "2027-01-06T12:00:00-03:00",
+  "type": "Anime",
+  "platform": "TV japonesa e Crunchyroll em janeiro",
+  "category": "Animes",
+  "articleSlug": "sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll"
+},
   {
     id: "launch-danganronpa-2x2",
     slug: "danganronpa-2x2",
