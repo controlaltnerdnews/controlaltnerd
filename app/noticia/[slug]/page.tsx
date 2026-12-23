@@ -12,7 +12,6 @@ import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { FavoriteButton } from "@/components/LibraryButtons";
 import { authorSlugForName } from "@/lib/authors";
-import { watchServices } from "@/lib/watch";
 import { SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
@@ -90,7 +89,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       ...(youtubeId ? [{ "@type": "VideoObject", name: article.title, description: article.subtitle || article.excerpt, thumbnailUrl: [`https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`], uploadDate: article.publishedAt, embedUrl: `https://www.youtube-nocookie.com/embed/${youtubeId}`, contentUrl: article.youtubeUrl }] : []),
     ],
   };
-  const services = watchServices(article);
 
   return (
     <article className="py-8 lg:relative lg:left-1/2 lg:w-[min(1800px,calc(100vw-2rem))] lg:-translate-x-1/2">
@@ -123,14 +121,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
       </figure>
 
-
-      {services.length > 0 && (
-        <section aria-label="Onde assistir ou ouvir" className="mt-6 rounded-3xl border-2 border-ink bg-brand p-5">
-          <h2 className="font-display text-xl uppercase">Onde assistir / ouvir</h2>
-          <p className="mt-1 text-sm font-medium">Clique para buscar o título direto no serviço citado — confirme a disponibilidade atual no catálogo:</p>
-          <div className="mt-3 flex flex-wrap gap-2">{services.map((s) => <a key={s.name} href={s.url} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-4 py-2 text-sm font-black text-brand">{s.name} →</a>)}</div>
-        </section>
-      )}
 
       {showPodcastPlayer && (
         <section aria-label="Ouça o episódio" className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
