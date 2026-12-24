@@ -9231,35 +9231,35 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 
 const LOCAL_ARTICLE_IMAGES: Record<string, { imageUrl: string; imageAlt: string }> = {
   filmes: {
-    imageUrl: "/api/capas/filmes-dunesday?v=20261215",
+    imageUrl: "/api/capas/filmes-dunesday",
     imageAlt: "Arte original de cinema com duas grandes estreias disputando a mesma semana em uma sala de exibição",
   },
   series: {
-    imageUrl: "/api/capas/series-streaming?v=20261215",
+    imageUrl: "/api/capas/series-streaming",
     imageAlt: "Arte original de streaming com televisão, controle remoto e clima de maratona de séries no sofá",
   },
   games: {
-    imageUrl: "/api/capas/games-silver-palace?v=20261215",
+    imageUrl: "/api/capas/games-silver-palace",
     imageAlt: "Arte original de game com um detetive em uma cidade vitoriana e elementos de RPG de ação",
   },
   animes: {
-    imageUrl: "/api/capas/animes-jump-festa?v=20261215",
+    imageUrl: "/api/capas/animes-jump-festa",
     imageAlt: "Arte original de festival de animes com palco, público e telões coloridos",
   },
   quadrinhos: {
-    imageUrl: "/api/capas/quadrinhos-panini?v=20261215",
+    imageUrl: "/api/capas/quadrinhos-panini",
     imageAlt: "Arte original de quadrinhos e mangás empilhados em uma livraria",
   },
   terror: {
-    imageUrl: "/api/capas/terror-resident-evil?v=20261215",
+    imageUrl: "/api/capas/terror-resident-evil",
     imageAlt: "Arte original de terror com uma mansão sombria, névoa e clima de sobrevivência",
   },
   tecnologia: {
-    imageUrl: "/api/capas/tecnologia-ichi?v=20261215",
+    imageUrl: "/api/capas/tecnologia-ichi",
     imageAlt: "Arte original de tecnologia e animação com artista, telas digitais e inteligência artificial",
   },
   podcast: {
-    imageUrl: "/api/capas/podcast-episodio-071?v=20261215",
+    imageUrl: "/api/capas/podcast-episodio-071",
     imageAlt: "Arte original de podcast com microfones, fones de ouvido e uma mesa de gravação",
   },
 };
@@ -9276,7 +9276,7 @@ function escapeHtml(text: string): string {
 export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const category = CATEGORIES.find((c) => c.slug === seed.categorySlug) ?? CATEGORIES[0];
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
-  const image = seed.imageSlug ? { imageUrl: `/api/capas/${seed.imageSlug}?v=20261215`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  const image = seed.imageSlug ? { imageUrl: `/api/capas/${seed.imageSlug}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
   const coverKey = image?.imageUrl.replace("/api/capas/", "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
@@ -9292,7 +9292,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .map((img) => {
             const meta = COVER_CREDITS[img.imageSlug];
             const caption = img.caption || meta?.credit || "";
-            return `<figure class="article-inline-image"><img src="/api/capas/${img.imageSlug}?v=20261215" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
+            return `<figure class="article-inline-image"><img src="/api/capas/${img.imageSlug}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
           })
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
