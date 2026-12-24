@@ -87,81 +87,8 @@ import { COVER_IMAGES_146 } from "@/lib/cover-images-146";
 import { COVER_IMAGES_147 } from "@/lib/cover-images-147";
 import { COVER_IMAGES_148 } from "@/lib/cover-images-148";
 import { COVER_IMAGES_149 } from "@/lib/cover-images-149";
-import { COVER_IMAGES_150 } from "@/lib/cover-images-150";
-import { COVER_IMAGES_151 } from "@/lib/cover-images-151";
-import { COVER_IMAGES_152 } from "@/lib/cover-images-152";
-import { COVER_IMAGES_153 } from "@/lib/cover-images-153";
-import { COVER_IMAGES_154 } from "@/lib/cover-images-154";
-import { COVER_IMAGES_155 } from "@/lib/cover-images-155";
-import { COVER_IMAGES_156 } from "@/lib/cover-images-156";
-import { COVER_IMAGES_157 } from "@/lib/cover-images-157";
-import { COVER_IMAGES_158 } from "@/lib/cover-images-158";
-import { COVER_IMAGES_159 } from "@/lib/cover-images-159";
-import { COVER_IMAGES_160 } from "@/lib/cover-images-160";
-import { COVER_IMAGES_161 } from "@/lib/cover-images-161";
-import { COVER_IMAGES_162 } from "@/lib/cover-images-162";
-import { COVER_IMAGES_163 } from "@/lib/cover-images-163";
-import { COVER_IMAGES_164 } from "@/lib/cover-images-164";
-import { COVER_IMAGES_165 } from "@/lib/cover-images-165";
-import { COVER_IMAGES_166 } from "@/lib/cover-images-166";
-import { COVER_IMAGES_167 } from "@/lib/cover-images-167";
-import { COVER_IMAGES_168 } from "@/lib/cover-images-168";
-import { COVER_IMAGES_169 } from "@/lib/cover-images-169";
-import { COVER_IMAGES_170 } from "@/lib/cover-images-170";
-import { COVER_IMAGES_171 } from "@/lib/cover-images-171";
-import { COVER_IMAGES_172 } from "@/lib/cover-images-172";
-import { COVER_IMAGES_173 } from "@/lib/cover-images-173";
-import { COVER_IMAGES_174 } from "@/lib/cover-images-174";
-import { COVER_IMAGES_175 } from "@/lib/cover-images-175";
-import { COVER_IMAGES_176 } from "@/lib/cover-images-176";
-import { COVER_IMAGES_177 } from "@/lib/cover-images-177";
-import { COVER_IMAGES_178 } from "@/lib/cover-images-178";
-import { COVER_IMAGES_179 } from "@/lib/cover-images-179";
-import { COVER_IMAGES_180 } from "@/lib/cover-images-180";
-import { COVER_IMAGES_181 } from "@/lib/cover-images-181";
-import { COVER_IMAGES_182 } from "@/lib/cover-images-182";
-import { COVER_IMAGES_183 } from "@/lib/cover-images-183";
-import { COVER_IMAGES_184 } from "@/lib/cover-images-184";
-import { COVER_IMAGES_185 } from "@/lib/cover-images-185";
-import { COVER_IMAGES_186 } from "@/lib/cover-images-186";
-import { COVER_IMAGES_187 } from "@/lib/cover-images-187";
-import { COVER_IMAGES_188 } from "@/lib/cover-images-188";
-import { COVER_IMAGES_189 } from "@/lib/cover-images-189";
-import { COVER_IMAGES_190 } from "@/lib/cover-images-190";
-import { COVER_IMAGES_191 } from "@/lib/cover-images-191";
-import { COVER_IMAGES_192 } from "@/lib/cover-images-192";
-import { COVER_IMAGES_193 } from "@/lib/cover-images-193";
-import { COVER_IMAGES_194 } from "@/lib/cover-images-194";
-import { COVER_IMAGES_195 } from "@/lib/cover-images-195";
-import { COVER_IMAGES_196 } from "@/lib/cover-images-196";
-import { COVER_IMAGES_197 } from "@/lib/cover-images-197";
-import { COVER_IMAGES_198 } from "@/lib/cover-images-198";
-import { COVER_IMAGES_199 } from "@/lib/cover-images-199";
-import { COVER_IMAGES_200 } from "@/lib/cover-images-200";
-import { COVER_IMAGES_201 } from "@/lib/cover-images-201";
-import { COVER_IMAGES_202 } from "@/lib/cover-images-202";
-import { COVER_IMAGES_203 } from "@/lib/cover-images-203";
-import { COVER_IMAGES_204 } from "@/lib/cover-images-204";
-import { COVER_IMAGES_205 } from "@/lib/cover-images-205";
-import { COVER_IMAGES_206 } from "@/lib/cover-images-206";
-import { COVER_IMAGES_207 } from "@/lib/cover-images-207";
-import { COVER_IMAGES_208 } from "@/lib/cover-images-208";
-import { COVER_IMAGES_209 } from "@/lib/cover-images-209";
-import { COVER_IMAGES_210 } from "@/lib/cover-images-210";
-import { COVER_IMAGES_211 } from "@/lib/cover-images-211";
-import { COVER_IMAGES_212 } from "@/lib/cover-images-212";
-import { COVER_IMAGES_213 } from "@/lib/cover-images-213";
-import { COVER_IMAGES_214 } from "@/lib/cover-images-214";
-import { COVER_IMAGES_215 } from "@/lib/cover-images-215";
-import { COVER_IMAGES_216 } from "@/lib/cover-images-216";
-import { COVER_IMAGES_217 } from "@/lib/cover-images-217";
-import { COVER_IMAGES_218 } from "@/lib/cover-images-218";
-import { COVER_IMAGES_219 } from "@/lib/cover-images-219";
-import { COVER_IMAGES_220 } from "@/lib/cover-images-220";
-import { COVER_IMAGES_221 } from "@/lib/cover-images-221";
-import { COVER_IMAGES_222 } from "@/lib/cover-images-222";
 
-const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_79, ...COVER_IMAGES_80, ...COVER_IMAGES_81, ...COVER_IMAGES_82, ...COVER_IMAGES_83, ...COVER_IMAGES_84, ...COVER_IMAGES_85, ...COVER_IMAGES_86, ...COVER_IMAGES_87, ...COVER_IMAGES_88, ...COVER_IMAGES_89, ...COVER_IMAGES_90, ...COVER_IMAGES_91, ...COVER_IMAGES_92, ...COVER_IMAGES_93, ...COVER_IMAGES_94, ...COVER_IMAGES_95, ...COVER_IMAGES_96, ...COVER_IMAGES_97, ...COVER_IMAGES_98, ...COVER_IMAGES_99, ...COVER_IMAGES_100, ...COVER_IMAGES_101, ...COVER_IMAGES_102, ...COVER_IMAGES_103, ...COVER_IMAGES_104, ...COVER_IMAGES_105, ...COVER_IMAGES_106, ...COVER_IMAGES_107, ...COVER_IMAGES_108, ...COVER_IMAGES_109, ...COVER_IMAGES_110, ...COVER_IMAGES_111, ...COVER_IMAGES_112, ...COVER_IMAGES_113, ...COVER_IMAGES_114, ...COVER_IMAGES_115, ...COVER_IMAGES_116, ...COVER_IMAGES_117, ...COVER_IMAGES_118, ...COVER_IMAGES_119, ...COVER_IMAGES_120, ...COVER_IMAGES_121, ...COVER_IMAGES_122, ...COVER_IMAGES_123, ...COVER_IMAGES_124, ...COVER_IMAGES_125, ...COVER_IMAGES_126, ...COVER_IMAGES_127, ...COVER_IMAGES_128, ...COVER_IMAGES_129, ...COVER_IMAGES_130, ...COVER_IMAGES_131, ...COVER_IMAGES_132, ...COVER_IMAGES_133, ...COVER_IMAGES_134, ...COVER_IMAGES_135, ...COVER_IMAGES_136, ...COVER_IMAGES_137, ...COVER_IMAGES_138, ...COVER_IMAGES_139, ...COVER_IMAGES_140, ...COVER_IMAGES_141, ...COVER_IMAGES_142, ...COVER_IMAGES_143, ...COVER_IMAGES_144, ...COVER_IMAGES_145, ...COVER_IMAGES_146, ...COVER_IMAGES_147, ...COVER_IMAGES_148, ...COVER_IMAGES_149, ...COVER_IMAGES_150, ...COVER_IMAGES_151, ...COVER_IMAGES_152, ...COVER_IMAGES_153, ...COVER_IMAGES_154, ...COVER_IMAGES_155, ...COVER_IMAGES_156, ...COVER_IMAGES_157, ...COVER_IMAGES_158, ...COVER_IMAGES_159, ...COVER_IMAGES_160, ...COVER_IMAGES_161, ...COVER_IMAGES_162, ...COVER_IMAGES_163, ...COVER_IMAGES_164, ...COVER_IMAGES_165, ...COVER_IMAGES_166, ...COVER_IMAGES_167, ...COVER_IMAGES_168, ...COVER_IMAGES_169, ...COVER_IMAGES_170, ...COVER_IMAGES_171, ...COVER_IMAGES_172, ...COVER_IMAGES_173, ...COVER_IMAGES_174, ...COVER_IMAGES_175, ...COVER_IMAGES_176, ...COVER_IMAGES_177, ...COVER_IMAGES_178, ...COVER_IMAGES_179, ...COVER_IMAGES_180, ...COVER_IMAGES_181, ...COVER_IMAGES_182, ...COVER_IMAGES_183, ...COVER_IMAGES_184, ...COVER_IMAGES_185, ...COVER_IMAGES_186, ...COVER_IMAGES_187, ...COVER_IMAGES_188, ...COVER_IMAGES_189, ...COVER_IMAGES_190, ...COVER_IMAGES_191, ...COVER_IMAGES_192, ...COVER_IMAGES_193, ...COVER_IMAGES_194, ...COVER_IMAGES_195, ...COVER_IMAGES_196, ...COVER_IMAGES_197, ...COVER_IMAGES_198, ...COVER_IMAGES_199, ...COVER_IMAGES_200, ...COVER_IMAGES_201, ...COVER_IMAGES_202, ...COVER_IMAGES_203, ...COVER_IMAGES_204, ...COVER_IMAGES_205, ...COVER_IMAGES_206, ...COVER_IMAGES_207, ...COVER_IMAGES_208, ...COVER_IMAGES_209, ...COVER_IMAGES_210, ...COVER_IMAGES_211, ...COVER_IMAGES_212 , ...COVER_IMAGES_213, ...COVER_IMAGES_214, ...COVER_IMAGES_215, ...COVER_IMAGES_216, ...COVER_IMAGES_217, ...COVER_IMAGES_218, ...COVER_IMAGES_219, ...COVER_IMAGES_220, ...COVER_IMAGES_221, ...COVER_IMAGES_222 };
+const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_60, ...COVER_IMAGES_61, ...COVER_IMAGES_62, ...COVER_IMAGES_63, ...COVER_IMAGES_64, ...COVER_IMAGES_65, ...COVER_IMAGES_66, ...COVER_IMAGES_67, ...COVER_IMAGES_68, ...COVER_IMAGES_69, ...COVER_IMAGES_70, ...COVER_IMAGES_71, ...COVER_IMAGES_72, ...COVER_IMAGES_73, ...COVER_IMAGES_74, ...COVER_IMAGES_75, ...COVER_IMAGES_76, ...COVER_IMAGES_77, ...COVER_IMAGES_79, ...COVER_IMAGES_80, ...COVER_IMAGES_81, ...COVER_IMAGES_82, ...COVER_IMAGES_83, ...COVER_IMAGES_84, ...COVER_IMAGES_85, ...COVER_IMAGES_86, ...COVER_IMAGES_87, ...COVER_IMAGES_88, ...COVER_IMAGES_89, ...COVER_IMAGES_90, ...COVER_IMAGES_91, ...COVER_IMAGES_92, ...COVER_IMAGES_93, ...COVER_IMAGES_94, ...COVER_IMAGES_95, ...COVER_IMAGES_96, ...COVER_IMAGES_97, ...COVER_IMAGES_98, ...COVER_IMAGES_99, ...COVER_IMAGES_100, ...COVER_IMAGES_101, ...COVER_IMAGES_102, ...COVER_IMAGES_103, ...COVER_IMAGES_104, ...COVER_IMAGES_105, ...COVER_IMAGES_106, ...COVER_IMAGES_107, ...COVER_IMAGES_108, ...COVER_IMAGES_109, ...COVER_IMAGES_110, ...COVER_IMAGES_111, ...COVER_IMAGES_112, ...COVER_IMAGES_113, ...COVER_IMAGES_114, ...COVER_IMAGES_115, ...COVER_IMAGES_116, ...COVER_IMAGES_117, ...COVER_IMAGES_118, ...COVER_IMAGES_119, ...COVER_IMAGES_120, ...COVER_IMAGES_121, ...COVER_IMAGES_122, ...COVER_IMAGES_123, ...COVER_IMAGES_124, ...COVER_IMAGES_125, ...COVER_IMAGES_126, ...COVER_IMAGES_127, ...COVER_IMAGES_128, ...COVER_IMAGES_129, ...COVER_IMAGES_130, ...COVER_IMAGES_131, ...COVER_IMAGES_132, ...COVER_IMAGES_133, ...COVER_IMAGES_134, ...COVER_IMAGES_135, ...COVER_IMAGES_136, ...COVER_IMAGES_137, ...COVER_IMAGES_138, ...COVER_IMAGES_139, ...COVER_IMAGES_140, ...COVER_IMAGES_141, ...COVER_IMAGES_142, ...COVER_IMAGES_143, ...COVER_IMAGES_144, ...COVER_IMAGES_145, ...COVER_IMAGES_146, ...COVER_IMAGES_147, ...COVER_IMAGES_148, ...COVER_IMAGES_149 };
 
 export async function GET(
   request: Request,
@@ -169,7 +96,11 @@ export async function GET(
 ) {
   const { slug } = await params;
   const base64 = ALL_COVER_IMAGES[slug];
-  if (!base64) return new Response("Capa não encontrada", { status: 404 });
+  if (!base64) {
+    const url = new URL(request.url);
+    url.pathname = `/api/capas5/${slug}`;
+    return Response.redirect(url, 307);
+  }
   return new Response(Buffer.from(base64, "base64"), {
     headers: {
       "Content-Type": slug === "logo-transparente" ? "image/png" : "image/jpeg",

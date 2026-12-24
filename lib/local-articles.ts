@@ -86,6 +86,381 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "jumanji-mundo-real-primeiras-criticas-rotten-tomatoes",
+  "title": "Jumanji: Mundo Real divide a crítica e estreia no Brasil só em 7 de janeiro",
+  "subtitle": "Primeiras avaliações apontam a recepção mais fraca da trilogia moderna, com elogios ao quarteto e queixas de repetição",
+  "excerpt": "O embargo das primeiras críticas de Jumanji: Mundo Real caiu e o retrato inicial é de divisão: 46% no Rotten Tomatoes e 39 no Metacritic nas consultas de 23 de dezembro. No Brasil, a estreia é em 7 de janeiro de 2027.",
+  "paragraphs": [
+    "A despedida da trilogia moderna de Jumanji chegou à crítica sem o entusiasmo dos capítulos anteriores. O embargo das primeiras avaliações de Jumanji: Mundo Real caiu na terça-feira (22) e, nos números consultados em 23 de dezembro, o Rotten Tomatoes registrava 46% de aprovação entre 56 avaliações, com média de 5,6 de 10, enquanto o Metacritic marcava 39 de 100 a partir de 19 críticas. São números de retrato inicial, que se mexem conforme novas críticas entram, mas a direção até aqui é clara: é a recepção mais fraca dos três filmes.",
+    "A reclamação mais repetida é a sensação de repetição. Veículos como Screen Daily, The Times e Radio Times apontaram poucas ideias novas e humor em falta, enquanto ComingSoon e Collider foram mais generosos e trataram o longa como uma conclusão leve e satisfatória para quem gostou dos filmes passados. Mesmo nos textos negativos, o quarteto principal costuma ser reconhecido como o ponto forte.",
+    "Dirigido por Jake Kasdan, o filme inverte a premissa: em vez de os jogadores entrarem na selva, o jogo escapa do console e espalha o caos pelo mundo real, com Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan de volta como os avatares. Elenco e diretor vendem o longa como o capítulo final da trilogia moderna, cujos dois primeiros filmes, de 2017 e 2019, arrecadaram juntos cerca de US$ 1,8 bilhão nas bilheterias mundiais.",
+    "Para o leitor brasileiro, a data certa importa mais do que a nota: Jumanji: Mundo Real estreia nos cinemas do Brasil em 7 de janeiro de 2027, pela Sony Pictures. O dia 25 de dezembro que circula nas listas é a estreia nos Estados Unidos, no Natal. Quem vai pelo quarteto e pela comédia de troca de corpos ainda encontra o que a franquia sempre entregou; quem esperava que a virada para o mundo real renovasse a fórmula pode sair com sensação de déjà-vu."
+  ],
+  "tags": [
+    "Jumanji",
+    "Dwayne Johnson",
+    "Sony Pictures",
+    "críticas"
+  ],
+  "sources": [
+    {
+      "nome": "Levantamento das primeiras críticas e data brasileira",
+      "url": "https://www.newservicesbkn.com.br/2026/12/primeiras-criticas-de-jumanji-mundo.html"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:14:00-03:00",
+  "imageSlug": "jumanji-mundo-real-primeiras-criticas-rotten-tomatoes",
+  "imageAlt": "Quarteto de Jumanji: Mundo Real no thumbnail do trailer final, imagem inteira sem corte"
+},
+{
+  "categorySlug": "series",
+  "slug": "maxton-hall-final-explicado-spoilers-prime-video",
+  "title": "Maxton Hall acabou: o final explicado, com spoilers, da série do Prime Video",
+  "subtitle": "Episódios finais chegaram em 23 de dezembro e fecham a trilogia de Mona Kasten — aviso de spoilers da 3ª temporada",
+  "excerpt": "Maxton Hall: O Mundo Entre Nós chegou ao fim no Prime Video com os episódios 5 e 6. Com spoilers: o testamento verdadeiro de Cordelia derruba Mortimer e Ruby e James ganham futuros próprios antes do reencontro em Oxford.",
+  "paragraphs": [
+    "Aviso de spoilers: esta matéria conta o desfecho da 3ª e última temporada de Maxton Hall: O Mundo Entre Nós, cujos episódios finais, o 5 e o 6, chegaram ao Prime Video na quarta-feira (23). A temporada adapta Save Us, terceiro livro da trilogia de Mona Kasten, e encerra a história de Ruby Bell (Harriet Herbig-Matten) e James Beaufort (Damian Hardung) sem deixar gancho para uma 4ª temporada.",
+    "O eixo do final é a queda de Mortimer Beaufort. Com a ajuda de Percy, o antigo motorista da família, James, Ruby e Lydia encontram uma caixa escondida com o testamento original de Cordelia, mãe de James e Lydia. O documento prova que Mortimer forjou a versão que lhe deu o controle da empresa: pela vontade verdadeira, James e Lydia ficam com 40% cada e a tia Ophelia, com 20%. Na confrontação, Mortimer admite a falsificação e agride o filho sem saber que Lydia transmite tudo ao vivo — e acaba preso.",
+    "Antes disso, Ruby também limpa o próprio nome: Cyril, o acusador anônimo que a implicou num suposto caso com o professor Graham, admite que agiu por ciúme de Lydia e conta a verdade à direção da escola. Lydia, por sua vez, escolhe a independência e a maternidade, com Graham decidindo ficar por perto dos gêmeos recém-nascidos, Rosie e Henry, respeitando o espaço dela.",
+    "O encerramento separa o casal antes de juntá-lo de novo: Ruby se forma, entra em Oxford e James sai pelo mundo para descobrir quem é além do sobrenome Beaufort. Na cena final, ele aparece no campus de Oxford, Ruby larga os livros e corre para o abraço — um final feliz que, nas palavras dos próprios protagonistas em entrevista, deixa espaço para o público decidir quanto tempo passou e o que aquele beijo significa."
+  ],
+  "tags": [
+    "Maxton Hall",
+    "Prime Video",
+    "Mona Kasten",
+    "final explicado"
+  ],
+  "sources": [
+    {
+      "nome": "Teen Vogue — entrevista com Harriet Herbig-Matten e Damian Hardung sobre o final",
+      "url": "https://www.teenvogue.com/story/maxton-hall-season-3-ending-harriet-herbig-matten-damian-hardung-interview"
+    },
+    {
+      "nome": "Pinkvilla — final explicado da 3ª temporada",
+      "url": "https://www.pinkvilla.com/entertainment/hollywood/maxton-hall-ending-explained-will-ruby-and-james-finally-be-together-after-opposing-mortimer-beaufort-find-out-1407100"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:13:00-03:00",
+  "imageSlug": "maxton-hall-final-explicado-spoilers-prime-video",
+  "imageAlt": "Ruby e James no thumbnail do trailer oficial da 3ª temporada de Maxton Hall, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=YG9fK7m2Xi0",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "slug": "persona-4-revival-trailer-figurinos-2-milhoes-wishlists",
+  "title": "Persona 4 Revival passa de 2 milhões de wishlists e ganha trailer de figurinos",
+  "subtitle": "Atlus celebra o marco com arte nova de Shigenori Soejima; remake de Persona 4 Golden chega em 18 de fevereiro de 2027",
+  "excerpt": "A Atlus anunciou que Persona 4 Revival passou de 2 milhões de listas de desejos no mundo todo e soltou o segundo trailer de figurinos do remake, que estreia em 18 de fevereiro de 2027 para PS5, Xbox Series e PC.",
+  "paragraphs": [
+    "A Atlus anunciou nesta quarta-feira (23) que Persona 4 Revival passou de 2 milhões de wishlists no mundo todo, a menos de dois meses do lançamento. Para comemorar, o designer de personagens Shigenori Soejima fez uma ilustração nova de Margaret, a atendente da Velvet Room, com mensagem de agradecimento aos fãs.",
+    "No mesmo dia, a Atlus soltou o trailer Costume Change Vol. 2, segundo vídeo dedicado aos figurinos alternativos da equipe de investigação em batalha, uma semana depois do primeiro volume. Desta vez o destaque vai para Rise, Teddie, Kanji e Naoto lutando com roupas diferentes no Mundo da TV — assista ao trailer oficial incorporado abaixo.",
+    "Persona 4 Revival é um remake completo de Persona 4 Golden, com gráficos, interface, combate e cenas refeitos, e não um simples remaster. O lançamento está marcado para 18 de fevereiro de 2027 no PlayStation 5, Xbox Series X|S e PC (Steam e Microsoft Store), com chegada ao Game Pass no dia um; a versão de Nintendo Switch 2 vem depois, em 20 de maio de 2027.",
+    "A Atlus não divulgou a divisão das wishlists por plataforma, então o número funciona como o termômetro público mais claro da expectativa pelo retorno a Inaba. Com pré-venda aberta e a campanha de figurinos a todo vapor, o remake entra na reta final como um dos RPGs mais aguardados do começo de 2027."
+  ],
+  "tags": [
+    "Persona 4 Revival",
+    "Atlus",
+    "RPG",
+    "remake"
+  ],
+  "sources": [
+    {
+      "nome": "Persona Central — trailer de figurinos e 2 milhões de wishlists",
+      "url": "https://personacentral.com/p4r-costumes-wishlists/"
+    },
+    {
+      "nome": "Noisy Pixel — segundo trailer de cosméticos e arte de Margaret",
+      "url": "https://noisypixel.net/persona-4-revival-second-cosmetics-trailer-two-million-wishlists-margaret-artwork/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:12:00-03:00",
+  "imageSlug": "persona-4-revival-trailer-figurinos-2-milhoes-wishlists",
+  "imageAlt": "Equipe de investigação de Persona 4 Revival no thumbnail do trailer de figurinos, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ixPT-6WDw6c",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "terror",
+  "slug": "resident-evil-requiem-echoes-of-spencer-pre-venda-babymetal",
+  "title": "Resident Evil Requiem abre pré-venda da DLC Echoes of Spencer, com Grace de BABYMETAL e Leon de Dante",
+  "subtitle": "Expansão de história chega em 19 de março de 2027 e fecha as comemorações dos 30 anos da franquia",
+  "excerpt": "A Capcom abriu a pré-venda de Echoes of Spencer, história adicional de Resident Evil Requiem, e da Anniversary Edition, com figurino da BABYMETAL para Grace e de Dante, de Devil May Cry 5, para Leon. Lançamento em 19 de março de 2027.",
+  "paragraphs": [
+    "A Capcom abriu nesta quarta-feira (23) a pré-venda de três produtos de Resident Evil Requiem: a história adicional Echoes of Spencer, a Anniversary Edition com o jogo base e o Anniversary Kit para quem já tem o jogo. Todos chegam em 19 de março de 2027, fechando as comemorações dos 30 anos da franquia, para PS5, Xbox Series X|S, Nintendo Switch 2, PC e GeForce NOW.",
+    "Echoes of Spencer se passa no inverno de 2021, logo depois dos eventos de Resident Evil Village. O esquadrão Hound Wolf recebe a missão de capturar Oswell E. Spencer, fundador da Umbrella dado como morto, e segue para as ruínas de Raccoon City; um acidente separa K9, o membro mais jovem e cauteloso do grupo, que precisa atravessar a cidade morta sozinho atrás da sombra de Spencer. A história se conecta diretamente ao jogo principal.",
+    "O pacote de aniversário traz os crossovers que roubaram a cena no anúncio: Grace Ashcroft ganha um figurino inspirado na BABYMETAL — que, além do visual preto e dourado, reduz temporariamente o dano recebido depois de usar um item de cura e libera poses exclusivas no modo foto — e Leon S. Kennedy veste o Dante de Devil May Cry 5, com direito à Devil Sword Dante em certos ataques. O kit ainda inclui os três primeiros episódios da antologia animada Resident Evil Fragments e uma seleção do concerto orquestral de 30 anos.",
+    "Quem só quer a história pode comprar a DLC avulsa; quem já tem o jogo e quer tudo pega o Anniversary Kit; e a Anniversary Edition junta jogo base, kit de aniversário e o Deluxe Kit. A pré-venda digital traz dois amuletos CAPCOROM de bônus, utilizáveis apenas dentro de Echoes of Spencer."
+  ],
+  "tags": [
+    "Resident Evil Requiem",
+    "Capcom",
+    "BABYMETAL",
+    "DLC"
+  ],
+  "sources": [
+    {
+      "nome": "Quest Board — pré-venda de Echoes of Spencer e conteúdo da Anniversary Edition",
+      "url": "https://quest-board.jp/en/quests/2027-19-000006258-000013450/"
+    },
+    {
+      "nome": "GosuGamers — pré-venda e detalhes do conteúdo de aniversário",
+      "url": "https://www.gosugamers.net/entertainment/news/79633-resident-evil-requiem-expansion-echoes-of-spencer-pre-orders-open-anniversary-content-detailed"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:11:00-03:00",
+  "imageSlug": "resident-evil-requiem-echoes-of-spencer-pre-venda-babymetal",
+  "imageAlt": "Arte de divulgação de Resident Evil Requiem: Echoes of Spencer, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "resident-evil-requiem-grace-babymetal",
+      "caption": "Grace com o figurino da BABYMETAL, que reduz dano após cura. Imagem: divulgação/Capcom"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "reincarnated-as-a-sword-3-temporada-anunciada",
+  "title": "Reincarnated as a Sword ganha 3ª temporada logo após o fim da segunda",
+  "subtitle": "Anúncio veio com comercial e arte nova mostrando Fran, o Mestre e uma figura misteriosa de branco; ainda não há data de estreia",
+  "excerpt": "O site oficial de Reincarnated as a Sword anunciou a 3ª temporada do anime assim que a segunda terminou, com comercial de anúncio e ilustração nova. Data de estreia, elenco e equipe ainda não foram revelados.",
+  "paragraphs": [
+    "Fran e o Mestre não vão descansar tão cedo. O site oficial de Reincarnated as a Sword (Tensei Shitara Ken Deshita) anunciou a produção da 3ª temporada do anime logo após a exibição do episódio final da segunda, nesta quarta-feira (23) no Japão. O anúncio veio acompanhado de um comercial curto e de uma ilustração comemorativa.",
+    "Na arte nova, Fran e a espada falante encaram o espectador sob um céu estrelado, ao lado de uma figura misteriosa de branco, de costas, olhando por cima do ombro com um cajado na mão. A produção não revelou quem é a personagem — e a gente não vai estragar a surpresa de quem não leu as light novels de Yuu Tanaka, ilustradas por LLO.",
+    "Por enquanto, é só isso: não há data ou janela de estreia, nem confirmação de elenco e equipe da nova temporada. A segunda temporada teve 12 episódios, exibidos a partir de outubro de 2026 com animação do estúdio C2C e direção de Shinji Ishihira, e o arco Seedrun ocupou a metade final. As duas primeiras temporadas seguem disponíveis no HIDIVE nos Estados Unidos; a plataforma da terceira ainda não foi anunciada.",
+    "O anúncio relâmpago, colado no episódio final, indica que a produção já estava encaminhada antes mesmo de a temporada acabar. Agora é aguardar o primeiro trailer de verdade — e a identidade da figura de branco."
+  ],
+  "tags": [
+    "Reincarnated as a Sword",
+    "anime",
+    "isekai",
+    "3ª temporada"
+  ],
+  "sources": [
+    {
+      "nome": "Anime News Network — anúncio da 3ª temporada",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175"
+    },
+    {
+      "nome": "ACGCH — ilustração e comercial de anúncio",
+      "url": "https://acgch.com/en/news/reincarnated-as-a-sword-season-3-announced-illustration-cm"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:10:00-03:00",
+  "imageSlug": "reincarnated-as-a-sword-3-temporada-anunciada",
+  "imageAlt": "Arte de anúncio da 3ª temporada de Reincarnated as a Sword, com Fran, o Mestre e figura de branco, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8iJoFdDer_Y",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "marvel-brick-x-men-demolidor-compilados-2027",
+  "title": "Marvel anuncia compilados gigantes de X-Men de Claremont e Demolidor de Miller para 2027",
+  "subtitle": "Linha Marvel Brick terá volumes de até 920 páginas por US$ 60, incluindo X-Force de Remender e Justiceiro MAX de Ennis",
+  "excerpt": "A Marvel revelou os próximos volumes da linha Marvel Brick, compilados em brochura de centenas de páginas: Uncanny X-Men de Chris Claremont, Demolidor de Frank Miller, Uncanny X-Force e Punisher MAX, entre julho e agosto de 2027.",
+  "paragraphs": [
+    "A Marvel Comics revelou nesta quarta-feira (23) os próximos volumes da Marvel Brick, sua linha de compilados gigantes em brochura, anunciada na New York Comic Con. São cinco volumes no verão norte-americano de 2027, a US$ 60 cada, num formato comparável aos compêndios de Invincible, da Image, e aos da DC. O primeiro a sair é Amazing Spider-Man: Power and Responsibility; os quatro seguintes foram detalhados agora.",
+    "O carro-chefe é Uncanny X-Men: All-New, All-Different, de Chris Claremont, Len Wein, Dave Cockrum, John Byrne e outros: 920 páginas reunindo Giant-Size X-Men nº 1 (1975), X-Men nº 94 a 138 e X-Men Annual nº 3, com as estreias de Colossus, Tempestade, Emma Frost, Kitty Pryde, o Clube do Inferno e Krakoa. Lançamento em 20 de julho de 2027.",
+    "Na sequência vêm Daredevil: The Assassin Elektra, com a fase clássica de Frank Miller, Roger McKenzie e Klaus Janson (Demolidor nº 158 a 191, 768 páginas, 3 de agosto); Uncanny X-Force: The Apocalypse Solution, de Rick Remender e Jerome Opeña, reunindo a série quase inteira em 864 páginas (17 de agosto); e Punisher Max: Long, Cold Dark, com o retorno de Garth Ennis ao Justiceiro nas edições 1 a 30 da fase MAX, em 728 páginas (31 de agosto).",
+    "Para o colecionador brasileiro, por enquanto é importação: a Marvel não anunciou edição nacional dos Bricks, e não há confirmação de lançamento por aqui. Mas o formato mostra a aposta das editoras americanas em tijolos de leitura completa — fases inteiras num volume só, sem caçar encadernado por encadernado."
+  ],
+  "tags": [
+    "Marvel",
+    "X-Men",
+    "Demolidor",
+    "compilados"
+  ],
+  "sources": [
+    {
+      "nome": "ICv2 — expansão da linha Marvel Brick",
+      "url": "https://icv2.com/articles/news/view/64164/marvel-expands-brick-line-claremonts-x-men-millers-daredevil-more"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:09:00-03:00",
+  "imageSlug": "marvel-brick-x-men-demolidor-compilados-2027",
+  "imageAlt": "Arte de divulgação da linha Marvel Brick, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "marvel-brick-x-men-capa",
+      "caption": "Uncanny X-Men: All-New, All-Different terá 920 páginas. Arte: divulgação/Marvel Comics"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "marvel-brick-demolidor-capa",
+      "caption": "Daredevil: The Assassin Elektra reúne a fase de Frank Miller. Arte: divulgação/Marvel Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "cohere-aleph-alpha-fusao-ia-soberana-concluida",
+  "title": "Cohere e Aleph Alpha concluem fusão e criam gigante transatlântico de IA soberana",
+  "subtitle": "Empresa combinada opera sob a marca Cohere, ancorada no Canadá e na Alemanha, mirando governos e setores regulados",
+  "excerpt": "A canadense Cohere e a alemã Aleph Alpha concluíram a combinação de negócios após as aprovações regulatórias e passam a operar como uma só empresa, sob a marca Cohere, com mais de mil funcionários.",
+  "paragraphs": [
+    "A Cohere, do Canadá, e a Aleph Alpha, da Alemanha, anunciaram nesta quarta-feira (23) a conclusão da combinação de negócios entre as duas, após todas as aprovações regulatórias necessárias. A empresa resultante opera globalmente sob a marca Cohere, ancorada nos dois países, e se apresenta como a primeira companhia de IA soberana transatlântica. Os termos financeiros não foram divulgados.",
+    "A aposta é clara: em vez de brigar só por capacidade bruta de modelo com os laboratórios de fronteira, a nova Cohere vende controle. A plataforma corporativa e a capacidade de implantação segura da Cohere se juntam à pesquisa e à experiência da Aleph Alpha com setor público e indústrias reguladas na Europa, com opções de nuvem pública, nuvem privada, servidores próprios e ambientes totalmente isolados — o que governos, bancos e infraestrutura crítica exigem.",
+    "Na liderança, Aidan Gomez segue como CEO, e dois nomes da Aleph Alpha entram no time executivo: Ilhan Scheer, ex-co-CEO, vira diretor de operações, e o cofundador Samuel Weinbach assume como diretor de pesquisa. A empresa combinada passa de mil funcionários, com sedes em Toronto e Berlim e o escritório de Heidelberg mantido como centro de pesquisa.",
+    "O fechamento encerra um processo iniciado em abril e assinado em setembro, mas a integração de verdade começa agora: duas famílias de modelos e duas culturas de pesquisa precisam virar uma linha de produtos só, sem perder as garantias de soberania que são o argumento de venda. Para quem acompanha a corrida da IA, é o sinal de que controle de dados virou produto — e dos grandes."
+  ],
+  "tags": [
+    "Cohere",
+    "Aleph Alpha",
+    "inteligência artificial",
+    "IA soberana"
+  ],
+  "sources": [
+    {
+      "nome": "Aleph Alpha — anúncio oficial da conclusão da combinação",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+    },
+    {
+      "nome": "Dealroom — fechamento da fusão e liderança",
+      "url": "https://dealroom.co/news/184583-cohere-closes-aleph-alpha-merger-forms-35-7b-sovereign-ai-group/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:08:00-03:00",
+  "imageSlug": "cohere-aleph-alpha-fusao-ia-soberana-concluida",
+  "imageAlt": "Logos da Cohere e da Aleph Alpha conectados sobre vidro fosco, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "cohere-aleph-alpha-lideranca",
+      "caption": "Ilhan Scheer e Samuel Weinbach entram na liderança da Cohere. Imagem: divulgação/Aleph Alpha"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "6b-podcast-fujimoto-kaku-primeiro-episodio",
+  "title": "Autores de Chainsaw Man e Hell's Paradise abrem o 6B PODCAST, novo programa sobre mangá",
+  "subtitle": "Tatsuki Fujimoto e Yuuji Kaku conversam com o editor Shihei Hayashi no episódio de estreia, lançado em 23 de dezembro",
+  "excerpt": "O novo veículo de mangá 6B estreou seu podcast oficial com uma conversa entre Tatsuki Fujimoto (Chainsaw Man), Yuuji Kaku (Hell's Paradise) e o editor Shihei Hayashi. A segunda parte chega por volta de 6 de janeiro.",
+  "paragraphs": [
+    "O 6B, novo veículo de mangá comandado pelo editor Shihei Hayashi — o nome por trás de Chainsaw Man, SPY×FAMILY e Dandadan na Shueisha —, lançou nesta quarta-feira (23) o 6B PODCAST, seu programa oficial de entrevistas com criadores. E a estreia não podia ser mais simbólica: a primeira parte de uma conversa entre Tatsuki Fujimoto, de Chainsaw Man, e Yuuji Kaku, de Hell's Paradise, mediados pelo próprio Hayashi, editor dos dois.",
+    "O episódio, com cerca de 45 minutos em vídeo, passa pelo primeiro encontro dos dois autores, pelo jeito incomum como trabalhavam na época — Kaku foi assistente de Fujimoto em Fire Punch, sua primeira série —, pelas conversas semanais sobre cinema e por temas que todo criador conhece: como verbalizar ideias, o que fazer quando não consegue escrever e o destino dos rascunhos rejeitados. Um dos capítulos se chama, em tradução livre, quanto mais pessoal a história, mais ela chega às pessoas.",
+    "O áudio completo está no Spotify e em outras plataformas, o vídeo no canal oficial do 6B no YouTube — incorporado abaixo — e cortes curtos saem nas contas oficiais do projeto no X e no Instagram. A segunda parte da conversa está prevista para por volta de 6 de janeiro de 2027. Por enquanto, o programa é em japonês, sem legendas em português.",
+    "O 6B em si estreou em 21 de dezembro com 11 séries originais, incluindo uma coletânea de histórias curtas de Kaku, publicadas às segundas, quartas e sextas em aplicativo e site. O podcast entra como a vitrine de bastidores do projeto: em vez de só publicar mangá, Hayashi quer mostrar como os autores pensam. Para fã de Chainsaw Man, é audição obrigatória — nem que seja com o tradutor do lado."
+  ],
+  "tags": [
+    "6B PODCAST",
+    "Chainsaw Man",
+    "Hell's Paradise",
+    "mangá"
+  ],
+  "sources": [
+    {
+      "nome": "ACGCH — lançamento do 6B PODCAST",
+      "url": "https://acgch.com/en/news/6b-podcast-launch-kaku-yuji-fujimoto-tatsuki-hayashi-shihei"
+    },
+    {
+      "nome": "Only Hits — Fujimoto e Kaku no primeiro episódio",
+      "url": "https://onlyhitsradio.net/en/news/chainsaw-mans-fujimoto-hells-paradises-kaku-feature-in-new-6b-podcast"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T08:07:00-03:00",
+  "imageSlug": "6b-podcast-fujimoto-kaku-primeiro-episodio",
+  "imageAlt": "Arte do primeiro episódio do 6B PODCAST com Fujimoto, Kaku e Hayashi, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=BFvtLxE3zBA",
+  "youtubeAfterParagraph": 2
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "origem-natal-papai-noel-sao-nicolau-historia",
+  "title": "Qual a origem do Natal e do Papai Noel? 8 fatos que explicam a festa e o bom velhinho",
+  "subtitle": "Da data que não está na Bíblia ao bispo que virou trenó: o que é registro, o que é lenda e o que foi invenção do século XIX",
+  "excerpt": "O Natal em 25 de dezembro não está na Bíblia, o Papai Noel começou como um bispo na atual Turquia e a roupa vermelha não foi invenção da Coca-Cola. Oito fatos verificados sobre a origem da festa e do bom velhinho.",
+  "paragraphs": [
+    "É véspera de Natal, e vale a pergunta que todo ano volta: de onde vieram a festa e o velhinho de roupa vermelha? A resposta mistura documento, lenda e invenção assumida. Reunimos 8 fatos verificados, separando o que tem registro do que é tradição — com uma imagem de referência para cada um.",
+    "1. A data de 25 de dezembro não está na Bíblia. Os Evangelhos contam o nascimento de Jesus, mas não dizem o dia. O registro mais antigo da celebração em Roma é de 336, anotado num manuscrito de 354. Para a escolha da data há duas explicações que os historiadores ainda debatem: um cálculo de cristãos dos primeiros séculos, que ligavam a concepção a 25 de março e somavam nove meses, e a proximidade com a festa romana do Sol Invicto, celebrada em 25 de dezembro. A Saturnália, outra festa romana de fim de ano com presentes e folga, ia de 17 a 23 de dezembro — nunca caiu no dia 25.",
+    "2. O Papai Noel começou como um bispo de verdade. Nicolau foi bispo de Mira, na região da Lícia, hoje na Turquia, entre o fim do século III e o século IV. Quase nada da vida dele é documentado — os relatos foram escritos séculos depois —, mas a fama de generoso com pobres e crianças atravessou o tempo e fez dele santo padroeiro de crianças e marinheiros, celebrado em 6 de dezembro.",
+    "3. A lenda das três moças plantou a semente do presente secreto. Conta-se que um pai pobre não tinha dinheiro para o dote das três filhas, e Nicolau jogou sacos de moedas de ouro pela janela da casa, à noite, sem se identificar. Nas versões posteriores, o ouro cai dentro de meias secando perto do fogo — e daí viria o costume de pendurar meias e deixar sapatinhos esperando presente. Na lenda antiga, repare, não há chaminé: ela entra na história muito depois.",
+    "4. Sinterklaas virou Santa Claus. Depois da Reforma, a devoção a São Nicolau sumiu de boa parte da Europa protestante, menos na Holanda, onde ele virou Sinterklaas, bispo de mitra e cajado que entrega presentes na noite de 5 para 6 de dezembro. Colonos holandeses levaram o costume para Nova Amsterdã, a atual Nova York, e o nome, na boca dos vizinhos de língua inglesa, virou Santa Claus.",
+    "5. Um poema de 1823 deu trenó, renas e chaminé ao bom velhinho. Publicado sem assinatura num jornal de Troy, no estado de Nova York, em 23 de dezembro de 1823, A Visit from St. Nicholas — hoje conhecido como The Night Before Christmas — apresentou um São Nicolau gorducho e alegre que chega num trenó em miniatura puxado por oito renas nomeadas, desce pela chaminé e enche as meias das crianças. A autoria é atribuída a Clement Clarke Moore, embora a família de Henry Livingston Jr. sempre tenha defendido que o poema era dele.",
+    "6. Thomas Nast desenhou o rosto que conhecemos. A partir de 1863, o cartunista Thomas Nast publicou por mais de duas décadas, na revista Harper's Weekly, o Papai Noel de barba branca e barriga redonda, com oficina de brinquedos, lista de crianças bem-comportadas e endereço no Polo Norte. A ilustração mais famosa, Merry Old Santa Claus, saiu em 1º de janeiro de 1881 e já mostra o personagem praticamente pronto — só que em preto e branco, como a revista era impressa.",
+    "7. A Coca-Cola não inventou a roupa vermelha. No fim do século XIX, cartões de Natal e capas de revista já mostravam o Papai Noel de vermelho, ao lado de versões verdes, azuis e marrons. O que a Coca-Cola fez, a partir de 1931 com o ilustrador Haddon Sundblom, foi padronizar: repetir por mais de três décadas, no mundo todo, o mesmo avô simpático de roupa vermelha e branca, bochechas rosadas e risada fácil, até essa virar a versão oficial. A própria empresa reconhece que o casaco vermelho veio antes dos anúncios dela.",
+    "8. Rudolph e o nome brasileiro são invenções mais recentes do que parecem. A rena do nariz vermelho não está no poema de 1823: foi criada em 1939 por Robert L. May, redator de uma loja de departamentos de Chicago, para um livreto distribuído de graça aos clientes — 2,4 milhões de exemplares só no primeiro ano — e virou canção de sucesso em 1949. Já o nome Papai Noel vem do francês Père Noël, literalmente Pai Natal, influência da cultura francesa no Brasil do começo do século XX; em Portugal, ficou Pai Natal. E a tradição brasileira mais bonita ligada a ele, as cartinhas respondidas pelos Correios, nasceu em 1989, quando funcionários começaram a atender pedidos de crianças por conta própria.",
+    "No fim, a história do Natal e do Papai Noel é uma montagem de séculos: uma data escolhida em Roma, um bispo generoso na Ásia Menor, um costume holandês, um poema americano, um cartunista alemão radicado nos Estados Unidos e uma campanha publicitária global. O trenó pode ser invenção, mas o gesto que deu origem a tudo — dar um presente a alguém, em segredo, pensando no outro — é a parte mais antiga da lenda. Feliz Natal!"
+  ],
+  "tags": [
+    "Natal",
+    "Papai Noel",
+    "São Nicolau",
+    "curiosidades"
+  ],
+  "sources": [
+    {
+      "nome": "Webbusca — origem do Natal, com dados da Encyclopaedia Britannica",
+      "url": "https://www.webbusca.com.br/origem-do-natal"
+    },
+    {
+      "nome": "Fast Art Web — história do Papai Noel, de São Nicolau à roupa vermelha",
+      "url": "https://fastartweb.com/papai-noel/"
+    },
+    {
+      "nome": "Calendarr — a história do Papai Noel",
+      "url": "https://www.calendarr.com/brasil/origem-papai-noel-natal/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T07:55:00-03:00",
+  "imageSlug": "origem-natal-papai-noel-sao-nicolau-historia",
+  "imageAlt": "Merry Old Santa Claus, ilustração de Thomas Nast de 1881, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "origem-natal-25-dezembro",
+      "caption": "As duas explicações para o 25 de dezembro. Imagem: webbusca, com dados da Britannica"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "origem-natal-sao-nicolau-icone",
+      "caption": "São Nicolau em ícone do século XIII. Domínio público, via Wikimedia Commons"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "origem-natal-sao-nicolau-dote",
+      "caption": "São Nicolau, o bispo dos presentes dados em segredo. Imagem: reprodução/Calendarr"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "origem-natal-sinterklaas-1850",
+      "caption": "Sinterklaas em ilustração de 1850. Domínio público, via Wikimedia Commons"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "origem-natal-santeclaus-1821",
+      "caption": "O trenó com rena já aparecia em 1821. Domínio público, via Wikimedia Commons"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "origem-natal-nast-1881",
+      "caption": "Santa Claus in Camp, de Thomas Nast, Harper's Weekly, 1863. Domínio público"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "origem-natal-coca-cola-1931",
+      "caption": "O Papai Noel de Sundblom para a Coca-Cola, 1931. Reprodução/Calendarr"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "origem-natal-evolucao-papai-noel",
+      "caption": "De São Nicolau ao Papai Noel, nas datas com registro. Imagem: webbusca"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "judgment-day-primeiras-imagens-prime-video-12-marco-2027",
   "title": "Judgment Day: primeiras imagens mostram Will Ferrell de juiz de TV e Zac Efron em busca de vingança",
   "subtitle": "Comédia de Nicholas Stoller estreia no Prime Video em 12 de março de 2027, com Priyanka Chopra-Jonas, Regina Hall e Michael Peña no elenco",

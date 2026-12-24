@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-persona-4-revival",
+  "slug": "persona-4-revival",
+  "title": "Persona 4 Revival",
+  "excerpt": "Remake completo de Persona 4 Golden, de volta a Inaba com a equipe de investigação.",
+  "imageUrl": "/api/capas/persona-4-revival-trailer-figurinos-2-milhoes-wishlists?v=20261224",
+  "date": "2027-02-18T12:00:00-03:00",
+  "type": "Jogo",
+  "platform": "PS5, Xbox Series e PC",
+  "category": "Games",
+  "articleSlug": "persona-4-revival-trailer-figurinos-2-milhoes-wishlists"
+},
+{
+  "id": "launch-resident-evil-echoes",
+  "slug": "resident-evil-requiem-echoes-of-spencer",
+  "title": "Resident Evil Requiem: Echoes of Spencer",
+  "excerpt": "História adicional com K9 em Raccoon City, fechando os 30 anos da franquia.",
+  "imageUrl": "/api/capas/resident-evil-requiem-echoes-of-spencer-pre-venda-babymetal?v=20261224",
+  "date": "2027-03-19T12:00:00-03:00",
+  "type": "Expansão",
+  "platform": "PS5, Xbox Series, Switch 2 e PC",
+  "category": "Games",
+  "articleSlug": "resident-evil-requiem-echoes-of-spencer-pre-venda-babymetal"
+},
+{
   "id": "launch-judgment-day",
   "slug": "judgment-day",
   "title": "Judgment Day",
