@@ -2,6 +2,18 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "cinco-julias-estreia-cinemas-jade-picon-vespera-natal": "capas6",
+  "streaming-cancela-series-silencio-citadel-sugar-materia-escura": "capas6",
+  "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam": "capas6",
+  "raiden-fighters-remix-gameplay-steam": "capas6",
+  "marvel-winter-break-special-2026-previa-hoquei-vingadores-x-men": "capas6",
+  "marvel-winter-break-previa-pagina-festa": "capas6",
+  "marvel-winter-break-previa-convite": "capas6",
+  "mappa-works-2026-video-13-producoes-jujutsu-chainsaw": "capas6",
+  "mappa-chainsaw-man-assassins-teaser": "capas6",
+  "tudo-menos-fantasmas-trailer-recorde-45-milhoes-focus": "capas6",
+  "trump-sancionar-lei-chips-ia-china-nvidia": "capas6",
+  "95-independentes-construiram-podcasting-lista": "capas6",
   "007-first-light-sequencia-confirmada-patrick-gibson": "capas5",
   "6b-podcast-fujimoto-kaku-primeiro-episodio": "capas6",
   "a-terra-do-meu-pai-mubi-25-dezembro-trailer": "capas5",

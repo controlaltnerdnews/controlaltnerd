@@ -9,6 +9,54 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-cinco-julias",
+  "slug": "cinco-julias",
+  "title": "Cinco Júlias",
+  "excerpt": "Comédia dramática de Matheus Souza com Jade Picon e outras quatro Júlias, após um vazamento massivo de mensagens.",
+  "imageUrl": "/api/capas6/cinco-julias-estreia-cinemas-jade-picon-vespera-natal",
+  "date": "2026-12-24T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas",
+  "category": "Filmes",
+  "articleSlug": "cinco-julias-estreia-cinemas-jade-picon-vespera-natal"
+},
+{
+  "id": "launch-marvel-winter-break-2026",
+  "slug": "marvel-winter-break-special-2026",
+  "title": "Marvel Winter Break Special 2026 nº 1",
+  "excerpt": "Especial de Ano-Novo da Marvel com festa de reconciliação dos heróis e hóquei Vingadores x X-Men.",
+  "imageUrl": "/api/capas6/marvel-winter-break-special-2026-previa-hoquei-vingadores-x-men",
+  "date": "2026-12-30T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "marvel-winter-break-special-2026-previa-hoquei-vingadores-x-men"
+},
+{
+  "id": "launch-raiden-fighters-remix-steam",
+  "slug": "raiden-fighters-remix-collection",
+  "title": "Raiden Fighters Remix Collection",
+  "excerpt": "Trilogia Fighters da série Raiden chega ao Steam, com escolha entre 54 e 60 FPS e placares online.",
+  "imageUrl": "/api/capas6/raiden-i-ii-dx-collection-anunciada-fighters-remix-steam",
+  "date": "2026-12-24T12:00:00-03:00",
+  "type": "Jogo",
+  "platform": "PC (Steam)",
+  "category": "Games",
+  "articleSlug": "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam"
+},
+{
+  "id": "launch-raiden-i-ii-dx",
+  "slug": "raiden-i-ii-dx-collection",
+  "title": "Raiden I-II-DX Collection",
+  "excerpt": "Compilação com nove versões dos três primeiros Raiden dos fliperamas; plataformas e data a confirmar.",
+  "imageUrl": "/api/capas6/raiden-i-ii-dx-collection-anunciada-fighters-remix-steam",
+  "datePrecision": "unknown",
+  "type": "Jogo",
+  "platform": "A confirmar",
+  "category": "Games",
+  "articleSlug": "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam"
+},
+{
   "id": "launch-persona-4-revival",
   "slug": "persona-4-revival",
   "title": "Persona 4 Revival",

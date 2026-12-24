@@ -87,6 +87,290 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "cinco-julias-estreia-cinemas-jade-picon-vespera-natal",
+  "title": "Cinco Júlias estreia hoje nos cinemas e marca a estreia de Jade Picon na tela grande",
+  "subtitle": "Comédia dramática de Matheus Souza parte de um vazamento massivo de mensagens privadas e reúne cinco protagonistas com o mesmo nome",
+  "excerpt": "Cinco Júlias entrou em cartaz nesta quinta (24), véspera de Natal, com Jade Picon, Ananda, Ayomi Domenica, Sanny Feijó e Valentina Daniel. A história nasceu no teatro em 2016 e virou livro em 2019 antes de chegar ao cinema.",
+  "paragraphs": [
+    "A véspera de Natal ganhou uma estreia brasileira de peso jovem: Cinco Júlias entrou em cartaz nos cinemas do país nesta quinta-feira (24), com distribuição da Elo Studios e produção da Spray Filmes. O longa marca a estreia de Jade Picon como protagonista de cinema, dividindo a tela com Ananda, Ayomi Domenica, Sanny Feijó e Valentina Daniel — as cinco Júlias do título. Veja o trailer oficial abaixo.",
+    "A premissa parte de um pesadelo bem contemporâneo: de madrugada, sem aviso, todas as mensagens privadas já trocadas por e-mail e redes sociais vazam publicamente na internet. No meio do colapso digital, cinco jovens de realidades muito diferentes, todas chamadas Júlia, se cruzam numa noite chuvosa no Rio de Janeiro e precisam lidar com segredos expostos, amizade e a própria imagem nas redes.",
+    "Quem assina direção e roteiro é Matheus Souza, que conhece a história de longa data: Cinco Júlias nasceu como peça de teatro em 2016 e depois virou romance juvenil, publicado em 2019 pela Editora Seguinte, selo jovem do Grupo Companhia das Letras. O elenco ainda traz Nicolas Ahnert, Victor Lamoglia e Gabriel Maximo, numa comédia dramática de cerca de 104 minutos e classificação indicativa de 16 anos.",
+    "Estrear em 24 de dezembro foge do calendário tradicional e pede atenção prática: em véspera de Natal, muitas salas funcionam em horário reduzido e nem toda rede começa a exibir o filme exatamente nesta quinta. Ainda não há data anunciada para o streaming, então quem quiser ver a estreia de Jade Picon no cinema precisa ir à tela grande — e conferir a sessão da sua cidade antes de sair de casa. E aí: suas mensagens sobreviveriam a um vazamento desses? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Cinco Júlias",
+    "Jade Picon",
+    "cinema brasileiro",
+    "Matheus Souza"
+  ],
+  "sources": [
+    {
+      "nome": "Portal Trend — estreia de Cinco Júlias na véspera de Natal",
+      "url": "https://portaltrend.com.br/cinco-julias-jade-picon-matheus-souza-estreia-cinemas-vespera-natal-elo-studios/"
+    },
+    {
+      "nome": "Tracklist — Cinco Júlias chega aos cinemas",
+      "url": "https://tracklist.com.br/cinco-julias-estreia-nos-cinemas-saiba-mais-sobre-o-filme/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:14:00-03:00",
+  "imageSlug": "cinco-julias-estreia-cinemas-jade-picon-vespera-natal",
+  "imageAlt": "As cinco protagonistas de Cinco Júlias juntas em imagem de divulgação, inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=K2aReKrrT0c",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "series",
+  "slug": "streaming-cancela-series-silencio-citadel-sugar-materia-escura",
+  "title": "Canceladas em silêncio: Citadel, Sugar, Matéria Escura e Com Carinho, Kitty não voltam",
+  "subtitle": "Levantamento do Deadline revela pelo menos dez séries encerradas sem anúncio oficial das plataformas — duas delas com Alice Braga",
+  "excerpt": "Um levantamento publicado nesta quinta (24) pelo Deadline mostra que Netflix, Apple TV, Prime Video e outras plataformas encerraram pelo menos dez séries de 2026 sem comunicar o público. Na lista estão Citadel, Sugar, Matéria Escura e Com Carinho, Kitty.",
+  "paragraphs": [
+    "Se você estava esperando a próxima temporada de alguma série querida, prepare-se: ela pode já ter sido cancelada sem ninguém avisar. Um levantamento publicado nesta quinta-feira (24) pelo Deadline revelou que pelo menos dez produções que lançaram episódios inéditos em 2026 não terão novas temporadas — e as plataformas simplesmente não anunciaram o fim. Algumas terminaram com pontas abertas que nunca serão resolvidas.",
+    "A Apple TV lidera a lista: Sugar, drama policial com Colin Farrell, não terá 3ª temporada; Matéria Escura, ficção científica com Joel Edgerton, Jennifer Connelly e a brasileira Alice Braga, acabou após duas temporadas; Star City, derivada de For All Mankind, para na primeira; e Brothers, comédia que reunia Matthew McConaughey e Woody Harrelson, também foi abandonada após um ano. Na Netflix, Com Carinho, Kitty não ganha 4ª temporada — um filme de encerramento chegou a ser considerado, mas não avançou — e Homem em Chamas, com Yahya Abdul-Mateen II e Alice Braga, foi cancelada mesmo após cinco semanas no Top 10 mundial da plataforma. Ou seja: duas séries internacionais com Alice Braga foram encerradas em silêncio.",
+    "O caso mais caro é Citadel: o Prime Video desistiu da série de espionagem dos irmãos Russo, com Richard Madden e Priyanka Chopra Jonas, após duas temporadas. Era uma das maiores apostas financeiras da Amazon na TV, atrás apenas de Os Anéis de Poder, e as versões italiana e indiana já haviam sido encerradas antes. A 2ª temporada ainda contou com o brasileiro Gabriel Leone. Completam o levantamento Uma Esposa em Miniatura, com Elizabeth Banks e Matthew Macfadyen, The Beauty: Lindos de Morrer, de Ryan Murphy, e Mil Golpes, de Steven Knight.",
+    "Por que tanto silêncio? Diferente da TV aberta americana, que decide renovações e cancelamentos entre maio e junho, o streaming decide o ano todo, sem calendário fixo — e às vezes só deixa o contrato dos atores expirar. Sem comunicado, a plataforma evita expor o fracasso de produções com estrelas e produtores de prestígio. Para o público, sobra a espera infinita por uma temporada que nunca vem. Qual dessas você ainda esperava? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Netflix",
+    "Apple TV",
+    "Prime Video",
+    "cancelamentos",
+    "Alice Braga"
+  ],
+  "sources": [
+    {
+      "nome": "Pipoca Moderna — levantamento do Deadline sobre cancelamentos silenciosos",
+      "url": "https://pipocamoderna.com.br/2026/12/streaming-series-canceladas-silencio-2026/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:13:00-03:00",
+  "imageSlug": "streaming-cancela-series-silencio-citadel-sugar-materia-escura",
+  "imageAlt": "Joel Edgerton e Jennifer Connelly cercados por uma multidão em Matéria Escura, imagem inteira sem corte"
+},
+{
+  "categorySlug": "games",
+  "slug": "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam",
+  "title": "Raiden I-II-DX Collection é anunciada com nove versões dos clássicos — e Fighters Remix chegou ao Steam",
+  "subtitle": "MOSS e H2 Interactive celebram os 36 anos da série de navinha com coleção da trilogia original e lançamento no PC no mesmo dia",
+  "excerpt": "A MOSS anunciou nesta quinta (24) Raiden I-II-DX Collection, compilação com nove versões dos três primeiros jogos da série. No mesmo dia, Raiden Fighters Remix Collection chegou ao Steam.",
+  "paragraphs": [
+    "O Natal dos fãs de shoot 'em up chegou mais cedo: a MOSS e a H2 Interactive anunciaram nesta quinta-feira (24) Raiden I-II-DX Collection (título provisório), compilação que reúne a trilogia que fundou a série nos fliperamas — Raiden (1990), Raiden II (1993) e Raiden DX (1994), da Seibu Kaihatsu. Ainda não há plataformas, preço nem data de lançamento anunciados.",
+    "O diferencial é a completude: são nove versões no total, somando as edições japonesa e americana dos três jogos, as revisões NEW de Raiden II e Raiden DX — lançadas só no exterior na época — e ainda a versão coreana de Raiden DX. Para quem coleciona variações de arcade, é o pacote definitivo da fase clássica da série, que completou 36 anos em 2026.",
+    "E não foi só anúncio: no mesmo dia, Raiden Fighters Remix Collection chegou ao Steam, reunindo Raiden Fighters, Raiden Fighters 2 e Raiden Fighters JET, também vendidos separadamente. A versão de PC traz escolha entre 54 e 60 FPS — corrigindo a queixa do lançamento nos consoles, que rodava rápido demais em relação ao hardware original —, placares online, modo de treino e 30 faixas remixadas. Veja uma imagem do jogo abaixo.",
+    "Com a trilogia Fighters disponível agora no PC e a trilogia original a caminho, as duas metades da história de Raiden voltam a circular juntas. Resta saber em quais plataformas a nova coleção vai pousar — e se o preço vai acompanhar o capricho das nove versões. Você é do time navinha clássica? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Raiden",
+    "MOSS",
+    "Steam",
+    "shoot 'em up",
+    "retrô"
+  ],
+  "sources": [
+    {
+      "nome": "Comunicado da H2 Interactive e da MOSS — anúncio e lançamento no Steam",
+      "url": "https://pressreleasefeed.org/releases/raiden-fighters-remix-collection-a399b1e5"
+    },
+    {
+      "nome": "Retrolike — Raiden Fighters Remix Collection no Steam",
+      "url": "https://retrolike.net/2026/12/24/raiden-fighters-remix-collection-launches-on-steam/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:12:00-03:00",
+  "imageSlug": "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam",
+  "imageAlt": "Gameplay vertical de Raiden Fighters Remix Collection no Steam, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "raiden-fighters-remix-gameplay-steam",
+      "caption": "Raiden Fighters Remix Collection já está no Steam, com os três jogos da linha Fighters. Imagem: divulgação/MOSS e H2 Interactive via Steam"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "marvel-winter-break-special-2026-previa-hoquei-vingadores-x-men",
+  "title": "Prévia: Marvel Winter Break Special tem festa de Ano-Novo com 44 minutos extras e hóquei Vingadores x X-Men",
+  "subtitle": "Especial de 40 páginas sai em 30 de dezembro com Ryan North, festa de reconciliação dos heróis e partida de hóquei coescrita por uma jogadora profissional",
+  "excerpt": "O ComicBook divulgou nesta quinta (24) a prévia exclusiva de Marvel Winter Break Special 2026 nº 1, que chega às lojas em 30 de dezembro. Tony Stark e Reed Richards bagunçam a órbita da Terra e os heróis ganham 44 minutos extras de Ano-Novo.",
+  "paragraphs": [
+    "A Marvel vai fechar 2026 em clima de festa — literalmente. Nesta quinta-feira (24), o ComicBook divulgou a prévia exclusiva de Marvel Winter Break Special 2026 nº 1, especial de 40 páginas que chega às lojas americanas em 30 de dezembro, com quatro histórias: duas principais e duas curtas, reunindo os heróis para celebrar, fazer as pazes e, claro, competir.",
+    "A história de abertura, Infinity Ball, de Ryan North e Rachael Stott, parte de uma trapalhada cósmica: Tony Stark e Reed Richards alteram sem querer a órbita da Terra e estendem o ano em 44 minutos. Em vez de esconder o erro, eles dedicam o tempo extra da festa de Ano-Novo a um ritual de perdão, desafiando cada herói a deixar as mágoas para trás antes da virada. Veja uma página da prévia abaixo.",
+    "A segunda história principal, Spider-Man on Ice, de Stephanie Phillips e Jamie Jones, coloca Vingadores contra X-Men numa partida de hóquei no gelo — com um reforço de peso nos bastidores: a jogadora profissional Carly “CJ” Jackson coescreve a trama para garantir que o jogo seja fiel ao esporte de verdade. Completam a edição Hope You Survive the Ice-Perience, de Christina Strain e Pete Woods, e Wilbur Has His Day, de David Harper e Javier Pulido, protagonizada pelo esquecido Homem-Perna-de-Pau.",
+    "Depois do sucesso do especial de inverno do ano passado, a Marvel transforma a virada do ano num ritual de reconciliação — com direito a capa principal de David Nakayama e variantes de Russell Dauterman e Nick Bradshaw. Marvel Winter Break Special 2026 nº 1 sai em 30 de dezembro nos Estados Unidos. Quem você escalaria para o time de hóquei dos Vingadores? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Marvel Comics",
+    "Vingadores",
+    "X-Men",
+    "Ryan North",
+    "Winter Break"
+  ],
+  "sources": [
+    {
+      "nome": "ComicBook — prévia exclusiva do Marvel Winter Break Special 2026",
+      "url": "https://comicbook.com/comics/news/marvel-welcomes-the-new-year-with-a-special-celebration-of-everything-its-heroes-stand-for-exclusive/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:11:00-03:00",
+  "imageSlug": "marvel-winter-break-special-2026-previa-hoquei-vingadores-x-men",
+  "imageAlt": "Capa completa de Marvel Winter Break Special 2026 nº 1, inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "marvel-winter-break-previa-pagina-festa",
+      "caption": "Página da prévia de Infinity Ball, de Ryan North e Rachael Stott. Imagem: divulgação/Marvel Comics via ComicBook"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "marvel-winter-break-previa-convite",
+      "caption": "O convite para o Infinity Ball na prévia do especial. Imagem: divulgação/Marvel Comics via ComicBook"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "mappa-works-2026-video-13-producoes-jujutsu-chainsaw",
+  "title": "MAPPA WORKS 2026: o estúdio de Jujutsu Kaisen resume o ano em 1 minuto e 45 segundos",
+  "subtitle": "Vídeo oficial reúne 13 produções, de Jujutsu Kaisen e Chainsaw Man a comerciais, e já passou de 500 mil visualizações",
+  "excerpt": "A MAPPA soltou nesta quinta (24) o MAPPA WORKS 2026, vídeo de 1min45 com 13 produções do estúdio — incluindo Jujutsu Kaisen, Hell's Paradise, Dorohedoro, Ranma 1/2 e o jogo de Chainsaw Man.",
+  "paragraphs": [
+    "Poucos estúdios conseguem fazer uma volta da vitória no meio da corrida, mas a MAPPA fez: nesta quinta-feira (24), o estúdio soltou o MAPPA WORKS 2026, vídeo oficial de 1 minuto e 45 segundos que resume o ano em 13 produções, com direção de Motoi Okuno e tema N3L, do grupo OddRe:. Assista ao vídeo oficial abaixo.",
+    "A lista mostra o tamanho da operação: as temporadas de Jujutsu Kaisen, Hell's Paradise, Dorohedoro e Ranma 1/2 representam o lado das séries; a abertura do jogo de celular de Chainsaw Man e trabalhos para Honkai: Star Rail cobrem o lado dos games; e ainda cabem um trailer de Jujutsu Kaisen Modulo, clipe musical e até comerciais. O próprio estúdio avisa que algumas obras ficaram de fora — ou seja, as 13 são só a seleção dos destaques, como na edição de 2025, que reuniu 15 produções.",
+    "O vídeo também funciona como trailer do futuro: em 2027 a MAPPA já tem Chainsaw Man Assassins no verão japonês, a 4ª temporada de Jujutsu Kaisen em outubro e a 2ª temporada de Oblivion Battery em abril, entre outros projetos. Veja abaixo uma imagem de Chainsaw Man Assassins, um dos próximos lançamentos do estúdio.",
+    "O MAPPA WORKS 2026 é gratuito no canal oficial do estúdio no YouTube e já passava de 531 mil visualizações nas primeiras 16 horas — sinal de como o público acompanha a MAPPA em si, e não só cada série isolada. Qual produção do estúdio foi a sua favorita de 2026? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "MAPPA",
+    "Jujutsu Kaisen",
+    "Chainsaw Man",
+    "anime"
+  ],
+  "sources": [
+    {
+      "nome": "Anime Newswire — MAPPA WORKS 2026",
+      "url": "https://animenewswire.com/news/mappa-works-2026-is-a-victory-lap-in-video-form/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:10:00-03:00",
+  "imageSlug": "mappa-works-2026-video-13-producoes-jujutsu-chainsaw",
+  "imageAlt": "Logo do MAPPA WORKS 2026 no thumbnail do vídeo oficial, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=56gyyj9tOZY",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "mappa-chainsaw-man-assassins-teaser",
+      "caption": "Chainsaw Man Assassins, um dos próximos projetos da MAPPA. Imagem: divulgação/MAPPA via Anime Newswire"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "tudo-menos-fantasmas-trailer-recorde-45-milhoes-focus",
+  "title": "Tudo Menos Fantasmas bate recorde: trailer passa de 45 milhões de views em 24 horas",
+  "subtitle": "Prévia do novo terror de Curry Barker teve a maior estreia de trailer da história da Focus Features — e esconde um QR code interativo",
+  "excerpt": "A Focus Features anunciou nesta quinta (24) que o trailer de Tudo Menos Fantasmas superou 45 milhões de visualizações em 24 horas, recorde do estúdio. O filme estreia no Brasil em 6 de maio de 2027.",
+  "paragraphs": [
+    "Um dia depois de sair, o trailer de Tudo Menos Fantasmas já entrou para a história do estúdio: a Focus Features anunciou nesta quinta-feira (24) que a prévia superou 45 milhões de visualizações nas primeiras 24 horas, a maior estreia de trailer da história da distribuidora, segundo o Deadline. Relembre o trailer oficial dublado abaixo.",
+    "O número confirma o fenômeno Curry Barker: o diretor de Obsessão, que custou cerca de US$ 750 mil e arrecadou mais de US$ 519 milhões pelo mundo, volta com uma comédia de terror sobre aspirantes a caçadores de fantasmas que lucram com golpes sobrenaturais — até encararem uma ameaça de verdade. Barker dirige, coescreve com Cooper Tomlinson e estrela ao lado dele, com David Harbour, Aaron Paul, Bryce Dallas Howard, Violet McGraw e Matthew Lillard no elenco.",
+    "A campanha ainda esconde um easter egg interativo: o cartão de visitas dos Polterguys, a equipe picareta do filme, traz um QR code que leva a um site promocional com telefone ativo. Ao ligar, o fã ouve um de quatro recados de voz gravados por Barker e Tomlinson como os personagens; por mensagem de texto, dá para conversar com os Polterguys e até solicitar uma investigação paranormal fictícia.",
+    "Tudo Menos Fantasmas estreia nos cinemas do Brasil em 6 de maio de 2027, um dia antes dos Estados Unidos, reunindo Focus Features, Blumhouse Atomic, Spooky Pictures e Divide/Conquer — a mesma turma de Obsessão. Com um recorde desses só no trailer, a expectativa é que Barker repita o feito. Você ligaria para os Polterguys? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "Tudo Menos Fantasmas",
+    "Curry Barker",
+    "Focus Features",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "O Vício — trailer bate recorde da Focus Features",
+      "url": "https://ovicio.com.br/tudo-menos-fantasmas-trailer-bate-recorde/"
+    },
+    {
+      "nome": "Deadline — recorde do trailer, via O Vício",
+      "url": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:09:00-03:00",
+  "imageSlug": "tudo-menos-fantasmas-trailer-recorde-45-milhoes-focus",
+  "imageAlt": "Curry Barker e Cooper Tomlinson em sessão com velas em Tudo Menos Fantasmas, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=k00rQR-uvRw",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "trump-sancionar-lei-chips-ia-china-nvidia",
+  "title": "Trump diz que vai sancionar lei que aperta o cerco aos chips de IA da China — e Pequim promete retaliar",
+  "subtitle": "Legislação aprovada por unanimidade no Congresso amplia controles de exportação e exige rastreamento dos chips; China ameaça contramedidas",
+  "excerpt": "Donald Trump afirmou nesta quinta (24) que sancionará a lei que endurece as restrições ao acesso da China a chips avançados de IA dos EUA. Pequim respondeu prometendo contramedidas resolutas, segundo a Reuters.",
+  "paragraphs": [
+    "A guerra dos chips de inteligência artificial ganhou um novo capítulo nesta quinta-feira (24): o presidente dos Estados Unidos, Donald Trump, afirmou que sancionará a legislação que endurece as restrições ao acesso da China a chips avançados de IA americanos. “Acho que é um projeto de lei que pode causar muitos problemas, mas vou sancioná-lo”, disse Trump à NBC News, segundo a Reuters. A Casa Branca ainda não informou quando a assinatura acontece.",
+    "O projeto foi aprovado por unanimidade nas duas casas do Congresso, num raro consenso bipartidário, após parlamentares criticarem a forma como o governo lidou com as vendas de chips da Nvidia para a China. A lei amplia os poderes do Congresso sobre exportações de chips avançados, exige que as empresas rastreiem seus produtos para evitar contrabando e aperta as regras para aliados como Japão e Países Baixos, sedes de grandes fornecedores de equipamentos de fabricação de semicondutores.",
+    "A China reagiu com dureza: a embaixada chinesa em Washington pediu que os EUA parem de politizar e transformar em arma as questões comerciais e tecnológicas e avisou que, caso contrário, Pequim responderá com contramedidas resolutas. Na quarta-feira (23), a Reuters já havia noticiado que o governo chinês avalia novas restrições amplas à exportação de terras raras — incluindo uma possível proibição total — se a lei entrar em vigor, o que atingiria produtos de toda a economia americana.",
+    "O anúncio veio logo depois de EUA e China estenderem por seis meses a trégua comercial, mas o acordo tem foco restrito e não cobre controles de exportação — ou seja, a disputa pelos chips segue em paralelo. Para empresas como Nvidia, AMD, Broadcom e ASML, o cerco pode custar vendas no exterior e empurrar ainda mais a construção de data centers dentro dos EUA. Quem sai ganhando nessa guerra tecnológica? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "chips de IA",
+    "Nvidia",
+    "China",
+    "Estados Unidos",
+    "semicondutores"
+  ],
+  "sources": [
+    {
+      "nome": "Reuters — Trump vai sancionar lei que restringe chips de IA para a China",
+      "url": "https://www.reuters.com/pt/economia/RN2LXA5SXZIT7FWXPC2MJDFXQE-2026-12-24/"
+    },
+    {
+      "nome": "Reuters — EUA e China estendem trégua comercial por seis meses",
+      "url": "https://www.reuters.com/pt/economia/E3G47XTV3RPYXL6Q7RWGVCVOQY-2026-12-24/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:08:00-03:00",
+  "imageSlug": "trump-sancionar-lei-chips-ia-china-nvidia",
+  "imageAlt": "Chip da arquitetura Blackwell da Nvidia em imagem oficial de divulgação, inteira sem corte"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "95-independentes-construiram-podcasting-lista",
+  "title": "Os 95 independentes que construíram o podcasting ganham lista própria",
+  "subtitle": "Em vez das listas de poderosos da indústria, Harry Duran homenageia quem inventou, criou as ferramentas e nunca parou de gravar",
+  "excerpt": "O Podnews destacou nesta quinta (24) a lista de Harry Duran com os 95 independentes que construíram o podcasting — de quem inventou a mídia a quem gravou no quarto e nunca parou.",
+  "paragraphs": [
+    "Todo fim de ano surgem listas das pessoas mais poderosas do podcasting. Nesta quinta-feira (24), o Podnews destacou uma proposta diferente: Harry Duran publicou a lista dos 95 independentes que construíram o podcasting, homenageando quem fez a mídia existir antes de ela virar indústria.",
+    "Nas palavras do próprio Duran, alguns deles inventaram a coisa, outros construíram as ferramentas, outros simplesmente apertaram o gravar num quarto sobrando e nunca pararam — e alguns passaram anos garantindo que o pequeno produtor continuasse tendo um lugar à mesa. É um contraponto direto às listas corporativas, focadas em audiência, receita e poder de negociação.",
+    "A publicação chega num momento em que o podcasting está cada vez mais profissionalizado e concentrado em grandes redes e plataformas. Valorizar os independentes é lembrar que a mídia nasceu descentralizada: qualquer pessoa com um microfone e um feed RSS podia publicar para o mundo, sem pedir licença a ninguém.",
+    "Para quem produz podcast independente — como a gente aqui do Ctrl+Alt+Nerd —, a lista funciona como um mapa de referências e um lembrete de por que esse formato continua tão vivo depois de mais de duas décadas. Quem você colocaria numa lista brasileira dos independentes que construíram o podcasting por aqui? Deixa nos comentários da matéria."
+  ],
+  "tags": [
+    "podcasting",
+    "independentes",
+    "Podnews",
+    "Harry Duran"
+  ],
+  "sources": [
+    {
+      "nome": "Podnews — os 95 independentes que construíram o podcasting",
+      "url": "https://podnews.net/update/95-independents-podcasting"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-24T20:07:00-03:00",
+  "imageSlug": "95-independentes-construiram-podcasting-lista",
+  "imageAlt": "Colagem com retratos ilustrados dos 95 independentes do podcasting, imagem inteira sem corte"
+},
+{
+  "categorySlug": "filmes",
   "slug": "jumanji-mundo-real-primeiras-criticas-rotten-tomatoes",
   "title": "Jumanji: Mundo Real divide a crítica e estreia no Brasil só em 7 de janeiro",
   "subtitle": "Primeiras avaliações apontam a recepção mais fraca da trilogia moderna, com elogios ao quarteto e queixas de repetição",
