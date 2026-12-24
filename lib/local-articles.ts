@@ -9277,7 +9277,9 @@ function escapeHtml(text: string): string {
 export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const category = CATEGORIES.find((c) => c.slug === seed.categorySlug) ?? CATEGORIES[0];
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
-  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  // ?v= fura o cache de quem viu a capa quebrada no PC em 2026-12-24;
+  // a rota da capa ignora a query e serve o JPEG direto.
+  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=20261224b`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
   const coverKey = image?.imageUrl.replace(/^\/api\/capas[0-9]*\//, "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
