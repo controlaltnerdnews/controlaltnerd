@@ -26,85 +26,163 @@ export type Quiz = {
 };
 
 export const CURRENT_QUIZ: Quiz = {
-  id: "qual-casa-de-hogwarts-e-a-sua-20261221",
-  title: "Qual casa de Hogwarts é a sua?",
-  imageSlug: "quiz-chapeu-seletor",
-  imageAlt: "O Chapéu Seletor durante a cerimônia de seleção em Hogwarts",
-  imageCredit: "Imagem: Warner Bros. Pictures / divulgação",
+  id: "qual-personagem-classico-natal-geek-20261224",
+  title: "Qual personagem clássico de Natal geek você é?",
+  imageSlug: "classicos-geek-natal-para-rever",
+  imageAlt: "Cartaz de O Grinch, com o personagem sobre a cidade de Quemlândia",
+  imageCredit: "Imagem: cartaz de divulgação/Universal Pictures",
   intro:
-    "O Chapéu Seletor já está na sua cabeça! Responda 5 perguntas e descubra se o seu lugar é Grifinória, Sonserina, Corvinal ou Lufa-Lufa. Quiz novo a cada 3 dias!",
+    "É véspera de Natal! Responda 5 perguntas e descubra se você é o rabugento Grinch, o estrategista Kevin, o excêntrico Jack Skellington ou o animadíssimo Buddy. Quiz novo a cada 3 dias!",
   questions: [
     {
-      question: "Primeiro dia em Hogwarts. O que você faz primeiro?",
+      question: "A decoração de Natal começou a aparecer na rua. Você...",
       options: [
-        { label: "Exploro o castelo — escada que se mexe não me assusta", resultId: "grifinoria" },
-        { label: "Observo quem são as pessoas influentes do meu ano", resultId: "sonserina" },
-        { label: "Procuro a biblioteca e já pego três livros emprestados", resultId: "corvinal" },
-        { label: "Ajudo quem está perdido a achar o Salão Principal", resultId: "lufa-lufa" },
+        { label: "Reviro os olhos pra tanta luzinha — mas no fundo eu reparo em todas", resultId: "grinch" },
+        { label: "Confiro se está tudo sob controle em casa: ninguém me pega desprevenido", resultId: "kevin" },
+        { label: "Fico fascinado e já imagino misturar tudo com um toque de Halloween", resultId: "jack" },
+        { label: "Entro em modo festa total: gorro na cabeça e abraço em todo mundo", resultId: "buddy" },
       ],
     },
     {
-      question: "Escolha uma matéria para virar a sua favorita:",
+      question: "Na ceia de Natal, o seu papel na família é...",
       options: [
-        { label: "Poções: precisão, estratégia e um toque de ambição", resultId: "sonserina" },
-        { label: "Feitiços: quero entender como cada magia funciona", resultId: "corvinal" },
-        { label: "Herbologia: cuidar das plantas e de quem está por perto", resultId: "lufa-lufa" },
-        { label: "Defesa Contra as Artes das Trevas: ação de verdade", resultId: "grifinoria" },
+        { label: "O estrategista que garante o melhor lugar e o último pedaço de sobremesa", resultId: "kevin" },
+        { label: "O animador oficial, que puxa o coro e não deixa ninguém quieto", resultId: "buddy" },
+        { label: "O que inventa uma tradição nova, meio estranha, pra todo mundo testar", resultId: "jack" },
+        { label: "O rabugento que reclama da barulheira, mas fica até o fim da festa", resultId: "grinch" },
       ],
     },
     {
-      question: "Seu grupo está em apuros numa prova difícil. Você...",
+      question: "Escolha o presente perfeito pra você:",
       options: [
-        { label: "Estudo com todo mundo até a última página virar", resultId: "lufa-lufa" },
-        { label: "Encaro a prova de frente e puxo o grupo junto", resultId: "grifinoria" },
-        { label: "Bolo um plano esperto pra gente sair na frente", resultId: "sonserina" },
-        { label: "Reviso a teoria e acho a resposta que ninguém viu", resultId: "corvinal" },
+        { label: "Algo feito à mão, com um toque sombrio e muito carinho", resultId: "jack" },
+        { label: "Um kit completo pra montar projetos (e armadilhas) em casa", resultId: "kevin" },
+        { label: "Um abraço apertado e um cartão escrito com o coração", resultId: "buddy" },
+        { label: "Silêncio, sossego e ninguém batendo na minha porta", resultId: "grinch" },
       ],
     },
     {
-      question: "Qual qualidade você mais admira em alguém?",
+      question: "Um imprevisto ameaça estragar o Natal. Você...",
       options: [
-        { label: "Criatividade pra pensar fora da caixa", resultId: "corvinal" },
-        { label: "Lealdade que não abandona ninguém", resultId: "lufa-lufa" },
-        { label: "Coragem pra fazer o que é certo", resultId: "grifinoria" },
-        { label: "Determinação pra chegar onde quer", resultId: "sonserina" },
+        { label: "Abraço todo mundo e lembro que o espírito natalino resolve", resultId: "buddy" },
+        { label: "Bolo um plano mirabolante pra salvar a festa do meu jeito", resultId: "jack" },
+        { label: "Defendo meu território com criatividade e o que tiver em casa", resultId: "kevin" },
+        { label: "Primeiro comemoro por dentro... depois ajudo a consertar, sem admitir", resultId: "grinch" },
       ],
     },
     {
-      question: "Numa tarde livre em Hogsmeade, você está...",
+      question: "Sua frase oficial de Natal seria:",
       options: [
-        { label: "Provando todas as novidades da Dedosdemel com a turma", resultId: "grifinoria" },
-        { label: "Escolhendo a melhor mesa do Três Vassouras pra conversar", resultId: "sonserina" },
-        { label: "Num canto tranquilo, com um livro e uma cerveja amanteigada", resultId: "corvinal" },
-        { label: "Dividindo meus doces com todo mundo, sem deixar ninguém de fora", resultId: "lufa-lufa" },
+        { label: "\"Feliz Natal... tá, vai, feliz Natal pra vocês também\"", resultId: "grinch" },
+        { label: "\"Aqui em casa quem manda sou eu\"", resultId: "kevin" },
+        { label: "\"E se o Natal tivesse um pouquinho de Halloween?\"", resultId: "jack" },
+        { label: "\"Cantar bem alto é o melhor jeito de espalhar o espírito de Natal!\"", resultId: "buddy" },
       ],
     },
   ],
   results: [
     {
-      id: "grifinoria",
-      name: "Grifinória",
-      text: "Coragem é o seu sobrenome! Você encara o perigo de frente, defende os amigos sem pensar duas vezes e tem aquele coração de leão que não aceita ver injustiça. O Chapéu Seletor nem precisou pensar muito.",
+      id: "grinch",
+      name: "O Grinch",
+      text: "Você finge que odeia o Natal, reclama da música, das luzinhas e da barulheira — mas seu coração cresce três tamanhos quando está com quem você ama. Rabugento por fora, manteiga derretida por dentro. Compartilhe e assuma de uma vez!",
     },
     {
-      id: "sonserina",
-      name: "Sonserina",
-      text: "Ambicioso, esperto e dono de uma estratégia afiada. Você sabe exatamente onde quer chegar e encontra o caminho — de preferência o mais inteligente. Sonserina não é sobre ser vilão: é sobre saber o seu valor.",
+      id: "kevin",
+      name: "Kevin McCallister",
+      text: "Independente, criativo e dono de um plano pra cada emergência. Você se vira sozinho, defende seu território com o que tiver em casa e ainda sobra tempo pra aproveitar a liberdade. Esqueceram de você? Problema de quem esqueceu!",
     },
     {
-      id: "corvinal",
-      name: "Corvinal",
-      text: "Mente curiosa, criatividade de sobra e amor por aprender. Você é quem resolve o enigma que ninguém mais entendeu e ainda explica sorrindo. A águia da Corvinal voa alto — igualzinho às suas ideias.",
+      id: "jack",
+      name: "Jack Skellington",
+      text: "Curioso, teatral e sempre em busca de uma novidade. Você mistura mundos que ninguém pensou em misturar — Halloween com Natal, por exemplo — e transforma qualquer festa numa experiência inesquecível. O rei das comemorações fora da caixa!",
     },
     {
-      id: "lufa-lufa",
-      name: "Lufa-Lufa",
-      text: "Leal, paciente e o amigo que todo mundo quer por perto. Você trabalha duro, trata todo mundo com justiça e nunca deixa ninguém pra trás. Pode não fazer alarde, mas é o coração de Hogwarts.",
+      id: "buddy",
+      name: "Buddy, o Duende",
+      text: "Entusiasmo em pessoa! Você acredita no espírito de Natal com o coração inteiro, espalha alegria sem vergonha nenhuma e trata todo mundo como família. Se tem festa, você é o primeiro a chegar — de gorro, claro.",
     },
   ],
 };
 
 export const PAST_QUIZZES: Quiz[] = [
+  {
+    id: "qual-casa-de-hogwarts-e-a-sua-20261221",
+    title: "Qual casa de Hogwarts é a sua?",
+    imageSlug: "quiz-chapeu-seletor",
+    imageAlt: "O Chapéu Seletor durante a cerimônia de seleção em Hogwarts",
+    imageCredit: "Imagem: Warner Bros. Pictures / divulgação",
+    intro:
+      "O Chapéu Seletor já está na sua cabeça! Responda 5 perguntas e descubra se o seu lugar é Grifinória, Sonserina, Corvinal ou Lufa-Lufa. Quiz novo a cada 3 dias!",
+    questions: [
+      {
+        question: "Primeiro dia em Hogwarts. O que você faz primeiro?",
+        options: [
+          { label: "Exploro o castelo — escada que se mexe não me assusta", resultId: "grifinoria" },
+          { label: "Observo quem são as pessoas influentes do meu ano", resultId: "sonserina" },
+          { label: "Procuro a biblioteca e já pego três livros emprestados", resultId: "corvinal" },
+          { label: "Ajudo quem está perdido a achar o Salão Principal", resultId: "lufa-lufa" },
+        ],
+      },
+      {
+        question: "Escolha uma matéria para virar a sua favorita:",
+        options: [
+          { label: "Poções: precisão, estratégia e um toque de ambição", resultId: "sonserina" },
+          { label: "Feitiços: quero entender como cada magia funciona", resultId: "corvinal" },
+          { label: "Herbologia: cuidar das plantas e de quem está por perto", resultId: "lufa-lufa" },
+          { label: "Defesa Contra as Artes das Trevas: ação de verdade", resultId: "grifinoria" },
+        ],
+      },
+      {
+        question: "Seu grupo está em apuros numa prova difícil. Você...",
+        options: [
+          { label: "Estudo com todo mundo até a última página virar", resultId: "lufa-lufa" },
+          { label: "Encaro a prova de frente e puxo o grupo junto", resultId: "grifinoria" },
+          { label: "Bolo um plano esperto pra gente sair na frente", resultId: "sonserina" },
+          { label: "Reviso a teoria e acho a resposta que ninguém viu", resultId: "corvinal" },
+        ],
+      },
+      {
+        question: "Qual qualidade você mais admira em alguém?",
+        options: [
+          { label: "Criatividade pra pensar fora da caixa", resultId: "corvinal" },
+          { label: "Lealdade que não abandona ninguém", resultId: "lufa-lufa" },
+          { label: "Coragem pra fazer o que é certo", resultId: "grifinoria" },
+          { label: "Determinação pra chegar onde quer", resultId: "sonserina" },
+        ],
+      },
+      {
+        question: "Numa tarde livre em Hogsmeade, você está...",
+        options: [
+          { label: "Provando todas as novidades da Dedosdemel com a turma", resultId: "grifinoria" },
+          { label: "Escolhendo a melhor mesa do Três Vassouras pra conversar", resultId: "sonserina" },
+          { label: "Num canto tranquilo, com um livro e uma cerveja amanteigada", resultId: "corvinal" },
+          { label: "Dividindo meus doces com todo mundo, sem deixar ninguém de fora", resultId: "lufa-lufa" },
+        ],
+      },
+    ],
+    results: [
+      {
+        id: "grifinoria",
+        name: "Grifinória",
+        text: "Coragem é o seu sobrenome! Você encara o perigo de frente, defende os amigos sem pensar duas vezes e tem aquele coração de leão que não aceita ver injustiça. O Chapéu Seletor nem precisou pensar muito.",
+      },
+      {
+        id: "sonserina",
+        name: "Sonserina",
+        text: "Ambicioso, esperto e dono de uma estratégia afiada. Você sabe exatamente onde quer chegar e encontra o caminho — de preferência o mais inteligente. Sonserina não é sobre ser vilão: é sobre saber o seu valor.",
+      },
+      {
+        id: "corvinal",
+        name: "Corvinal",
+        text: "Mente curiosa, criatividade de sobra e amor por aprender. Você é quem resolve o enigma que ninguém mais entendeu e ainda explica sorrindo. A águia da Corvinal voa alto — igualzinho às suas ideias.",
+      },
+      {
+        id: "lufa-lufa",
+        name: "Lufa-Lufa",
+        text: "Leal, paciente e o amigo que todo mundo quer por perto. Você trabalha duro, trata todo mundo com justiça e nunca deixa ninguém pra trás. Pode não fazer alarde, mas é o coração de Hogwarts.",
+      },
+    ],
+  },
   {
     id: "qual-chapeu-de-palha-voce-e-20261218",
     title: "Qual Chapéu de Palha você é?",
