@@ -3,7 +3,9 @@ const nextConfig = {
   poweredByHeader: false,
   staticPageGenerationTimeout: 240,
   experimental: { webpackMemoryOptimizations: true },
-  images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 31536000,
+  // unoptimized: otimizador da Vercel estourou a cota do plano grátis (402
+  // nas capas em 2026-12-24); servir a capa direta, como antes da auditoria.
+  images: { unoptimized: true, minimumCacheTTL: 31536000,
     remotePatterns: [{ protocol: "https", hostname: "**" }, { protocol: "http", hostname: "**" }],
   },
   async redirects() {
