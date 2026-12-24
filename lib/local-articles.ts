@@ -1,5 +1,6 @@
 import { CATEGORIES } from "./site";
 import { COVER_CREDITS } from "./cover-credits";
+import { COVER_ROUTES } from "./cover-routes";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type ArticleSource } from "./types";
 
 /**
@@ -9276,8 +9277,8 @@ function escapeHtml(text: string): string {
 export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const category = CATEGORIES.find((c) => c.slug === seed.categorySlug) ?? CATEGORIES[0];
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
-  const image = seed.imageSlug ? { imageUrl: `/api/capas/${seed.imageSlug}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
-  const coverKey = image?.imageUrl.replace("/api/capas/", "").split("?")[0];
+  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  const coverKey = image?.imageUrl.replace(/^\/api\/capas[0-9]*\//, "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
     id: `local-${seed.slug}`,
@@ -9292,7 +9293,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .map((img) => {
             const meta = COVER_CREDITS[img.imageSlug];
             const caption = img.caption || meta?.credit || "";
-            return `<figure class="article-inline-image"><img src="/api/capas/${img.imageSlug}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
+            return `<figure class="article-inline-image"><img src="/api/${COVER_ROUTES[img.imageSlug] ?? "capas"}/${img.imageSlug}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
           })
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
