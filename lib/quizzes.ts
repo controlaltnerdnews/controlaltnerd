@@ -47,8 +47,8 @@ export const CURRENT_QUIZ: Quiz = {
       question: "Na ceia de Natal, o seu papel na família é...",
       options: [
         { label: "O estrategista que garante o melhor lugar e o último pedaço de sobremesa", resultId: "kevin" },
-        { label: "O animador oficial, que puxa o coro e não deixa ninguém quieto", resultId: "buddy" },
         { label: "O que inventa uma tradição nova, meio estranha, pra todo mundo testar", resultId: "jack" },
+        { label: "O animador oficial, que puxa o coro e não deixa ninguém quieto", resultId: "buddy" },
         { label: "O rabugento que reclama da barulheira, mas fica até o fim da festa", resultId: "grinch" },
       ],
     },
@@ -56,18 +56,18 @@ export const CURRENT_QUIZ: Quiz = {
       question: "Escolha o presente perfeito pra você:",
       options: [
         { label: "Algo feito à mão, com um toque sombrio e muito carinho", resultId: "jack" },
-        { label: "Um kit completo pra montar projetos (e armadilhas) em casa", resultId: "kevin" },
         { label: "Um abraço apertado e um cartão escrito com o coração", resultId: "buddy" },
         { label: "Silêncio, sossego e ninguém batendo na minha porta", resultId: "grinch" },
+        { label: "Um kit completo pra montar projetos (e armadilhas) em casa", resultId: "kevin" },
       ],
     },
     {
       question: "Um imprevisto ameaça estragar o Natal. Você...",
       options: [
         { label: "Abraço todo mundo e lembro que o espírito natalino resolve", resultId: "buddy" },
-        { label: "Bolo um plano mirabolante pra salvar a festa do meu jeito", resultId: "jack" },
-        { label: "Defendo meu território com criatividade e o que tiver em casa", resultId: "kevin" },
         { label: "Primeiro comemoro por dentro... depois ajudo a consertar, sem admitir", resultId: "grinch" },
+        { label: "Defendo meu território com criatividade e o que tiver em casa", resultId: "kevin" },
+        { label: "Bolo um plano mirabolante pra salvar a festa do meu jeito", resultId: "jack" },
       ],
     },
     {

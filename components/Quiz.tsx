@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { CURRENT_QUIZ, PAST_QUIZZES } from "@/lib/quizzes";
 import { SITE_URL } from "@/lib/site";
 
@@ -10,20 +10,36 @@ export default function Quiz() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<string[]>([]);
   const [copied, setCopied] = useState(false);
+  const answeringRef = useRef(false);
   const finished = step >= quiz.questions.length;
+
+  useEffect(() => {
+    answeringRef.current = false;
+  }, [step, quizId]);
 
   const result = useMemo(() => {
     if (!finished) return null;
     const counts = new Map<string, number>();
-    for (const a of answers) counts.set(a, (counts.get(a) || 0) + 1);
-    let best = quiz.results[0];
-    for (const r of quiz.results) {
-      if ((counts.get(r.id) || 0) > (counts.get(best.id) || 0)) best = r;
-    }
-    return best;
+    const lastChosenAt = new Map<string, number>();
+    answers.forEach((a, index) => {
+      counts.set(a, (counts.get(a) || 0) + 1);
+      lastChosenAt.set(a, index);
+    });
+    // Desempate pela resposta empatada escolhida por último. Antes, o
+    // primeiro resultado da lista vencia todos os empates, o que fazia
+    // combinações diferentes caírem repetidamente no mesmo personagem.
+    return [...quiz.results].sort((a, b) => {
+      const byCount = (counts.get(b.id) || 0) - (counts.get(a.id) || 0);
+      if (byCount !== 0) return byCount;
+      return (lastChosenAt.get(b.id) ?? -1) - (lastChosenAt.get(a.id) ?? -1);
+    })[0];
   }, [finished, answers, quiz]);
 
   function answer(resultId: string) {
+    // Evita que um toque/clique duplo registre a mesma resposta duas
+    // vezes e pule uma pergunta, distorcendo a pontuação.
+    if (answeringRef.current) return;
+    answeringRef.current = true;
     setAnswers((prev) => [...prev, resultId]);
     setStep((s) => s + 1);
   }
