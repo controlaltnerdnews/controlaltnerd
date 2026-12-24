@@ -19,6 +19,7 @@ export interface PortalComment {
   text: string;
   status: CommentStatus;
   createdAt: string;
+  parentId: string | null;
 }
 
 const DATABASE_URL = process.env.DATABASE_URL || process.env.POSTGRES_URL || "";
@@ -113,6 +114,9 @@ function ensureTable(): Promise<void> {
       text TEXT NOT NULL, status TEXT NOT NULL, ip_hash TEXT NOT NULL,
       created_at TIMESTAMPTZ NOT NULL DEFAULT now())`;
     await q`CREATE INDEX IF NOT EXISTS comments_slug_status ON comments (slug, status, created_at)`;
+    // Respostas (prévia aprovada por Lufe em 2026-12-24): vínculo com o
+    // comentário original; NULL = comentário principal.
+    await q`ALTER TABLE comments ADD COLUMN IF NOT EXISTS parent_id TEXT`;
   })();
   return tableReady;
 }
@@ -124,7 +128,7 @@ export async function listComments(slug: string): Promise<PortalComment[]> {
       .map(({ ipHash: _omit, ...c }) => c);
   }
   await ensureTable();
-  const rows = await sql()`SELECT id, slug, name, text, status, created_at
+  const rows = await sql()`SELECT id, slug, name, text, status, created_at, parent_id
     FROM comments WHERE slug = ${slug} AND status = 'approved'
     ORDER BY created_at ASC LIMIT 100`;
   return rows.map(toComment);
@@ -141,17 +145,36 @@ export async function recentCount(hash: string): Promise<number> {
   return Number(rows[0]?.n ?? 0);
 }
 
-export async function addComment(slug: string, name: string, text: string, hash: string): Promise<PortalComment> {
+export async function addComment(
+  slug: string, name: string, text: string, hash: string, parentId?: string | null,
+): Promise<PortalComment | null> {
+  // Valida o pai: precisa existir, ser da mesma matéria e estar publicado.
+  // Resposta a uma resposta entra no mesmo fio (um nível só, como na prévia).
+  let parent: string | null = null;
+  if (parentId) {
+    if (!DATABASE_URL) {
+      const found = memory.find((c) => c.id === parentId && c.slug === slug && c.status === "approved");
+      if (!found) return null;
+      parent = found.parentId ?? found.id;
+    } else {
+      await ensureTable();
+      const rows = await sql()`SELECT id, parent_id FROM comments
+        WHERE id = ${parentId} AND slug = ${slug} AND status = 'approved' LIMIT 1`;
+      if (!rows.length) return null;
+      parent = rows[0].parent_id ? String(rows[0].parent_id) : String(rows[0].id);
+    }
+  }
   const comment: Row = {
     id: randomUUID(), slug, name, text,
     status: needsModeration(name, text) ? "pending" : "approved",
-    createdAt: new Date().toISOString(), ipHash: hash,
+    createdAt: new Date().toISOString(), parentId: parent, ipHash: hash,
   };
   if (!DATABASE_URL) { memory.push(comment); const { ipHash: _omit, ...pub } = comment; return pub; }
   await ensureTable();
-  await sql()`INSERT INTO comments (id, slug, name, text, status, ip_hash)
-    VALUES (${comment.id}, ${slug}, ${name}, ${text}, ${comment.status}, ${hash})`;
-  return comment;
+  await sql()`INSERT INTO comments (id, slug, name, text, status, ip_hash, parent_id)
+    VALUES (${comment.id}, ${slug}, ${name}, ${text}, ${comment.status}, ${hash}, ${parent})`;
+  const { ipHash: _omit, ...pub } = comment;
+  return pub;
 }
 
 export async function listForModeration(): Promise<PortalComment[]> {
@@ -160,7 +183,7 @@ export async function listForModeration(): Promise<PortalComment[]> {
       .map(({ ipHash: _omit, ...c }) => c);
   }
   await ensureTable();
-  const rows = await sql()`SELECT id, slug, name, text, status, created_at
+  const rows = await sql()`SELECT id, slug, name, text, status, created_at, parent_id
     FROM comments ORDER BY (status = 'pending') DESC, created_at DESC LIMIT 100`;
   return rows.map(toComment);
 }
@@ -185,5 +208,6 @@ function toComment(r: Record<string, unknown>): PortalComment {
     id: String(r.id), slug: String(r.slug), name: String(r.name),
     text: String(r.text), status: r.status === "pending" ? "pending" : "approved",
     createdAt: new Date(String(r.created_at)).toISOString(),
+    parentId: r.parent_id ? String(r.parent_id) : null,
   };
 }

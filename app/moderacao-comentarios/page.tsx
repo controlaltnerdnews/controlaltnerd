@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 /** Moderação de comentários: cole o token (COMMENTS_ADMIN_TOKEN) e aprove/apague. */
-interface Item { id: string; slug: string; name: string; text: string; status: string; createdAt: string }
+interface Item { id: string; slug: string; name: string; text: string; status: string; createdAt: string; parentId?: string | null }
 
 export default function ModeracaoComentarios() {
   const [token, setToken] = useState("");
@@ -53,7 +53,7 @@ export default function ModeracaoComentarios() {
         {(items ?? []).map((c) => (
           <li key={c.id} className="rounded-2xl border-2 border-ink p-4">
             <p className="text-sm font-black uppercase">
-              {c.status === "pending" ? "⏳ Aguardando aprovação" : "✅ Publicado"} · {c.slug}
+              {c.status === "pending" ? "⏳ Aguardando aprovação" : "✅ Publicado"}{c.parentId ? " · ↩ Resposta" : ""} · {c.slug}
             </p>
             <p className="mt-1 font-black">{c.name}</p>
             <p className="mt-1 break-words">{c.text}</p>

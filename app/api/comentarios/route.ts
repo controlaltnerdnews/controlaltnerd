@@ -28,6 +28,7 @@ export async function POST(req: Request) {
   if (clean(body.website, 100)) return NextResponse.json({ ok: true, status: "pending" });
 
   const slug = clean(body.slug, 181);
+  const parentId = clean(body.parentId, 64) || null;
   const name = clean(body.name, 40);
   const text = clean(body.text, 1000);
   if (!SLUG_RE.test(slug)) return NextResponse.json({ error: "Matéria inválida." }, { status: 400 });
@@ -42,7 +43,10 @@ export async function POST(req: Request) {
         { status: 429 },
       );
     }
-    const comment = await addComment(slug, name, text, hash);
+    const comment = await addComment(slug, name, text, hash, parentId);
+    if (!comment) {
+      return NextResponse.json({ error: "Comentário original não encontrado." }, { status: 400 });
+    }
     return NextResponse.json({ ok: true, status: comment.status, comment });
   } catch {
     return NextResponse.json({ error: "Não conseguimos enviar agora. Tenta de novo." }, { status: 503 });
