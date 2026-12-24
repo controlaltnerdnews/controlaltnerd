@@ -191,6 +191,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />
       </footer>
+
+      {/* Comentários logo abaixo da matéria, antes da lateral (Mais lidas) — Lufe, 2026-12-24. */}
+      <Comments slug={article.slug} />
       </div>
 
       <aside className="space-y-8 lg:sticky lg:top-6">
@@ -228,9 +231,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <div className="[&>section]:mt-0"><NewsletterBox /></div>
       </aside>
       </div>
-
-
-      <Comments slug={article.slug} />
 
       {related.length > 0 && (
         <section aria-label="Matérias relacionadas" className="mt-12">
