@@ -1,4 +1,13 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "harry-potter-serie-estreia-trailer-proximos-episodios": { credit: "Imagem: thumbnail do trailer Weeks Ahead/HBO Max no YouTube", alt: "Dominic McLaughlin como Harry Potter no thumbnail do trailer Weeks Ahead, imagem inteira sem corte" },
+  "missao-cruzada-2-estreia-netflix-natal": { credit: "Imagem: thumbnail do trailer oficial/Netflix Brasil no YouTube", alt: "Elenco de Missão Cruzada 2 no thumbnail do trailer oficial, imagem inteira sem corte" },
+  "tomb-raider-legacy-atlantis-gameplay-grecia-palacio-midas": { credit: "Imagem: thumbnail do gameplay exclusivo/Game Informer no YouTube", alt: "Lara Croft diante da estátua de Midas no thumbnail do gameplay, imagem inteira sem corte" },
+  "fly-manga-brasileiro-heitor-amatsu-kodansha-gratis": { credit: "Arte: anúncio do grande prêmio/Kodansha (via Super Hero Brasil)", alt: "Arte de anúncio do grande prêmio de FLY, de Heitor Amatsu, imagem inteira sem corte" },
+  "blue-exorcist-4-temporada-netflix-natal-12-episodios": { credit: "Imagem: thumbnail do trailer principal/Aniplex USA no YouTube", alt: "Yukio Okumura no thumbnail do trailer principal de Beyond the Snow Saga, imagem inteira sem corte" },
+  "frutas-proibidas-estreia-hbo-max-natal-terror": { credit: "Imagem: thumbnail do trailer oficial/Independent Film Company no YouTube", alt: "Elenco de Frutas Proibidas no thumbnail do trailer oficial, imagem inteira sem corte" },
+  "asus-adol-boneco-pelucia-ia-radar-conversa": { credit: "Imagem: divulgação/Asus (via Gizmochina)", alt: "Adol Smart AI Doll, boneco de pelúcia rosa da Asus, imagem inteira sem corte" },
+  "asus-adol-detalhe-sensores": { credit: "Imagem: divulgação/Asus (via Gizmochina)", alt: "Adol Smart AI Doll em outra imagem oficial de divulgação, imagem inteira sem corte" },
+  "programa-de-indie-manual-bob-dylan-virada-eletrica": { credit: "Imagem: capa do episódio/Programa de Indie via Spotify", alt: "Capa do episódio Manual Bob Dylan, vol. 2, imagem inteira sem corte" },
   "episodio-074-vimos-vingadores-doutor-destino-filme-tudo-isso": { credit: "Imagem: capa oficial do episódio 074/Ctrl+Alt+Nerd", alt: "Capa oficial do episódio 074, com Thor, Doutor Destino e o texto Valeu o hype?, imagem inteira sem corte" },
   "emily-in-paris-temporada-final-estreia-netflix": { credit: "Imagem: thumbnail do trailer oficial/Netflix no YouTube", alt: "Lily Collins como Emily Cooper no thumbnail do trailer oficial da temporada final, imagem inteira sem corte" },
   "kotor-remake-trailer-switch-2-nintendo": { credit: "Imagem: thumbnail do trailer de anúncio/Saber Interactive no YouTube", alt: "Arte do trailer de anúncio de Knights of the Old Republic Remake, imagem inteira sem corte" },
