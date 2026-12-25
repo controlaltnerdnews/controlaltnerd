@@ -86,6 +86,46 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "podcast",
+  "excerpt": "Bruno, Dani e Lufe assistiram a Vingadores: Doutor Destino e fazem a análise completa, com spoilers: história, personagens, participações especiais e o que vem aí no MCU.",
+  "imageAlt": "Capa oficial do episódio 074, com Thor, Doutor Destino e o texto Valeu o hype?, imagem inteira sem corte",
+  "imageSlug": "episodio-074-vimos-vingadores-doutor-destino-filme-tudo-isso",
+  "isRumor": false,
+  "paragraphs": [
+    "Chegou a hora: o episódio 074 do Ctrl+Alt+Nerd, \"Vimos Vingadores: Doutor Destino! O Filme É Tudo Isso?\", já está no ar nesta sexta-feira (25), dia de Natal. Depois de meses de expectativa, rumores e teorias — que a gente acompanhou aqui no portal e no podcast, do trailer final ao painel da CCXP 26 —, Bruno, Dani e Lufe finalmente assistiram ao novo grande filme da Marvel e sentaram para discutir tudo.",
+    "São quase 55 minutos de análise completa: a história, os personagens, as participações especiais, as grandes surpresas e os momentos que mais marcaram essa aventura. O filme correspondeu às expectativas? O Doutor Destino foi bem aproveitado como vilão? Quais foram as maiores surpresas da sessão? E o que dá para esperar do futuro do MCU depois de tudo isso?",
+    "Atenção antes do play: este episódio contém spoilers de Vingadores: Doutor Destino. Se você ainda não viu o filme, guarda o episódio para depois da sessão — e volta aqui para comparar a sua reação com a nossa. Se já viu, é justamente a conversa que você estava esperando para destrinchar cada reviravolta.",
+    "Dá o play no player desta página ou abre o episódio no Spotify e vem com a gente nessa conversa cheia de opiniões, teorias e muita cultura nerd. E conta nos comentários da matéria: para você, o filme é tudo isso mesmo ou o hype foi maior que a entrega?"
+  ],
+  "publishedAt": "2026-12-25T12:12:00-03:00",
+  "slug": "episodio-074-vimos-vingadores-doutor-destino-filme-tudo-isso",
+  "sources": [
+    {
+      "nome": "Spotify — Ctrl+Alt+Nerd",
+      "url": "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h"
+    },
+    {
+      "nome": "Spotify for Podcasters — Episódio 074",
+      "url": "https://podcasters.spotify.com/pod/show/ctrlaltnerd/episodes/074---Vimos-Vingadores-Doutor-Destino--O-Filme--Tudo-Isso-e3uuull"
+    },
+    {
+      "nome": "Apple Podcasts — Ctrl+Alt+Nerd",
+      "url": "https://podcasts.apple.com/us/podcast/ctrl-alt-nerd/id1861554380?uo=4"
+    }
+  ],
+  "subtitle": "Bruno, Dani e Lufe fazem a análise completa do novo filme da Marvel, com spoilers: o Doutor Destino foi bem aproveitado e o que esperar do futuro do MCU?",
+  "tags": [
+    "Ctrl+Alt+Nerd",
+    "episódio 074",
+    "Vingadores: Doutor Destino",
+    "Marvel",
+    "MCU",
+    "Doutor Destino",
+    "Spotify"
+  ],
+  "title": "Episódio 074: Vimos Vingadores: Doutor Destino! O filme é tudo isso?"
+},
+{
   "categorySlug": "series",
   "slug": "emily-in-paris-temporada-final-estreia-netflix",
   "title": "Emily in Paris se despede: temporada final já está na Netflix, com Grécia, reencontro e carta de demissão",
