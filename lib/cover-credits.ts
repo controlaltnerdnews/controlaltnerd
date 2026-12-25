@@ -1,4 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "episodio-074-vimos-vingadores-doutor-destino-filme-tudo-isso": { credit: "Imagem: capa oficial do episódio 074/Ctrl+Alt+Nerd", alt: "Capa oficial do episódio 074, com Thor, Doutor Destino e o texto Valeu o hype?, imagem inteira sem corte" },
   "emily-in-paris-temporada-final-estreia-netflix": { credit: "Imagem: thumbnail do trailer oficial/Netflix no YouTube", alt: "Lily Collins como Emily Cooper no thumbnail do trailer oficial da temporada final, imagem inteira sem corte" },
   "kotor-remake-trailer-switch-2-nintendo": { credit: "Imagem: thumbnail do trailer de anúncio/Saber Interactive no YouTube", alt: "Arte do trailer de anúncio de Knights of the Old Republic Remake, imagem inteira sem corte" },
   "tigre-de-papel-sessoes-antecipadas-natal": { credit: "Imagem: thumbnail do trailer oficial legendado/Diamond Films Brasil no YouTube", alt: "Scarlett Johansson no thumbnail do trailer oficial de Tigre de Papel, imagem inteira sem corte" },

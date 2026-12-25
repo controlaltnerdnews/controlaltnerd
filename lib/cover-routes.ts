@@ -2,6 +2,7 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "episodio-074-vimos-vingadores-doutor-destino-filme-tudo-isso": "capas6",
   "emily-in-paris-temporada-final-estreia-netflix": "capas6",
   "kotor-remake-trailer-switch-2-nintendo": "capas6",
   "tigre-de-papel-sessoes-antecipadas-natal": "capas6",
