@@ -86,6 +86,421 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "series",
+  "slug": "emily-in-paris-temporada-final-estreia-netflix",
+  "title": "Emily in Paris se despede: temporada final já está na Netflix, com Grécia, reencontro e carta de demissão",
+  "subtitle": "Sexta e última temporada estreou na véspera de Natal; Emily volta a Paris, encara Gabriel de novo e pode largar a Agence Grateau",
+  "excerpt": "A sexta e última temporada de Emily in Paris chegou à Netflix em 24 de dezembro. O adeus de Emily Cooper passa pela Grécia, pelo reencontro com Gabriel e por uma possível demissão da agência de Sylvie.",
+  "paragraphs": [
+    "É hora de dizer au revoir: a sexta e última temporada de Emily in Paris estreou na Netflix nesta quarta-feira (24), véspera de Natal, encerrando a trajetória que começou em 2020 com a chegada da marqueteira americana Emily Cooper (Lily Collins) à capital francesa. Criada por Darren Star, a série se despede com Emily de volta a Paris depois da passagem por Roma — mas com uma escala ensolarada na Grécia, onde ela organiza a despedida de solteira da melhor amiga, Mindy (Ashley Park).",
+    "O trailer oficial da temporada final, divulgado pela Netflix, já entrega o tom de fim de era: Emily diz a Mindy que parece o fim de uma era, reencontra Gabriel (Lucas Bravo) durante a viagem e ainda entrega a Sylvie (Philippine Leroy-Beaulieu) uma carta de demissão. Assista ao trailer oficial abaixo:",
+    "Os fios deixados pela quinta temporada são muitos: Mindy está noiva de Nico (Paul Forman), mas dividida depois de se apaixonar por Alfie (Lucien Laviscount), ex de Emily; Gabriel, que largou o restaurante para trabalhar num iate, mandou um cartão-postal para Emily ao saber da volta dela a Paris; e um novo interesse romântico, Remi Duhamel (Alexis Michalik), entra para complicar o reencontro. Minnie Driver também retorna como a Princesa Jane, agora sócia da Agence Grateau depois de ajudar Sylvie a salvar a agência.",
+    "Com o slogan de que os melhores finais são aqueles que a gente escolhe, a temporada final promete fechar o ciclo de Emily entre ambição e romance. Todos os episódios já estão disponíveis na Netflix para maratonar no feriado — lenço e croissant são por conta do espectador."
+  ],
+  "tags": [
+    "Emily in Paris",
+    "Netflix",
+    "Lily Collins",
+    "Darren Star",
+    "séries"
+  ],
+  "sources": [
+    {
+      "nome": "Teen Vogue — Emily in Paris season 6 cast and final season",
+      "url": "https://www.teenvogue.com/story/emily-in-paris-cast-who-plays-emily-mindy-gabriel-netflix"
+    },
+    {
+      "nome": "People — Emily in Paris final trailer",
+      "url": "https://people.com/emily-in-paris-trailer-teases-new-romance-lily-collins-12294279"
+    },
+    {
+      "nome": "Netflix no YouTube — trailer oficial da temporada final",
+      "url": "https://www.youtube.com/watch?v=1pYYKv9bjLs"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "emily-in-paris-temporada-final-estreia-netflix",
+  "imageAlt": "Lily Collins como Emily Cooper no thumbnail do trailer oficial da temporada final de Emily in Paris, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=1pYYKv9bjLs",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "games",
+  "slug": "kotor-remake-trailer-switch-2-nintendo",
+  "title": "Star Wars: Knights of the Old Republic Remake ganha trailer próprio no Switch 2 — e segue sem data",
+  "subtitle": "Nintendo publicou o vídeo da versão de Switch 2 do remake da Saber Interactive, com Bastila, HK-47 e Zaalbar; lançamento continua sem janela",
+  "excerpt": "A Nintendo divulgou o trailer de anúncio de Star Wars: Knights of the Old Republic Remake no Nintendo Switch 2. O remake da Saber terá protagonista totalmente dublado, mas ainda não tem data nem preço.",
+  "paragraphs": [
+    "O remake de Star Wars: Knights of the Old Republic ganhou um trailer dedicado à versão de Nintendo Switch 2, publicado pela Nintendo of America nesta semana. O vídeo confirma o console híbrido na lista de plataformas do projeto da Saber Interactive em colaboração com a Lucasfilm Games, ao lado de PlayStation 5, Xbox Series X|S e PC via Steam. Confira o trailer de anúncio do remake abaixo:",
+    "Refeito do zero, o jogo promete visuais, animações, áudio e sistemas de gameplay novos, com combate de ação em tempo real e pausa tática para comandar o grupo. A ficha da Nintendo destaca três companheiros clássicos: a Jedi Bastila, o droide assassino HK-47 e o wookiee Zaalbar.",
+    "A maior novidade para os veteranos é o protagonista totalmente dublado pela primeira vez na série, com vozes de Ben Starr e Alix Wilton Regan. Jennifer Hale retorna como Bastila Shan, acompanhada de nomes do elenco original como Raphael Sbarge (Carth Onasi) e Kristoffer Tabori (HK-47). A Saber também já descartou o lançamento direto no Xbox Game Pass, corrigindo um vazamento anterior.",
+    "O que o trailer do Switch 2 não traz é o que os fãs mais querem: data de lançamento ou preço. Por enquanto, o chamado oficial é adicionar o remake à lista de desejos nas quatro plataformas — e torcer para a Força apressar a Saber."
+  ],
+  "tags": [
+    "Star Wars",
+    "Knights of the Old Republic",
+    "KOTOR Remake",
+    "Nintendo Switch 2",
+    "Saber Interactive"
+  ],
+  "sources": [
+    {
+      "nome": "Players for Life — KOTOR Remake no Switch 2",
+      "url": "https://playersforlife.com/2026/12/23/star-wars-kotor-remake-switch-2-release-date-platforms/"
+    },
+    {
+      "nome": "GamingTrend — reanúncio do remake no The Game Awards",
+      "url": "https://gamingtrend.com/news/the-worst-kept-secret-of-star-wars-knights-of-the-old-republic-remake-is-here-and-its-beautiful/"
+    },
+    {
+      "nome": "Saber Interactive no YouTube — trailer de anúncio",
+      "url": "https://www.youtube.com/watch?v=hSjKQdxYSFI"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "kotor-remake-trailer-switch-2-nintendo",
+  "imageAlt": "Arte do trailer de anúncio de Star Wars: Knights of the Old Republic Remake, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=hSjKQdxYSFI",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "filmes",
+  "slug": "tigre-de-papel-sessoes-antecipadas-natal",
+  "title": "Tigre de Papel já pode ser visto no Brasil: sessões antecipadas começam hoje, dia de Natal",
+  "subtitle": "Suspense de James Gray com Adam Driver, Miles Teller e Scarlett Johansson estreia oficialmente em 7 de janeiro, mas salas selecionadas exibem desde 25 de dezembro",
+  "excerpt": "Tigre de Papel, de James Gray, ganhou sessões antecipadas em cinemas selecionados a partir desta sexta (25). A estreia oficial no Brasil, pela Diamond Films, é em 7 de janeiro de 2027.",
+  "paragraphs": [
+    "Quem quiser trocar a ceia por um suspense de máfia já tem programa: Tigre de Papel (Paper Tiger), novo filme de James Gray, começou a ser exibido em sessões antecipadas em salas selecionadas do Brasil nesta sexta-feira (25), dia de Natal. A estreia oficial no circuito nacional, com distribuição da Diamond Films, está marcada para 7 de janeiro de 2027. Veja o trailer oficial legendado abaixo:",
+    "Na Nova York dos anos 1980, Irwin Pearl (Miles Teller) é um engenheiro de vida modesta ao lado da esposa Hester (Scarlett Johansson) e dos dois filhos. O irmão Gary (Adam Driver), ex-policial, aparece com uma proposta aparentemente irrecusável: abrir uma empresa de consultoria lucrativa usando os contatos dele. O sonho americano desanda quando Irwin descobre, por acaso, que na verdade está trabalhando para a máfia russa.",
+    "O longa estreou na competição oficial do Festival de Cannes 2026, concorrendo à Palma de Ouro, e foi amplamente elogiado pela crítica internacional. Um detalhe que interessa ao público brasileiro: a produção é do brasileiro Rodrigo Teixeira, da RT Features. Completam o elenco Gavin Goudey, Roman Engel, Patrick Murney, Cindy Katz e Victor Ptak.",
+    "Com classificação indicativa de 16 anos no Brasil, Tigre de Papel chega como a opção adulta do feriado, no meio do domínio dos blockbusters de fim de ano. Vale conferir a programação da sua cidade: as sessões antecipadas são apenas em cinemas selecionados."
+  ],
+  "tags": [
+    "Tigre de Papel",
+    "Paper Tiger",
+    "James Gray",
+    "Adam Driver",
+    "Scarlett Johansson",
+    "Diamond Films"
+  ],
+  "sources": [
+    {
+      "nome": "Poltrona Nerd — Tigre de Papel ganha novo trailer",
+      "url": "https://poltronanerd.com.br/filmes/tigre-de-papel-ganha-novo-trailer-217300/"
+    },
+    {
+      "nome": "Diamond Films Brasil — Tigre de Papel",
+      "url": "https://diamondfilms.com.br/filmes/tigre-de-papel"
+    },
+    {
+      "nome": "Diamond Films Brasil no YouTube — trailer 2 oficial legendado",
+      "url": "https://www.youtube.com/watch?v=Nm_4qeFWMoE"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "tigre-de-papel-sessoes-antecipadas-natal",
+  "imageAlt": "Scarlett Johansson no thumbnail do trailer oficial legendado de Tigre de Papel, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Nm_4qeFWMoE",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "ill-trailer-natal-2026-team-clout",
+  "title": "ILL deseja Feliz Natal do pior jeito: trailer festivo mostra ala hospitalar ensanguentada e árvore piscando",
+  "subtitle": "Survival horror da Team Clout, publicado pela Mundfish Powerhouse, ganhou vídeo de 58 segundos na véspera de Natal e chega em 2027",
+  "excerpt": "A Team Clout divulgou na véspera de Natal um trailer festivo de ILL, survival horror em primeira pessoa ambientado num forte de pesquisa tomado por criaturas mutantes. O jogo chega em 2027.",
+  "paragraphs": [
+    "Nem todo cartão de Natal vem com Papai Noel sorrindo. A Team Clout e a publisher Mundfish Powerhouse divulgaram na véspera de Natal (24) um trailer festivo de 58 segundos de ILL, o survival horror em primeira pessoa que virou fenômeno de wishlists. Em vez de guirlanda, o vídeo atravessa uma ala hospitalar destruída e ensanguentada, iluminada só por uma árvore de Natal piscando e luz vermelha de emergência. Assista ao vídeo oficial abaixo:",
+    "A câmera passeia pelo forte de pesquisa isolado na neve, passa por macas vazias e flocos de papel descolando da parede, com música alegre tocando no rádio enquanto o protagonista ofega. No susto final, portas da ala se abrem para um corredor tomado por tentáculos escuros — e um deles ataca.",
+    "ILL é o projeto de estreia da Team Clout e o primeiro título do selo Mundfish Powerhouse, feito por especialistas em terror prático vindos do cinema e da TV. No jogo, o jogador sobrevive num forte dominado por uma entidade misteriosa e criaturas mutantes chamadas Aberrações, com sistema de desmembramento e física realista na Unreal Engine 5. O título já passou de um milhão de wishlists no Steam.",
+    "O lançamento está marcado para 2027 no PC (Steam), PlayStation 5 e Xbox Series X|S, ainda sem mês definido. Até lá, o recado da Team Clout é simples: boas festas — e não entre naquela ala."
+  ],
+  "tags": [
+    "ILL",
+    "Team Clout",
+    "Mundfish",
+    "survival horror",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "GameSpark — vídeo de Natal de ILL",
+      "url": "https://en.gamespark.jp/article/2026/12/25/3722.html"
+    },
+    {
+      "nome": "One Angry Gamer — teaser festivo de ILL",
+      "url": "https://oneangrygamer.net/2026/12/ill-holiday-teaser-grotesque-monster-2027-release-window/120732/"
+    },
+    {
+      "nome": "Team Clout no YouTube — ILL: Happy Holidays",
+      "url": "https://www.youtube.com/watch?v=e3fWxfr-fyI"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "ill-trailer-natal-2026-team-clout",
+  "imageAlt": "Ala hospitalar com árvore de Natal no thumbnail do vídeo oficial de ILL, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:11:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=e3fWxfr-fyI",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "animes",
+  "slug": "fall-in-love-false-angels-mappa-abril-2027-netflix",
+  "title": "Fall in Love, You False Angels: anime da MAPPA estreia em abril de 2027 e vai para a Netflix com dublagem em português",
+  "subtitle": "Anúncio veio com visual de Natal desenhado pelo estúdio e vídeo de mensagens dos protagonistas Otogi e Toki",
+  "excerpt": "O anime de Fall in Love, You False Angels, da MAPPA, estreia em abril de 2027 no Japão e na Netflix, com dublagens simultâneas em 13 idiomas, incluindo português brasileiro.",
+  "paragraphs": [
+    "A MAPPA deu data ao seu próximo romance: Fall in Love, You False Angels (Koiseyo Mayakashi Tenshi-domo) estreia em abril de 2027, conforme anunciou o site oficial do anime na quinta-feira (24). Para comemorar, o estúdio divulgou um visual de Natal inédito com os protagonistas Otogi Katsura, de protetor de orelha e copo natalino, e Toki Ninomae, de óculos e gola alta — nenhum dos dois parecendo inocente.",
+    "No Japão, a série vai ao ar em oito emissoras, incluindo TOKYO MX, MBS e BS11. Para o resto do mundo, a Netflix confirmou o streaming com dublagens simultâneas em 13 idiomas, incluindo português brasileiro, inglês, espanhol latino, francês e alemão. O dia exato da estreia ainda não foi anunciado. O anúncio também trouxe o vídeo curto Holiday Mail, com falas novas de Nao Ojika (Otogi) e Taito Ban (Toki), que você confere abaixo:",
+    "A história adapta o mangá de Coco Uzuki, publicado na revista Dessert desde 2023 e vencedor do Prêmio de Mangá da Kodansha na categoria shoujo. Otogi, presidente de turma com imagem de anjo, esconde um lado bem mais afiado; Toki, o vice-presidente perfeito, também guarda um segredo. Quando um descobre a verdade do outro, os dois fazem um pacto de silêncio — e o romance começa.",
+    "A direção é de Yasutomo Okamoto na MAPPA, com composição de série de Yohei Yamazaki e design de personagens de Mariko Oka. Com mais de 2,35 milhões de cópias do mangá em circulação, é um dos shoujos mais aguardados da temporada de abril de 2027."
+  ],
+  "tags": [
+    "Fall in Love You False Angels",
+    "MAPPA",
+    "Netflix",
+    "anime",
+    "shoujo"
+  ],
+  "sources": [
+    {
+      "nome": "Anime.com — estreia em abril de 2027",
+      "url": "https://www.anime.com/news/fall-in-love-you-false-angels-april-2027-netflix"
+    },
+    {
+      "nome": "Anime Art Magazine — data, Netflix e visual de Natal",
+      "url": "https://animeartmagazine.com/fall-in-love-you-false-angels-anime-release-date-april-2027/"
+    },
+    {
+      "nome": "Aniplex no YouTube — Holiday Mail",
+      "url": "https://www.youtube.com/watch?v=59Amw64047g"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "fall-in-love-false-angels-mappa-abril-2027-netflix",
+  "imageAlt": "Visual de Natal de Fall in Love, You False Angels desenhado pela MAPPA, com Otogi e Toki, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=59Amw64047g",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "fall-in-love-false-angels-visual-teaser",
+      "caption": "Visual teaser de Fall in Love, You False Angels. Imagem: divulgação/MAPPA"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "jean-grey-2-previa-30-dezembro-roge-antonio",
+  "title": "Prévia: Jean Grey volta à Terra em Jean Grey #2, com arte do brasileiro Rogê Antônio",
+  "subtitle": "Marvel liberou quatro páginas da edição de 30 de dezembro; algo antigo e frio espreita Merle, no Alasca",
+  "excerpt": "A Marvel divulgou a prévia de Jean Grey #2, de Jed MacKay e Rogê Antônio, que sai em 30 de dezembro nos EUA. De volta do espaço, Jean encara uma ameaça antiga no Alasca.",
+  "paragraphs": [
+    "Jean Grey pousou de volta à Terra — e a Marvel já mostrou como é esse retorno. A editora liberou nesta quinta-feira (24) uma prévia de quatro páginas de Jean Grey #2, segunda edição da minissérie em cinco partes escrita por Jed MacKay e desenhada pelo brasileiro Rogê Antônio, com cores de Edgar Delgado. A edição chega às comic shops dos EUA em 30 de dezembro, fechando o ano da Casa das Ideias.",
+    "Depois do tempo no espaço e do reencontro com os X-Men, Jean tenta entender o que voltar para casa significa para ela. Enquanto isso, algo insidioso se move em Merle, no Alasca: nas palavras da sinopse oficial, algo antigo, algo frio, algo perigoso. A capa principal é de Joëlle Jones, com variantes de Rose Besch e Mingyi Gan.",
+    "A série solo coloca a Fênix longe das batalhas cósmicas para lidar com o lugar dela na Terra — e o Alasca gelado promete ser o palco perfeito para testar esse recomeço. Para o leitor brasileiro, é mais um trabalho de destaque de Rogê Antônio numa das personagens mais queridas dos X-Men.",
+    "Jean Grey #2 tem 32 páginas e custa US$ 4,99 nos EUA, com código digital incluso. A prévia completa pode ser conferida nas fontes abaixo — e uma página dela está logo aqui na matéria."
+  ],
+  "tags": [
+    "Jean Grey",
+    "X-Men",
+    "Marvel Comics",
+    "Rogê Antônio",
+    "Jed MacKay"
+  ],
+  "sources": [
+    {
+      "nome": "Monkeys Fighting Robots — prévia exclusiva de Jean Grey #2",
+      "url": "https://monkeysfightingrobots.co/marvel-comics-exclusive-preview-jean-grey-2/"
+    },
+    {
+      "nome": "AIPT — Marvel Preview: Jean Grey #2",
+      "url": "https://aiptcomics.com/2026/12/24/marvel-preview-jean-grey-2-3/"
+    },
+    {
+      "nome": "Bleeding Cool — prévias Marvel da semana",
+      "url": "https://bleedingcool.com/comics/next-week-marvel-previews-for-wolverine-jean-grey-symbie-venom/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "jean-grey-2-previa-30-dezembro-roge-antonio",
+  "imageAlt": "Capa de Jean Grey #2, da Marvel Comics, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "jean-grey-2-pagina-previa",
+      "caption": "Página da prévia de Jean Grey #2, arte de Rogê Antônio. Imagem: divulgação/Marvel Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "chatgpt-codex-geracao-som-efeitos",
+  "title": "ChatGPT e Codex agora criam som: efeitos, ambientes, música instrumental e vozes a partir de texto",
+  "subtitle": "Novo modelo de áudio da OpenAI chega aos planos pagos, gera clipes de até três minutos em estéreo e marca tudo com SynthID",
+  "excerpt": "A OpenAI liberou geração de som no ChatGPT e no Codex: descreva o efeito, o ambiente ou a fala e o modelo cria áudio em estéreo para jogos, vídeos e animações.",
+  "paragraphs": [
+    "A OpenAI colocou um modelo feito só para som dentro do ChatGPT e do Codex. A novidade, anunciada nesta semana, permite gerar e sobrepor efeitos sonoros realistas, ambientes, música instrumental e falas em estéreo de alta fidelidade a partir de um pedido em texto — pensado para quem faz jogos, vídeos, animações e mundos virtuais sem sair do projeto.",
+    "O recurso está chegando a todos os planos pagos do ChatGPT, na web e no aplicativo de desktop. No ChatGPT, é preciso usar o modo Work com raciocínio mais alto; no modo Instant não funciona. Dá para pedir não só o som, mas o momento em que ele toca: chuva constante com um trovão quando o céu acende, por exemplo, e depois ajustar pedindo a chuva mais baixa. Cada geração pode ter até três minutos.",
+    "Há limites claros: nada de cantar, letra de música avulsa, clonagem de voz ou imitar o estilo de um artista específico. Também não edita áudio enviado pelo usuário nem está disponível via API por enquanto. Em troca, a OpenAI diz que o que você cria é seu — e cada clipe carrega a marca d'água inaudível SynthID, do Google DeepMind, para identificar a origem.",
+    "Para criadores independentes, o impacto é direto: o trovão, a porta rangendo e a trilha de fundo deixam de exigir biblioteca de sons licenciada e passam a nascer dentro da mesma ferramenta que já escreve o código e o roteiro. O ouvido agradece; o debate sobre autoria, nem tanto."
+  ],
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "inteligência artificial",
+    "áudio"
+  ],
+  "sources": [
+    {
+      "nome": "Sulat — geração de som no ChatGPT e Codex, testada",
+      "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/"
+    },
+    {
+      "nome": "LATENT — modelo de som dedicado no ChatGPT e Codex",
+      "url": "https://latent.tokyo/en/articles/2026-12-24-openai-sound"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "chatgpt-codex-geracao-som-efeitos",
+  "imageAlt": "Ilustração com o logo da OpenAI e objetos de sonoplastia para a geração de som no ChatGPT e Codex, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "pushkin-reena-mehta-ceo-4-janeiro",
+  "title": "Pushkin Industries, de Malcolm Gladwell, terá nova CEO em 4 de janeiro: Reena Mehta",
+  "subtitle": "Executiva vem da Audiochuck, casa do Crime Junkie, e já liderou streaming e podcasts na ABC News e estratégia no HBO Max",
+  "excerpt": "A Pushkin Industries anunciou Reena Mehta como nova CEO a partir de 4 de janeiro de 2027. Ela sucede Gretta Cohn e chega da Audiochuck, do fenômeno Crime Junkie.",
+  "paragraphs": [
+    "A Pushkin Industries, produtora de podcasts e audiolivros cofundada por Malcolm Gladwell e Jacob Weisberg, anunciou sua nova CEO: Reena Mehta assume o comando em 4 de janeiro de 2027. Ela sucede Gretta Cohn, que ocupava o cargo desde janeiro de 2024 e deixou a empresa em agosto.",
+    "Mehta chega da Audiochuck, casa do fenômeno true crime Crime Junkie, onde era chefe de receita e marketing. Antes, foi vice-presidente sênior de streaming e conteúdo digital da ABC News, comandando podcasts, documentários e séries de não ficção narrativa de frentes como ABC News Studios e ABC Audio — período em que a equipe venceu prêmios Emmy, Peabody e Webby. No currículo ainda há a estratégia de conteúdo do HBO Max na época do lançamento, em 2020, e cargos na Nickelodeon.",
+    "No anúncio, Weisberg destacou o jeito de Mehta pensar o negócio a partir das obras, com ideias tanto para novos programas quanto para levar os atuais a mais ouvidos. Gladwell reforçou que a Pushkin nasceu da ideia de colocar os criadores em primeiro lugar — e que Mehta é a pessoa para carregar essa visão.",
+    "A Pushkin é a casa de programas como Revisionist History, do próprio Gladwell, The Happiness Lab, de Laurie Santos, Cautionary Tales, de Tim Harford, e Heavyweight, de Jonathan Goldstein. Com uma executiva que mistura monetização de podcast, streaming e TV no comando, 2027 promete ser um ano de expansão para a produtora."
+  ],
+  "tags": [
+    "Pushkin Industries",
+    "Reena Mehta",
+    "Malcolm Gladwell",
+    "podcast",
+    "Crime Junkie"
+  ],
+  "sources": [
+    {
+      "nome": "Pushkin Industries — anúncio oficial",
+      "url": "https://www.pushkin.fm/news/pushkin-industries-appoints-reena-mehta-as-chief-executive-officer"
+    },
+    {
+      "nome": "Podcasting Today — Reena Mehta nomeada CEO",
+      "url": "https://podcastingtoday.co.uk/reena-mehta-named-pushkin-industries-chief-executive/"
+    },
+    {
+      "nome": "Podnews — comunicado da Pushkin",
+      "url": "https://podnews.net/press-release/reena-mehta-pushkin"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "pushkin-reena-mehta-ceo-4-janeiro",
+  "imageAlt": "Reena Mehta, nova CEO da Pushkin Industries, em imagem oficial de divulgação, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T08:07:00-03:00"
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "viloes-tentaram-acabar-natal-8",
+  "title": "8 vilões que tentaram acabar com o Natal — do Grinch ao palhaço Art",
+  "subtitle": "Nem todo mundo entra no espírito natalino: relembre os antagonistas que fizeram de tudo para estragar a ceia, a árvore e a noite feliz",
+  "excerpt": "Do Grinch que roubou os presentes ao Krampus que pune crianças malcriadas, o Natal da cultura pop está cheio de vilões. Reunimos oito que tentaram acabar com a festa.",
+  "paragraphs": [
+    "Feliz Natal! Mas nem todo personagem da cultura pop assina embaixo da festa. Entre ladrões de presentes, demônios do folclore e palhaços assassinos, o Natal já sobreviveu a muita tentativa de sabotagem. Reunimos oito vilões que tentaram acabar com a noite feliz — alguns viraram clássicos justamente por isso.",
+    "1. O Grinch — O ranzinza verde de Dr. Seuss é o vilão natalino definitivo: cansado do barulho e do consumismo de Quemlândia, ele se disfarça de Papai Noel e rouba presentes, enfeites e até a ceia na véspera de Natal. O plano só falha porque os Quem comemoram mesmo sem nada — e o coração dele cresce três tamanhos. Criado no livro de 1957, virou especial de TV em 1966 e filme com Jim Carrey em 2000.",
+    "2. Krampus — No folclore alpino, ele é o anti-Papai Noel: enquanto São Nicolau premia as crianças boas, o Krampus, criatura com chifres e correntes, pune as malcriadas na noite de 5 de dezembro, a Krampusnacht. O cinema abraçou o mito no terror cômico Krampus (2015), de Michael Dougherty, em que uma família sem espírito natalino invoca a criatura sem querer.",
+    "3. Oogie Boogie — Em O Estranho Mundo de Jack (1993), quem realmente ameaça o Natal não é Jack Skellington, e sim Oogie Boogie, o saco de insetos viciado em apostas que sequestra o Papai Noel de verdade e tenta cozinhá-lo. O vilão de voz grave e neon virou um dos antagonistas mais queridos da animação em stop-motion.",
+    "4. Hans Gruber — Duro de Matar (1988) se passa na véspera de Natal, e Hans Gruber, vivido por Alan Rickman, escolhe justamente a festa de fim de ano da empresa para tomar o prédio Nakatomi Plaza e roubar milhões em títulos. Elegante, culto e impiedoso, ele transformou a ceia corporativa no campo de batalha de John McClane — e alimentou para sempre o debate se o filme é ou não natalino.",
+    "5. Harry e Marv — Os Bandidos Molhados de Esqueceram de Mim (1990) planejam o crime perfeito de Natal: assaltar casas vazias durante as viagens de fim de ano. Só não contavam com Kevin McCallister, de 8 anos, defendendo a casa com armadilhas que vão de lata de tinta na cara a ferro de passar na cabeça. Joe Pesci e Daniel Stern viraram a dupla de ladrões mais apanhada da história do cinema.",
+    "6. Billy Chapman — O Natal também tem seu slasher fundador: em Noite de Natal, Noite Mortal (1984), Billy, traumatizado por ver os pais mortos por um homem vestido de Papai Noel, cresce e passa a matar fantasiado de bom velhinho, punindo quem ele julga malcriado. O filme causou polêmica nos anos 1980 e ganhou remake em 2025, provando que o Papai Noel assassino nunca sai de moda.",
+    "7. Art, o Palhaço — Depois de aterrorizar o Halloween, Art trocou de feriado em Terrifier 3 (2024): vestido de Papai Noel, ele espalha o caos em Miles County na véspera de Natal, incluindo uma cena infame como Papai Noel de shopping. O filme, feito com orçamento modesto, virou fenômeno de bilheteria e consolidou Art como o novo rosto do terror natalino.",
+    "8. Ebenezer Scrooge — O vilão que inventou todos os outros: o avarento de Um Conto de Natal (1843), de Charles Dickens, odeia a festa, nega folga ao funcionário e dispensa o sobrinho com um bah, humbug. Só muda depois de ser assombrado por três espíritos na véspera de Natal. Scrooge foi interpretado por dezenas de atores — e segue ganhando versões novas, como o filme Ebenezer, anunciado para 2026.",
+    "No fim, todos eles perdem: o Natal da ficção sempre vence, seja pelo coração que cresce, pela criança engenhosa ou pelo espírito que assombra. E aí, qual desses vilões você chamaria para a ceia — só para ver o caos? Conta pra gente nos comentários da matéria!"
+  ],
+  "tags": [
+    "Natal",
+    "vilões",
+    "Grinch",
+    "Krampus",
+    "curiosidades"
+  ],
+  "sources": [
+    {
+      "nome": "Universal Pictures no YouTube — trailer de 25 anos do Grinch",
+      "url": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs"
+    },
+    {
+      "nome": "Legendary no YouTube — trailer oficial de Krampus",
+      "url": "https://www.youtube.com/watch?v=h6cVyoMH4QE"
+    },
+    {
+      "nome": "20th Century Studios no YouTube — trailer de Duro de Matar",
+      "url": "https://www.youtube.com/watch?v=gYWvwkXreaI"
+    },
+    {
+      "nome": "Screambox no YouTube — teaser oficial de Terrifier 3",
+      "url": "https://www.youtube.com/watch?v=lYMTzx2Qcmw"
+    },
+    {
+      "nome": "Paramount Pictures no YouTube — trailer de Ebenezer",
+      "url": "https://www.youtube.com/watch?v=l_Ozo1xUgbU"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "viloes-tentaram-acabar-natal-8",
+  "imageAlt": "Logo de O Grinch no thumbnail do trailer de 25 anos da Universal Pictures, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T07:55:00-03:00",
+  "inlineVideos": [
+    {
+      "afterParagraph": 1,
+      "youtubeUrl": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs"
+    },
+    {
+      "afterParagraph": 2,
+      "youtubeUrl": "https://www.youtube.com/watch?v=h6cVyoMH4QE"
+    },
+    {
+      "afterParagraph": 4,
+      "youtubeUrl": "https://www.youtube.com/watch?v=gYWvwkXreaI"
+    },
+    {
+      "afterParagraph": 6,
+      "youtubeUrl": "https://www.youtube.com/watch?v=wIi7YOvQe7s"
+    },
+    {
+      "afterParagraph": 7,
+      "youtubeUrl": "https://www.youtube.com/watch?v=lYMTzx2Qcmw"
+    },
+    {
+      "afterParagraph": 8,
+      "youtubeUrl": "https://www.youtube.com/watch?v=l_Ozo1xUgbU"
+    }
+  ],
+  "inlineImages": [
+    {
+      "afterParagraph": 3,
+      "imageSlug": "vilao-oogie-boogie",
+      "caption": "Jack Skellington na colina em O Estranho Mundo de Jack. Imagem: thumbnail do trailer clássico/Disney"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "vilao-harry-marv-esqueceram-de-mim",
+      "caption": "Kevin McCallister em Esqueceram de Mim. Imagem: thumbnail do trailer clássico/20th Century Fox"
+    }
+  ]
+},
+{
   "categorySlug": "filmes",
   "slug": "cinco-julias-estreia-cinemas-jade-picon-vespera-natal",
   "title": "Cinco Júlias estreia hoje nos cinemas e marca a estreia de Jade Picon na tela grande",

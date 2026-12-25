@@ -2,6 +2,19 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "emily-in-paris-temporada-final-estreia-netflix": "capas6",
+  "kotor-remake-trailer-switch-2-nintendo": "capas6",
+  "tigre-de-papel-sessoes-antecipadas-natal": "capas6",
+  "ill-trailer-natal-2026-team-clout": "capas6",
+  "fall-in-love-false-angels-mappa-abril-2027-netflix": "capas6",
+  "fall-in-love-false-angels-visual-teaser": "capas6",
+  "jean-grey-2-previa-30-dezembro-roge-antonio": "capas6",
+  "jean-grey-2-pagina-previa": "capas6",
+  "chatgpt-codex-geracao-som-efeitos": "capas6",
+  "pushkin-reena-mehta-ceo-4-janeiro": "capas6",
+  "viloes-tentaram-acabar-natal-8": "capas6",
+  "vilao-oogie-boogie": "capas6",
+  "vilao-harry-marv-esqueceram-de-mim": "capas6",
   "cinco-julias-estreia-cinemas-jade-picon-vespera-natal": "capas6",
   "streaming-cancela-series-silencio-citadel-sugar-materia-escura": "capas6",
   "raiden-i-ii-dx-collection-anunciada-fighters-remix-steam": "capas6",
