@@ -86,6 +86,319 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "series",
+  "slug": "harry-potter-serie-estreia-trailer-proximos-episodios",
+  "title": "Harry Potter estreou no Natal — e a HBO já soltou o trailer dos próximos episódios",
+  "subtitle": "Dois primeiros capítulos da série chegaram hoje à HBO Max; prévia de 3 minutos mostra duelo, Quadribol e o mistério da Pedra Filosofal",
+  "excerpt": "A série Harry Potter e a Pedra Filosofal estreou nesta sexta (25) com dois episódios na HBO Max. Logo depois, a HBO divulgou o trailer Weeks Ahead, com cenas do restante da temporada, que volta em 3 de janeiro.",
+  "paragraphs": [
+    "Hogwarts abriu as portas no Natal: os dois primeiros episódios de Harry Potter e a Pedra Filosofal, a nova série da HBO que adapta o primeiro livro de J.K. Rowling, estrearam nesta sexta-feira (25), às 5h (horário de Brasília), na HBO Max. São mais de duas horas de estreia — 62 minutos no primeiro capítulo e 66 no segundo — com Dominic McLaughlin como Harry, Arabella Stanton como Hermione e Alastair Stout como Rony.",
+    "E a HBO não esperou a poeira baixar: logo após a estreia dupla, o canal oficial da HBO Max no YouTube divulgou o trailer Weeks Ahead, uma prévia de cerca de 3 minutos do que vem no restante da temporada. Assista ao trailer oficial abaixo:",
+    "A prévia passeia pela vida em Hogwarts depois da primeira noite no castelo: a explicação dos pontos das casas, as aulas, o atrito de Harry com Draco Malfoy e com o professor Snape, um duelo de bruxos à meia-noite, Quadribol, a celebração de Natal no castelo e as primeiras pistas do mistério que envolve a Pedra Filosofal — incluindo Fofo, o cão de três cabeças, e a menção a Nicolau Flamel. Também aparecem figuras como Cornélio Fudge e Lúcio Malfoy, que na série surgem mais cedo do que nos livros.",
+    "As primeiras reações do público à estreia foram majoritariamente positivas, com muita gente elogiando o novo trio protagonista. Agora vem a parte difícil: esperar. Neste domingo (27) não há episódio novo; a temporada volta no domingo, 3 de janeiro de 2027, às 22h (horário de Brasília), e segue semanalmente até o oitavo e último episódio, em 7 de fevereiro. A segunda temporada, adaptando A Câmara Secreta, já está confirmada."
+  ],
+  "tags": [
+    "Harry Potter",
+    "HBO Max",
+    "séries",
+    "Pedra Filosofal",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "CBR — Harry Potter Weeks Ahead trailer e primeiras reações",
+      "url": "https://www.cbr.com/harry-potter-season-1-weeks-ahead-trailer-first-reactions/"
+    },
+    {
+      "nome": "Animagos — estreia e prévia dos próximos capítulos",
+      "url": "https://animagos.com.br/noticia/primeira-temporada-da-serie-harry-potter-estreia-na-hbo-com-dois-episodios-e-ganha-previa-dos-proximos-capitulos"
+    },
+    {
+      "nome": "HBO Max no YouTube — Weeks Ahead Trailer oficial",
+      "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "harry-potter-serie-estreia-trailer-proximos-episodios",
+  "imageAlt": "Dominic McLaughlin como Harry Potter no thumbnail do trailer Weeks Ahead da HBO Max, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "filmes",
+  "slug": "missao-cruzada-2-estreia-netflix-natal",
+  "title": "Missão Cruzada 2 estreia hoje na Netflix: casal de agentes caça tesouro roubado no Natal",
+  "subtitle": "Hwang Jung-min e Yum Jung-ah voltam na continuação da comédia de ação coreana de 2024, agora atrás de relíquias contrabandeadas",
+  "excerpt": "Missão Cruzada 2 chegou à Netflix nesta sexta (25). O ex-agente que virou dono de casa e a esposa detetive voltam à ativa para recuperar um tesouro real coreano roubado.",
+  "paragraphs": [
+    "O Natal da Netflix tem missão em família: Missão Cruzada 2 estreou nesta sexta-feira (25) no catálogo da plataforma, incluindo o Brasil. A continuação da comédia de ação sul-coreana de 2024 traz de volta Hwang Jung-min como Park Kang-mu, o ex-agente de operações especiais que trocou a espionagem pela vida de dono de casa, e Yum Jung-ah como Mi-seon, a detetive durona da unidade de crimes violentos.",
+    "Desta vez, o casal é convocado para uma missão conjunta quando uma organização criminosa começa a contrabandear artefatos históricos para fora da Coreia do Sul — incluindo um tesouro da realeza da era Joseon. O trailer oficial divulgado pela Netflix Brasil mostra o tom da sequência: perseguições de carro, explosões, humor físico e o casal de volta ao equipamento tático. Assista ao trailer oficial abaixo:",
+    "A direção e o roteiro são de Lee Myung-hoon, o mesmo do primeiro filme, que virou um dos títulos coreanos mais populares da Netflix e transformou a dupla em queridinha do público. A sequência promete escala maior, com direito a cenas em palácio histórico e até salto de avião de carga, sem abandonar a dinâmica de comédia conjugal que fez o original funcionar.",
+    "O horário exato de liberação no Brasil não foi divulgado, então vale procurar o título no aplicativo ao longo do dia. Para quem quer trocar o filme de Natal tradicional por ação com risada — e ainda em coreano, com dublagem e legendas —, Missão Cruzada 2 é a pedida da noite."
+  ],
+  "tags": [
+    "Missão Cruzada 2",
+    "Netflix",
+    "cinema coreano",
+    "Hwang Jung-min",
+    "Yum Jung-ah"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — Missão Cruzada 2 ganha novo trailer",
+      "url": "https://www.omelete.com.br/korea/missao-cruzada-2-novo-trailer-netflix"
+    },
+    {
+      "nome": "Distrito Nerd — Missão Cruzada 2 chega à Netflix no Natal",
+      "url": "https://distritonerd.com.br/artigos/missao-cruzada-2-netflix-natal/"
+    },
+    {
+      "nome": "Netflix Brasil no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=ASYnTTkv2Qc"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "missao-cruzada-2-estreia-netflix-natal",
+  "imageAlt": "Elenco de Missão Cruzada 2 no thumbnail do trailer oficial da Netflix Brasil, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ASYnTTkv2Qc",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "games",
+  "slug": "tomb-raider-legacy-atlantis-gameplay-grecia-palacio-midas",
+  "title": "Tomb Raider: Legacy of Atlantis mostra gameplay da Grécia — e divide os fãs",
+  "subtitle": "Vídeo de quase 10 minutos da Game Informer leva Lara ao Palácio de Midas, com combate acrobático em câmera lenta",
+  "excerpt": "A Game Informer divulgou quase 10 minutos de gameplay de Tomb Raider: Legacy of Atlantis na Grécia, com o Palácio de Midas e o novo sistema de combate. O remake chega em 12 de fevereiro de 2027.",
+  "paragraphs": [
+    "Lara Croft voltou à Grécia — e os fãs ainda estão decidindo se gostaram do que viram. A Game Informer divulgou um vídeo de quase 10 minutos de gameplay de Tomb Raider: Legacy of Atlantis, a releitura do clássico de 1996 feita pela Crystal Dynamics com a Flying Wild Hog em Unreal Engine 5. O trecho mostra a chegada ao Palácio de Midas, um dos cenários mais lembrados do jogo original. Assista ao gameplay abaixo:",
+    "A exploração mantém o espírito clássico: escalada pelas ruínas, natação submersa que remete aos jogos da Core Design nos anos 1990 e o quebra-cabeça redesenhado da mão de Midas, a estátua cuja mão transforma em ouro tudo o que toca. A maior mudança está no combate: em vez de se esconder atrás de cobertura, Lara luta em movimento, com acrobacias em câmera lenta ativadas por um medidor chamado Focus, que também recarrega as armas automaticamente.",
+    "A recepção foi dividida. Parte do público elogiou o combate agressivo e a fidelidade aos cenários clássicos; outra parte apontou animações estranhas, borrão de movimento pesado e inteligência artificial dos inimigos mercenários. Vale o aviso dos próprios apresentadores do vídeo: a gravação é de uma versão de desenvolvimento de alguns meses atrás e não representa a qualidade final.",
+    "Tomb Raider: Legacy of Atlantis chega em 12 de fevereiro de 2027 para PC (Steam), PlayStation 5, Xbox Series X|S e Nintendo Switch 2. A história revisita Peru, Grécia e Egito como flashbacks, emoldurados por uma trama no presente, depois dos eventos de Tomb Raider: Underworld. Falta pouco para descobrir se a mão de Midas virou ouro ou pedra."
+  ],
+  "tags": [
+    "Tomb Raider",
+    "Legacy of Atlantis",
+    "Lara Croft",
+    "gameplay",
+    "Crystal Dynamics"
+  ],
+  "sources": [
+    {
+      "nome": "Nintendo Life — novo gameplay e recepção dividida",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    },
+    {
+      "nome": "GoNintendo — gameplay da Grécia",
+      "url": "https://gonintendo.com/contents/68515-check-out-new-gameplay-from-tomb-raider-legacy-of-atlantis"
+    },
+    {
+      "nome": "Game Informer no YouTube — Exclusive Greece Gameplay",
+      "url": "https://www.youtube.com/watch?v=11xwP8pDCL4"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "tomb-raider-legacy-atlantis-gameplay-grecia-palacio-midas",
+  "imageAlt": "Lara Croft diante da estátua de Midas no thumbnail do gameplay da Game Informer, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=11xwP8pDCL4",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "fly-manga-brasileiro-heitor-amatsu-kodansha-gratis",
+  "title": "Mangá brasileiro FLY, de Heitor Amatsu, já pode ser lido de graça no catálogo da Kodansha",
+  "subtitle": "One-shot vencedor do grande prêmio da Young Magazine em concurso com 1.822 obras de 51 países chegou hoje ao K MANGA",
+  "excerpt": "FLY, mangá do brasileiro Heitor Amatsu, foi publicado gratuitamente pela Kodansha nesta sexta (25), após vencer o grande prêmio da Young Magazine no primeiro Mangaka Discovery.",
+  "paragraphs": [
+    "Um brasileiro acaba de entrar para o catálogo da Kodansha, uma das maiores editoras de mangá do Japão. FLY, one-shot de Heitor Amatsu, foi publicado gratuitamente nesta sexta-feira (25), no horário japonês: a versão em inglês está no K MANGA, plataforma oficial da editora que também tem aplicativo no Brasil, e a versão japonesa saiu no Comic Days. Ainda não há confirmação de edição oficial em português.",
+    "FLY é uma das sete obras vencedoras do grande prêmio do primeiro Kodansha Manga Academy Award: Mangaka Discovery, concurso voltado a criadores de fora do Japão que reuniu 1.822 inscrições de 51 países e regiões. Sete equipes editoriais da Kodansha julgaram o prêmio, e Amatsu levou o grande prêmio da Young Magazine, revista de títulos como Akira e Initial D.",
+    "A história nasceu de um roteiro que Amatsu imaginou aos 16 anos, reescrito anos depois e aproximado da realidade brasileira. Os editores da Young Magazine elogiaram a narrativa visual: as três primeiras páginas são ilustrações inteiras, sem divisão em quadros, num efeito de flipbook que estabelece o clima opressivo da obra, com contraste forte de luz e sombra e metáforas animais que preparam a reviravolta do final. São 30 páginas, história fechada, sem precisar acompanhar série nenhuma.",
+    "O prêmio inclui 300 mil ienes, dois anos de licença do Clip Studio Paint EX e, o mais importante, um editor dedicado da Kodansha para acompanhar o desenvolvimento de novas obras — o caminho clássico de estreia profissional no Japão. A cerimônia de premiação acontece em 18 de fevereiro de 2027, em Tóquio. Por enquanto, dá para ler FLY de graça e torcer: o próximo capítulo dessa história pode ser uma série japonesa desenhada por um brasileiro."
+  ],
+  "tags": [
+    "FLY",
+    "Heitor Amatsu",
+    "Kodansha",
+    "mangá brasileiro",
+    "Young Magazine"
+  ],
+  "sources": [
+    {
+      "nome": "Super Hero Brasil — FLY ganha publicação gratuita pela Kodansha",
+      "url": "https://superherobrasil.com.br/2026/12/25/manga-brasileiro-fly-heitor-amatsu-kodansha/"
+    },
+    {
+      "nome": "K MANGA (Kodansha) — vencedores do Mangaka Discovery",
+      "url": "https://kmanga.kodansha.com/blog/article/meet-the-7-grand-prize-winners-of-the-1st-kma-award-mangaka-discovery/"
+    },
+    {
+      "nome": "K MANGA — leia FLY, de Heitor Amatsu",
+      "url": "https://s.kmanga.kodansha.com/ldg?t=10767&e=370182"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "fly-manga-brasileiro-heitor-amatsu-kodansha-gratis",
+  "imageAlt": "Arte de anúncio do grande prêmio de FLY, de Heitor Amatsu, divulgada pela Kodansha, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:11:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "blue-exorcist-4-temporada-netflix-natal-12-episodios",
+  "title": "Blue Exorcist: 4ª temporada chega hoje à Netflix com 12 episódios de uma vez",
+  "subtitle": "Beyond the Snow Saga estreia neste Natal na América Latina; segunda parte, The Blue Night Saga, chega em 25 de janeiro",
+  "excerpt": "A Netflix liberou nesta sexta (25) os 12 episódios de Blue Exorcist: Beyond the Snow Saga, primeira parte da 4ª temporada. A segunda parte chega em 25 de janeiro de 2027.",
+  "paragraphs": [
+    "Presente de Natal para os fãs de Rin Okumura: Blue Exorcist: Beyond the Snow Saga estreou nesta sexta-feira (25) na Netflix, com os 12 episódios liberados de uma vez para a América Latina, incluindo o Brasil. É a primeira parte da quarta temporada do anime na contagem da plataforma — e a segunda parte já tem data: The Blue Night Saga, também com 12 episódios, chega em 25 de janeiro de 2027. Ao todo, são 24 capítulos novos, sempre no dia 25.",
+    "O calendário foi anunciado em 10 de dezembro pela conta oficial Netflix Anime. As duas sagas foram produzidas pelo Studio VOLN e exibidas originalmente no Japão entre outubro de 2024 e março de 2025, em dois cours seguidos, então a história já está fechada: nada de esperar continuação no meio do arco. Confira o trailer principal oficial da saga abaixo:",
+    "Beyond the Snow Saga continua logo depois dos acontecimentos de Shimane Illuminati Saga: Rin e Yukio vão ao lago Towada, em Aomori, em busca de Shura Kirigakure, enquanto o cerco da organização Illuminati aperta e o olho esquerdo de Yukio vira uma pergunta cada vez mais incômoda. É a fase em que a série mergulha no passado da família Okumura — caminho que The Blue Night Saga completa em janeiro.",
+    "Dois avisos práticos antes da maratona: a numeração confunde, porque na Crunchyroll as mesmas sagas são organizadas como quarta e quinta temporadas, mas a ordem da história é uma só. E a Netflix ainda não detalhou quais opções de áudio e legenda em português acompanham os episódios novos no Brasil — as duas sagas já têm dublagem brasileira em outro catálogo, mas na Netflix a confirmação só aparece na ficha da série no aplicativo. Confira lá e bom Natal exorcista."
+  ],
+  "tags": [
+    "Blue Exorcist",
+    "Netflix",
+    "anime",
+    "Beyond the Snow Saga",
+    "Studio VOLN"
+  ],
+  "sources": [
+    {
+      "nome": "Distrito Nerd — 4ª temporada chega à Netflix no Natal",
+      "url": "https://distritonerd.com.br/artigos/blue-exorcist-4-temporada-netflix-natal/"
+    },
+    {
+      "nome": "PopVerse News — Blue Exorcist volta na Netflix",
+      "url": "https://popversenews.com.br/materia/blue-exorcist-netflix-natal-amanha-hoje/"
+    },
+    {
+      "nome": "Aniplex USA no YouTube — trailer principal oficial",
+      "url": "https://www.youtube.com/watch?v=idfqKTtEmF4"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "blue-exorcist-4-temporada-netflix-natal-12-episodios",
+  "imageAlt": "Yukio Okumura no thumbnail do trailer principal de Blue Exorcist: Beyond the Snow Saga, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=idfqKTtEmF4",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "terror",
+  "slug": "frutas-proibidas-estreia-hbo-max-natal-terror",
+  "title": "Frutas Proibidas estreia hoje na HBO Max: culto de bruxaria no porão da loja de shopping",
+  "subtitle": "Comédia de terror com Lili Reinhart, Victoria Pedretti, Alexandra Shipp e Lola Tung é a opção nada natalina do feriado",
+  "excerpt": "Frutas Proibidas chegou à HBO Max nesta sexta (25). Lili Reinhart lidera um culto secreto de bruxas entre colegas de uma loja de shopping, em 1h43 de humor ácido e gore.",
+  "paragraphs": [
+    "Nem todo mundo quer fantasia familiar no Natal — e a HBO Max sabe disso. Frutas Proibidas (Forbidden Fruits) estreou nesta sexta-feira (25) no catálogo brasileiro da plataforma: uma comédia de terror de 1h43, classificação de 16 anos, para a sessão da noite, depois que as crianças dormirem. O horário exato de liberação não foi divulgado, então vale procurar o título no aplicativo.",
+    "Na loja de roupas Free Eden, num shopping, Apple (Lili Reinhart, de Riverdale) comanda secretamente um culto de bruxaria com as colegas Cherry (Victoria Pedretti, de Você) e Fig (Alexandra Shipp, de Barbie). Quando a última cliente vai embora, as três descem ao porão para os rituais. A chegada de Pumpkin (Lola Tung, de O Verão que Mudou Minha Vida), a nova contratada, abala o trio e transforma a amizade em pesadelo. Assista ao trailer oficial abaixo:",
+    "É a estreia da diretora Meredith Alloway em longas-metragens, com roteiro dela e de Lily Houghton, adaptado de uma peça da própria Houghton. Entre as produtoras está Diablo Cody, roteirista de Juno e Garota Infernal — o que já entrega o tom: humor ácido, diálogos afiados e uma irmandade feminina que apodrece por dentro, com violência e gore sem economizar.",
+    "O elenco ainda tem Emma Chamberlain e Gabrielle Union. Para quem já maratonou os dois episódios de Harry Potter de manhã e quer fechar o Natal com algo bem menos inocente, Frutas Proibidas é a maçã envenenada da noite — morde quem quer."
+  ],
+  "tags": [
+    "Frutas Proibidas",
+    "Forbidden Fruits",
+    "HBO Max",
+    "terror",
+    "Lili Reinhart"
+  ],
+  "sources": [
+    {
+      "nome": "Sopa Cultural — Frutas Proibidas estreia hoje na HBO Max",
+      "url": "https://sopacultural.com/frutas-proibidas-hbo-max-estreia-lili-reinhart/"
+    },
+    {
+      "nome": "Revista Bula — novo terror da HBO Max",
+      "url": "https://www.revistabula.com/183365-frutas-proibidas-lili-reinhart-hbo-max/"
+    },
+    {
+      "nome": "Independent Film Company no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=0nyUCq9k7_0"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "frutas-proibidas-estreia-hbo-max-natal-terror",
+  "imageAlt": "Alexandra Shipp, Lili Reinhart e Lola Tung no thumbnail do trailer oficial de Frutas Proibidas, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0nyUCq9k7_0",
+  "youtubeAfterParagraph": 1
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "asus-adol-boneco-pelucia-ia-radar-conversa",
+  "title": "Asus lança boneco de pelúcia com IA que percebe você chegando e puxa conversa",
+  "subtitle": "Adol Smart AI Doll usa radar para cumprimentar sem botão nem comando de voz — e custa o equivalente a cerca de R$ 419 na China",
+  "excerpt": "A Asus colocou à venda na China o Adol Smart AI Doll, pelúcia com IA, radar de presença e sensores de toque. Custa 499 yuans, com um ano de conversas ilimitadas incluído.",
+  "paragraphs": [
+    "A Asus, conhecida por notebooks e placas-mãe, entrou no mercado de companhia artificial com um produto improvável: o Adol Smart AI Doll, um boneco de pelúcia com inteligência artificial e visual inspirado nos Labubu, já à venda na China pela plataforma JD.com por 499 yuans — cerca de R$ 419 na conversão direta. A empresa indica o produto para maiores de 16 anos e ainda não anunciou lançamento no Brasil.",
+    "O truque do boneco é perceber você antes de você falar com ele: um sensor de radar detecta a aproximação de pessoas e faz a pelúcia cumprimentar automaticamente, sem botão e sem palavra de ativação. São 143 x 136 x 140 mm e 230 gramas de pelúcia, silicone e plástico, com cinco sensores de toque (testa, mãos e pés), sensor de movimento de seis eixos que percebe quando ele é erguido, devolvido à mesa ou sacudido, e reações com vibração, sons e luzes RGB nos olhos e na antena.",
+    "A conversa em si roda na nuvem: um modelo de linguagem da Alibaba Cloud cria as respostas e a tecnologia de voz da MiniMax transforma texto em fala. Por isso o boneco precisa estar sempre conectado, com Wi-Fi de 2,4 GHz, rede móvel 4G e Bluetooth 5.2. A bateria de 3.200 mAh dura até oito horas de uso ou 48 horas em espera, com recarga numa base magnética sem fio de 25 W em formato de flor.",
+    "O preço inclui um ano de assinatura do serviço de IA com conversas ilimitadas, que normalmente custa 199 yuans (cerca de R$ 167) — ou seja, do segundo ano em diante, conversar com a pelúcia vira mensalidade. É o retrato perfeito da era dos gadgets de IA: o hardware é fofo, mas quem manda é a nuvem, e ela cobra aluguel."
+  ],
+  "tags": [
+    "Asus",
+    "Adol Smart AI Doll",
+    "inteligência artificial",
+    "gadgets",
+    "pelúcia"
+  ],
+  "sources": [
+    {
+      "nome": "TechnologyNews — Asus lança boneco de pelúcia com IA na China",
+      "url": "https://technologynews.com.br/post?name=asus-lanca-na-china-boneco-de-pelucia"
+    },
+    {
+      "nome": "Gizmochina — Asus Adol AI plush robot",
+      "url": "https://www.gizmochina.com/2026/12/22/asus-adol-ai-plush-robot-launched-specs-price/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "asus-adol-boneco-pelucia-ia-radar-conversa",
+  "imageAlt": "Adol Smart AI Doll, boneco de pelúcia rosa da Asus, em imagem de divulgação, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "asus-adol-detalhe-sensores",
+      "caption": "Imagem: divulgação/Asus (via Gizmochina)"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "programa-de-indie-manual-bob-dylan-virada-eletrica",
+  "title": "Programa de Indie passa o Natal com Bob Dylan e a virada elétrica de 1965",
+  "subtitle": "Manual Bob Dylan, vol. 2 chegou hoje com 2h20 sobre Bringing It All Back Home e Highway 61 Revisited",
+  "excerpt": "O Programa de Indie lançou nesta sexta (25) o Manual Bob Dylan, vol. 2, episódio de 2h20 sobre a virada elétrica de Dylan em 1965, com Bruno Capelas, Igor Muller e Marcelo Costa.",
+  "paragraphs": [
+    "Tem gente que passa o Natal com Roberto Carlos, outros com Mariah Carey — o Programa de Indie resolveu passar o Natal de 2026 com Bob Dylan. Chegou hoje, sexta-feira (25), o Manual Bob Dylan, vol. 2: a virada elétrica (1965), episódio de 2h20 da série Discos Clássicos, disponível no Spotify e nas plataformas de podcast.",
+    "Bruno Capelas e Igor Muller recebem Marcelo Costa para destrinchar um dos momentos definitivos da cultura pop: a decisão de Dylan de deixar o folk de lado, empunhar a guitarra elétrica e mudar a história do rock. O episódio discute os motivos da virada, traça um paralelo com o que acontecia na música brasileira na mesma época e mergulha em arranjos, letras e melodias de dois discos lançados em 1965: Bringing It All Back Home e Highway 61 Revisited — este último, o do clássico Like a Rolling Stone.",
+    "O programa é a continuação do vol. 1, sobre a fase folk (1962-1964), lançado na sexta passada, e ainda traz conversa sobre o lineup do C6 Fest, que acontece de 20 a 23 de maio de 2027, e a participação do correspondente Carlinhos Carneiro, mandando feliz Natal direto de Viamão. Como manda a tradição da casa, o episódio vem acompanhado de playlist caprichada para desembrulhar junto.",
+    "O Programa de Indie está no ar desde 2020, com episódio novo toda sexta-feira pela manhã, misturando novidades, manuais da história do rock e tributos a discos clássicos. Para quem quer fugir da trilha sonora oficial do feriado, são 2h20 de Dylan elétrico — gorrinho de Papai Noel opcional, tamborim recomendado."
+  ],
+  "tags": [
+    "Programa de Indie",
+    "Bob Dylan",
+    "podcast",
+    "Discos Clássicos",
+    "Spotify"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — Manual Bob Dylan, vol. 2 (episódio)",
+      "url": "https://open.spotify.com/episode/0mAV5pgczJ0WgmEbTIxrcG"
+    },
+    {
+      "nome": "Apple Podcasts — Programa de Indie",
+      "url": "https://podcasts.apple.com/br/podcast/programa-de-indie/id1585649384"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "programa-de-indie-manual-bob-dylan-virada-eletrica",
+  "imageAlt": "Capa do episódio Manual Bob Dylan, vol. 2, do Programa de Indie, imagem inteira sem corte",
+  "publishedAt": "2026-12-25T20:07:00-03:00"
+},
+{
   "categorySlug": "podcast",
   "excerpt": "Bruno, Dani e Lufe assistiram a Vingadores: Doutor Destino e fazem a análise completa, com spoilers: história, personagens, participações especiais e o que vem aí no MCU.",
   "imageAlt": "Capa oficial do episódio 074, com Thor, Doutor Destino e o texto Valeu o hype?, imagem inteira sem corte",
