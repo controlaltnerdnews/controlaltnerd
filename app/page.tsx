@@ -11,8 +11,9 @@ import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 
-// Destaque fixado a pedido de Lufe: a crítica do Bruno segue no hero
-// da home até sexta, 2026-12-18 às 12h (America/Sao_Paulo).
+// Destaque fixado a pedido de Lufe (2026-12-26): as primeiras impressões
+// da Dani sobre a série Harry Potter no hero da home até segunda,
+// 2026-12-28 às 12h (America/Sao_Paulo).
 // A entrevista com Gabriella Vergani saiu da posição fixa logo abaixo
 // do hero a pedido de Lufe em 2026-12-20 e volta à ordem normal.
 // O revalidate abaixo garante a regeneração periódica da página.
@@ -20,8 +21,8 @@ export const revalidate = 300;
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-const PINNED_HERO_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
-const PINNED_HERO_UNTIL = new Date("2026-12-18T12:00:00-03:00").getTime();
+const PINNED_HERO_SLUG = "harry-potter-serie-primeiras-impressoes-dani-video";
+const PINNED_HERO_UNTIL = new Date("2026-12-28T12:00:00-03:00").getTime();
 // Card fixado a pedido de Lufe (2026-12-21): Curiosidades de Natal entre
 // o destaque e "Últimas notícias", até o fim de 24/12/2026 (Brasília).
 const PINNED_CARD_SLUG = "classicos-geek-natal-para-rever";

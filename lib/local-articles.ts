@@ -86,6 +86,38 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "criticas",
+  "slug": "harry-potter-serie-primeiras-impressoes-dani-video",
+  "title": "Dani solta as primeiras impressões da série Harry Potter em vídeo: vale voltar a Hogwarts?",
+  "subtitle": "A série estreou no Natal na HBO Max com dois episódios; a Dani já assistiu e conta no vídeo o que achou da nova adaptação",
+  "excerpt": "A Dani, do Ctrl+Alt+NERD, assistiu à estreia da série Harry Potter na HBO Max e soltou o vídeo com as primeiras impressões. Assista aqui na matéria.",
+  "paragraphs": [
+    "A magia voltou — e a Dani já conferiu. A série Harry Potter estreou na HBO Max no dia de Natal (25), com os dois primeiros episódios da adaptação de Harry Potter e a Pedra Filosofal, e a Dani, do Ctrl+Alt+NERD, publicou o vídeo com as primeiras impressões dela sobre o retorno a Hogwarts.",
+    "É o teste que todo fã estava esperando: depois de anos de filmes, a história ganha o formato de série, com mais tempo para desenvolver o mundo bruxo e os personagens. No vídeo, a Dani conta o que achou da estreia e se a nova versão convence quem cresceu com a saga — sem a gente entregar o veredito aqui, porque a graça é ouvir da boca dela.",
+    "Dá o play no vídeo incorporado aqui na matéria e depois conta pra gente nos comentários: você já assistiu aos dois primeiros episódios? Concorda com a Dani? E fica o convite para acompanhar o Ctrl+Alt+NERD, onde saem os episódios do podcast toda sexta às 12h e os vídeos extras da equipe."
+  ],
+  "tags": [
+    "Harry Potter",
+    "HBO Max",
+    "série",
+    "primeiras impressões",
+    "Dani",
+    "Ctrl+Alt+NERD",
+    "YouTube"
+  ],
+  "sources": [
+    {
+      "nome": "YouTube — primeiras impressões da Dani sobre a série Harry Potter",
+      "url": "https://www.youtube.com/watch?v=yPEBlWj3FxM"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "harry-potter-serie-primeiras-impressoes-dani-video",
+  "publishedAt": "2026-12-26T19:01:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yPEBlWj3FxM",
+  "youtubeAfterParagraph": 0
+},
+{
   "categorySlug": "filmes",
   "slug": "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal",
   "title": "Vingadores: Doutor Destino bate US$ 1,2 bilhão em uma semana e faz a 2ª maior véspera de Natal da história",

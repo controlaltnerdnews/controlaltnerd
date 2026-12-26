@@ -120,10 +120,13 @@ function mapPost(post: WpPost): Article {
   };
 }
 
-const BRUNO_ARTICLE_SLUG = "vingadores-doutor-destino-primeiras-impressoes-bruno-video";
-/** Regra editorial (Lufe, 2026-12-23): autor geral Lufe; Bruno só na crítica dele. */
+const ARTICLE_AUTHORS: Record<string, string> = {
+  "vingadores-doutor-destino-primeiras-impressoes-bruno-video": "Bruno",
+  "harry-potter-serie-primeiras-impressoes-dani-video": "Dani",
+};
+/** Regra editorial (Lufe, 2026-12-23): autor geral Lufe; Bruno/Dani só nas críticas deles. */
 export function withEditorialAuthor(article: Article): Article {
-  return { ...article, author: article.slug === BRUNO_ARTICLE_SLUG ? "Bruno" : "Lufe" };
+  return { ...article, author: ARTICLE_AUTHORS[article.slug] ?? "Lufe" };
 }
 const withAuthors = (articles: Article[]) => articles.map(withEditorialAuthor);
 
