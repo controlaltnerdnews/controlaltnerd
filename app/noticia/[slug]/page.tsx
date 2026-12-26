@@ -66,6 +66,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     article.categories.some((c) => c.slug === "podcast") &&
     article.youtubeAfterParagraph === undefined &&
     !hasVideoMarker;
+  // Críticas (Lufe, 2026-12-26): dentro da matéria não repetir a capa —
+  // só o vídeo incorporado. A capa segue nos cards/destaque/compartilhamento.
+  const hideCoverInArticle =
+    article.categories.some((c) => c.slug === "criticas") && Boolean(embed || hasVideoMarker);
   const url = `${SITE_URL}/noticia/${article.slug}`;
   const absoluteImage = article.imageUrl ? (article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`) : `${SITE_URL}/images/logo.jpg`;
   const youtubeId = article.youtubeUrl?.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/)?.[1];
@@ -112,14 +116,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
       <div className="mt-6 grid items-start gap-10 lg:grid-cols-3">
       <div className="min-w-0 lg:col-span-2">
-      <figure>
-        <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
-          <CoverArt article={article} large priority />
-        </div>
-        {article.imageCredit && (
-          <figcaption className="mt-2 text-right text-xs font-bold uppercase text-zinc-500">{article.imageCredit}</figcaption>
-        )}
-      </figure>
+      {!hideCoverInArticle && (
+        <figure>
+          <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
+            <CoverArt article={article} large priority />
+          </div>
+          {article.imageCredit && (
+            <figcaption className="mt-2 text-right text-xs font-bold uppercase text-zinc-500">{article.imageCredit}</figcaption>
+          )}
+        </figure>
+      )}
 
 
       {showPodcastPlayer && (
