@@ -429,52 +429,52 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "publishedAt": "2026-12-26T07:55:00-03:00",
   "inlineImages": [
     {
-      "afterParagraph": 3,
+      "afterParagraph": 2,
       "imageSlug": "egg-1-homem-aranha-weekly-bugle",
       "caption": "Tobey Maguire como Peter Parker em Homem-Aranha (2002) (Sony Pictures)"
     },
     {
-      "afterParagraph": 4,
+      "afterParagraph": 3,
       "imageSlug": "egg-2-ebbets-field-quarteto",
       "caption": "Pôster oficial de Quarteto Fantástico: Primeiros Passos (Marvel Studios)"
     },
     {
-      "afterParagraph": 5,
+      "afterParagraph": 4,
       "imageSlug": "egg-3-reed-victor-mit",
       "caption": "Pôster oficial com Professor X e Reed Richards (Marvel Studios)"
     },
     {
-      "afterParagraph": 6,
+      "afterParagraph": 5,
       "imageSlug": "egg-4-sala-trono-doom",
       "caption": "Pôster oficial solo do Doutor Destino (Marvel Studios)"
     },
     {
-      "afterParagraph": 7,
+      "afterParagraph": 6,
       "imageSlug": "egg-5-bruxas-haazareth",
       "caption": "Pôster oficial de Doom com as três bruxas da Latvéria (Marvel Studios)"
     },
     {
-      "afterParagraph": 8,
+      "afterParagraph": 7,
       "imageSlug": "egg-6-tocha-humana-chris-evans",
       "caption": "Pôster oficial de Thor e Steve Rogers (Marvel Studios)"
     },
     {
-      "afterParagraph": 9,
+      "afterParagraph": 8,
       "imageSlug": "egg-7-namor-sue-invasores",
       "caption": "Pôster oficial de Sue Storm e Namor (Marvel Studios)"
     },
     {
-      "afterParagraph": 10,
+      "afterParagraph": 9,
       "imageSlug": "egg-8-ciclope-to-me-my-x-men",
       "caption": "Ciclope, Gambit e Fera diante da Mansão X em ruínas (Marvel Studios)"
     },
     {
-      "afterParagraph": 11,
+      "afterParagraph": 10,
       "imageSlug": "egg-9-relogio-mobius-1228",
       "caption": "Pôster oficial de Loki e Mística (Marvel Studios)"
     },
     {
-      "afterParagraph": 12,
+      "afterParagraph": 11,
       "imageSlug": "egg-10-malachi-mf-doom",
       "caption": "Pôsteres oficiais de personagens de Doutor Destino lado a lado (Marvel Studios)"
     }
