@@ -2,6 +2,16 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027": "capas6",
+  "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro": "capas6",
+  "danganronpa-2x2-vazamento-spike-chunsoft-ameaca-legal": "capas6",
+  "challenges-of-doom-magneto-1-al-ewing-6-janeiro": "capas6",
+  "one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney": "capas6",
+  "o-criadouro-breeder-estreia-hbo-hoje-terror": "capas6",
+  "soberano-2-ia-brasileira-piaui-lancamento": "capas6",
+  "toca-do-dragao-281-especial-natal-vol-7": "capas6",
+  "vanunu-e-totoii-cartaz-oficial": "capas6",
+  "oswald-trailer-criancas-disney": "capas6",
   "harry-potter-serie-primeiras-impressoes-dani-video": "capas6",
   "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal": "capas6",
   "netflix-confirma-19-series-volta-2027-natal": "capas6",

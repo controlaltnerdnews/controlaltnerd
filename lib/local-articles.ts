@@ -86,6 +86,304 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "slug": "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027",
+  "title": "Vanunu e Totoii: animação brasileira sobre colapso climático ganha trailer oficial",
+  "subtitle": "Longa de 75 minutos levou dez anos do roteiro à tela, teve pré-estreia em São Paulo e roda o Brasil em 2027",
+  "excerpt": "A Contém Conteúdo e a Bicicleta Branca divulgaram o trailer oficial de Vanunu e Totoii – A Revolta das Águas, animação brasileira ambientada num futuro de cidades submersas.",
+  "paragraphs": [
+    "O cinema de animação brasileiro ganhou um trailer para chamar de seu neste sábado (26). Vanunu e Totoii – A Revolta das Águas, longa dirigido por Fábio Ciabattari Di Fiore e Eloar Guazzelli Filho, teve o trailer oficial divulgado pela Contém Conteúdo e pela Bicicleta Branca. O filme, de 75 minutos, já teve pré-estreia no dia 8 de dezembro, no Cine FAAP, em São Paulo. Veja o trailer oficial abaixo.",
+    "A história se passa num futuro próximo, depois de um colapso climático que espalhou a humanidade por pequenas ilhas. A jovem mergulhadora Vanunu e o amigo canoeiro Totoii exploram cidades submersas — até visitantes vindos do espaço trazerem uma ameaça às ilhas e os dois partirem em busca de uma peça misteriosa capaz de salvar a comunidade. Quéren Raquel dá voz a Vanunu e Pedro Galvão interpreta Totoii.",
+    "Foram dez anos dos primeiros esboços do roteiro até o longa ficar pronto, num processo que a equipe descreve como artesanal: desenhos, rigs e cenários feitos à mão, com ferramentas digitais e de inteligência artificial entrando só como complemento. A inspiração visual veio de Ribeirão da Ilha, no sul de Florianópolis, onde vive Eloar Guazzelli Filho, diretor de arte e codiretor com quatro décadas de animação brasileira.",
+    "Com distribuição da MAFF e investimento do Fundo Setorial do Audiovisual (FSA/ANCINE/BRDE), o filme chega em breve aos cinemas e segue em cartaz em diferentes cidades brasileiras ao longo de 2027 — a programação será divulgada no perfil @vanunuofilme. A proposta dos realizadores é levar a obra também a escolas e centros culturais, usando a fábula para falar de aquecimento global, eventos climáticos extremos e descarte de resíduos."
+  ],
+  "tags": [
+    "Vanunu e Totoii",
+    "animação brasileira",
+    "trailer",
+    "cinema brasileiro",
+    "MAFF"
+  ],
+  "sources": [
+    {
+      "nome": "Poltrona Nerd — Vanunu e Totoii ganha trailer oficial",
+      "url": "https://poltronanerd.com.br/filmes/vanunu-e-totoii-a-revolta-das-aguas-ganha-trailer-oficial-217441/"
+    },
+    {
+      "nome": "YouTube — trailer oficial (Produtora Contém Conteúdo)",
+      "url": "https://www.youtube.com/watch?v=_ESuAMQTBqY"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027",
+  "publishedAt": "2026-12-26T20:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_ESuAMQTBqY",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "vanunu-e-totoii-cartaz-oficial",
+      "caption": "Cartaz oficial de Vanunu e Totoii – A Revolta das Águas. Imagem: divulgação/Contém Conteúdo via Poltrona Nerd"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro",
+  "title": "Oswald, o coelho que veio antes do Mickey, ganha trailer e estreia em 17 de fevereiro no Disney+",
+  "subtitle": "Minissérie de Jon Favreau mistura live-action e animação desenhada à mão em três episódios, no ano do centenário do personagem",
+  "excerpt": "A Disney revelou no Natal o primeiro trailer completo de Oswald, série de Jon Favreau que resgata o Coelho Sortudo quase um século depois da estreia dele.",
+  "paragraphs": [
+    "Antes do Mickey, houve Oswald — e ele está de volta. A Disney aproveitou o Natal, na sexta-feira (25), para revelar o primeiro trailer completo de Oswald, nova série criada por Jon Favreau, o diretor de Homem de Ferro. É um evento especial de três episódios, com estreia exclusiva no Disney+ em 17 de fevereiro de 2027, justamente no ano em que o personagem completa um século de história. Veja o trailer oficial abaixo.",
+    "Segundo a sinopse oficial da Disney, um terremoto liberta Oswald do lugar onde ele estava escondido desde os anos 1920. O coelho em preto e branco cai no mundo real, em cores, e encontra um garoto em idade escolar e os amigos dele, que ajudam o visitante a se adaptar aos dias atuais — com direito a passeio pela Disneyland e tarefas comuns virando fantasia. A mistura é de atores de verdade com animação tradicional em 2D, mantendo o visual clássico do personagem.",
+    "O elenco jovem tem Ravi Cabot-Conyers, Mykal-Michelle Harris e Ryder Allen, com Kathryn Hahn, Al Madrigal, Albert Brooks, Amy Sedaris e uma participação de Steve Martin atrás do balcão de uma loja de mágica. Favreau criou, escreveu e dirigiu a série ao lado de Jude Weng e Andrew R. Jones. A Disney ainda não detalhou se os três episódios chegam juntos ou em semanas separadas, nem quem faz a voz do Oswald.",
+    "O resgate tem peso histórico: o Coelho Sortudo estreou em 1927, foi um dos primeiros grandes sucessos de Walt Disney, com 26 curtas entre 1927 e 1928, e a perda dos direitos dele levou à criação do Mickey Mouse, com Ub Iwerks. A Disney recuperou Oswald só em 2006, e o personagem ganhou nova geração de fãs com o jogo Epic Mickey. Agora, no centenário, ele finalmente ganha a própria série."
+  ],
+  "tags": [
+    "Oswald",
+    "Disney+",
+    "Jon Favreau",
+    "Mickey Mouse",
+    "animação",
+    "série"
+  ],
+  "sources": [
+    {
+      "nome": "Super Hero Brasil — Oswald ganha primeiro trailer e data de estreia",
+      "url": "https://superherobrasil.com.br/2026/12/25/oswald-serie-jon-favreau-trailer-disney-plus/"
+    },
+    {
+      "nome": "Animation World Network — trailer de Disney's Oswald",
+      "url": "https://www.awn.com/news/lucky-rabbit-back-disney-drops-disneys-oswald-trailer"
+    },
+    {
+      "nome": "YouTube — trailer oficial (Disney)",
+      "url": "https://www.youtube.com/watch?v=RUEoBAXjhls"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro",
+  "publishedAt": "2026-12-26T20:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=RUEoBAXjhls",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "oswald-trailer-criancas-disney",
+      "caption": "Oswald ao lado das crianças no trailer oficial. Imagem: Disney"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "danganronpa-2x2-vazamento-spike-chunsoft-ameaca-legal",
+  "title": "Danganronpa 2x2 vazou antes da hora — e a Spike Chunsoft ameaça ação legal contra quem espalhar",
+  "subtitle": "Vídeos e imagens obtidos sem autorização circulam desde o começo de dezembro; jogo estreia em 14 de janeiro",
+  "excerpt": "A Spike Chunsoft quebrou o silêncio neste sábado (26): pediu que fãs não vejam nem compartilhem o vazamento de Danganronpa 2x2 e avisou que vai derrubar posts e, nos casos graves, buscar os responsáveis na Justiça.",
+  "paragraphs": [
+    "Faltam menos de três semanas para a estreia, mas Danganronpa 2x2 já está circulando por aí — do jeito errado. Neste sábado (26), a Spike Chunsoft publicou um comunicado oficial dizendo que tomou conhecimento de numerosos vídeos e imagens do jogo, aparentemente obtidos por meios não autorizados, rodando pelas redes sociais. A empresa pediu desculpas aos fãs preocupados com spoilers e fez um pedido direto à comunidade: não assistir, não republicar, não compartilhar e nem comentar o material vazado.",
+    "O aviso não ficou só no pedido. Segundo a editora, quem postar conteúdo do jogo antes do lançamento está infringindo direitos autorais: ela vai solicitar a remoção das postagens nas plataformas e, nos casos considerados particularmente graves ou maliciosos, promete ir além, com ação legal incluindo o pedido de identificação de quem fez o upload pelos meios jurídicos cabíveis. O criador da série, Kazutaka Kodaka, republicou o comunicado pedindo que os fãs denunciem irregularidades à empresa.",
+    "O vazamento começou no início de dezembro, cerca de um mês antes da estreia, com trechos do remake — incluindo cenas dos novos caminhos ramificados da história — aparecendo nas principais redes. Como as cópias escaparam, ninguém confirmou: circula a teoria, ainda sem confirmação, de que a versão de Xbox teria ficado disponível por engano na loja por uma janela curta durante a madrugada. A Spike Chunsoft não comentou a origem.",
+    "Danganronpa 2x2 é remake e expansão de Danganronpa 2: Goodbye Despair, de 2012, anunciado nas comemorações dos 15 anos da série: os estudantes voltam à ilha de Jabberwock, com Monokuma no comando e uma campanha nova. A data segue de pé: 14 de janeiro de 2027 para PS5, Xbox Series X|S, Switch, Switch 2 e PC via Steam. Até lá, quem quer chegar sem spoiler vai ter que silenciar as tags do jogo nas redes."
+  ],
+  "tags": [
+    "Danganronpa 2x2",
+    "Spike Chunsoft",
+    "vazamento",
+    "spoilers",
+    "PS5",
+    "Steam"
+  ],
+  "sources": [
+    {
+      "nome": "Kotaku — Spike Chunsoft quebra o silêncio sobre o vazamento",
+      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+    },
+    {
+      "nome": "Noisy Pixel — aviso legal da Spike Chunsoft",
+      "url": "https://noisypixel.net/danganronpa-2x2-gameplay-leaks-spike-chunsoft-legal-action-warning/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "danganronpa-2x2-vazamento-spike-chunsoft-ameaca-legal",
+  "publishedAt": "2026-12-26T20:12:00-03:00"
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "challenges-of-doom-magneto-1-al-ewing-6-janeiro",
+  "title": "Magneto contra Doutor Destino: one-shot de Al Ewing coloca o Mestre do Magnetismo contra a armadura de Victor von Doom",
+  "subtitle": "Challenges of Doom: Magneto nº 1 sai em 6 de janeiro nos EUA, com arte de Annalisa Borgo e capa de Fabrizio De Tommaso",
+  "excerpt": "A Marvel detalhou o próximo capítulo da série de one-shots do Doutor Destino: em 6 de janeiro, Magneto encara Victor von Doom — e a capa já mostra a máscara do vilão na mão do mutante.",
+  "paragraphs": [
+    "É o confronto que a lógica dos poderes pedia: de um lado, Victor von Doom, o homem que entra em toda sala achando que é o mais bem preparado dela, protegido por uma armadura de metal; do outro, Magneto, que move metal sem tocar. Challenges of Doom: Magneto nº 1, one-shot da Marvel escrito por Al Ewing e desenhado por Annalisa Borgo, chega às lojas americanas em 6 de janeiro de 2027, com 32 páginas, classificação T+ e preço de US$ 4,99.",
+    "A Marvel enquadra o duelo pela escala do poder dos dois, até o nível de átomos e elétrons: Doom passou a carreira controlando coisas que os outros mal entendem, e desta vez encara um mutante cujo domínio de uma força fundamental é o próprio nome dele. A capa principal, de Fabrizio De Tommaso, resume a provocação — Magneto segurando a máscara de Doom, reduzida a um pedaço de metal na mão de quem melhor sabe o que fazer com ela. As capas variantes são de Dave Wachter, Peach Momoko e David Baldeón, esta última em edição de incentivo 1:25 para lojistas.",
+    "A edição é a quarta de cinco one-shots de Challenges of Doom, todos escritos por Ewing com um artista diferente e um oponente diferente para o Destino: começou com Senhor Fantástico, em julho de 2026, passou por Homem-Aranha e Doutor Estranho, chega agora ao Magneto e fecha com Namor, em março de 2027. Ewing já escreveu o mutante em Resurrection of Magneto, então o roteirista conhece os dois lados do tabuleiro.",
+    "O timing ajuda: com Vingadores: Doutor Destino dominando os cinemas e Magneto de volta às telas, a rivalidade ganha uma versão em quadrinhos poucas semanas depois da estreia do filme. Para quem coleciona a série, é a penúltima peça; para quem só quer o duelo, a edição foi feita para funcionar sozinha."
+  ],
+  "tags": [
+    "Magneto",
+    "Doutor Destino",
+    "Marvel Comics",
+    "Al Ewing",
+    "Challenges of Doom",
+    "X-Men"
+  ],
+  "sources": [
+    {
+      "nome": "Collider — Magneto busca vingança contra o Doutor Destino",
+      "url": "https://collider.com/marvel-challenges-of-doom-magneto-one-shot-release-date/"
+    },
+    {
+      "nome": "My Comics Collection — Challenges of Doom: Magneto nº 1",
+      "url": "https://www.mycomicscollection.com/en/blog/challenges-of-doom-magneto-1-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "challenges-of-doom-magneto-1-al-ewing-6-janeiro",
+  "publishedAt": "2026-12-26T20:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "challenges-of-doom-magneto-1-al-ewing-6-janeiro",
+      "caption": "Capa principal de Challenges of Doom: Magneto nº 1, de Fabrizio De Tommaso. Imagem: Marvel Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney",
+  "title": "One-Punch Man volta em 9 de janeiro: parte 2 da 3ª temporada estreia na Netflix, Disney+ e Crunchyroll",
+  "subtitle": "Trailer novo mostra o clímax da luta contra Garou; dublagem começa em 27 de fevereiro",
+  "excerpt": "A VIZ Media confirmou os planos internacionais de One-Punch Man: a parte 2 da 3ª temporada estreia em 9 de janeiro de 2027, no mesmo dia do Japão, com Netflix, Disney+ e Crunchyroll na América Latina.",
+  "paragraphs": [
+    "Saitama tem data para voltar — e é logo no começo do ano. A VIZ Media anunciou os planos internacionais de One-Punch Man: a parte 2 da 3ª temporada estreia em 9 de janeiro de 2027, junto com a exibição no Japão. Na América Latina, o anime chega pela Netflix, pelo Disney+ e pela Crunchyroll, com os episódios dublados começando a sair em 27 de fevereiro. Veja o trailer oficial abaixo.",
+    "A nova leva leva ao clímax a batalha contra Garou, que começou ainda na 2ª temporada, com o conflito entre a Associação de Heróis e a Associação de Monstros caminhando para a conclusão. O trailer recém-divulgado traz imagens inéditas, os heróis de classe S, Tornado do Terror, Gyoro-Gyoro e o próprio Garou — a mistura de ação exagerada e humor sem noção que virou a assinatura da franquia.",
+    "No elenco japonês, Makoto Furukawa volta como Saitama, ao lado de Kaito Ishikawa (Genos), Aoi Yuki (Tornado do Terror) e Hikaru Midorikawa (Garou), com duas vozes novas: Yoko Hikasa como Psychos e Mitsuo Iwata como President Ugly. A direção é de Shinpei Nagai, com produção da J.C.STAFF, abertura do JAM Project e encerramento cantado pelo próprio Furukawa.",
+    "Baseado no mangá de ONE e Yusuke Murata, que já passou de 38 milhões de cópias em circulação no mundo, One-Punch Man estreou em 2015, voltou em 2019 e teve a parte 1 da 3ª temporada entre outubro e dezembro de 2025. Agora é contagem regressiva: 9 de janeiro, com três opções de streaming por aqui."
+  ],
+  "tags": [
+    "One-Punch Man",
+    "anime",
+    "Netflix",
+    "Disney+",
+    "Crunchyroll",
+    "Saitama",
+    "Garou"
+  ],
+  "sources": [
+    {
+      "nome": "VIZ Media via Drop The Spotlight — retorno de One-Punch Man",
+      "url": "https://dropthespotlight.com/viz-media-announces-return-of-global-anime-phenomenon-one-punch-man-with-season-3-part-2-set-for-crunchyroll-disney-hulu-and-netflix/"
+    },
+    {
+      "nome": "YouTube — trailer oficial (VIZ)",
+      "url": "https://www.youtube.com/watch?v=MgUMIkH0Nr0"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney",
+  "publishedAt": "2026-12-26T20:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=MgUMIkH0Nr0",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "o-criadouro-breeder-estreia-hbo-hoje-terror",
+  "title": "O Criadouro estreia hoje na HBO: a criadora de poodles que quer cruzar o estudante com a própria filha",
+  "subtitle": "Terror de estreia de Alex Goyette levou oito anos para sair do papel, passou por Tribeca e está com 87% no Rotten Tomatoes",
+  "excerpt": "O último sábado de 2026 tem terror incômodo na HBO: O Criadouro (Breeder), em que uma criadora de poodles obcecada por genética faz uma proposta indecente a um estudante falido.",
+  "paragraphs": [
+    "Se a ideia era um sábado leve pós-Natal, a HBO não colaborou. Estreia hoje (26) no canal O Criadouro (Breeder), terror em que Russell (Daniel Doheny), um desistente do MIT sem dinheiro para tirar do papel um projeto de pesquisa sobre abelhas, recebe uma carta misteriosa de Patti, criadora de poodles premiada. A oferta dela vem com um preço bem específico: obcecada por perfeição genética, Patti quer que Russell tenha um filho com a própria filha dela. Veja o trailer oficial abaixo.",
+    "Patti é vivida por Dot-Marie Jones, a treinadora Beiste de Glee, e o elenco ainda tem Maddie Phillips, Tanaya Beatty e Paige McGarvin como as filhas e a noiva do protagonista. É o primeiro terror de Alex Goyette, ex-youtuber que levou oito anos reunindo o dinheiro do filme, de 1h37. A estreia mundial foi no Festival de Tribeca, em junho, e depois o longa foi comprado pela Independent Film Company e pelo Shudder. Goyette descreve a obra como uma resposta ao debate sobre eugenia que voltou à pauta.",
+    "A crítica comprou a esquisitice: o filme está com 87% de aprovação no Rotten Tomatoes, o RogerEbert.com chamou a estreia de estranha o bastante para ser fascinante, o JoBlo deu 8 de 10 e o Bloody Disgusting o colocou entre as melhores surpresas do terror em 2026 — com a ressalva, em parte das resenhas, de que o terceiro ato perde força quando vira thriller de sobrevivência. Todos destacam Dot-Marie Jones, intimidadora e patética na mesma medida.",
+    "O aviso vale: tem material perturbador, violência, cenas de sexo, nudez explícita e linguagem forte. Não é programa para ver com as crianças que ainda estão de férias na sala — é terror de nicho em horário nobre, do tipo que divide a família entre quem fica e quem vai dormir cedo."
+  ],
+  "tags": [
+    "O Criadouro",
+    "Breeder",
+    "HBO",
+    "terror",
+    "Shudder",
+    "Dot-Marie Jones"
+  ],
+  "sources": [
+    {
+      "nome": "Além da Tela — HBO estreia O Criadouro no sábado (26)",
+      "url": "https://alemdatela.com/hbo-estreia-o-criadouro-e-telecine-faz-maratona-no-sabado-26/"
+    },
+    {
+      "nome": "YouTube — trailer oficial (Independent Film Company)",
+      "url": "https://www.youtube.com/watch?v=9MeILB0M274"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "o-criadouro-breeder-estreia-hbo-hoje-terror",
+  "publishedAt": "2026-12-26T20:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9MeILB0M274",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "soberano-2-ia-brasileira-piaui-lancamento",
+  "title": "Piauí lança o Soberano 2: IA brasileira agora lê texto e imagem e processa documentos oito vezes mais longos",
+  "subtitle": "Modelo do projeto SoberanIA chega a órgãos contratantes em janeiro; versão gratuita para o público só é promessa para 2027",
+  "excerpt": "O governo do Piauí apresentou neste sábado (26) o Soberano 2, nova geração da IA brasileira voltada ao serviço público, com janela de contexto de 256 mil tokens e leitura de imagens.",
+  "paragraphs": [
+    "O Brasil ganhou neste sábado (26) uma nova geração da sua aposta em inteligência artificial pública. O governador do Piauí, Rafael Fonteles, lançou o Soberano 2, evolução do projeto SoberanIA, durante a segunda edição do Papo com o Gov. Desenvolvido em português por pesquisadores brasileiros e sob controle do estado, o modelo é voltado à administração pública, com a proposta de processar dados sensíveis — médicos, fiscais, judiciais, de segurança — em território nacional, sem transferir informações de governo e da população para fora do país.",
+    "A novidade principal é a multimodalidade: o Soberano 2 interpreta textos e imagens na mesma consulta. A janela de contexto, a quantidade de informação que o modelo considera de uma vez, saltou de 32 mil para 256 mil tokens, oito vezes mais, o que na prática permite analisar documentos bem mais longos. Segundo a equipe do projeto, a nova arquitetura também gasta dez vezes menos energia para responder, e a base de textos em português, chamada Lusofonia, passou de 573 bilhões para 764,4 bilhões de tokens em seis meses. São números oficiais do governo, ainda sem avaliação independente de desempenho.",
+    "O pacote do lançamento inclui dois modelos especializados: o Soberano ASR 2, de reconhecimento de voz capaz de entender diferentes sotaques brasileiros, e o Curupira, voltado a identificar conteúdo nocivo nas interações, como assédio, discurso de ódio e instruções perigosas. A tecnologia já aparece em serviços como o B.O. Fácil, que registra boletim de ocorrência pelo WhatsApp, e o Gov.pi Cidadão, além de aplicações em processos administrativos e formação de professores.",
+    "O ponto que precisa ficar claro: o Soberano 2 não é um chatbot aberto ao público. A previsão é liberar o acesso em janeiro de 2027 apenas para órgãos contratantes, por chat e API, e o governo manifestou a intenção de oferecer uma versão aberta e gratuita à população possivelmente com o Soberano 3, previsto para meados de 2027, com meta de 1 trilhão de tokens de treino — plano que depende de ampliar a infraestrutura. O projeto reúne cerca de 70 pesquisadores, com execução técnica da DeepWin, e o estado diz já ter recebido centenas de pedidos de instituições interessadas."
+  ],
+  "tags": [
+    "Soberano 2",
+    "SoberanIA",
+    "inteligência artificial",
+    "Piauí",
+    "IA brasileira"
+  ],
+  "sources": [
+    {
+      "nome": "Governo do Piauí via SeuGov — lançamento do Soberano 2",
+      "url": "https://seugov.com.br/noticia/rafael-fonteles-lanca-soberano-2-ia-desenvolvida-no-piaui-mais-rapida-economica-ec3ec3f6"
+    },
+    {
+      "nome": "N4 News — nova geração de IA brasileira do Piauí",
+      "url": "https://n4news.com.br/soberano-2-inteligencia-artificial-piaui/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "soberano-2-ia-brasileira-piaui-lancamento",
+  "publishedAt": "2026-12-26T20:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "toca-do-dragao-281-especial-natal-vol-7",
+  "title": "Toca do Dragão solta o especial de Natal volume 7: episódio 281 já está no Spotify",
+  "subtitle": "Richard, JC e Wilkson comandam 1h45 de conversa natalina no episódio lançado neste sábado (26)",
+  "excerpt": "O Toca do Dragão manteve a tradição: o episódio 281, especial de Natal volume 7, saiu neste sábado (26) com Richard (Ricky, O Bardo), JC (Pãozinho) e Wilkson.",
+  "paragraphs": [
+    "Tem podcast nerd brasileiro que não tira folga nem no sábado pós-Natal. O Toca do Dragão lançou hoje (26) o episódio 281, o especial de Natal volume 7 da casa, com 1h45 de duração. No microfone estão Richard (Ricky, O Bardo), JC (Pãozinho) e Wilkson, o Wilkzera — a descrição oficial resume o espírito da edição: chegou a hora de pegar nas bolas de novo, referência às bolas da árvore que viraram marca registrada dos especiais natalinos do programa.",
+    "A edição mantém os rituais da Toca: agradecimento aos doadores de dezembro, que sustentam o podcast pelo Apoia.se e pelo Pix, e as músicas originais do programa, compostas por Caio Varalta, incluindo o tema de abertura Entrando na Toca. Para quem acompanha a comunidade, os links do grupo de Telegram, do WhatsApp e das redes estão na descrição do episódio no Spotify.",
+    "Para quem nunca ouviu, o especial de Natal é uma boa porta de entrada: é o episódio em que o trio larga a pauta e entra no modo festa, no mesmo clima de conversa entre amigos que o Ctrl+Alt+NERD cultiva por aqui. E fica o convite de sempre: episódio novo do nosso podcast sai toda sexta às 12h — o 074, sobre Vingadores: Doutor Destino, já está no ar para emendar a maratona."
+  ],
+  "tags": [
+    "Toca do Dragão",
+    "podcast",
+    "especial de Natal",
+    "Spotify",
+    "podcast nerd"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — TDD EP#281, especial de Natal vol. 7",
+      "url": "https://open.spotify.com/episode/2vWyC3p6tfw4XbMJtVSs2A"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "toca-do-dragao-281-especial-natal-vol-7",
+  "publishedAt": "2026-12-26T20:07:00-03:00"
+},
+{
   "categorySlug": "criticas",
   "slug": "harry-potter-serie-primeiras-impressoes-dani-video",
   "title": "Dani solta as primeiras impressões da série Harry Potter em vídeo: vale voltar a Hogwarts?",

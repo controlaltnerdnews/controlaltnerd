@@ -9,6 +9,42 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-oswald-disney-plus",
+  "slug": "oswald-disney-plus",
+  "title": "Oswald (Disney+)",
+  "excerpt": "Minissérie de Jon Favreau resgata o Coelho Sortudo em três episódios de live-action com animação.",
+  "imageUrl": "/api/capas6/oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro",
+  "date": "2027-02-17T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Disney+",
+  "category": "Séries",
+  "articleSlug": "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro"
+},
+{
+  "id": "launch-one-punch-man-s3-parte-2",
+  "slug": "one-punch-man-3-temporada-parte-2",
+  "title": "One-Punch Man — 3ª temporada, parte 2",
+  "excerpt": "Clímax da luta contra Garou estreia no mesmo dia do Japão, na Netflix, Disney+ e Crunchyroll.",
+  "imageUrl": "/api/capas6/one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney",
+  "date": "2027-01-09T12:00:00-03:00",
+  "type": "Anime",
+  "platform": "Netflix, Disney+ e Crunchyroll",
+  "category": "Animes",
+  "articleSlug": "one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney"
+},
+{
+  "id": "launch-challenges-of-doom-magneto",
+  "slug": "challenges-of-doom-magneto-1",
+  "title": "Challenges of Doom: Magneto nº 1",
+  "excerpt": "One-shot de Al Ewing e Annalisa Borgo coloca Magneto contra o Doutor Destino.",
+  "imageUrl": "/api/capas6/challenges-of-doom-magneto-1-al-ewing-6-janeiro",
+  "date": "2027-01-06T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "challenges-of-doom-magneto-1-al-ewing-6-janeiro"
+},
+{
   "id": "launch-avenida-brasil-2",
   "slug": "avenida-brasil-2",
   "title": "Avenida Brasil 2",
