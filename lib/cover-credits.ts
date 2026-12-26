@@ -1,5 +1,5 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
-  "harry-potter-serie-primeiras-impressoes-dani-video": { credit: "Imagem: thumbnail do trailer Weeks Ahead/HBO Max no YouTube", alt: "Dominic McLaughlin como Harry Potter no thumbnail do trailer Weeks Ahead, imagem inteira sem corte" },
+  "harry-potter-serie-primeiras-impressoes-dani-video": { credit: "Imagem: arte do vídeo de primeiras impressões do Dani sobre a série Harry Potter (Ctrl+Alt+NERD)", alt: "Arte Primeiras Impressões da série Harry Potter, com Hogwarts ao fundo e Dani sorrindo ao lado do microfone, imagem inteira sem corte" },
   "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal": { credit: "Imagem: pôsteres oficiais de personagens/Marvel Studios, montagem 9to5Marvel", alt: "Pôsteres oficiais dos personagens de Doutor Destino lado a lado, imagem inteira sem corte" },
   "netflix-confirma-19-series-volta-2027-natal": { credit: "Imagem: divulgação/Netflix via What's on Netflix", alt: "Wandinha no spot de retornos de 2027 da Netflix, imagem inteira sem corte" },
   "fortnite-senhor-dos-aneis-confirmado-trailer-natal": { credit: "Imagem: thumbnail do trailer oficial/Fortnite no YouTube", alt: "Aragorn, Gandalf, Legolas, Sauron e Gollum na arte oficial da colaboração, imagem inteira sem corte" },

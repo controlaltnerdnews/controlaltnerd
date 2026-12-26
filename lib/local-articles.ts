@@ -89,12 +89,12 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   "categorySlug": "criticas",
   "slug": "harry-potter-serie-primeiras-impressoes-dani-video",
   "title": "Dani solta as primeiras impressões da série Harry Potter em vídeo: vale voltar a Hogwarts?",
-  "subtitle": "A série estreou no Natal na HBO Max com dois episódios; a Dani já assistiu e conta no vídeo o que achou da nova adaptação",
-  "excerpt": "A Dani, do Ctrl+Alt+NERD, assistiu à estreia da série Harry Potter na HBO Max e soltou o vídeo com as primeiras impressões. Assista aqui na matéria.",
+  "subtitle": "A série estreou no Natal na HBO Max com dois episódios; o Dani já assistiu e conta no vídeo o que achou da nova adaptação",
+  "excerpt": "O Dani, do Ctrl+Alt+NERD, assistiu à estreia da série Harry Potter na HBO Max e soltou o vídeo com as primeiras impressões. Assista aqui na matéria.",
   "paragraphs": [
-    "A magia voltou — e a Dani já conferiu. A série Harry Potter estreou na HBO Max no dia de Natal (25), com os dois primeiros episódios da adaptação de Harry Potter e a Pedra Filosofal, e a Dani, do Ctrl+Alt+NERD, publicou o vídeo com as primeiras impressões dela sobre o retorno a Hogwarts.",
-    "É o teste que todo fã estava esperando: depois de anos de filmes, a história ganha o formato de série, com mais tempo para desenvolver o mundo bruxo e os personagens. No vídeo, a Dani conta o que achou da estreia e se a nova versão convence quem cresceu com a saga — sem a gente entregar o veredito aqui, porque a graça é ouvir da boca dela.",
-    "Dá o play no vídeo incorporado aqui na matéria e depois conta pra gente nos comentários: você já assistiu aos dois primeiros episódios? Concorda com a Dani? E fica o convite para acompanhar o Ctrl+Alt+NERD, onde saem os episódios do podcast toda sexta às 12h e os vídeos extras da equipe."
+    "A magia voltou — e o Dani já conferiu. A série Harry Potter estreou na HBO Max no dia de Natal (25), com os dois primeiros episódios da adaptação de Harry Potter e a Pedra Filosofal, e o Dani, do Ctrl+Alt+NERD, publicou o vídeo com as primeiras impressões dele sobre o retorno a Hogwarts.",
+    "É o teste que todo fã estava esperando: depois de anos de filmes, a história ganha o formato de série, com mais tempo para desenvolver o mundo bruxo e os personagens. No vídeo, o Dani conta o que achou da estreia e se a nova versão convence quem cresceu com a saga — sem a gente entregar o veredito aqui, porque a graça é ouvir da boca dele.",
+    "Dá o play no vídeo incorporado aqui na matéria e depois conta pra gente nos comentários: você já assistiu aos dois primeiros episódios? Concorda com o Dani? E fica o convite para acompanhar o Ctrl+Alt+NERD, onde saem os episódios do podcast toda sexta às 12h e os vídeos extras da equipe."
   ],
   "tags": [
     "Harry Potter",
@@ -107,7 +107,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
   ],
   "sources": [
     {
-      "nome": "YouTube — primeiras impressões da Dani sobre a série Harry Potter",
+      "nome": "YouTube — primeiras impressões do Dani sobre a série Harry Potter",
       "url": "https://www.youtube.com/watch?v=yPEBlWj3FxM"
     }
   ],
@@ -10812,7 +10812,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
   // ?v= fura o cache de quem viu a capa quebrada no PC em 2026-12-24;
   // a rota da capa ignora a query e serve o JPEG direto.
-  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=20261224b`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=20261226c`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
   const coverKey = image?.imageUrl.replace(/^\/api\/capas[0-9]*\//, "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {

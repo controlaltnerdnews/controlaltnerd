@@ -12,7 +12,7 @@ import { getPopularArticles } from "@/lib/views";
 import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 
 // Destaque fixado a pedido de Lufe (2026-12-26): as primeiras impressões
-// da Dani sobre a série Harry Potter no hero da home até segunda,
+// do Dani sobre a série Harry Potter no hero da home até segunda,
 // 2026-12-28 às 12h (America/Sao_Paulo).
 // A entrevista com Gabriella Vergani saiu da posição fixa logo abaixo
 // do hero a pedido de Lufe em 2026-12-20 e volta à ordem normal.
