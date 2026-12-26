@@ -86,6 +86,455 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "slug": "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal",
+  "title": "Vingadores: Doutor Destino bate US$ 1,2 bilhão em uma semana e faz a 2ª maior véspera de Natal da história",
+  "subtitle": "Estimativas apontam US$ 519 milhões só na América do Norte até 24 de dezembro; números ainda são projeções dos estúdios e da imprensa especializada",
+  "excerpt": "Uma semana depois da estreia, Vingadores: Doutor Destino já soma cerca de US$ 1,2 bilhão no mundo e registrou a segunda maior véspera de Natal da história do cinema norte-americano.",
+  "paragraphs": [
+    "O Doutor Destino não tirou folga no Natal. Segundo a atualização de bilheteria divulgada na sexta-feira (25), Vingadores: Doutor Destino chegou a uma estimativa de US$ 1,2 bilhão arrecadados no mundo em sete dias, com cerca de US$ 519 milhões só na América do Norte até a véspera de Natal. São números estimados — o Deadline, por exemplo, trabalhava com algo próximo de US$ 1,25 bilhão mundial —, mas a ordem de grandeza é a mesma: o filme cruzou o meio bilhão doméstico em uma semana.",
+    "Na quinta-feira (24), véspera de Natal, o longa fez cerca de US$ 24,2 milhões em 4.020 salas norte-americanas. É a segunda maior véspera de Natal já registrada por lá, atrás apenas de Star Wars: O Despertar da Força, que fez US$ 27,4 milhões em 2015. Com isso, Doutor Destino já é a terceira maior bilheteria doméstica de 2026, empatando o ritmo inicial de Homem-Aranha: Um Novo Dia nos primeiros sete dias.",
+    "Dirigido por Joe e Anthony Russo e com Robert Downey Jr. como Victor Von Doom, o filme estreou em 18 de dezembro e virou o programa oficial das festas para muita gente — inclusive aqui no Ctrl+Alt+Nerd, onde o episódio 074 já debateu se ele valeu o hype. A projeção para o segundo fim de semana gira entre US$ 115 milhões e US$ 130 milhões só na América do Norte, mas projeção não é resultado: os números fechados saem nos próximos dias.",
+    "E aí, você já viu Doutor Destino ou está esperando a poeira baixar? Conta nos comentários da matéria — sem spoiler para quem ainda não foi, hein."
+  ],
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel",
+    "bilheteria",
+    "Robert Downey Jr.",
+    "Irmãos Russo"
+  ],
+  "sources": [
+    {
+      "nome": "Hypebeast/Variety — US$ 1,2 bilhão em uma semana",
+      "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-crosses-1-billion-usd-6-days-ties-spider-man-brand-new-day"
+    },
+    {
+      "nome": "Pop Culture Pit — recorde da véspera de Natal",
+      "url": "https://popculturepit.com/christmas-box-office-record-297-million-jumanji-previews/"
+    },
+    {
+      "nome": "Marvel — página oficial do filme",
+      "url": "https://www.marvel.com/movies/avengers-doomsday"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal",
+  "publishedAt": "2026-12-26T08:14:00-03:00"
+},
+{
+  "categorySlug": "series",
+  "slug": "netflix-confirma-19-series-volta-2027-natal",
+  "title": "Netflix usa o Natal para confirmar Wandinha, One Piece e mais 17 séries de volta em 2027",
+  "subtitle": "Spot exibido no NFL Christmas Gameday lista 19 retornos no card final, mas só três têm data firme — e não há cenas novas",
+  "excerpt": "No Natal, a Netflix confirmou o retorno de 19 séries em 2027 em um spot exibido durante os jogos da NFL, incluindo Wandinha, One Piece e Avatar.",
+  "paragraphs": [
+    "Quem assistiu aos jogos de Natal da NFL na sexta-feira (25) viu a Netflix fazer o seu próprio comercial de fim de ano: um spot de um minuto, exibido duas vezes durante o Christmas Gameday, com a promessa de que em 2027 todas as perguntas serão respondidas. O card final lista 19 séries que voltam no ano que vem — alguns veículos contam 20 títulos citados no anúncio mais amplo, incluindo Forever.",
+    "Entre os retornos estão Wandinha (3ª temporada) e One Piece (3ª temporada), ambas com filmagens já encerradas, além da temporada final de Avatar: O Último Mestre do Ar, a quarta e última de O Agente Noturno e a segunda temporada de Observador, que volta cinco anos depois e filma em Nova York até março de 2027. Importante: o spot é uma montagem de cenas de temporadas anteriores, sem imagens novas das próximas.",
+    "Data firme, por enquanto, só três: O Problema dos 3 Corpos volta em 14 de janeiro de 2027, Ginny e Georgia em 21 de janeiro e Bridgerton em 13 de maio. O resto segue no campo do 'em 2027', sem mês anunciado — então nada de cravar estreia que a Netflix ainda não cravou.",
+    "Qual desses retornos você mais quer ver? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Netflix",
+    "Wandinha",
+    "One Piece",
+    "séries",
+    "2027"
+  ],
+  "sources": [
+    {
+      "nome": "What's on Netflix — spot do NFL Christmas Gameday",
+      "url": "https://www.whats-on-netflix.com/news/netflix-teases-20-returning-shows-for-2027-in-new-nfl-christmas-gameday-spot/"
+    },
+    {
+      "nome": "Movie News — 19 séries confirmadas",
+      "url": "https://movienews.top/news/netflix-confirms-19-series-returning-in-2027-in-christmas-gameday-spot"
+    },
+    {
+      "nome": "Pop Culture Pit — lista de retornos",
+      "url": "https://popculturepit.com/netflix-19-returning-series-2027-christmas-spot/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "netflix-confirma-19-series-volta-2027-natal",
+  "publishedAt": "2026-12-26T08:13:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "fortnite-senhor-dos-aneis-confirmado-trailer-natal",
+  "title": "O Senhor dos Anéis chega ao Fortnite: trailer de Natal confirma Gandalf, Aragorn, Legolas, Sauron e Gollum",
+  "subtitle": "Epic confirmou a colaboração na loja do jogo, mas ainda não anunciou data, itens nem preços; chefe Sauron e Um Anel seguem só nos vazamentos",
+  "excerpt": "A Epic confirmou no Natal a colaboração entre Fortnite e O Senhor dos Anéis, com trailer oficial mostrando Gandalf, Aragorn, Legolas, Sauron e Gollum.",
+  "paragraphs": [
+    "A Terra-média finalmente entrou na ilha. Na sexta-feira (25), dia de Natal, a Epic Games confirmou oficialmente a colaboração entre Fortnite e O Senhor dos Anéis, com um trailer de 46 segundos publicado no canal oficial do jogo. A mensagem é direta: a franquia de Tolkien está chegando à loja do Fortnite em breve. Assista ao trailer oficial abaixo:",
+    "O vídeo mostra Aragorn, Gandalf (nas versões Cinzento e Branco), Legolas, Sauron e Gollum no estilo visual do Fortnite, além de close-ups do Um Anel e do Olho de Sauron sobre um vulcão. O card final credita a trilogia de filmes de Peter Jackson e a Middle-earth Enterprises, sob licença da New Line — ou seja, o visual vem dos filmes, não só dos livros.",
+    "O que a Epic ainda não disse: data de lançamento, lista de itens e preços em V-Bucks. Como o anúncio fala em loja, a expectativa é de cosméticos pagos, mas isso é leitura do formato, não confirmação. E atenção ao que é vazamento: um chefe Sauron que se teleporta e um item Um Anel que deixa o jogador invisível apareceram em datamines relatados desde 17 de dezembro, mas a Epic não confirmou nenhum dos dois. Rumor é rumor.",
+    "Você vai gastar V-Bucks com a Sociedade do Anel ou vai guardar para o próximo crossover? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Fortnite",
+    "O Senhor dos Anéis",
+    "Epic Games",
+    "Gandalf",
+    "crossover"
+  ],
+  "sources": [
+    {
+      "nome": "Insider Gaming — Fortnite confirma colaboração",
+      "url": "https://insider-gaming.com/br/fortnite-confirma-colaboracao-com-o-senhor-dos-aneis/"
+    },
+    {
+      "nome": "Fortnite no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=7XP6_0TC_hk"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "fortnite-senhor-dos-aneis-confirmado-trailer-natal",
+  "publishedAt": "2026-12-26T08:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7XP6_0TC_hk",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "x-men-92-incursions-evolution-data-mudou",
+  "title": "X-Men dos anos 90 contra X-Men: Evolution: o crossover existe, mas a data de janeiro caiu",
+  "subtitle": "X-Men '92: Incursions #1, de Craig Kyle e Christopher Yost, teve os pedidos cancelados para remarcação; nova data ainda não foi confirmada",
+  "excerpt": "A edição única X-Men '92: Incursions coloca os X-Men da animação dos anos 90 contra os de X-Men: Evolution, mas saiu do calendário de janeiro.",
+  "paragraphs": [
+    "É o crossover que os fãs de animação debatem há décadas: em X-Men '92: Incursions #1, a equipe clássica de X-Men: A Série Animada encara os mutantes adolescentes de X-Men: Evolution. A edição única de 32 páginas tem roteiro de Craig Kyle e Christopher Yost — dupla que trabalhou no próprio Evolution, série que apresentou Laura Kinney, a X-23 —, arte de Salva Espín e capa principal de Luciano Vecchio, com capas espelhadas da Vampira das duas versões.",
+    "A premissa é o dilema clássico das Incursões: para salvar o próprio mundo, os X-Men dos anos 90 podem ter que destruir outro — justamente um mundo povoado por versões mais jovens deles mesmos, que ainda acreditam no sonho de Xavier. A edição faz parte da leva de one-shots Incursions, que revisita o caminho até Guerras Secretas.",
+    "O problema é o calendário. A revista estava solicitada para 6 de janeiro de 2027, mas em dezembro a Marvel cancelou os pedidos já feitos pelas lojas por causa de uma mudança na programação, segundo o Bleeding Cool. A nova data de lançamento ainda não foi confirmada oficialmente — há especulação de março, mas especulação não é data. Assim que a Marvel cravar, a gente atualiza.",
+    "Você é time anos 90 ou time Evolution? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "X-Men",
+    "Marvel Comics",
+    "X-Men Evolution",
+    "quadrinhos",
+    "Incursions"
+  ],
+  "sources": [
+    {
+      "nome": "Collider — X-Men '92 contra Evolution",
+      "url": "https://collider.com/x-men-92-incursions-x-men-evolution-crossover/"
+    },
+    {
+      "nome": "ICv2 — capas de Incursions",
+      "url": "https://icv2.com/articles/previews/view/63462/preview-incursions-1s-one-shots-covers"
+    },
+    {
+      "nome": "Bleeding Cool — pedidos cancelados para remarcação",
+      "url": "https://bleedingcool.com/comics/marvel-cancels-x-men-92-vs-x-men-evolution-incursions-orders-for-now/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "x-men-92-incursions-evolution-data-mudou",
+  "publishedAt": "2026-12-26T08:11:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "railgun-f-4-temporada-teaser-mikoto-prisao",
+  "title": "A Certain Scientific Railgun F: 4ª temporada ganha teaser e coloca Mikoto numa fuga de prisão",
+  "subtitle": "Teaser divulgado no Japão após o fim do spin-off mostra painéis do mangá; temporada está em produção, ainda sem data de estreia",
+  "excerpt": "A quarta temporada de A Certain Scientific Railgun foi intitulada Railgun F e ganhou teaser oficial, com Mikoto tentando escapar de uma prisão que sela poderes esper.",
+  "paragraphs": [
+    "A franquia Toaru não para: a quarta temporada de A Certain Scientific Railgun foi oficialmente intitulada A Certain Scientific Railgun F, com teaser divulgado na noite de sexta-feira (25) no Japão, logo após o episódio final do spin-off A Certain Item of Dark Side. Assista ao teaser oficial abaixo:",
+    "O vídeo usa painéis do mangá — ainda não é animação finalizada — e apresenta Ruiko Saten, Kazari Uiharu, Kuroko Shirai e Mikoto Misaka. A premissa colocada na mesa é direta: Mikoto precisa escapar de uma 'prisão' que sela habilidades esper, o que para a Railgun de Tokiwadai é basicamente tirar a arma da mão dela e trancar a porta.",
+    "Tatsuyuki Nagai volta à direção, com animação da J.C.STAFF, e as quatro dubladoras principais retornam: Rina Satou, Satomi Arai, Aki Toyosaki e Kanae Itou. A temporada está em produção, sem data de estreia, canal ou streaming fora do Japão anunciados até aqui. A franquia como um todo já passou de 40 milhões de cópias em circulação.",
+    "Você acompanha Railgun desde a primeira temporada ou chegou pelo Index? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Railgun F",
+    "anime",
+    "Toaru",
+    "Mikoto Misaka",
+    "J.C.STAFF"
+  ],
+  "sources": [
+    {
+      "nome": "Anime.com — título e teaser da 4ª temporada",
+      "url": "https://www.anime.com/news/a-certain-scientific-railgun-f-season-4-title-teaser"
+    },
+    {
+      "nome": "Denfaminicogamer — comunicado oficial",
+      "url": "https://news.denfaminicogamer.jp/news/2612263z"
+    },
+    {
+      "nome": "Oricon — anúncio no Japão",
+      "url": "https://www.oricon.co.jp/news/2502630/full/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "railgun-f-4-temporada-teaser-mikoto-prisao",
+  "publishedAt": "2026-12-26T08:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kRGDcGKZxek",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "lobis-homem-werwulf-estreia-natal-eua-critica",
+  "title": "Lobis-Homem, de Robert Eggers, estreia no Natal nos EUA e divide a crítica; Brasil só em janeiro",
+  "subtitle": "Werwulf repete o slot natalino de Nosferatu, com Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe na Inglaterra do século XIV",
+  "excerpt": "Werwulf, o Lobis-Homem de Robert Eggers, estreou nos cinemas dos EUA no dia de Natal, com recepção dividida entre crítica e público.",
+  "paragraphs": [
+    "Robert Eggers transformou o Natal em data de monstro: depois de Nosferatu, o diretor estreou Werwulf — Lobis-Homem no Brasil — amplamente nos cinemas dos Estados Unidos na sexta-feira (25), pela Focus Features. O roteiro é dele com Sjón, e a história se passa na Inglaterra do século XIV, com Aaron Taylor-Johnson como o Homem, Lily-Rose Depp como a esposa e Willem Dafoe como o caçador. Assista ao trailer oficial abaixo:",
+    "No retrato de 25 de dezembro do ScreenRant, o filme estava com 80% de aprovação da crítica e 82% do público no Rotten Tomatoes, com mais de 250 avaliações verificadas — a menor nota crítica da carreira de Eggers, mas a maior nota de público dele. As pré-estreias somaram US$ 2,3 milhões, com projeção de abertura de US$ 17 milhões. Esses números são um instantâneo e mudam conforme mais avaliações entram.",
+    "No Brasil, fontes apontam estreia em 21 de janeiro de 2027, pela Universal Pictures, com sessões IMAX — vale tratar como data prevista até a confirmação oficial da distribuidora por aqui. Até lá, quem quiser o clima é rever A Bruxa, O Farol e Nosferatu e preparar o estômago.",
+    "Eggers de lobisomem te convence ou você prefere o vampiro? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Werwulf",
+    "Lobis-Homem",
+    "Robert Eggers",
+    "terror",
+    "Focus Features"
+  ],
+  "sources": [
+    {
+      "nome": "ScreenRant — recepção no Rotten Tomatoes",
+      "url": "https://screenrant.com/aaron-taylor-johnson-werwulf-movie-rotten-tomatoes-audience-score-robert-eggers-record/"
+    },
+    {
+      "nome": "BroadwayWorld — estreia em 25 de dezembro",
+      "url": "https://www.broadwayworld.com/bwwtv/article/Photos-WERWULF-Starring-Aaron-Taylor-Johnson-Lily-Rose-Depp-and-Willem-Dafoe-to-Open-in-Theaters-December-25-20261222"
+    },
+    {
+      "nome": "Focus Features no YouTube — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=cmjpadVj-Vk"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lobis-homem-werwulf-estreia-natal-eua-critica",
+  "publishedAt": "2026-12-26T08:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "holanda-proibe-oculos-camera-meta-privacidade",
+  "title": "Justiça da Holanda proíbe venda dos óculos com câmera da Meta por risco à privacidade",
+  "subtitle": "Tribunal de Amsterdã considerou o LED de gravação insuficiente e proibiu até o uso das gravações para treinar IA sem base legal",
+  "excerpt": "Um tribunal holandês ordenou que a Meta pare de vender seus óculos com câmera na Holanda, por risco à privacidade de quem é filmado sem perceber.",
+  "paragraphs": [
+    "Os óculos inteligentes da Meta tomaram um golpe jurídico na véspera de Natal: em 24 de dezembro, o Tribunal Distrital de Amsterdã ordenou, com efeito imediato, que a empresa pare de oferecer seus óculos com câmera — modelos Meta, Ray-Ban e Oakley — na Holanda, direta ou indiretamente. É uma decisão preliminar, em procedimento rápido; a Meta disse que vai recorrer, mas a ordem vale durante o recurso. E vale só para a Holanda.",
+    "O ponto central da decisão é o LED que deveria avisar quem está por perto de que está sendo filmado: para o tribunal, ele é insuficiente — e fica apagado justamente quando o usuário pergunta algo à Meta AI sobre o entorno. Ou seja, a pessoa ao lado pode estar sendo registrada sem nenhum sinal visível.",
+    "A ordem vai além da venda: a Meta também fica proibida de processar gravações rastreáveis a moradores da Holanda sem base legal válida no GDPR, incluindo o uso para treino de IA. A multa é de 100 mil euros por dia por ordem a partir de 18 de janeiro de 2027, com teto de 10 milhões de euros cada. Quem já tem os óculos não foi proibido de usar, e os pedidos contra a Luxottica foram rejeitados.",
+    "Você usaria óculos com câmera no dia a dia ou acha invasivo demais? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Meta",
+    "Ray-Ban Meta",
+    "privacidade",
+    "óculos inteligentes",
+    "Holanda"
+  ],
+  "sources": [
+    {
+      "nome": "Notebookcheck — proibição na Holanda",
+      "url": "https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html"
+    },
+    {
+      "nome": "Recording Law — decisão do tribunal",
+      "url": "https://www.recordinglaw.com/news/netherlands-court-bans-meta-glasses-sales/"
+    },
+    {
+      "nome": "Reuters — contexto do processo",
+      "url": "https://www.reuters.com/legal/government/dutch-groups-ask-court-halt-meta-smart-glasses-sales-over-privacy-concerns-2026-11-26/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "holanda-proibe-oculos-camera-meta-privacidade",
+  "publishedAt": "2026-12-26T08:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "npr-student-podcast-challenge-vencedores-4-ano",
+  "title": "Crianças de 9 e 10 anos vencem desafio de podcast da NPR com temas de dislexia a 'six seven'",
+  "subtitle": "Quatro vencedores e cinco menções honrosas na divisão de 4º ano do NPR Student Podcast Challenge 2026; desafio geral volta em janeiro",
+  "excerpt": "A NPR anunciou os vencedores da divisão de 4º ano do seu desafio estudantil de podcast, com episódios feitos por crianças de 9 e 10 anos.",
+  "paragraphs": [
+    "Podcast também se aprende cedo: em 24 de dezembro, a NPR anunciou quatro vencedores e cinco menções honrosas da divisão de 4º ano do NPR Student Podcast Challenge 2026, escolhidos entre dezenas de inscrições de crianças de 9 e 10 anos. É o terceiro ano dessa divisão para os mais novos dentro do desafio.",
+    "Os episódios vencedores passeiam por temas bem diferentes: '6 7: A Principal and a Student Weigh In', de Josef Lamson, entra na onda do 'six seven'; 'Families Are Made in Different Ways', de Mia Colvin, traz uma entrevista com a mãe sobre concepção via doadora de óvulo; 'Researching the Underground Railroad', de Travis Bozeman e Oliver Heering, mergulha na história; e 'Understanding Dyslexia', de Kieran McKenna, conversa com a professora de leitura sobre dislexia. Os episódios estão linkados nas páginas da NPR, para ouvir de graça.",
+    "O desafio geral, do 4º ao 12º ano, volta em janeiro de 2027. Para quem faz podcast — a gente entende bem disso por aqui —, é um lembrete simpático de que o formato cabe em qualquer idade: basta uma boa pergunta e um microfone.",
+    "Qual tema você escolheria se tivesse que fazer um podcast aos 10 anos? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "podcast",
+    "NPR",
+    "Student Podcast Challenge",
+    "educação"
+  ],
+  "sources": [
+    {
+      "nome": "NPR Illinois — vencedores do 4º ano",
+      "url": "https://www.nprillinois.org/2026-12-24/listen-to-nprs-favorite-student-podcasts-from-fourth-graders"
+    },
+    {
+      "nome": "North Country Public Radio — episódios favoritos",
+      "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-6068633/listen-to-npr-s-favorite-student-podcasts-from-fourth-graders"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "npr-student-podcast-challenge-vencedores-4-ano",
+  "publishedAt": "2026-12-26T08:07:00-03:00"
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "easter-eggs-vingadores-doutor-destino-spoilers",
+  "title": "Com spoilers: 10 easter eggs de Vingadores: Doutor Destino que você talvez não tenha percebido",
+  "subtitle": "Do Weekly Bugle ao relógio parado em 12:28, as referências escondidas no filme — separando o que está na tela do que é interpretação",
+  "excerpt": "Com spoilers: reunimos 10 easter eggs de Vingadores: Doutor Destino relatados por veículos especializados, do Weekly Bugle à homenagem a MF Doom.",
+  "paragraphs": [
+    "AVISO DE SPOILERS: esta lista fala de cenas, personagens e detalhes de Vingadores: Doutor Destino. Se você ainda não viu o filme, salve a matéria e volte depois da sessão — os easter eggs esperam, a surpresa não.",
+    "Uma semana depois da estreia, os veículos especializados já mapearam as referências escondidas em Doutor Destino. Reunimos os 10 easter eggs mais comentados, separando o que está no filme do que é interpretação de fã e de crítica: a Marvel não confirmou oficialmente o significado de cada um, então quando a leitura é especulação, a gente avisa.",
+    "1. Weekly Bugle, traje de Alex Ross e a Terra-1127 — Na abertura, o mundo do Homem-Aranha de Tobey Maguire tem um jornal chamado Weekly Bugle, não Daily Bugle, e o traje do herói, com lentes pretas e lançadores mecânicos, remete a uma arte conceitual não usada de Alex Ross para o filme de 2002. A designação Terra-1127 é lida pelos veículos como homenagem a Steve Ditko, cocriador do Homem-Aranha, nascido em novembro de 1927 — interpretação forte, sem confirmação oficial, e o filme não resolve se essa é exatamente a variante da trilogia de Sam Raimi.",
+    "2. O Ebbets Field ainda existe — A reapresentação da Terra-828, o mundo do Quarteto Fantástico, acontece em um jogo no Ebbets Field, antigo estádio dos Brooklyn Dodgers demolido no mundo real em 1960. É o mesmo estádio ligado ao jogo de 1941 que Steve Rogers reconhece na transmissão de rádio ao acordar em Capitão América: O Primeiro Vingador — um callback direto entre universos.",
+    "3. Reed e Victor foram colegas no MIT — Nos quadrinhos, Reed Richards e Victor von Doom se conheceram na universidade; o filme muda o encontro para o MIT, instituição associada a Tony Stark no MCU. O passado em comum está no filme; a leitura de que a escolha conecta Victor a Tony — ainda mais com Robert Downey Jr. no papel — é interpretação dos veículos.",
+    "4. A sala do trono de Doom é um museu de troféus — Na visita de Reed à Latvéria, o ambiente de Doom reúne objetos de fundo: um capacete danificado de Kang, um livro identificado como o Darkhold e uma maquete de um mundo montado com pedaços de lugares diferentes, antecipando o Mundo Bélico. A presença dos objetos é relatada por vários veículos; o que Doom fez exatamente com Kang ou com o Darkhold, o filme não explica — qualquer conclusão aí é especulação.",
+    "5. As bruxas da Latvéria são as Haazareth — As três mulheres mascaradas a serviço de Doom, presentes até no pôster oficial do time dele, são ligadas pelos veículos ao Trio de Haazareth dos quadrinhos, entidades demoníacas associadas a uma barganha mágica de Doom envolvendo Valeria. A correspondência exata é leitura especializada, não declaração da Marvel.",
+    "6. A piada do Tocha Humana com Chris Evans — Johnny Storm pergunta a Steve Rogers se ele já fez parte de um Quarteto Fantástico; depois, James, filho de Steve, pergunta se o pai consegue voar ou virar fogo. É a brincadeira meta com Chris Evans, que foi o Johnny Storm dos filmes de 2005 e 2007 e reprisou o papel em Deadpool & Wolverine.",
+    "7. Namor, Sue Storm e os Invasores — Namor chama os Vingadores visitantes de 'invasores', referência ao grupo Invasores dos quadrinhos, do qual ele fez parte ao lado de Capitão América e do Tocha Humana original. A tensão entre Namor e Sue também remete ao histórico clássico dos quadrinhos, em que ele persegue Sue e forma um triângulo com Reed — leitura bem fundamentada, mas leitura.",
+    "8. 'To me, my X-Men', finalmente — O Ciclope de James Marsden finalmente diz o grito de guerra clássico dos quadrinhos, 'To me, my X-Men' ('A mim, meus X-Men'), vestindo o uniforme azul e amarelo próximo dos quadrinhos. A própria Marvel destacou que este é o primeiro traje amarelo e azul do Ciclope na tela, inspirado no visual clássico.",
+    "9. O relógio de Mobius parado em 12:28 — Na TVA em ruínas, o relógio de Mobius está parado em 12:28. Lido como data, 28 de dezembro é o aniversário de Stan Lee, nascido em 28/12/1922. Relatos também apontam 1228 como código para acessar o último registro da TVA. O horário está no filme; a homenagem a Stan Lee é interpretação amplamente aceita, sem confirmação oficial localizada.",
+    "10. Malachi von Doom e a homenagem a MF Doom — O filho de Victor se chama Malachi von Doom, nome lido como homenagem a Malachi, filho do rapper Daniel Dumile, o MF Doom, cuja persona mascarada foi inspirada no próprio Doutor Destino. A homenagem continuaria nos créditos, com 'All Caps', do MF Doom. Nomes e música são relatados pelos veículos; a intenção, sem declaração oficial da Marvel, segue como leitura especializada.",
+    "Achou algum easter egg que ficou fora da lista? Conta nos comentários da matéria — com aviso de spoiler, para não estragar a sessão de ninguém."
+  ],
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "easter eggs",
+    "Marvel",
+    "spoilers",
+    "Curiosidades"
+  ],
+  "sources": [
+    {
+      "nome": "GamesRadar+ — easter eggs e referências",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-easter-eggs-marvel-references/"
+    },
+    {
+      "nome": "Screen Rant — easter eggs, participações e quadrinhos",
+      "url": "https://screenrant.com/avengers-doomsday-marvel-easter-eggs-mcu-references-cameos-comic-ties/"
+    },
+    {
+      "nome": "MCU Easter Eggs — lista detalhada",
+      "url": "https://mcueastereggs.com/articles/avengers-doomsday-easter-eggs"
+    },
+    {
+      "nome": "Marvel — prévia oficial do elenco",
+      "url": "https://www.marvel.com/articles/movies/avengers-doomsday-cast-preview"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "easter-eggs-vingadores-doutor-destino-spoilers",
+  "publishedAt": "2026-12-26T07:55:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 3,
+      "imageSlug": "egg-1-homem-aranha-weekly-bugle",
+      "caption": "Tobey Maguire como Peter Parker em Homem-Aranha (2002) (Sony Pictures)"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "egg-2-ebbets-field-quarteto",
+      "caption": "Pôster oficial de Quarteto Fantástico: Primeiros Passos (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "egg-3-reed-victor-mit",
+      "caption": "Pôster oficial com Professor X e Reed Richards (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "egg-4-sala-trono-doom",
+      "caption": "Pôster oficial solo do Doutor Destino (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "egg-5-bruxas-haazareth",
+      "caption": "Pôster oficial de Doom com as três bruxas da Latvéria (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "egg-6-tocha-humana-chris-evans",
+      "caption": "Pôster oficial de Thor e Steve Rogers (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 9,
+      "imageSlug": "egg-7-namor-sue-invasores",
+      "caption": "Pôster oficial de Sue Storm e Namor (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 10,
+      "imageSlug": "egg-8-ciclope-to-me-my-x-men",
+      "caption": "Ciclope, Gambit e Fera diante da Mansão X em ruínas (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 11,
+      "imageSlug": "egg-9-relogio-mobius-1228",
+      "caption": "Pôster oficial de Loki e Mística (Marvel Studios)"
+    },
+    {
+      "afterParagraph": 12,
+      "imageSlug": "egg-10-malachi-mf-doom",
+      "caption": "Pôsteres oficiais de personagens de Doutor Destino lado a lado (Marvel Studios)"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro",
+  "title": "Avenida Brasil 2 ganha primeiro trailer: Carminha volta como presidente de ONG e o Brasil vai congelar",
+  "subtitle": "Prévia exibida no Natal, no intervalo de Quem Ama Cuida, mostra a ex-vilã tentando se reaproximar da família de Tufão; estreia é em 25 de janeiro de 2027",
+  "excerpt": "A Globo exibiu na noite de Natal o primeiro trailer oficial de Avenida Brasil 2. Carminha saiu da prisão, preside a ONG Mãe Lucinda e tenta voltar ao convívio da família de Tufão, 14 anos depois da novela original.",
+  "paragraphs": [
+    "O Brasil vai congelar de novo. Na noite desta sexta-feira (25), no intervalo de Quem Ama Cuida, a Globo exibiu o primeiro trailer oficial de Avenida Brasil 2, continuação do fenômeno de 2012. A prévia chegou quase ao mesmo tempo ao canal da emissora no YouTube — com a legenda à altura da vilã: “está servido, vad#$&!”. Assista ao trailer oficial abaixo:",
+    "A história se passa 14 anos depois do fim da novela original. Carminha (Adriana Esteves) cumpriu pena pela morte de Max e reaparece com uma imagem bem diferente da que o público guardou: ela transformou a antiga casa de Mãe Lucinda em uma ONG que acolhe quem ficou sem rumo depois do fechamento do lixão do Divino, virou presidente da instituição e passou a ser homenageada pelo trabalho social. É essa nova reputação que comove Muricy (Eliane Giardini), que sai em defesa da ex-nora e a convida para o almoço de aniversário de Ágatha (Karol Lannes), a filha que sente a ausência da mãe.",
+    "A pergunta que o trailer planta — e que deve mover a novela — é se a mudança é sincera ou se é mais um golpe. João Emanuel Carneiro, autor da original e também da continuação, descreve uma Carminha que reaparece “com um discurso de redenção, admirada por todos e tratada como exemplo de superação”. Adriana Esteves resumiu a virada dizendo que a personagem volta como presidente da ONG Mãe Lucinda e começa a se reaproximar da família de Tufão (Murilo Benício) a partir do vínculo com Ágatha. Até o bordão “Infeeeerno!” reaparece na prévia.",
+    "Do outro lado, Nina (Débora Falabella) e Jorginho (Cauã Reymond) vivem fora do Brasil, com o casamento em crise após uma tragédia familiar, e antecipam o retorno ao Divino ao saber que Carminha está se reaproximando da família. Como a própria Débora fez questão de frisar no painel da CCXP 2026, onde um teaser foi mostrado no começo de dezembro: não é remake, é continuação. A direção artística é de Ricardo Waddington, repetindo a parceria da novela de 2012.",
+    "Avenida Brasil 2 estreia na segunda-feira, 25 de janeiro de 2027, na faixa das nove da TV Globo, substituindo Quem Ama Cuida — exatamente um mês depois da exibição do trailer no Natal. Para quem quer rever a história original antes, os capítulos de 2012 estão no Globoplay, e a novelinha vertical Carminha de Avenida Brasil, lançada em 15 de dezembro, funciona como aquecimento. E aí: você acredita na nova Carminha ou já está esperando o barraco? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Avenida Brasil 2",
+    "Carminha",
+    "Adriana Esteves",
+    "Débora Falabella",
+    "TV Globo",
+    "novela",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — primeiro trailer com Carminha e o elenco",
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco"
+    },
+    {
+      "nome": "NC News — trailer revela a volta de Carminha como presidente de ONG",
+      "url": "https://ncnews.com.br/2026/12/25/avenida-brasil-2-lanca-1o-trailer-revela-volta-carminha/"
+    },
+    {
+      "nome": "Anti/Hype — trailer, data de estreia e elenco",
+      "url": "https://antihype.com.br/c/cultura-digital/avenida-brasil-2-trailer-data-de-estreia-elenco/"
+    },
+    {
+      "nome": "TV Globo no YouTube — primeiro trailer oficial",
+      "url": "https://www.youtube.com/watch?v=vLTCnS_oD4U"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro",
+  "imageAlt": "Nina (Débora Falabella) e Carminha (Adriana Esteves) lado a lado em imagem de divulgação de Avenida Brasil 2, inteira sem corte",
+  "publishedAt": "2026-12-26T01:35:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vLTCnS_oD4U",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "avenida-brasil-2-carminha-trofeu-ong",
+      "caption": "Carminha recebendo homenagem pelo trabalho na ONG Mãe Lucinda (divulgação/TV Globo)"
+    }
+  ]
+},
+{
   "categorySlug": "series",
   "slug": "harry-potter-serie-estreia-trailer-proximos-episodios",
   "title": "Harry Potter estreou no Natal — e a HBO já soltou o trailer dos próximos episódios",
