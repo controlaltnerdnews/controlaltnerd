@@ -9,6 +9,18 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-avenida-brasil-2",
+  "slug": "avenida-brasil-2",
+  "title": "Avenida Brasil 2",
+  "excerpt": "Continuação da novela de 2012: Carminha volta ao Divino como presidente de ONG, 14 anos depois.",
+  "imageUrl": "/api/capas6/avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro",
+  "date": "2027-01-25T12:00:00-03:00",
+  "type": "Novela",
+  "platform": "TV Globo",
+  "category": "Séries",
+  "articleSlug": "avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro"
+},
+{
   "id": "launch-cinco-julias",
   "slug": "cinco-julias",
   "title": "Cinco Júlias",
