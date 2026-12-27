@@ -87,6 +87,296 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "monster-salman-khan-titulo-previa-27-maio-2027",
+  "imageSlug": "monster-salman-khan-titulo-previa-27-maio-2027",
+  "title": "Monster: Salman Khan revela título e prévia do novo filme de ação, com estreia em 27 de maio de 2027",
+  "subtitle": "Vídeo de aniversário apresenta o astro ensanguentado e confirma Nayanthara no elenco",
+  "excerpt": "No aniversário de 61 anos, Salman Khan apresentou Monster, antes conhecido como SVC63, com prévia oficial e data mundial de estreia.",
+  "paragraphs": [
+    "O presente de aniversário veio com sangue na tela. Neste domingo (27), dia em que completou 61 anos, Salman Khan revelou o título oficial do filme antes chamado de SVC63: Monster. A prévia de cerca de dois minutos e vinte segundos, que você assiste aqui na matéria, mostra um galpão em chamas, corpos no chão e o astro surgindo barbudo, ensanguentado e armado, antes de soltar a frase que deve virar bordão: na era de Kalyug, venha o messias ou não, o monstro certamente virá.",
+    "A direção é de Vamshi Paidipally, em sua estreia no cinema hindi, e Nayanthara contracena com Salman pela primeira vez. Ronit Roy aparece na prévia apresentando a figura temida, e o elenco de apoio ainda reúne Arvind Swamy, Jackie Shroff e Seema Biswas, segundo a cobertura do anúncio. A trama em si segue guardada: nada de sinopse oficial por enquanto.",
+    "Monster estreia nos cinemas de todo o mundo em 27 de maio de 2027, em cinco idiomas: hindi, télugo, tâmil, canarês e malaiala. A produção é da Sri Venkateswara Creations com a Salman Khan Films, apresentada por Dil Raju. Para o Brasil, ainda não há distribuidora nem data anunciadas — por aqui, a data mundial é a referência até uma confirmação local.",
+    "E aí, esse Salman em modo monstro te convenceu? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Monster",
+    "Salman Khan",
+    "Nayanthara",
+    "Vamshi Paidipally",
+    "cinema indiano"
+  ],
+  "sources": [
+    {
+      "nome": "Bollywood Hungama — prévia e data de Monster",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-unveils-powerful-monster-title-glimpse-on-his-birthday-confirms-may-27-2027-release-date/"
+    },
+    {
+      "nome": "Filmibeat — anúncio do título",
+      "url": "https://www.filmiBeat.com/bollywood/news/2026/salman-khan-monster-title-glimpse-out-svc63-gets-official-title-and-worldwide-release-date-542423.html"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "series",
+  "slug": "better-later-trailer-bbc-6-janeiro-2027",
+  "imageSlug": "better-later-trailer-bbc-6-janeiro-2027",
+  "title": "Better Later ganha trailer: nova comédia da BBC com Ruth Jones estreia em 6 de janeiro",
+  "subtitle": "Seis episódios colocam uma fiscal sanitária em divórcio e um professor aposentado viúvo na mesma clínica do joelho",
+  "excerpt": "A BBC soltou o trailer de Better Later, comédia de Ruth Jones e Steve Speirs que estreia em 6 de janeiro de 2027 na BBC One e no iPlayer.",
+  "paragraphs": [
+    "Ruth Jones, a Nessa de Gavin & Stacey, está de volta à BBC — e o trailer de Better Later já está no ar, aqui na matéria. Jones coescreve e estrela a comédia ao lado do amigo de longa data Steve Speirs: ela é Shelley Anne, fiscal de saúde ambiental de 55 anos no meio de um divórcio amargo; ele é Clive, professor aposentado de 60, viúvo. Os dois se conhecem numa clínica de reabilitação do joelho, na vila fictícia de Brynfach, no País de Gales.",
+    "São seis episódios de meia hora, filmados no sul do País de Gales, incluindo a região de Bannau Brycheiniog. Jones descreveu as gravações como um dos trabalhos mais felizes da carreira e prometeu uma série de coração grande, risadas e joelhos problemáticos. Veja os dois protagonistas na imagem abaixo.",
+    "O elenco ainda tem Kimberley Nixon como Mandy, filha de Clive, Lewes Roberts, Julian Lewis Jones como o ex-marido de Shelley Anne e Olwen Rees como a mãe dela. Better Later estreia na quarta-feira, 6 de janeiro de 2027, às 21h30 (horário britânico), na BBC One e no iPlayer. Distribuição internacional ainda não foi anunciada, então o Brasil segue sem data — quando houver confirmação, a gente atualiza.",
+    "Comédia de recomeço depois dos 50 te pega? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Better Later",
+    "BBC",
+    "Ruth Jones",
+    "Steve Speirs",
+    "comédia"
+  ],
+  "sources": [
+    {
+      "nome": "Radio Times — trailer de Better Later",
+      "url": "https://www.radiotimes.com/tv/comedy/better-later-bbc-trailer-ruth-jones-newsupdate/"
+    },
+    {
+      "nome": "BBC — trailer oficial no YouTube",
+      "url": "https://www.youtube.com/watch?v=Dp0fjpjxEPE"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Dp0fjpjxEPE",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "better-later-ruth-jones-steve-speirs",
+      "caption": "Steve Speirs como Clive e Ruth Jones como Shelley Anne em Better Later. Imagem: BBC/Tidy Productions/Tom Jackson via Radio Times"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "ever-fables-anuncio-trailer-ps5-switch-2",
+  "imageSlug": "ever-fables-anuncio-trailer-ps5-switch-2",
+  "title": "Ever Fables é anunciado: conto de fadas sombrio em que crescer é crime chega a PS5, Xbox, Switch 2 e PC",
+  "subtitle": "Estúdio vietnamita NorthStar Games apresentou o jogo com trailer neste domingo, ainda sem data",
+  "excerpt": "Ever Fables, aventura sombria da NorthStar Games, foi anunciada para PS5, Xbox Series, Switch 2 e PC com trailer oficial.",
+  "paragraphs": [
+    "Num mundo em que crescer é proibido, quem muda paga com a liberdade. Essa é a premissa de Ever Fables, aventura de conto de fadas sombrio anunciada neste domingo (27) pela NorthStar Games, estúdio independente de Ho Chi Minh, no Vietnã, durante o Indie Games Vietnam Awards. O trailer de anúncio você assiste aqui na matéria.",
+    "A girafa que alongou o pescoço, a ovelha que aprendeu a viver em rebanho e o tigre que virou caçador foram capturados por terem mudado — e seguem acorrentados no escuro, com nos olhos a luz de um ser antigo. Uma garota que também carrega essa luz atravessa um reino de sombras para libertá-los, mas a promessa que ela fez cobra um preço: deixar a própria infância para trás.",
+    "O estúdio descreve o jogo como um conto de fadas sombrio com tom de terror, feito na engine gratuita Godot; no Vietnã, ele se chama Hằng Tích. Ever Fables está em desenvolvimento para PlayStation 5, Xbox Series X|S, Nintendo Switch 2 e PC via Steam — e Mac, segundo a descrição oficial do trailer. Ainda não há data, preço nem detalhes de gameplay.",
+    "Premissa forte ou sombria demais para um conto de fadas? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Ever Fables",
+    "NorthStar Games",
+    "PS5",
+    "Nintendo Switch 2",
+    "Xbox Series"
+  ],
+  "sources": [
+    {
+      "nome": "Gematsu — anúncio de Ever Fables",
+      "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+    },
+    {
+      "nome": "NorthStar Games — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=IjZvK67YKCA"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=IjZvK67YKCA",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "absolute-batman-vol-2-graphic-novel-mais-vendida-2026",
+  "imageSlug": "absolute-batman-vol-2-graphic-novel-mais-vendida-2026",
+  "title": "Absolute Batman Vol. 2 foi a graphic novel mais vendida de 2026 nas comic shops — e a DC meteu seis no top 10",
+  "subtitle": "Ranking anual da Bleeding Cool com dados da ComicHub mostra o tomo quase dobrando o segundo colocado",
+  "excerpt": "Absolute Batman Vol. 2 liderou o ranking anual de graphic novels de 2026, com seis títulos da DC entre os dez primeiros.",
+  "paragraphs": [
+    "O ano da DC nas comic shops não se explica só pelos números mensais. No ranking anual de graphic novels publicado neste domingo (27) pela Bleeding Cool, com dados de vendas da ComicHub, Absolute Batman Vol. 2: Abomination fechou 2026 em primeiro lugar com índice 100,0 — e o segundo colocado ficou em 53,1. Ou seja: na amostra de lojas, o tomo de Scott Snyder, com arte de Marcos Martín, Nick Dragotta e Clay Mann, vendeu quase o dobro do perseguidor mais próximo.",
+    "A DC colocou seis títulos no top 10. Além do líder, Supergirl: Woman of Tomorrow em edição Compact ficou em terceiro, com 50,9; Absolute Batman Vol. 3, em quinto, com 49,6; Absolute Wonder Woman Vol. 2, em sétimo, com 43,3; e os Compact de Batman: Under the Red Hood e Nightwing: Leaping Into the Light fecharam em oitavo e nono. Veja a capa da Supergirl abaixo.",
+    "Dois motores empurram esse domínio: a linha Absolute, com tomos de US$ 19,99, e a DC Compact Comics, formato de bolso de US$ 9,99 pensado para história completa sem preço de encadernado grande. Na versão do ranking sem mangá, a DC ainda soma Absolute Superman Vol. 2 e Absolute Martian Manhunter Vol. 2 — oito dos dez primeiros. Confira a capa de Absolute Wonder Woman Vol. 2 abaixo.",
+    "Vale a letra pequena: a ComicHub mede vendas reais em caixa de 120 a 150 lojas, de um universo de cerca de 1.800 a 2.000 comic shops com ponto de venda, sobretudo na América do Norte e no Reino Unido. Não inclui livrarias nem bibliotecas, e o índice não é número de exemplares: o líder vale 100,0 e os demais são percentuais dessa venda. Absolute Batman Vol. 2 reúne as edições 7 a 14 da série mensal. Qual foi a sua compra do ano? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Absolute Batman",
+    "DC Comics",
+    "graphic novel",
+    "ComicHub",
+    "Supergirl"
+  ],
+  "sources": [
+    {
+      "nome": "Cafecito Nerd — ranking anual com dados da ComicHub",
+      "url": "https://www.cafecitonerd.com/2026/12/absolute-batman-vol2-2026.html"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "supergirl-woman-of-tomorrow-compact-top-3-2026",
+      "caption": "Capa de Supergirl: Woman of Tomorrow na edição DC Compact Comics, terceira do ranking. Capa: divulgação/DC Comics"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "absolute-wonder-woman-vol-2-top-10-2026",
+      "caption": "Capa de Absolute Wonder Woman Vol. 2, sétima do ranking anual. Capa: divulgação/DC Comics"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "blue-box-3-temporada-anunciada-trailer",
+  "imageSlug": "blue-box-3-temporada-anunciada-trailer",
+  "title": "Blue Box confirma 3ª temporada logo após o final da 2ª, com trailer especial e dois novatos no elenco",
+  "subtitle": "Chinatsu de três dedos sob as cerejeiras anuncia a volta; ainda não há data de estreia",
+  "excerpt": "A 3ª temporada de Blue Box foi anunciada neste domingo, após o episódio final da 2ª, com trailer, arte nova e dois dubladores.",
+  "paragraphs": [
+    "Quem assistiu ao episódio final da 2ª temporada de Blue Box neste domingo (27), no Japão, não precisou esperar meses por uma renovação: logo depois da exibição, o site oficial do anime anunciou que a 3ª temporada já está em produção. O anúncio veio com trailer especial — que você assiste aqui na matéria — e uma ilustração da designer de personagens Miho Tanino, com Chinatsu Kano sorrindo entre flores de cerejeira e levantando três dedos.",
+    "O trailer é um álbum de memórias: a câmera passeia pelos cenários pintados da série, como o portão da escola, o trem e o ginásio, sem mostrar cenas novas da temporada. Dois personagens entram no elenco como calouros da Escola Eimei: Haruto Yusa, do time masculino de badminton e irmão mais novo do rival de Taiki, dublado por Yusuke Kobayashi; e Akari Hyodo, do time feminino, dublada por Konomi Kohara. Os dois já apareceram no episódio final.",
+    "Ainda não há janela de estreia, número de episódios, equipe nem plataforma confirmados para a 3ª temporada. O mangá de Koji Miura terminou na Weekly Shonen Jump em julho de 2026, e o 28º e último volume saiu em 4 de dezembro — ou seja, a adaptação agora caminha para um final que já existe no papel. As duas primeiras temporadas, com 37 episódios no total, estão na Netflix.",
+    "Blue Box merecia a renovação imediata? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Blue Box",
+    "Ao no Hako",
+    "anime",
+    "Netflix",
+    "Yusuke Kobayashi"
+  ],
+  "sources": [
+    {
+      "nome": "Pop Culture Pit — anúncio da 3ª temporada",
+      "url": "https://popculturepit.com/blue-box-season-3-announced-december-27/"
+    },
+    {
+      "nome": "AnimeNagi — novos dubladores",
+      "url": "https://animenagi.com/blue-box-season-3-announced-new-cast/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Q3SMtJcp0RA",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "terror",
+  "slug": "monitor-teaser-werwulf-site-it-sees-you",
+  "imageSlug": "monitor-teaser-werwulf-site-it-sees-you",
+  "title": "Monitor: teaser do terror da Searchlight roda antes de Lobis-Homem nos EUA e manda você para um site que pede sua câmera",
+  "subtitle": "Filme sobre moderadores perseguidos por um vídeo proibido estreia em 16 de abril de 2027; teaser ainda não saiu online",
+  "excerpt": "O primeiro teaser de Monitor está passando nos cinemas americanos antes de Lobis-Homem e leva a um site interativo bem sinistro.",
+  "paragraphs": [
+    "Quem foi ver Lobis-Homem (Werwulf) nos cinemas dos Estados Unidos neste fim de semana de Natal ganhou um susto extra antes do filme: o primeiro teaser de Monitor, terror sobrenatural da Searchlight Pictures. A prévia, em clima de found footage, avisa que o que você vai ver não dá para desver — e que, quando você vê, aquilo vê você. O teaser ainda não foi lançado online como trailer avulso; por enquanto, ele é experiência de sala de cinema.",
+    "A campanha continua fora da tela: o teaser manda o público para o site ItSeesYou.com, onde você digita seu nome, assiste a clipes de uma tela dentro da outra tela — o chamado efeito Droste — e, se ficar tempo suficiente, o chat passa a te chamar pelo nome e pede acesso à sua câmera. Veja uma captura do site na imagem abaixo. A Dread Central relatou que o site serve clipes diferentes a cada visita e ainda convida você a compartilhar o vídeo com a próxima vítima.",
+    "Monitor é escrito e dirigido por Matt Black e Ryan Polly, expandindo um curta dos dois, e acompanha uma equipe de moderadores de rede social que bloqueia um vídeo perturbador — e passa a ser perseguida pela entidade dele através das telas do dia a dia. No elenco, Brittany O'Grady, Taz Skylar, de One Piece, e Viveik Kalra. O filme estreou no SXSW em março de 2026, foi comprado pela Searchlight e tem classificação R nos EUA por violência sangrenta, linguagem e material sexual.",
+    "A estreia nos cinemas está marcada para 16 de abril de 2027, segundo a Dread Central e a listagem britânica da Film Distributors' Association. No Brasil, ainda não há data confirmada. Você entraria no site e ligaria a câmera? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Monitor",
+    "Searchlight Pictures",
+    "terror",
+    "found footage",
+    "Lobis-Homem"
+  ],
+  "sources": [
+    {
+      "nome": "Dread Central — teaser e site de Monitor",
+      "url": "https://www.dreadcentral.com/trailer/602234/monitor-teaser-it-sees-you-website/"
+    },
+    {
+      "nome": "Cult Fix — estreia britânica de Monitor",
+      "url": "https://cultfix.com/monitor-brings-horror-to-every-screen-35192.htm"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "monitor-site-tela-dentro-tela",
+      "caption": "Captura do site promocional de Monitor, com a tela dentro da tela. Imagem: Searchlight Pictures via Dread Central"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "dolphin-emulador-2612-claude-ia-polemica",
+  "imageSlug": "dolphin-emulador-2612-claude-ia-polemica",
+  "title": "Dolphin vira polêmica: atualização 2612 do emulador traz código gerado com Claude e fãs ameaçam abandonar o projeto",
+  "subtitle": "Equipe diz que um humano assumiu, testou e que a mudança foi mínima; comunidade pede tolerância zero com IA",
+  "excerpt": "A atualização 2612 do Dolphin, emulador de GameCube e Wii, gerou revolta após fãs encontrarem uso do agente Claude no código.",
+  "paragraphs": [
+    "O Dolphin, um dos emuladores mais respeitados da comunidade retrô, entrou no Natal sob fogo amigo. A atualização 2612, lançada em 25 de dezembro, foi celebrada pelas novidades — mas um usuário no Bluesky, Poyomousy, encontrou no código do GitHub um pedido feito ao agente de IA Claude e cobrou a equipe: uma declaração anterior do projeto dizia que, por razões legais, agentes de IA não devem mexer no comportamento dos consoles emulados, e que contribuições são aceitas de humanos, não de agentes.",
+    "A resposta do Dolphin foi direta: um humano assumiu a responsabilidade pelo pedido, testou a mudança, conversou com a equipe e o código de emulação principal não foi afetado — foi uma alteração extremamente pequena. A equipe admitiu ainda que a política de IA generativa do projeto não é perfeita, que ela é revisada e debatida constantemente e que parte do time quer permitir a tecnologia em vez de bani-la de vez.",
+    "Não convenceu todo mundo. Parte da comunidade reagiu contra qualquer elemento de IA no emulador, ameaçando parar de usar o Dolphin, e cobrou uma postura de tolerância zero — à qual a equipe resiste. Outros usuários foram mais brandos: se um humano revisa cada correção, o uso pontual poderia ser aceitável, mas mesmo esses veem um precedente perigoso para um projeto construído por humanos ao longo de mais de uma década.",
+    "Código gerado por IA com revisão humana em projeto aberto: aceitável ou linha vermelha? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Dolphin",
+    "emulador",
+    "Claude",
+    "inteligência artificial",
+    "GameCube"
+  ],
+  "sources": [
+    {
+      "nome": "Time Extension — polêmica do Dolphin 2612",
+      "url": "https://www.timeextension.com/news/2026/12/dolphin-emulator-under-fire-from-fans-after-new-update-features-ai-agent-use"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "this-is-horror-690-alma-katsu-incarnate",
+  "imageSlug": "this-is-horror-690-alma-katsu-incarnate",
+  "title": "This Is Horror recebe Alma Katsu de volta após sete anos para falar de Incarnate, IA e redes sociais",
+  "subtitle": "Episódio 690, de 81 minutos, ainda passa pelas adaptações de The Hunger e Black Vault",
+  "excerpt": "Alma Katsu voltou ao This Is Horror no episódio 690 para conversar sobre Incarnate, deepfakes, IA e manipulação nas redes.",
+  "paragraphs": [
+    "Sete anos depois da última visita, Alma Katsu voltou ao This Is Horror Podcast. O episódio 690, publicado em 24 de dezembro e com cerca de 81 minutos, coloca a autora best-seller do New York Times para falar de Incarnate, inteligência artificial e redes sociais — uma conversa que mistura literatura de terror com o mundo real que está ficando parecido demais com ela.",
+    "A pauta passa pela diferença entre escrever espionagem e escrever terror, pela experiência de Katsu com trabalho de inteligência virando horror tecnológico, e pelo processo de criação de Incarnate. Na segunda metade, o papo entra em deepfakes, manipulação e desinformação nas redes, influenciadores virtuais e a influência de O Retrato de Dorian Gray — além da pressão para autores virarem criadores de vídeo e construírem plataforma online.",
+    "Para quem acompanha as adaptações, o episódio ainda reserva um bloco sobre The Hunger virando a quarta temporada de The Terror, da AMC, e sobre a adaptação de Black Vault na Netflix, com Katsu falando de produção executiva e colaboração com Hollywood. As notas completas do episódio, com os tempos de cada tema, estão no site oficial do podcast, e o episódio está disponível no Apple Podcasts e no Spotify.",
+    "Terror tecnológico é o subgênero do momento ou exagero? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "This Is Horror",
+    "Alma Katsu",
+    "Incarnate",
+    "podcast",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "This Is Horror — episódio 690 com Alma Katsu",
+      "url": "https://www.thisishorror.co.uk/tih-690-alma-katsu-on-incarnate-artificial-intelligence-and-social-media/"
+    },
+    {
+      "nome": "Apple Podcasts — episódio 690",
+      "url": "https://podcasts.apple.com/ca/podcast/alma-katsu-on-incarnate-artificial-intelligence-and/id599755380?i=1000809245227"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-27T20:07:00-03:00"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "O fim de semana de Natal foi dos Vingadores: Doutor Destino deve fechar o segundo fim de semana com cerca de US$ 122 milhões nos Estados Unidos e Canadá, segundo estimativas do TheWrap.",
   "imageSlug": "vingadores-doutor-destino-bilheteria-natal-122-milhoes",
   "inlineImages": [

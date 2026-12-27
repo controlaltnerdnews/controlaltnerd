@@ -9,6 +9,42 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-better-later-bbc",
+  "slug": "better-later-bbc",
+  "title": "Better Later (BBC)",
+  "excerpt": "Comédia de Ruth Jones e Steve Speirs estreia na BBC One e no iPlayer.",
+  "imageUrl": "/api/capas6/better-later-trailer-bbc-6-janeiro-2027",
+  "date": "2027-01-06T12:00:00-03:00",
+  "type": "Série",
+  "platform": "BBC One e iPlayer",
+  "category": "Séries",
+  "articleSlug": "better-later-trailer-bbc-6-janeiro-2027"
+},
+{
+  "id": "launch-monitor-searchlight",
+  "slug": "monitor-searchlight",
+  "title": "Monitor",
+  "excerpt": "Terror da Searchlight sobre moderadores perseguidos por um vídeo proibido.",
+  "imageUrl": "/api/capas6/monitor-teaser-werwulf-site-it-sees-you",
+  "date": "2027-04-16T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas",
+  "category": "Terror",
+  "articleSlug": "monitor-teaser-werwulf-site-it-sees-you"
+},
+{
+  "id": "launch-monster-salman-khan",
+  "slug": "monster-salman-khan",
+  "title": "Monster",
+  "excerpt": "Ação com Salman Khan e Nayanthara estreia nos cinemas do mundo todo.",
+  "imageUrl": "/api/capas6/monster-salman-khan-titulo-previa-27-maio-2027",
+  "date": "2027-05-27T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas",
+  "category": "Filmes",
+  "articleSlug": "monster-salman-khan-titulo-previa-27-maio-2027"
+},
+{
   "id": "launch-oswald-disney-plus",
   "slug": "oswald-disney-plus",
   "title": "Oswald (Disney+)",

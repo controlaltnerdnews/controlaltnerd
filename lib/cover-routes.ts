@@ -2,6 +2,18 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "monster-salman-khan-titulo-previa-27-maio-2027": "capas6",
+  "better-later-trailer-bbc-6-janeiro-2027": "capas6",
+  "better-later-ruth-jones-steve-speirs": "capas6",
+  "ever-fables-anuncio-trailer-ps5-switch-2": "capas6",
+  "absolute-batman-vol-2-graphic-novel-mais-vendida-2026": "capas6",
+  "supergirl-woman-of-tomorrow-compact-top-3-2026": "capas6",
+  "absolute-wonder-woman-vol-2-top-10-2026": "capas6",
+  "blue-box-3-temporada-anunciada-trailer": "capas6",
+  "monitor-teaser-werwulf-site-it-sees-you": "capas6",
+  "monitor-site-tela-dentro-tela": "capas6",
+  "dolphin-emulador-2612-claude-ia-polemica": "capas6",
+  "this-is-horror-690-alma-katsu-incarnate": "capas6",
   "vingadores-doutor-destino-bilheteria-natal-122-milhoes": "capas6",
   "jumanji-open-world-elenco-natal": "capas6",
   "bridgerton-5-temporada-teaser-13-maio-2027": "capas6",
