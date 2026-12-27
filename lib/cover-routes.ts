@@ -2,6 +2,18 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "vingadores-doutor-destino-bilheteria-natal-122-milhoes": "capas6",
+  "jumanji-open-world-elenco-natal": "capas6",
+  "bridgerton-5-temporada-teaser-13-maio-2027": "capas6",
+  "power-rangers-battle-for-the-grid-servidores-31-dezembro": "capas6",
+  "spider-punk-1-previa-20-janeiro-2027": "capas6",
+  "spider-punk-1-capa-taurin-clarke": "capas6",
+  "gundam-rg-xarx-zero-trailer-2-abril-2027": "capas6",
+  "split-rock-estreia-shudder-natal-terror-cosmico": "capas6",
+  "split-rock-cartaz-oficial": "capas6",
+  "nvidia-nano-code2video-agentes-filme-3d-blender": "capas6",
+  "pop-fun-geekcast-volta-retrospectiva-2026": "capas6",
+  "agenda-geek-janeiro-2027-8-estreias": "capas6",
   "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027": "capas6",
   "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro": "capas6",
   "danganronpa-2x2-vazamento-spike-chunsoft-ameaca-legal": "capas6",

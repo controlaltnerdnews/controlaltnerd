@@ -87,6 +87,378 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "O fim de semana de Natal foi dos Vingadores: Doutor Destino deve fechar o segundo fim de semana com cerca de US$ 122 milhões nos Estados Unidos e Canadá, segundo estimativas do TheWrap.",
+  "imageSlug": "vingadores-doutor-destino-bilheteria-natal-122-milhoes",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Kevin Hart, Karen Gillan, Dwayne Johnson e Jack Black em Jumanji: Mundo Real. Imagem: divulgação/Sony Pictures via TheWrap",
+      "imageSlug": "jumanji-open-world-elenco-natal"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O Natal não freou o Doutor Destino. Segundo estimativas publicadas pelo TheWrap neste sábado (26), Vingadores: Doutor Destino deve fechar o segundo fim de semana com cerca de US$ 122 milhões nos Estados Unidos e no Canadá. Somado à primeira semana recorde, de US$ 519 milhões, o total norte-americano deve chegar a aproximadamente US$ 642 milhões até este domingo (27). São números estimados, ainda sujeitos à confirmação dos estúdios.",
+    "A estreia natalina mais forte ficou em segundo lugar: Jumanji: Mundo Real, capítulo final da trilogia com Dwayne Johnson, Kevin Hart, Karen Gillan e Jack Black. O filme fez US$ 25,8 milhões só no dia de Natal — maior abertura já registrada em 25 de dezembro, segundo o TheWrap — e caminha para cerca de US$ 56 milhões no fim de semana de estreia. A crítica foi morna, com 46% no Rotten Tomatoes, mas o público deu nota B+ no CinemaScore. Veja o elenco na imagem abaixo.",
+    "Em terceiro, Duna: Parte Três deve somar cerca de US$ 36,6 milhões no segundo fim de semana, chegando a aproximadamente US$ 153 milhões em dez dias na América do Norte. Lobis-Homem, de Robert Eggers, estreou em quarto, com US$ 9,2 milhões no dia de Natal e projeção de US$ 18 milhões no fim de semana; no Brasil, ele só chega em janeiro. Angry Birds 3 fecha o top 5, com cerca de US$ 10,7 milhões.",
+    "No conjunto, os cinemas norte-americanos devem fechar o fim de semana de Natal com cerca de US$ 279 milhões em três dias, algo em torno de 15% acima do mesmo período do ano passado, segundo o TheWrap. E a bilheteria do ano por lá passou de US$ 10 bilhões na terça-feira (23), pela primeira vez desde 2019. Você já viu Doutor Destino ou está esperando a poeira baixar? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:14:00-03:00",
+  "slug": "vingadores-doutor-destino-bilheteria-natal-122-milhoes",
+  "sources": [
+    {
+      "nome": "TheWrap — bilheteria do fim de semana de Natal",
+      "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    }
+  ],
+  "subtitle": "Estimativa coloca o filme a caminho de US$ 642 milhões só na América do Norte; Jumanji: Mundo Real estreia em segundo",
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "bilheteria",
+    "Jumanji",
+    "Duna: Parte Três",
+    "Marvel Studios"
+  ],
+  "title": "Vingadores: Doutor Destino lidera o Natal com US$ 122 milhões no 2º fim de semana nos EUA"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A Netflix aproveitou o Natal para revelar o teaser da 5ª temporada de Bridgerton: Francesca e Michaela protagonizam a nova fase, que chega completa em 13 de maio de 2027.",
+  "imageSlug": "bridgerton-5-temporada-teaser-13-maio-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Presente de Natal para quem acompanha a alta sociedade londrina: a Netflix divulgou na sexta-feira (25) o primeiro teaser da 5ª temporada de Bridgerton e confirmou a data de estreia, 13 de maio de 2027. E tem mudança importante no formato: os oito episódios chegam todos de uma vez, sem a divisão em duas partes das temporadas recentes. Veja o teaser oficial abaixo.",
+    "Desta vez, o centro da história é Francesca Stirling, vivida por Hannah Dodd. Dois anos depois da morte do marido, John, ela decide voltar ao mercado matrimonial por motivos práticos. O plano começa a ruir com o retorno de Michaela Stirling, interpretada por Masali Baduza, prima de John que volta a Londres para cuidar da propriedade da família Kilmartin. No teaser, as duas provam vestidos numa modista, trocam olhares pelo espelho e as mãos quase se encostam, enquanto Lady Whistledown narra que, às vezes, o ajuste perfeito está mais perto do que pensamos.",
+    "A temporada adapta O Conde Enfeitiçado, sexto livro da saga de Julia Quinn — no original, o par de Francesca é Michael Stirling; na série, o personagem virou Michaela, e a temporada se torna a primeira de Bridgerton com um casal de duas mulheres no centro. A showrunner Jess Brownell resumiu o tom ao Tudum, site da Netflix: se há algo marcante nesta temporada, é o desejo, um anseio intenso, sem perder a alegria que marca a série.",
+    "Além do teaser, a Netflix revelou o pôster oficial e as primeiras imagens da nova fase. Shonda Rhimes, Betsy Beers, Tom Verica e Chris Van Dusen assinam a produção executiva. Até 13 de maio, dá tempo de rever as temporadas anteriores — e aí, Francesca e Michaela vão te conquistar? Deixa nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:13:00-03:00",
+  "slug": "bridgerton-5-temporada-teaser-13-maio-2027",
+  "sources": [
+    {
+      "nome": "Omelete — Bridgerton: 5ª temporada ganha teaser e data",
+      "url": "http://www.OMELETE.com.br/series-tv/bridgerton-5a-temporada-teaser-data-netflix"
+    },
+    {
+      "nome": "YouTube — teaser oficial (Netflix Brasil)",
+      "url": "https://www.youtube.com/watch?v=uu0xmUFbplQ"
+    }
+  ],
+  "subtitle": "Francesca e Michaela são o casal da vez; Netflix soltou a prévia, o pôster e as primeiras imagens no Natal",
+  "tags": [
+    "Bridgerton",
+    "Netflix",
+    "teaser",
+    "Hannah Dodd",
+    "Masali Baduza",
+    "série"
+  ],
+  "title": "Bridgerton: 5ª temporada ganha teaser e estreia em 13 de maio de 2027, com os 8 episódios de uma vez",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=uu0xmUFbplQ"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "É o fim da era online de Battle for the Grid: os servidores desligam na virada do ano, junto com o fechamento da desenvolvedora nWay após 15 anos.",
+  "imageSlug": "power-rangers-battle-for-the-grid-servidores-31-dezembro",
+  "isRumor": false,
+  "paragraphs": [
+    "Hora de morfar pela última vez online. Power Rangers: Battle for the Grid, jogo de luta lançado em 2019, vai desligar os servidores em 31 de dezembro de 2026. Com isso, acabam as partidas ranqueadas e casuais, os lobbies online, o crossplay e os rankings. O jogo já foi retirado das lojas digitais em todas as plataformas, incluindo PlayStation, Xbox, Nintendo Switch e PC.",
+    "O desligamento acompanha o fim da própria desenvolvedora: a nWay, de São Francisco, anunciou que está fechando as portas após 15 anos. O CEO Steve Kuroki confirmou a decisão e lembrou que, em alguns momentos, a equipe inteira tinha só 14 pessoas. O outro jogo de Power Rangers do estúdio, o mobile Legacy Wars, também perde os servidores na virada do ano — e, por ser só online, ele deixa de funcionar por completo.",
+    "Battle for the Grid nasceu pequeno e cresceu com a comunidade de jogos de luta: começou com 12 personagens jogáveis e ganhou 14 lutadores via DLC ao longo dos anos, incluindo Lord Drakkon e a Ranger Slayer, vindos dos quadrinhos da BOOM! Studios, e até versões Ranger de Ryu e Chun-Li, de Street Fighter. O modo história adapta o arco Shattered Grid das HQs.",
+    "A boa notícia para quem já tem o jogo: os modos offline continuam funcionando, incluindo Arcade, História, Treino e Versus local, e dá para baixar de novo o jogo e os DLCs comprados mesmo depois da saída das lojas. Se você ainda quer as últimas partidas online — ou as conquistas ligadas a elas —, o prazo é até quarta-feira (31). Qual Ranger era o seu main? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:12:00-03:00",
+  "slug": "power-rangers-battle-for-the-grid-servidores-31-dezembro",
+  "sources": [
+    {
+      "nome": "CBR — Battle for the Grid desliga em 31 de dezembro",
+      "url": "https://www.cbr.com/playstation-nintendo-switch-game-official-shutdown-december-31/"
+    },
+    {
+      "nome": "VGC — nWay fecha as portas após 15 anos",
+      "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/"
+    }
+  ],
+  "subtitle": "Jogo de luta de 2019 já saiu das lojas digitais; quem comprou mantém os modos offline e pode baixar de novo",
+  "tags": [
+    "Power Rangers",
+    "Battle for the Grid",
+    "nWay",
+    "servidores",
+    "jogo de luta"
+  ],
+  "title": "Power Rangers: Battle for the Grid desliga os servidores em 31 de dezembro — e o estúdio nWay fecha as portas"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A Bandai Namco Filmworks soltou neste sábado (26) o segundo trailer de Mobile Suit Gundam RG XARX-ZERO, com três novos dubladores e dois mobile suits inéditos.",
+  "imageSlug": "gundam-rg-xarx-zero-trailer-2-abril-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "O novo Gundam de TV ganhou fôlego neste sábado (26): a Bandai Namco Filmworks divulgou o segundo trailer de Mobile Suit Gundam RG XARX-ZERO durante o especial de fim de ano do canal oficial da franquia. A estreia está marcada para abril de 2027 no Japão, na rede Fuji TV — é o primeiro anime de TV de Gundam no canal desde Turn A Gundam, exibido entre 1999 e 2000. A América do Norte também recebe a série em abril, ainda sem plataforma anunciada. Veja o trailer oficial abaixo.",
+    "O vídeo apresentou três novos personagens e seus dubladores, ao lado do protagonista Ray Azumi, vivido por Takeo Otsuka. Yuichi Nakamura faz Axel Chakil, capitão da nave de assalto Iolite que conquistou o comando ainda muito jovem. Ayane Sakura é Lily Frendly, amiga de infância e namorada de Ray. E Yui Ishikawa vive Thea Relativ, cirurgiã de voo do instituto de pesquisa SOM, em Marte, encarregada de manter os pilotos de teste inteiros.",
+    "Também apareceram dois mobile suits novos: o Gundam Peacemaker, máquina pessoal de Axel feita para combate corpo a corpo, com sabres de luz compactos nos propulsores traseiros, e o Zaku Zenith. A série é dirigida por Kenji Kamiyama, de Ghost in the Shell: Stand Alone Complex, com animação do SOLA ANIMATION, design de mobile suits de Eiichi Shimizu e música de Gō Shiina.",
+    "XARX-ZERO abre o chamado RG Project, uma nova linha do tempo da franquia situada cerca de 100 anos antes do jogo Gundam Rogue Orbit, que sai em 5 de março de 2027 para PS5, Xbox Series X|S e Steam. Para o Brasil, ainda não há anúncio de streaming ou dublagem. Você vai acompanhar essa nova era de Gundam? Deixa nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:11:00-03:00",
+  "slug": "gundam-rg-xarx-zero-trailer-2-abril-2027",
+  "sources": [
+    {
+      "nome": "PR Newswire — Bandai Namco Filmworks: 2º trailer de Gundam RG XARX-ZERO",
+      "url": "https://www.prnewswire.com/news-releases/mobile-suit-gundam-rg-xarx-zero-premieres-april-2027-more-cast-and-mobile-suits-revealed-in-new-trailer-302974674.html"
+    },
+    {
+      "nome": "YouTube — 2º trailer oficial (Gundam Channel)",
+      "url": "https://www.youtube.com/watch?v=cGGp9dgxQ_s"
+    }
+  ],
+  "subtitle": "Anime de Kenji Kamiyama volta à Fuji TV 27 anos depois de Turn A Gundam; veja o trailer oficial",
+  "tags": [
+    "Gundam",
+    "RG XARX-ZERO",
+    "anime",
+    "trailer",
+    "Bandai Namco",
+    "Fuji TV"
+  ],
+  "title": "Gundam RG XARX-ZERO ganha 2º trailer, novos dubladores e estreia em abril de 2027 na Fuji TV",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=cGGp9dgxQ_s"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A Marvel divulgou a prévia de Spider-Punk nº 1, nova série mensal de Cody Ziglar e Justin Mason que chega às lojas dos Estados Unidos em 20 de janeiro de 2027.",
+  "imageSlug": "spider-punk-1-previa-20-janeiro-2027",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Capa principal de Spider-Punk nº 1, arte de Taurin Clarke. Imagem: divulgação/Marvel Comics",
+      "imageSlug": "spider-punk-1-capa-taurin-clarke"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Hobie Brown está de volta — e desta vez sozinho. A Marvel divulgou a prévia de Spider-Punk nº 1, início da nova série mensal do personagem, que chega às lojas dos Estados Unidos em 20 de janeiro de 2027. A edição de 32 páginas custa US$ 4,99, tem roteiro de Cody Ziglar, arte de Justin Mason e capa principal de Taurin Clarke, que você vê abaixo.",
+    "A história parte de um sumiço: a Spider-Band, banda de Hobie, desapareceu, e a busca leva o herói da Terra-138 até Los Angeles. Lá, ele cruza com uma adversária nova, Mz. Negative — Martine Li, versão da Terra-138 do Senhor Negativo, que comanda um esquema de crime organizado com cara de mundo corporativo e da indústria do entretenimento. E ela não está sozinha: o Escorpião trabalha para ela, e a prévia da edição nº 2 já coloca Hobie no território dele.",
+    "É a terceira vez que Ziglar e Mason trabalham juntos com o personagem, depois das minisséries Spider-Punk, de 2022, e Spider-Punk: Arms Race, de 2024. Em entrevista ao Marvel.com, Ziglar contou que a série mensal dá espaço para respirar e explorar a Terra-138 com calma, tirando Hobie de Nova York e levando a ação para Los Angeles e o sudoeste dos Estados Unidos — cenários nada tradicionais para o herói.",
+    "Para quem conheceu o Spider-Punk no cinema, em Homem-Aranha: Através do Aranhaverso, a nova série é a chance de ver Hobie no centro da própria história, sem a banda para segurar a onda. Edição brasileira ainda não foi anunciada. Você curte o Hobie solo ou prefere ele com a banda? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:10:00-03:00",
+  "slug": "spider-punk-1-previa-20-janeiro-2027",
+  "sources": [
+    {
+      "nome": "Marvel.com — prévia de Spider-Punk nº 1 e entrevista com Cody Ziglar",
+      "url": "https://www.marvel.com/articles/comics/spider-punk-2027-1-preview-cody-ziglar-interview"
+    },
+    {
+      "nome": "Collider — nova série do Spider-Punk chega em 20 de janeiro",
+      "url": "https://collider.com/spider-punk-new-marvel-comic-series-hobie-brown/"
+    }
+  ],
+  "subtitle": "Hobie Brown troca Nova York por Los Angeles e encara Mz. Negative e o Escorpião; capa é de Taurin Clarke",
+  "tags": [
+    "Spider-Punk",
+    "Marvel Comics",
+    "Hobie Brown",
+    "Cody Ziglar",
+    "prévia",
+    "quadrinhos"
+  ],
+  "title": "Prévia: Spider-Punk volta em série mensal própria em 20 de janeiro, atrás da banda desaparecida"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O Shudder lançou no dia de Natal Split Rock, novo terror de Ryan Glover com Clark Backo e Drew Ray Tanner, sobre uma pedra que não devia ter sido desenterrada.",
+  "imageSlug": "split-rock-estreia-shudder-natal-terror-cosmico",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cartaz oficial de Split Rock. Imagem: divulgação/Shudder via More Horror",
+      "imageSlug": "split-rock-cartaz-oficial"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Nem todo presente de Natal vem com laço. O Shudder lançou na sexta-feira (25) Split Rock, terror cósmico do roteirista e diretor Ryan Glover, filmado em 16mm. O filme está disponível no Shudder e no AMC+ nos Estados Unidos, Reino Unido, Irlanda, Austrália e Nova Zelândia — para o Brasil, ainda não há plataforma ou data anunciadas. Veja o trailer oficial abaixo.",
+    "Na história, os geólogos Lauren, vivida por Clark Backo, e Ben, interpretado por Drew Ray Tanner, fazem trabalho de levantamento nas Badlands remotas quando desenterram um bloco misterioso de pedra magnética cravado na terra. Conforme a equipe investiga, os equipamentos começam a falhar e uma força violenta e invisível se manifesta. Lauren fica obcecada pelo bloco, convencida de que uma consciência eterna está usando ela para chegar à superfície. O cartaz oficial você confere abaixo.",
+    "É o segundo longa de Glover, depois de The Strings, e ele descreve Split Rock como o filme mais sangrento e ambicioso da carreira até aqui. O elenco tem ainda Olivia Luccardi, de Corrente do Mal, e Graham Verchere, de A Queda da Casa de Usher. O filme estreou no Festival de Sitges, em outubro, e teve a première norte-americana no Brooklyn Horror Film Festival.",
+    "Para quem prefere passar o fim de ano longe de sinos e guirlandas, é a opção de contraprogramação: isolamento, obsessão e uma paisagem que não se importa com quem cava nela. Você encara terror cósmico no feriado ou deixa para janeiro? Deixa nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:09:00-03:00",
+  "slug": "split-rock-estreia-shudder-natal-terror-cosmico",
+  "sources": [
+    {
+      "nome": "More Horror — Split Rock chega ao Shudder no Natal",
+      "url": "https://www.morehorror.com/post/split-rock-shudder-december-25"
+    },
+    {
+      "nome": "YouTube — trailer oficial (Shudder)",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg"
+    }
+  ],
+  "subtitle": "Geólogos desenterram uma pedra magnética nas Badlands e acordam uma consciência antiga; veja o trailer oficial",
+  "tags": [
+    "Split Rock",
+    "Shudder",
+    "terror cósmico",
+    "Ryan Glover",
+    "Clark Backo",
+    "trailer"
+  ],
+  "title": "Split Rock: terror cósmico filmado em 16mm estreou no Natal no Shudder",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=aCwVku1-LLg"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A NVlabs, divisão de pesquisa da Nvidia, liberou em código aberto o nano-code2video, sistema em que agentes programam cenas 3D no Blender e renderizam o filme.",
+  "imageSlug": "nvidia-nano-code2video-agentes-filme-3d-blender",
+  "isRumor": false,
+  "paragraphs": [
+    "A Nvidia resolveu mostrar um caminho diferente para vídeo feito com inteligência artificial. A NVlabs, divisão de pesquisa da empresa, liberou em código aberto, no dia 24 de dezembro, o nano-code2video, dentro do repositório nanolize no GitHub, com licença Apache 2.0. Em vez de um modelo pintar os pixels quadro a quadro, agentes de IA escrevem código em Python que constrói a cena 3D, posiciona as câmeras, sincroniza o som e manda renderizar.",
+    "A diferença prática é o que sobra no fim: não é só um arquivo de vídeo, é o projeto editável no Blender. Dá para reluzir a cena, mover um objeto, trocar um material e renderizar de novo em outra resolução, sem começar do zero. O sistema tem duas partes: uma habilidade que guia um único agente de programação e uma estrutura maior que coordena vários agentes num cluster, com etapas de planejamento, construção, iluminação, revisão e renderização.",
+    "Os números da demonstração mostram que isso ainda está longe de ser barato: um clipe de rally de 40 segundos em 4K levou, segundo os registros do próprio projeto, 515 sessões de agentes, cerca de 33 horas e mais de US$ 4,5 mil só em custo de modelos — mais de US$ 100 por segundo de filme pronto. A documentação é honesta sobre os limites: é uma prévia de pesquisa, sem instalador, exige Linux, Blender 4.5, GPUs Nvidia com CUDA e sessões pagas de modelos de IA.",
+    "Mesmo assim, a ideia interessa a quem faz animação e efeitos: se a cena nasce em código, ela pode ser lida, comparada e versionada como qualquer projeto de software. O código está aberto para quem quiser testar, com o aviso de que o resultado ainda não tem cara de filmagem real. Você usaria IA para montar cena 3D ou prefere modelar na mão? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:08:00-03:00",
+  "slug": "nvidia-nano-code2video-agentes-filme-3d-blender",
+  "sources": [
+    {
+      "nome": "GitHub — NVlabs/nanolize (repositório oficial)",
+      "url": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "nome": "NGlobeNews — Nvidia abre o nano-code2video",
+      "url": "https://nglobenews.com/en/article/us-nvidia-nano-code2video-open-source-agent-3d-video-code-2026-12-24/"
+    }
+  ],
+  "subtitle": "Em vez de gerar pixel, o sistema entrega a cena em código; o clipe de demonstração de 40 segundos custou mais de US$ 4,5 mil em modelos",
+  "tags": [
+    "Nvidia",
+    "NVlabs",
+    "nano-code2video",
+    "Blender",
+    "inteligência artificial",
+    "código aberto"
+  ],
+  "title": "Nvidia abre o nano-code2video: agentes de IA escrevem código e montam filmes 3D editáveis no Blender"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O Pop Fun GeekCast voltou neste sábado (26) com episódio de retrospectiva: destaques, decepções e expectativas para 2027, em pouco mais de uma hora de conversa.",
+  "imageSlug": "pop-fun-geekcast-volta-retrospectiva-2026",
+  "isRumor": false,
+  "paragraphs": [
+    "Tem podcast geek brasileiro de volta ao feed. O Pop Fun GeekCast lançou neste sábado (26) o episódio número 1 da nova fase, dedicado à retrospectiva de 2026. Edgar Borges recebe Diego Esper e JP Geminix, o JP Coelho, para um balanço descontraído do ano na cultura pop. O episódio tem 1h07 de duração e já está no Spotify, com link nas fontes desta matéria.",
+    "Na pauta, os participantes compartilham os favoritos e as decepções do ano entre filmes, séries, games e outras produções, falam do que ainda pretendem conferir e das expectativas para 2027. Também tem mensagens de fim de ano e conversa sobre o futuro do Pop Fun nessa nova fase.",
+    "Retrospectiva é o formato perfeito para a semana entre o Natal e o Ano Novo: dá para ouvir comparando a lista dos apresentadores com a sua e montar a maratona do que ficou para trás. E fica a pergunta que o próprio episódio faz: quais foram os grandes destaques e as maiores decepções de 2026 para você? Responde nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T08:07:00-03:00",
+  "slug": "pop-fun-geekcast-volta-retrospectiva-2026",
+  "sources": [
+    {
+      "nome": "Spotify — Pop Fun GeekCast #01, retrospectiva 2026",
+      "url": "https://open.spotify.com/episode/6kOfbS5vtrGOO3kyKjLt6E"
+    }
+  ],
+  "subtitle": "Edgar Borges recebe Diego Esper e JP Geminix para o balanço do ano em filmes, séries e games, já no Spotify",
+  "tags": [
+    "Pop Fun GeekCast",
+    "podcast",
+    "retrospectiva 2026",
+    "cultura pop",
+    "Spotify"
+  ],
+  "title": "Pop Fun GeekCast está de volta: episódio novo faz a retrospectiva geek de 2026"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "Janeiro de 2027 chega com anime, game, série, quadrinhos e novela: reunimos oito estreias confirmadas para você não perder nenhuma.",
+  "imageSlug": "agenda-geek-janeiro-2027-8-estreias",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Sekiro: No Defeat estreia em 6 de janeiro. Imagem: divulgação",
+      "imageSlug": "sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Magneto contra o Doutor Destino em Challenges of Doom. Imagem: divulgação/Marvel Comics",
+      "imageSlug": "challenges-of-doom-magneto-1-al-ewing-6-janeiro"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "One-Punch Man volta em 9 de janeiro. Imagem: divulgação",
+      "imageSlug": "one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "O Problema dos 3 Corpos volta em 14 de janeiro. Imagem: divulgação/Netflix",
+      "imageSlug": "problema-3-corpos-2-temporada-trailer-completo-14-janeiro"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Danganronpa 2x2 chega em 14 de janeiro. Imagem: divulgação/Spike Chunsoft",
+      "imageSlug": "danganronpa-2x2-trailer-personagens-14-janeiro-2027"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Capa de Spider-Punk nº 1, arte de Taurin Clarke. Imagem: divulgação/Marvel Comics",
+      "imageSlug": "spider-punk-1-capa-taurin-clarke"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Lobis-Homem chega ao Brasil em janeiro. Imagem: divulgação/Focus Features",
+      "imageSlug": "lobis-homem-werwulf-estreia-natal-eua-critica"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Avenida Brasil 2 estreia em 25 de janeiro. Imagem: divulgação/TV Globo",
+      "imageSlug": "avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O ano nem virou e janeiro de 2027 já está disputado. Entre retornos de anime, jogo novo, série de ficção científica e até novela das nove, o primeiro mês do ano concentra estreias para todos os gostos. Reunimos oito datas já confirmadas, em ordem de chegada, para você marcar no calendário.",
+    "1. Sekiro: No Defeat — 6 de janeiro. O anime baseado no jogo da FromSoftware estreia com trailer principal já divulgado e exibição na Crunchyroll, incluindo o Brasil. É a chance de ver o Lobo de um braço só em animação, logo na primeira semana do ano.",
+    "2. Challenges of Doom: Magneto nº 1 — 6 de janeiro. Nos quadrinhos, Al Ewing coloca o Mestre do Magnetismo frente a frente com o Doutor Destino numa edição única da Marvel. Para quem saiu do cinema querendo mais Victor von Doom, é a leitura da semana.",
+    "3. One-Punch Man, parte 2 da 3ª temporada — 9 de janeiro. Saitama volta com a segunda parte da temporada, estreando em Netflix, Disney+ e Crunchyroll. Depois da espera, é maratona garantida para os fãs do herói de um soco só.",
+    "4. O Problema dos 3 Corpos, 2ª temporada — 14 de janeiro. A série da Netflix volta com trailer completo já divulgado, preparando a guerra da humanidade contra os San-Ti. Ficção científica pesada para começar o ano pensando grande.",
+    "5. Danganronpa 2x2 — 14 de janeiro. O remake e expansão de Goodbye Despair chega para PS5, Xbox Series X|S, Switch, Switch 2 e PC via Steam, com campanha nova na ilha de Jabberwock. Só cuidado com os vazamentos e spoilers que já circulam por aí.",
+    "6. Spider-Punk nº 1 — 20 de janeiro. Hobie Brown ganha série mensal própria na Marvel, atrás da banda desaparecida, com Mz. Negative e o Escorpião no caminho. A capa de Taurin Clarke já mostra o clima punk da nova fase.",
+    "7. Lobis-Homem — 21 de janeiro no Brasil. O terror de Robert Eggers, que estreou no Natal nos Estados Unidos dividindo a crítica, chega aos cinemas brasileiros na segunda metade do mês. Prepare-se: as primeiras reações falam de um filme muito violento.",
+    "8. Avenida Brasil 2 — 25 de janeiro. Para fechar o mês, Carminha volta à faixa das nove da TV Globo, agora como presidente de ONG, na continuação do fenômeno de 2012. O primeiro trailer já mostrou que o Brasil vai congelar de novo. E aí: qual dessas estreias você vai acompanhar primeiro? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-27T07:50:00-03:00",
+  "slug": "agenda-geek-janeiro-2027-8-estreias",
+  "sources": [
+    {
+      "nome": "Ctrl+Alt+NERD — Sekiro: No Defeat estreia em 6 de janeiro",
+      "url": "https://www.controlaltnerd.com.br/noticia/sekiro-no-defeat-trailer-principal-6-janeiro-crunchyroll"
+    },
+    {
+      "nome": "Ctrl+Alt+NERD — One-Punch Man volta em 9 de janeiro",
+      "url": "https://www.controlaltnerd.com.br/noticia/one-punch-man-3-temporada-parte-2-9-janeiro-netflix-disney"
+    },
+    {
+      "nome": "Ctrl+Alt+NERD — Avenida Brasil 2 ganha primeiro trailer",
+      "url": "https://www.controlaltnerd.com.br/noticia/avenida-brasil-2-primeiro-trailer-carminha-ong-estreia-janeiro"
+    }
+  ],
+  "subtitle": "Do retorno de One-Punch Man à estreia de Avenida Brasil 2, o primeiro mês do ano já vem lotado",
+  "tags": [
+    "agenda geek",
+    "janeiro 2027",
+    "estreias",
+    "anime",
+    "games",
+    "séries"
+  ],
+  "title": "Agenda geek de janeiro de 2027: 8 estreias para marcar no calendário"
+},
+{
+  "categorySlug": "filmes",
   "slug": "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027",
   "title": "Vanunu e Totoii: animação brasileira sobre colapso climático ganha trailer oficial",
   "subtitle": "Longa de 75 minutos levou dez anos do roteiro à tela, teve pré-estreia em São Paulo e roda o Brasil em 2027",

@@ -1,4 +1,17 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "vingadores-doutor-destino-bilheteria-natal-122-milhoes": { credit: "Imagem: divulgação/Marvel Studios e Warner Bros. via TheWrap", alt: "Doutor Destino e Paul Atreides lado a lado em imagem de divulgação, inteira sem corte" },
+  "jumanji-open-world-elenco-natal": { credit: "Imagem: divulgação/Sony Pictures via TheWrap", alt: "Kevin Hart, Karen Gillan, Dwayne Johnson e Jack Black em Jumanji: Mundo Real" },
+  "bridgerton-5-temporada-teaser-13-maio-2027": { credit: "Imagem: thumbnail do teaser oficial/Netflix Brasil no YouTube", alt: "Francesca e Michaela em close no teaser oficial da 5ª temporada de Bridgerton" },
+  "power-rangers-battle-for-the-grid-servidores-31-dezembro": { credit: "Imagem: divulgação/nWay via VGC", alt: "Ranger Vermelho atacando no ar em arte de Power Rangers: Battle for the Grid" },
+  "spider-punk-1-previa-20-janeiro-2027": { credit: "Capa: divulgação/Marvel Comics, arte de Taurin Clarke", alt: "Capa de Spider-Punk nº 1 com Hobie Brown e a guitarra, inteira sem corte" },
+  "spider-punk-1-capa-taurin-clarke": { credit: "Capa: divulgação/Marvel Comics, arte de Taurin Clarke", alt: "Capa principal completa de Spider-Punk nº 1, arte de Taurin Clarke" },
+  "gundam-rg-xarx-zero-trailer-2-abril-2027": { credit: "Imagem: thumbnail do trailer oficial/Gundam Channel no YouTube", alt: "Mobile suit vermelho em close no thumbnail do 2º trailer de Gundam RG XARX-ZERO" },
+  "split-rock-estreia-shudder-natal-terror-cosmico": { credit: "Imagem: thumbnail do trailer oficial/Shudder no YouTube", alt: "Clark Backo em close no trailer oficial de Split Rock" },
+  "split-rock-cartaz-oficial": { credit: "Cartaz: divulgação/Shudder via More Horror", alt: "Cartaz oficial de Split Rock com duas silhuetas sobre a pedra sangrando" },
+  "nvidia-nano-code2video-agentes-filme-3d-blender": { credit: "Imagem: divulgação/NVlabs no GitHub", alt: "Página do repositório nanolize da NVlabs no GitHub, com a chamada Nano code2video" },
+  "pop-fun-geekcast-volta-retrospectiva-2026": { credit: "Imagem: arte de divulgação/Pop Fun GeekCast via Spotify", alt: "Arte do Pop Fun GeekCast com os três participantes ao redor da mesa do estúdio" },
+  "agenda-geek-janeiro-2027-8-estreias": { credit: "Imagem: divulgação/TV Globo via Omelete", alt: "Carminha recebendo troféu em Avenida Brasil 2, uma das estreias de janeiro" },
+
   "vanunu-e-totoii-trailer-oficial-animacao-brasileira-2027": { credit: "Imagem: cartaz oficial de divulgação/Contém Conteúdo e Bicicleta Branca via Poltrona Nerd", alt: "Cartaz oficial de Vanunu e Totoii, com a mergulhadora sob a água e a cidade submersa ao fundo, imagem inteira sem corte" },
   "oswald-serie-jon-favreau-trailer-disney-plus-17-fevereiro": { credit: "Imagem: foto promocional/Disney via Super Hero Brasil", alt: "Oswald, o Coelho Sortudo, espiando de dentro de uma mochila na nova série do Disney+, imagem inteira sem corte" },
   "danganronpa-2x2-vazamento-spike-chunsoft-ameaca-legal": { credit: "Imagem: arte oficial do trailer de personagens/Spike Chunsoft", alt: "Elenco de Danganronpa 2x2 em mosaico de retratos da arte oficial, imagem inteira sem corte" },
