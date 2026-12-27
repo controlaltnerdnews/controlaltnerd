@@ -26,85 +26,163 @@ export type Quiz = {
 };
 
 export const CURRENT_QUIZ: Quiz = {
-  id: "qual-personagem-classico-natal-geek-20261224",
-  title: "Qual personagem clássico de Natal geek você é?",
-  imageSlug: "classicos-geek-natal-para-rever",
-  imageAlt: "Cartaz de O Grinch, com o personagem sobre a cidade de Quemlândia",
-  imageCredit: "Imagem: cartaz de divulgação/Universal Pictures",
+  id: "qual-pokemon-inicial-parceiro-ideal-20261227",
+  title: "Qual Pokémon inicial é o seu parceiro ideal?",
+  imageSlug: "pokemon-hbo-max-the-beginning-jornadas-dezembro",
+  imageAlt: "Ash, Pikachu, Goh e Pokémon em arte de Pokémon Jornadas",
+  imageCredit: "Imagem: divulgação/The Pokémon Company via Sportskeeda",
   intro:
-    "É véspera de Natal! Responda 5 perguntas e descubra se você é o rabugento Grinch, o estrategista Kevin, o excêntrico Jack Skellington ou o animadíssimo Buddy. Quiz novo a cada 3 dias!",
+    "O Professor Carvalho chamou você ao laboratório! Responda 5 perguntas e descubra se o seu parceiro ideal é o elétrico Pikachu, o tranquilo Bulbasaur, o corajoso Charmander ou o zoeiro Squirtle. Quiz novo a cada 3 dias!",
   questions: [
     {
-      question: "A decoração de Natal começou a aparecer na rua. Você...",
+      question: "Sua jornada Pokémon vai começar. Qual é o seu plano?",
       options: [
-        { label: "Reviro os olhos pra tanta luzinha — mas no fundo eu reparo em todas", resultId: "grinch" },
-        { label: "Confiro se está tudo sob controle em casa: ninguém me pega desprevenido", resultId: "kevin" },
-        { label: "Fico fascinado e já imagino misturar tudo com um toque de Halloween", resultId: "jack" },
-        { label: "Entro em modo festa total: gorro na cabeça e abraço em todo mundo", resultId: "buddy" },
+        { label: "Sair correndo atrás da primeira aventura, sem olhar pra trás", resultId: "pikachu" },
+        { label: "Preparar tudo com calma e cuidar bem de quem vai comigo", resultId: "bulbasaur" },
+        { label: "Mirar alto desde o dia um: quero ser o melhor que já existiu", resultId: "charmander" },
+        { label: "Ir sem pressa, curtindo o caminho e rindo dos imprevistos", resultId: "squirtle" },
       ],
     },
     {
-      question: "Na ceia de Natal, o seu papel na família é...",
+      question: "Na sua equipe, você costuma ser quem...",
       options: [
-        { label: "O estrategista que garante o melhor lugar e o último pedaço de sobremesa", resultId: "kevin" },
-        { label: "O que inventa uma tradição nova, meio estranha, pra todo mundo testar", resultId: "jack" },
-        { label: "O animador oficial, que puxa o coro e não deixa ninguém quieto", resultId: "buddy" },
-        { label: "O rabugento que reclama da barulheira, mas fica até o fim da festa", resultId: "grinch" },
+        { label: "Mantém todo mundo unido e resolve o clima pesado", resultId: "bulbasaur" },
+        { label: "Puxa o grupo pra frente quando o desafio aperta", resultId: "charmander" },
+        { label: "Alivia a tensão com uma piada na hora certa", resultId: "squirtle" },
+        { label: "Anima a galera e não deixa ninguém desistir", resultId: "pikachu" },
       ],
     },
     {
-      question: "Escolha o presente perfeito pra você:",
+      question: "Escolha um lugar pra acampar depois de um dia de batalhas:",
       options: [
-        { label: "Algo feito à mão, com um toque sombrio e muito carinho", resultId: "jack" },
-        { label: "Um abraço apertado e um cartão escrito com o coração", resultId: "buddy" },
-        { label: "Silêncio, sossego e ninguém batendo na minha porta", resultId: "grinch" },
-        { label: "Um kit completo pra montar projetos (e armadilhas) em casa", resultId: "kevin" },
+        { label: "Perto de uma cachoeira, pra relaxar e recarregar", resultId: "squirtle" },
+        { label: "Numa clareira florida, com sombra e brisa boa", resultId: "bulbasaur" },
+        { label: "Numa colina aberta, de olho na próxima cidade", resultId: "pikachu" },
+        { label: "Ao redor de uma fogueira, planejando a próxima vitória", resultId: "charmander" },
       ],
     },
     {
-      question: "Um imprevisto ameaça estragar o Natal. Você...",
+      question: "Um rival apareceu desafiando você pra batalha. Sua reação:",
       options: [
-        { label: "Abraço todo mundo e lembro que o espírito natalino resolve", resultId: "buddy" },
-        { label: "Primeiro comemoro por dentro... depois ajudo a consertar, sem admitir", resultId: "grinch" },
-        { label: "Defendo meu território com criatividade e o que tiver em casa", resultId: "kevin" },
-        { label: "Bolo um plano mirabolante pra salvar a festa do meu jeito", resultId: "jack" },
+        { label: "Aceito na hora: desafio é o meu combustível", resultId: "charmander" },
+        { label: "Sorrio, analiso o oponente e espero a brecha certa", resultId: "squirtle" },
+        { label: "Confio na ligação com meu parceiro e vou com tudo", resultId: "pikachu" },
+        { label: "Mantenho a calma e uso a estratégia que treinei", resultId: "bulbasaur" },
       ],
     },
     {
-      question: "Sua frase oficial de Natal seria:",
+      question: "Qual frase combina mais com o seu jeito de treinar?",
       options: [
-        { label: "\"Feliz Natal... tá, vai, feliz Natal pra vocês também\"", resultId: "grinch" },
-        { label: "\"Aqui em casa quem manda sou eu\"", resultId: "kevin" },
-        { label: "\"E se o Natal tivesse um pouquinho de Halloween?\"", resultId: "jack" },
-        { label: "\"Cantar bem alto é o melhor jeito de espalhar o espírito de Natal!\"", resultId: "buddy" },
+        { label: "\"Devagar e sempre, crescendo um pouco a cada dia\"", resultId: "bulbasaur" },
+        { label: "\"Se der errado, a gente ri, aprende e tenta de novo\"", resultId: "squirtle" },
+        { label: "\"Amizade de verdade não cabe dentro de uma Pokébola\"", resultId: "pikachu" },
+        { label: "\"Minha chama não apaga: cada derrota me deixa mais forte\"", resultId: "charmander" },
       ],
     },
   ],
   results: [
     {
-      id: "grinch",
-      name: "O Grinch",
-      text: "Você finge que odeia o Natal, reclama da música, das luzinhas e da barulheira — mas seu coração cresce três tamanhos quando está com quem você ama. Rabugento por fora, manteiga derretida por dentro. Compartilhe e assuma de uma vez!",
+      id: "pikachu",
+      name: "Pikachu",
+      text: "Energia pura e lealdade sem tamanho! Você é o parceiro que topa qualquer aventura, defende os amigos com um Choque do Trovão e transforma qualquer jornada em história pra contar. Só não tente te colocar numa Pokébola: você nasceu pra andar lado a lado. Compartilhe e escolha você também!",
     },
     {
-      id: "kevin",
-      name: "Kevin McCallister",
-      text: "Independente, criativo e dono de um plano pra cada emergência. Você se vira sozinho, defende seu território com o que tiver em casa e ainda sobra tempo pra aproveitar a liberdade. Esqueceram de você? Problema de quem esqueceu!",
+      id: "bulbasaur",
+      name: "Bulbasaur",
+      text: "Calmo, confiável e dono de um coração gigante. Você cuida de quem está por perto, cresce no seu ritmo e floresce quando menos esperam. Na batalha e na vida, sua força é a constância — e todo mundo quer você na equipe. Compartilhe e mostre seu parceiro!",
     },
     {
-      id: "jack",
-      name: "Jack Skellington",
-      text: "Curioso, teatral e sempre em busca de uma novidade. Você mistura mundos que ninguém pensou em misturar — Halloween com Natal, por exemplo — e transforma qualquer festa numa experiência inesquecível. O rei das comemorações fora da caixa!",
+      id: "charmander",
+      name: "Charmander",
+      text: "Coragem acesa e ambição do tamanho de um Charizard! Você encara desafios de frente, aprende com cada queda e nunca deixa a chama apagar. Quem te subestima no começo se surpreende no final. Compartilhe e assuma sua evolução!",
     },
     {
-      id: "buddy",
-      name: "Buddy, o Duende",
-      text: "Entusiasmo em pessoa! Você acredita no espírito de Natal com o coração inteiro, espalha alegria sem vergonha nenhuma e trata todo mundo como família. Se tem festa, você é o primeiro a chegar — de gorro, claro.",
+      id: "squirtle",
+      name: "Squirtle",
+      text: "Tranquilo, esperto e com o humor sempre carregado. Você resolve encrenca sem perder a pose, sabe a hora de avançar e a hora de relaxar na beira do lago. Leve por fora, casca dura por dentro. Compartilhe e entre pro esquadrão!",
     },
   ],
 };
 
 export const PAST_QUIZZES: Quiz[] = [
+  {
+    id: "qual-personagem-classico-natal-geek-20261224",
+    title: "Qual personagem clássico de Natal geek você é?",
+    imageSlug: "classicos-geek-natal-para-rever",
+    imageAlt: "Cartaz de O Grinch, com o personagem sobre a cidade de Quemlândia",
+    imageCredit: "Imagem: cartaz de divulgação/Universal Pictures",
+    intro:
+      "É véspera de Natal! Responda 5 perguntas e descubra se você é o rabugento Grinch, o estrategista Kevin, o excêntrico Jack Skellington ou o animadíssimo Buddy. Quiz novo a cada 3 dias!",
+    questions: [
+      {
+        question: "A decoração de Natal começou a aparecer na rua. Você...",
+        options: [
+          { label: "Reviro os olhos pra tanta luzinha — mas no fundo eu reparo em todas", resultId: "grinch" },
+          { label: "Confiro se está tudo sob controle em casa: ninguém me pega desprevenido", resultId: "kevin" },
+          { label: "Fico fascinado e já imagino misturar tudo com um toque de Halloween", resultId: "jack" },
+          { label: "Entro em modo festa total: gorro na cabeça e abraço em todo mundo", resultId: "buddy" },
+        ],
+      },
+      {
+        question: "Na ceia de Natal, o seu papel na família é...",
+        options: [
+          { label: "O estrategista que garante o melhor lugar e o último pedaço de sobremesa", resultId: "kevin" },
+          { label: "O que inventa uma tradição nova, meio estranha, pra todo mundo testar", resultId: "jack" },
+          { label: "O animador oficial, que puxa o coro e não deixa ninguém quieto", resultId: "buddy" },
+          { label: "O rabugento que reclama da barulheira, mas fica até o fim da festa", resultId: "grinch" },
+        ],
+      },
+      {
+        question: "Escolha o presente perfeito pra você:",
+        options: [
+          { label: "Algo feito à mão, com um toque sombrio e muito carinho", resultId: "jack" },
+          { label: "Um abraço apertado e um cartão escrito com o coração", resultId: "buddy" },
+          { label: "Silêncio, sossego e ninguém batendo na minha porta", resultId: "grinch" },
+          { label: "Um kit completo pra montar projetos (e armadilhas) em casa", resultId: "kevin" },
+        ],
+      },
+      {
+        question: "Um imprevisto ameaça estragar o Natal. Você...",
+        options: [
+          { label: "Abraço todo mundo e lembro que o espírito natalino resolve", resultId: "buddy" },
+          { label: "Primeiro comemoro por dentro... depois ajudo a consertar, sem admitir", resultId: "grinch" },
+          { label: "Defendo meu território com criatividade e o que tiver em casa", resultId: "kevin" },
+          { label: "Bolo um plano mirabolante pra salvar a festa do meu jeito", resultId: "jack" },
+        ],
+      },
+      {
+        question: "Sua frase oficial de Natal seria:",
+        options: [
+          { label: "\"Feliz Natal... tá, vai, feliz Natal pra vocês também\"", resultId: "grinch" },
+          { label: "\"Aqui em casa quem manda sou eu\"", resultId: "kevin" },
+          { label: "\"E se o Natal tivesse um pouquinho de Halloween?\"", resultId: "jack" },
+          { label: "\"Cantar bem alto é o melhor jeito de espalhar o espírito de Natal!\"", resultId: "buddy" },
+        ],
+      },
+    ],
+    results: [
+      {
+        id: "grinch",
+        name: "O Grinch",
+        text: "Você finge que odeia o Natal, reclama da música, das luzinhas e da barulheira — mas seu coração cresce três tamanhos quando está com quem você ama. Rabugento por fora, manteiga derretida por dentro. Compartilhe e assuma de uma vez!",
+      },
+      {
+        id: "kevin",
+        name: "Kevin McCallister",
+        text: "Independente, criativo e dono de um plano pra cada emergência. Você se vira sozinho, defende seu território com o que tiver em casa e ainda sobra tempo pra aproveitar a liberdade. Esqueceram de você? Problema de quem esqueceu!",
+      },
+      {
+        id: "jack",
+        name: "Jack Skellington",
+        text: "Curioso, teatral e sempre em busca de uma novidade. Você mistura mundos que ninguém pensou em misturar — Halloween com Natal, por exemplo — e transforma qualquer festa numa experiência inesquecível. O rei das comemorações fora da caixa!",
+      },
+      {
+        id: "buddy",
+        name: "Buddy, o Duende",
+        text: "Entusiasmo em pessoa! Você acredita no espírito de Natal com o coração inteiro, espalha alegria sem vergonha nenhuma e trata todo mundo como família. Se tem festa, você é o primeiro a chegar — de gorro, claro.",
+      },
+    ],
+  },
   {
     id: "qual-casa-de-hogwarts-e-a-sua-20261221",
     title: "Qual casa de Hogwarts é a sua?",
