@@ -11,9 +11,8 @@ import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 
-// Destaque fixado a pedido de Lufe (2026-12-26): as primeiras impressões
-// do Dani sobre a série Harry Potter no hero da home até segunda,
-// 2026-12-28 às 12h (America/Sao_Paulo).
+// Hero mantido até 30/12/2026 para a análise de Pigeons Must Die!
+// ficar logo abaixo do destaque da home, a pedido de Lufe (2026-12-28).
 // A entrevista com Gabriella Vergani saiu da posição fixa logo abaixo
 // do hero a pedido de Lufe em 2026-12-20 e volta à ordem normal.
 // O revalidate abaixo garante a regeneração periódica da página.
@@ -21,8 +20,8 @@ export const revalidate = 300;
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-const PINNED_HERO_SLUG = "harry-potter-serie-primeiras-impressoes-dani-video";
-const PINNED_HERO_UNTIL = new Date("2026-12-28T12:00:00-03:00").getTime();
+const PINNED_HERO_SLUG = "mortal-kombat-2-prime-video-hoje-johnny-cage";
+const PINNED_HERO_UNTIL = new Date("2026-12-30T23:59:59-03:00").getTime();
 // Card fixado a pedido de Lufe (2026-12-28): análise de Pigeons Must Die!
 // logo abaixo do destaque da home, até o fim de 30/12/2026 (Brasília).
 const PINNED_CARD_SLUG = "pigeons-must-die-analise-nota-7";
