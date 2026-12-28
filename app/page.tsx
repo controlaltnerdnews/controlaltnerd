@@ -110,16 +110,16 @@ export default async function HomePage() {
       )}
 
       {pinnedCard && (
-        <section aria-label="Matéria em destaque" className="group mt-8 grid overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 sm:grid-cols-2">
-          <Link href={`/noticia/${pinnedCard.slug}`} className="block aspect-video overflow-hidden">
+        <section aria-label="Matéria em destaque" className="group mt-8 grid overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 lg:grid-cols-2">
+          <Link href={`/noticia/${pinnedCard.slug}`} className="block aspect-video overflow-hidden lg:aspect-auto lg:h-full lg:min-h-[360px]">
             <CoverArt article={pinnedCard} large />
           </Link>
-          <div className="flex flex-col justify-center p-6 sm:p-8">
+          <div className="flex flex-col justify-center p-5 sm:p-8">
             <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
               <span className="rounded bg-brand px-2 py-1 text-ink">{pinnedCard.categories[0]?.name}</span>
               <span className="rounded bg-ink px-2 py-1 text-brand">Análise · Nota 7/10</span>
             </div>
-            <h2 className="mt-4 font-display text-2xl leading-tight sm:text-4xl">
+            <h2 className="mt-4 font-display text-3xl leading-tight lg:text-4xl">
               <Link href={`/noticia/${pinnedCard.slug}`} className="hover:underline">{pinnedCard.title}</Link>
             </h2>
             <p className="mt-3 text-zinc-600">{pinnedCard.subtitle || pinnedCard.excerpt}</p>
