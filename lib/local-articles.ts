@@ -86,6 +86,437 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "series",
+  "slug": "harry-potter-serie-lidera-hbo-max-natal-flixpatrol",
+  "imageSlug": "harry-potter-serie-lidera-hbo-max-natal-flixpatrol",
+  "title": "Harry Potter lidera a HBO Max no mundo após a estreia de Natal — e a HBO ainda não soltou os números",
+  "subtitle": "Ranking do FlixPatrol coloca a série em primeiro, à frente de The Gilded Age e Duna: A Profecia",
+  "excerpt": "Os dois primeiros episódios estrearam no Natal e já colocaram Harry Potter no topo dos rankings doméstico e global da HBO Max.",
+  "paragraphs": [
+    "A magia funcionou no ranking. Lançada no dia de Natal, a série Harry Potter alcançou o primeiro lugar nos rankings doméstico e global da HBO Max, segundo as listas do FlixPatrol. A plataforma, vale registrar, ainda não divulgou números oficiais de audiência — liderança em ranking não é o mesmo que contagem de espectadores.",
+    "Com Dominic McLaughlin como Harry, Alastair Stout como Rony Weasley e Arabella Stanton como Hermione Granger, os dois primeiros episódios chegaram cerca de 15 anos depois do fim da franquia de cinema de Daniel Radcliffe, Emma Watson e Rupert Grint. No ranking, a série ficou à frente de produções como The Gilded Age, Duna: A Profecia e C.B. Strike.",
+    "A primeira temporada teria custado US$ 170 milhões e estreou com 81% de aprovação da crítica no Rotten Tomatoes, com elogios à atenção aos detalhes e à atuação de McLaughlin. Uma segunda temporada já está em produção, e a HBO fala em um plano de dez anos para recontar os livros em formato de série, com Francesca Gardiner e Mark Mylod nas funções criativas principais e J.K. Rowling como produtora executiva.",
+    "E aí, a série merece o topo ou é só o peso do nome? Conta nos comentários da matéria — e confere também a nossa lista com todos os easter eggs dos episódios 1 e 2, publicada hoje nas Curiosidades."
+  ],
+  "tags": [
+    "Harry Potter",
+    "HBO Max",
+    "FlixPatrol",
+    "Dominic McLaughlin",
+    "streaming"
+  ],
+  "sources": [
+    {
+      "nome": "Critical Hits — Harry Potter lidera a HBO Max",
+      "url": "https://criticalhits.com.br/cinema-e-tv/serie-de-harry-potter-lidera-a-hbo-max-apos-estreia-no-natal/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "harry-potter-dumbledore-hogwarts-serie",
+      "caption": "Dumbledore em Hogwarts na nova série. Imagem: divulgação/HBO via Critical Hits"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
+  "slug": "jogos-vorazes-amanhecer-colheita-digital-28-dezembro",
+  "imageSlug": "jogos-vorazes-amanhecer-colheita-digital-28-dezembro",
+  "title": "Jogos Vorazes: Amanhecer na Colheita chega hoje ao digital nos EUA, pouco mais de um mês após a estreia",
+  "subtitle": "Fandango at Home lista o filme para compra por US$ 24,99; streaming por assinatura ainda não tem data",
+  "excerpt": "O filme do jovem Haymitch sai dos cinemas para o digital nos Estados Unidos nesta segunda (28), segundo a listagem do Fandango at Home.",
+  "paragraphs": [
+    "Quem perdeu Haymitch na tela grande já tem data para ver em casa — pelo menos nos Estados Unidos. O Fandango at Home listou Jogos Vorazes: Amanhecer na Colheita para lançamento digital nesta segunda-feira, 28 de dezembro, pouco mais de um mês depois da estreia nos cinemas em 20 de novembro. O preço de pré-venda é US$ 24,99 para compra.",
+    "O filme acompanha o jovem Haymitch Abernathy, vivido por Joseph Zada, antes de virar o mentor de Katniss e Peeta: ele foi o vencedor da 50ª edição dos Jogos, o segundo Massacre Quaternário, com o dobro de tributos por distrito e uma arena florida e mortal. Mckenna Grace e Jesse Plemons, como um jovem Plutarch Heavensbee, estão entre os destaques do elenco.",
+    "A recepção foi dividida: 66% no Rotten Tomatoes, um dos índices mais baixos da franquia, mas 93% de aprovação do público, o maior da série. Fãs reclamaram de cenas cortadas do livro e uma petição por uma versão estendida já passou de 360 mil assinaturas. O diretor Francis Lawrence disse que 20 a 25 minutos de material deletado podem ir para a mídia física — ainda sem data para 4K, Blu-ray ou DVD.",
+    "Nas bilheterias, o filme soma cerca de US$ 596 milhões no mundo, acima dos US$ 347 milhões de A Cantiga dos Pássaros e das Serpentes, e ainda estava em 1.943 salas no fim de semana de Natal. Para o Brasil, ainda não há data digital nem de streaming confirmadas: por aqui, segue nos cinemas até uma confirmação local. Você compraria ou espera o streaming? Conta nos comentários."
+  ],
+  "tags": [
+    "Jogos Vorazes",
+    "Amanhecer na Colheita",
+    "Joseph Zada",
+    "Lionsgate",
+    "digital"
+  ],
+  "sources": [
+    {
+      "nome": "ScreenRant — data digital de Amanhecer na Colheita",
+      "url": "https://screenrant.com/the-hunger-games-sunrise-on-the-reaping-movie-digital-release-date-confirmed/"
+    },
+    {
+      "nome": "ThunderWave — lançamento digital",
+      "url": "https://thunderwave.com.br/2026/12/27/hunger-games-sunrise-on-the-reaping-lancamento-digital/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:13:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "kingdom-hearts-4-2027-gold-master-tai-yasue",
+  "imageSlug": "kingdom-hearts-4-2027-gold-master-tai-yasue",
+  "title": "Kingdom Hearts IV fecha o desenvolvimento e sai em 2027, promete o codiretor: 'um dos maiores volumes da série'",
+  "subtitle": "Tai Yasue escolheu 'gold master' como palavra de 2027 na Famitsu; janela segue no fim de 2027",
+  "excerpt": "O codiretor Tai Yasue afirmou na Famitsu que 2027 é o ano de terminar e lançar Kingdom Hearts IV, com mundos novos e gameplay que muda a cada mundo.",
+  "paragraphs": [
+    "A espera tem ano para acabar — pelo menos na palavra de quem faz o jogo. Tai Yasue, codiretor de Kingdom Hearts IV, afirmou na edição de fim de ano da Famitsu que 2027 será o ano em que a equipe finalmente completa o desenvolvimento e lança o jogo. A palavra que ele escolheu para o ano foi 'gold master', a versão final aprovada para lançamento.",
+    "Yasue promete mundos novos, experiências de gameplay que mudam de mundo para mundo e um dos maiores volumes de conteúdo da história da série. Ele não deu duração, número de mundos nem data exata. O diretor Tetsuya Nomura já tinha dito que o total de mundos não é alto, mas cada um é mais detalhado que nos jogos anteriores, com roteiro de quase o dobro do tamanho de Kingdom Hearts III.",
+    "Os mundos já mostrados dão a medida da variedade: Coco, com cidade vertical e combate com guitarra; Haunted Mansion, com quebra-cabeças e Vincent Valentine ao lado de Sora; Zootopia, com Judy Hopps, Nick Wilde e Sora em forma animal; e Quadratum, a cidade realista onde Sora acorda no começo da história.",
+    "A janela oficial continua sendo o fim de 2027, para PS5, Xbox Series X|S, Nintendo Switch 2 e PC, definida pela Square Enix na D23 de agosto. Yasue já tinha descartado atraso no painel do evento. Agora é torcer para a promessa segurar: você acredita no lançamento em 2027? Conta nos comentários."
+  ],
+  "tags": [
+    "Kingdom Hearts IV",
+    "Square Enix",
+    "Tai Yasue",
+    "Famitsu",
+    "PS5"
+  ],
+  "sources": [
+    {
+      "nome": "Gematsu — criadores japoneses e as metas de 2027",
+      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+    },
+    {
+      "nome": "KeenGamer — volume de conteúdo de Kingdom Hearts IV",
+      "url": "https://www.keengamer.com/articles/news/kingdom-hearts-iv-will-have-one-of-the-series-largest-volumes-of-content/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:12:00-03:00"
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "hulk-1-reboot-marvel-1-maio-2027-gratis",
+  "imageSlug": "hulk-1-reboot-marvel-1-maio-2027-gratis",
+  "title": "Hulk recomeça do zero em 1º de maio de 2027 — e a Marvel vai dar a edição nº 1 inteira de graça",
+  "subtitle": "Chris Condon e Alessandro Cappuccio assumem após Infernal Hulk; será o único título da Marvel no Comics Giveaway Day",
+  "excerpt": "A nova série mensal do Hulk estreia grátis nas comic shops participantes em 1º de maio de 2027, com capas variantes em blind bags.",
+  "paragraphs": [
+    "A Marvel decidiu apostar todas as fichas no gigante verde. A nova série mensal do Hulk estreia em 1º de maio de 2027, no Comics Giveaway Day, e a edição nº 1 completa será distribuída de graça nas comic shops participantes. Será o único título da editora no evento — um voto de confiança e tanto na nova fase.",
+    "A equipe é Chris Condon no roteiro e Alessandro Cappuccio na arte, dupla que já trabalhou junta em Ultimate Wolverine. A série nasce depois do fim da saga Infernal Hulk, de Phillip Kennedy Johnson e Nic Klein. Na sinopse, Bruce Banner, cansado de fugir da maldição, recebe a tentação de uma cura permanente — liberdade impensável por um preço profano — enquanto um novo monstro surge nas sombras.",
+    "Quem quiser colecionar terá as True Believers Blind Bags no mesmo dia, com capas variantes de Gary Frank, Kaare Andrews, Tradd Moore, Sanford Greene, Alexander Lozano, Gabriele Dell'Otto e Skottie Young, além de edições foil da capa principal de Cappuccio e uma chave de raridade divulgada pela primeira vez. As caixas de exposição com 20 pacotes trazem uma capa exclusiva que brilha no escuro, de Patrick Gleason.",
+    "O editor-chefe Steve Wacker resumiu a estratégia: dar ao público um motivo para correr à loja e outro para voltar. Por aqui, resta saber se alguma comic shop brasileira participa da distribuição gratuita. Você pegaria a edição grátis ou iria atrás das variantes? Conta nos comentários."
+  ],
+  "tags": [
+    "Hulk",
+    "Marvel Comics",
+    "Chris Condon",
+    "Alessandro Cappuccio",
+    "Free Comic Book Day"
+  ],
+  "sources": [
+    {
+      "nome": "Polygon — reboot do Hulk em 2027",
+      "url": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/"
+    },
+    {
+      "nome": "Bleeding Cool — capas blind bag de Hulk nº 1",
+      "url": "https://bleedingcool.com/comics/marvel-reveals-hulk-1-blind-bag-covers-for-free-comic-book-day-2027/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:11:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "millennium-family-trailer-abril-2027",
+  "imageSlug": "millennium-family-trailer-abril-2027",
+  "title": "Millennium Family ganha primeiro trailer: sete irmãos imortais voltam a morar juntos em abril de 2027",
+  "subtitle": "Anime do diretor de Shield Hero 2 estreia na TBS e na BS11; streaming internacional ainda não foi anunciado",
+  "excerpt": "O primeiro PV de Millennium Family mostra os irmãos Benfield em ação e confirma a estreia em abril de 2027 no Japão.",
+  "paragraphs": [
+    "Mil anos de vida e ainda tem briga de família. Millennium Family, adaptação do mangá de Sho Kasugai, ganhou o primeiro trailer neste domingo (27) e confirmou a estreia em abril de 2027 na rede TBS e na BS11, no Japão. O vídeo, que você assiste aqui na matéria, mostra os sete irmãos imortais em cenas de ação no estilo de cada um.",
+    "A história acompanha os Benfield, amaldiçoados com a imortalidade há mais de um milênio e espalhados pelo mundo. Theo, o quarto filho, só quer uma vida tranquila trabalhando meio período numa loja de conveniência — até uma organização que caça o segredo da imortalidade forçar a família a se reunir sob o mesmo teto depois de séculos.",
+    "A direção é de Masato Jinbo, de Fate/kaleid liner Prisma Illya, Chaos;Child e da 2ª temporada de The Rising of the Shield Hero, no estúdio PartsCraft. Rikuya Yasuda faz a voz de Theo, com Lynn como Eve, Katsuyuki Konishi como Hayden, Mutsumi Tamura como Arthur, Haruna Mikawa como Raine, Taihi Kimura como Noel e Ryota Suzuki como Hugo.",
+    "O mangá sai na revista Young King Ours, com nove volumes lançados e o décimo marcado para 29 de janeiro de 2027. Ainda não há data exata de estreia nem plataforma de streaming internacional anunciada — ou seja, para o Brasil, por enquanto é só o trailer. Curtiu a família milenar? Conta nos comentários."
+  ],
+  "tags": [
+    "Millennium Family",
+    "anime",
+    "Masato Jinbo",
+    "TBS",
+    "PartsCraft"
+  ],
+  "sources": [
+    {
+      "nome": "Anime Newswire — primeiro trailer de Millennium Family",
+      "url": "https://animenewswire.com/news/millennium-family-seven-immortal-siblings-one-first-trailer/"
+    },
+    {
+      "nome": "FandomWire — trailer e estreia em abril de 2027",
+      "url": "https://fandomwire.com/millennium-family-trailer-2027-shield-hero-masato-jinbo-spy-x-family-rival/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yRc8F1zz_Tg",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "millennium-family-irmaos-benfield",
+      "caption": "Eve, Theo e Hayden Benfield nas novas ilustrações. Imagem: divulgação/PartsCraft via Anime Newswire"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "anything-but-ghosts-trailer-recorde-focus",
+  "imageSlug": "anything-but-ghosts-trailer-recorde-focus",
+  "title": "Anything But Ghosts: caçadores de fantasmas falsos encaram assombração de verdade no trailer que quebrou recorde da Focus",
+  "subtitle": "Novo filme de Curry Barker, de Obsession, estreia em 7 de maio de 2027 com David Harbour e Matthew Lillard",
+  "excerpt": "O primeiro trailer de Anything But Ghosts passou de 45 milhões de visualizações em 24 horas, recorde de estreia da Focus Features.",
+  "paragraphs": [
+    "Caçador de fantasma falso, assombração verdadeira: é essa a graça — e o pesadelo — de Anything But Ghosts, novo filme de Curry Barker, diretor de Obsession. O trailer oficial, que você assiste aqui na matéria, saiu em 23 de dezembro e passou de 45 milhões de visualizações nas primeiras 24 horas, a maior estreia de trailer da história da Focus Features.",
+    "Barker dirige, coescreve com Cooper Tomlinson e desta vez também atua, na estreia como ator nos cinemas. Os dois vivem Mouse e Eddy, os Polterguys, uma dupla que fabrica atividade paranormal para convencer famílias de que a casa é assombrada — e cobra caro pelo serviço. No trailer, o golpe funciona até a casa começar a responder de verdade.",
+    "O elenco de apoio mostra o tamanho da aposta da Focus e da Blumhouse: David Harbour, Matthew Lillard, Bryce Dallas Howard, Aaron Paul, Violet McGraw e Chris Reinacher aparecem, ainda com papéis guardados. Tem até QR code e telefone dos Polterguys escondidos no trailer, no marketing brincalhão que fez Obsession virar fenômeno boca a boca.",
+    "Anything But Ghosts estreia nos cinemas em 7 de maio de 2027, com distribuição da Focus Features e da Universal Pictures International fora dos Estados Unidos. Data brasileira ainda não foi anunciada. Você cairia no golpe dos Polterguys? Conta nos comentários."
+  ],
+  "tags": [
+    "Anything But Ghosts",
+    "Curry Barker",
+    "Focus Features",
+    "Blumhouse",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "Blockbuster Bureau — trailer de Anything But Ghosts",
+      "url": "https://blockbusterbureau.com/blog/anything-but-ghosts-trailer-fake-hunters-real-scares"
+    },
+    {
+      "nome": "LRM Online — trailer oficial",
+      "url": "https://lrmonline.com/news/anything-but-ghosts-trailer/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "openai-prova-conjectura-bsd-ia-matematica",
+  "imageSlug": "openai-prova-conjectura-bsd-ia-matematica",
+  "title": "OpenAI diz que sua IA provou uma conjectura de um milhão de dólares — mas a prova ainda precisa passar pelo crivo dos matemáticos",
+  "subtitle": "Manuscritos da conjectura de Birch e Swinnerton-Dyer foram publicados no repositório da empresa e aguardam verificação independente",
+  "excerpt": "A OpenAI publicou manuscritos que, segundo Greg Brockman, provam a forma forte da conjectura BSD, um dos Problemas do Prêmio Millennium.",
+  "paragraphs": [
+    "Um dos problemas mais difíceis da matemática pode ter caído para uma IA — ou não. A OpenAI publicou neste domingo (27) um lote de manuscritos datados de 25 de dezembro que, segundo o presidente Greg Brockman, provam a forma completa da conjectura de Birch e Swinnerton-Dyer, a BSD, um dos sete Problemas do Prêmio Millennium, aqueles que valem US$ 1 milhão.",
+    "Os manuscritos são atribuídos a um modelo interno sem nome e a própria empresa reconhece que a verificação está em estágios diferentes ao longo da coleção. O trabalho veio seis dias depois de uma proposta de prova da forma mais fraca da conjectura, publicada em 19 de dezembro. Ou seja: por enquanto é uma alegação, não um teorema aceito.",
+    "Na matemática, prova só vira prova depois que outros especialistas conferem cada passo — e conjecturas desse tamanho já tiveram 'soluções' anunciadas que desmoronaram na revisão. Se a demonstração se sustentar, é um marco para a IA na pesquisa científica; se cair, vira mais um capítulo do debate sobre até onde os modelos realmente raciocinam.",
+    "A gente acompanha a verificação independente. E você: confiaria numa prova escrita por IA sem revisão humana? Conta nos comentários."
+  ],
+  "tags": [
+    "OpenAI",
+    "inteligência artificial",
+    "matemática",
+    "conjectura BSD",
+    "Greg Brockman"
+  ],
+  "sources": [
+    {
+      "nome": "AI MOOC — prova proposta da conjectura BSD",
+      "url": "https://ai-mooc.com/en/daily-ai/2026-12-28/"
+    },
+    {
+      "nome": "All Advanced AI — resumo de IA de 28 de dezembro",
+      "url": "https://alladvancedai.com/blog/ai-news-december-28-2026"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "radio-free-nintendo-especial-1000-episodios",
+  "imageSlug": "radio-free-nintendo-especial-1000-episodios",
+  "title": "Radio Free Nintendo comemora 1.000 episódios com especial de clipes escolhidos pelos apresentadores",
+  "subtitle": "Episódio de fim de ano reúne trechos marcantes indicados por integrantes atuais e antigos do podcast",
+  "excerpt": "Depois do episódio 1.000, o Radio Free Nintendo soltou um especial retrospectivo com clipes de toda a história do programa.",
+  "paragraphs": [
+    "Mil episódios não é pouca coisa. O Radio Free Nintendo, podcast do site Nintendo World Report, publicou neste domingo (27) um episódio especial de fim de ano com clipes de episódios antigos, funcionando como um passeio pela história do programa, que recentemente chegou ao episódio 1.000.",
+    "A retrospectiva nasceu de uma promessa de James Jones durante o episódio 1.000: no quadro principal daquela edição, cada apresentador, atual ou antigo, destacou um assunto memorável — uma notícia, um episódio, um evento ou um jogo para revisitar. Jones prometeu caçar o episódio de cada escolha, selecionar um clipe e montar tudo para a pausa de fim de ano.",
+    "Segundo ele, o trabalho foi bem mais complicado do que o esperado, no mesmo padrão do episódio 1.000 — mas também divertido, e o resultado oferece um panorama amplo da trajetória do Radio Free Nintendo. Para quem chegou agora, os clipes apontam os episódios completos para ouvir depois, com links na página do episódio no Nintendo World Report.",
+    "A edição é de Guillaume Veillette, o tema de abertura foi composto por Perry Burkum e a logo é de Connor Strickland. O encerramento usa a música Loving Eyes, de Jason Ricci e New Blood, sugestão de Greg por ter sido o tema de saída do programa por muitos anos. Qual podcast você acompanha há mais tempo? Conta nos comentários."
+  ],
+  "tags": [
+    "Radio Free Nintendo",
+    "podcast",
+    "Nintendo World Report",
+    "Nintendo"
+  ],
+  "sources": [
+    {
+      "nome": "Qubit Games — especial do Radio Free Nintendo",
+      "url": "https://games.qubitdigital.stream/en/news/radio-free-nintendo-releases-special-episode-with-clips-from-the-podcast-s-histo-20261227/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T08:07:00-03:00"
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "easter-eggs-harry-potter-serie-episodios-1-2",
+  "imageSlug": "easter-eggs-harry-potter-serie-episodios-1-2",
+  "title": "Com spoilers: todos os easter eggs dos episódios 1 e 2 da série Harry Potter, do rato de Godric's Hollow a Potters Bar",
+  "subtitle": "O Pettigrew plantado no primeiro minuto, Patronos antes da palavra existir e Gina antes de ser 'a irmã do Rony'",
+  "excerpt": "Reunimos todos os easter eggs já encontrados nos dois primeiros episódios da série Harry Potter, com o que a produção confirmou e o que é teoria de fã.",
+  "paragraphs": [
+    "Com spoilers dos episódios 1 e 2 e dos livros: os dois primeiros episódios da série Harry Potter estrearam no Natal na HBO Max — 'The Boy Who Lived' e 'The Sorting Hat' — e a produção escondeu referências para quem leu a saga inteira. Reunimos todos os easter eggs já encontrados, separando o que a produção confirmou do que os fãs apanharam com o dedo no pause. Se você só viu os filmes, avance por sua conta e risco.",
+    "1. A primeira cena vem do último livro. A série não abre na Rua dos Alfeneiros: abre em Godric's Hollow, no Halloween de 1981, com Voldemort a caminho da casa dos Potter — cena do flashback de Harry Potter e as Relíquias da Morte. Até a primeira fala, o 'bela fantasia' de uma criança mascarada que cruza com ele, vem desse capítulo. É a série avisando no primeiro minuto que foi escrita por quem sabe como a história acaba.",
+    "2. O rato que foge da casa dos Potter. Quando Hagrid chega às ruínas ainda fumegantes, um rato sai de cena junto ao casaco dele. Quem leu O Prisioneiro de Azkaban sabe quem é: Pedro Pettigrew, o amigo que traiu Tiago e Lílian, na forma animal. O diretor Mark Mylod confirmou a intenção à TIME: há 'um ratinho fugindo de cena' e os fãs dos livros 'podem imaginar quem é'.",
+    "3. Um veado e uma corça sobre o berço. No quarto do bebê Harry, o móbil projetor sobre o berço mostra um veado e uma corça: os Patronos de Tiago e de Lílian. O veado também é a forma animal de Tiago e será o Patrono do próprio Harry. Fãs ainda apanharam um segundo par junto à casa em chamas, esse sem confirmação oficial.",
+    "4. A camiseta do Harry esconde a data de nascimento dos livros. A camiseta 'Ace-Sport' herdada de Duda tem 26 na frente e 697 atrás: juntos, 26/6/97, 26 de junho de 1997, dia em que Harry Potter e a Pedra Filosofal foi publicado pela primeira vez. Na manga, um 7 — o número que Harry usará como apanhador da Grifinória.",
+    "5. As lontras no quarto da Hermione. Na cena nova da visita de McGonagall aos pais trouxas, o quarto da Hermione é cheio de pistas: pôsteres de lontras, que é o Patrono dela, revelado só no quinto livro. Ao lado, pôsteres feitos à mão de Florence Nightingale, Marie Curie e Emmeline Pankhurst — uma enfermeira reformadora, uma cientista e uma sufragista. Diz tudo sobre a Hermione que vamos conhecer.",
+    "6. Gnomos no jardim da Toca. Vemos a casa dos Weasley um ano antes de Harry pôr os pés lá, com Rony recebendo a carta ofuscado por Percy, recém-nomeado monitor. No jardim, gnomos com ar de batata, prontos para a cena de desgnomizar o jardim de A Câmara Secreta — ou seja, da próxima temporada.",
+    "7. Piers Polkiss está lá, mas ninguém diz o nome. O amigo loiro de Duda, na escola e no zoológico, é Piers Polkiss, personagem dos livros que o filme de 2001 deixou de fora. É ele quem chama a atenção para Harry 'falando' com a cobra no zoo, primeira pista da língua de cobra que explode no segundo livro.",
+    "8. As cartas sabem onde o Harry dorme. A primeira vai para 'O Armário debaixo da Escada'; quando os Dursley o mudam de lugar, passa a dizer 'O Quarto Mais Pequeno'; e a que Hagrid entrega em mãos é para 'O Chão, Cabana sobre a Rocha, o Mar'. Tudo como no livro, incluindo a tinta verde-esmeralda e o selo de cera roxa — os filmes usaram cera verde, a série voltou ao roxo dos livros. Bônus: segundo Bel Powley, a Petúnia, a chuva de cartas foi feita com cerca de 3.000 cartas de verdade, disparadas por uma máquina de bolas de tênis.",
+    "9. McGonagall carrega um pedaço da Maggie Smith. Janet McTeer pediu à figurinista Holly Waddington que incorporasse tecido de um figurino de Maggie Smith, a McGonagall dos filmes: a equipe encontrou uma blusa usada por Smith e costurou pedaços dela em dois figurinos da nova McGonagall. Os óculos também têm história: formato retangular como nos livros, cor e textura de gato malhado, a forma animal dela.",
+    "10. O tema de Hedwig passa o bastão. O tema de John Williams dos filmes abre e fecha o episódio 1, antes de entregar o palco ao novo tema de Hans Zimmer. Mylod explicou que seria insensato descartar aquilo por completo e descreveu o momento como uma passagem de bastão quase literal. É o easter egg que só se ouve.",
+    "11. A trégua entre Harry e Duda. No meio do caos das cartas, há um breve momento de aliança entre os primos. Mylod confirmou à TIME que foi uma 'trégua muito deliberada', apontando para a relação que os dois terão muito mais tarde — e que o mesmo raciocínio foi aplicado, de forma mais dramática, ao Snape. Guardem isso para o episódio 2.",
+    "12. Hagrid e os pelúcios. Duas falas de Hagrid são easter eggs disfarçados de conversa: ele lembra do bebê Harry como 'mais ou menos do tamanho de um pelúcio', criatura que só ganha protagonismo muito depois, e se gaba dos galões de uísque de fogo que já bebeu e mesmo assim estava na cama às nove. Hagrid falando demais é também prenúncio: ele vai continuar deixando escapar segredos.",
+    "13. Esfinges nos candeeiros de Gringotes. No episódio 2, os candeeiros do salão do banco são decorados com esfinges, lidas pelo site oficial como piscadela aos guardas dos cofres que substituem os dragões depois de um certo acontecimento em Relíquias da Morte. No mesmo balcão, Hagrid despeja um punhado de biscoitos de cachorro mofados sobre o livro de contas dos duendes, direto do livro.",
+    "14. O poema de Gringotes mudou de porta — e a descida passa pelo metrô. O aviso 'Entra, estranho, mas tem cuidado', que no livro fica nas portas internas de prata, foi para a porta da frente, em várias línguas, sob uma placa com 1474, ano de fundação do banco. E o carrinho até os cofres passa por uma linha do metrô de Londres com trouxas a caminho do trabalho, por um sopro de fogo de dragão e por túneis romanos onde fica o cofre dos Potter.",
+    "15. Quirrell ainda não usa turbante — de propósito. Quem estranhou o professor de cabeça descoberta no Beco Diagonal: está certo. Nos livros, ele só passa a usar o turbante depois dessa visita e da tentativa de assalto a Gringotes no mesmo dia. O site oficial confirma que a ausência é deliberada. Traduzindo: neste momento, ele ainda não tem 'companhia'.",
+    "16. Draco, a varinha partida de Hagrid e 15 mil caixas. O primeiro encontro de Harry e Draco volta a ser na loja de Madame Malkin, como no livro, sem nenhum dos dois saber quem o outro é. Na Olivaras, uma referência casual à varinha de Hagrid partida quando ele foi expulso aponta para A Câmara Secreta e para quem o incriminou. E a loja tem mais de 15.000 caixas de varinhas, moldadas a partir de ramos recolhidos em bosques locais.",
+    "17. Edwiges começa filhote. No livro e no filme, Hagrid dá uma coruja adulta. Aqui, uma filhote desgrenhada chama por Harry no Beco Diagonal, ele a cria durante as últimas semanas do verão e é ela quem 'escolhe' o nome Edwiges, tirado de Uma História da Magia, depois de rejeitar Genevive e Wilma. A ligação começa meses mais cedo — o que vai fazer as temporadas futuras doerem mais.",
+    "18. 'Potters Bar' no quadro de partidas. Descoberto por fãs, sem intenção confirmada, mas bom demais para ser coincidência: no quadro de partidas de King's Cross, um trem vai para Potters Bar às 11h25. É uma vila real ao norte de Londres — e a parada mais apropriada possível para esta história. O nome também é ouvido num anúncio da estação.",
+    "19. Gina é a primeira Weasley que Harry vê. Antes de alguém correr contra a parede, Harry repara numa garota ruiva na multidão — e ela olha de volta, antes de saber quem ele é. Mylod explicou à TIME que não queria Gina apenas deslumbrada com a fama: queria os dois se ligando primeiro como iguais. Depois, o reflexo dela aparece na janela do trem, um pequeno presságio, e quando o Expresso parte, Gina corre ao lado dele, como no livro.",
+    "20. Gatos na plataforma e uma multidão de caras conhecidas. Na plataforma 9¾, gatos passeiam entre os passageiros, frase quase literal do capítulo 6 do livro. E a multidão é cheia de detalhes: Neville perde o sapo Trevor depois que Marcus Flint, capitão de quadribol da Sonserina, o faz tropeçar; Lúcio Malfoy avisa Draco sobre a reputação da família, embora nem apareça no primeiro livro; Simas espalha o boato de que Harry tem cicatrizes por toda a cara e olhos de demônio; e fica explicado por que Rony está com o nariz sujo: os gêmeos mandaram ele correr contra a parede errada.",
+    "21. Perebas tem um dedo a menos. No trem, a câmera demora no rato de Rony — e falta um dedo numa pata. O site oficial confirmou sem rodeios, e o Perebas é um fantoche animatrônico com mais de 25.000 pelos espetados um a um. Quem leu o terceiro livro sabe por que o dedo importa: é o que Pettigrew cortou para fingir a própria morte. Ligação direta com o rato de Godric's Hollow do episódio 1: a série plantou o Pettigrew desde o primeiro minuto.",
+    "22. Nicolau Flamel no cartão do Sapo de Chocolate. No cartão de Dumbledore vem a referência ao parceiro Nicolau Flamel, o nome que o trio vai procurar na biblioteca e o criador da Pedra Filosofal. E, na partida, os gêmeos gritam para Gina a promessa do livro: 'mandamos um assento de privada de Hogwarts para você'. Guardem para o fim da temporada.",
+    "23. As gêmeas Patil separadas e a Hermione 'rebelde'. A cerimônia corrige os filmes em dois pontos: Parvati vai para a Grifinória e Padma para a Corvinal, como nos livros; e o Chapéu pondera mesmo a Corvinal para Hermione, como ela menciona no quinto livro, antes de encontrar nela uma 'veia rebelde' que nem ela conhecia. 'Mas eu adoro regras', diz ela, atordoada. Nas visões de Harry sob o Chapéu aparece ainda a peruca azul da professora, frase de passagem do capítulo 7 virada memória.",
+    "24. Quatro animais nas portas e 'o gato que pegou o creme'. Dois detalhes apanhados por fãs: as portas do Salão Principal têm quatro animais esculpidos, um por casa; e Dumbledore provoca McGonagall chamando-a de 'the cat that got the cream', piada direta com a forma animal dela.",
+    "25. A entrada de Snape e a dor na cicatriz. Snape entra no meio da festa, descendo como um morcego — no livro ele já está sentado, mas a encenação guarda a pista antiga: quando a cicatriz de Harry arde, é Quirrell quem se vira de costas, tossindo, com a parte de trás do turbante voltada para Harry. Quem sabe, sabe. E a Mulher Gorda, na entrada da sala comunal, reconhece Harry como filho de Tiago e Lílian; no livro, ela só pede a senha.",
+    "26. Hogwarts parece uma ruína — explicação do quarto livro. Na travessia do lago, o castelo aparece primeiro como um monte de pedras em ruínas e só depois se transforma. A explicação de Hermione vem de O Cálice de Fogo: Hogwarts é enfeitiçada para parecer uma ruína aos trouxas. A série aplicou a regra aos próprios alunos do primeiro ano.",
+    "27. Detalhes escondidos nos cenários. As notas de produção confirmam uma camada que pode só aparecer quando a câmera passar mais tarde: busto de David Bowie e de Joana d'Arc na biblioteca, da ideia de que figuras da cultura pop trouxa eram bruxos escondidos à vista de todos, com cartazes de Dolly Parton e Prince no Beco Diagonal; 'Molly Prewett', nome de solteira da senhora Weasley, riscado na parede da sala comunal; placa memorial no saguão com os mortos da primeira guerra bruxa, incluindo Tiago, Lílian e os irmãos Fabian e Gideon Prewett; murais de Os Contos de Beedle, o Bardo no teto da biblioteca, incluindo O Conto dos Três Irmãos; retratos vivos interpretados por quem fez a série, como o produtor David Heyman e a família; quatro castelos em miniatura no Salão Principal baseados nas terras dos fundadores; e o Chapéu Seletor inspirado nos chapéus 'sugar loaf' de mulheres acusadas de bruxaria no século XVII.",
+    "E o que ainda é só teoria: que o rato de Godric's Hollow estava recuperando a varinha de Voldemort das ruínas — o rato ser Pettigrew está confirmado, o que ele fazia lá, não — e que o feitiço de Rony para deixar Perebas amarelo falha porque Perebas não é um rato. Essa última, convenhamos, tem sua lógica. Qual easter egg você apanhou de primeira? Conta nos comentários da matéria."
+  ],
+  "tags": [
+    "Harry Potter",
+    "easter eggs",
+    "HBO Max",
+    "Curiosidades",
+    "spoilers"
+  ],
+  "sources": [
+    {
+      "nome": "Future Behind — todos os easter eggs dos episódios 1 e 2",
+      "url": "https://www.futurebehind.com/series-tv/harry-potter-hbo-easter-eggs-episodios-1-2/"
+    },
+    {
+      "nome": "Wizarding Press — 13 detalhes escondidos",
+      "url": "https://wizardingpress.com/harry-potter-hbo-episodes-1-2-details-you-missed/"
+    },
+    {
+      "nome": "Porch Herald — 10 easter eggs da estreia",
+      "url": "https://www.porchherald.com/entertainment-harry-potter-premiere-easter-eggs/"
+    },
+    {
+      "nome": "TBreak — 20 detalhes das notas de produção",
+      "url": "https://tbreak.com/harry-potter-series-easter-eggs-hbo-production-notes/"
+    }
+  ],
+  "isRumor": false,
+  "publishedAt": "2026-12-28T07:50:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "hp-ee-rato-godric",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "hp-ee-veado-corca",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "hp-ee-hermione-lontras",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "hp-ee-gnomos-toca",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "hp-ee-piers-polkiss",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "hp-ee-carta-armario",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 12,
+      "imageSlug": "hp-ee-hagrid-metro",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 13,
+      "imageSlug": "hp-ee-gringotts-esfinges",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 18,
+      "imageSlug": "hp-ee-potters-bar",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 19,
+      "imageSlug": "hp-ee-gina-olha",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 20,
+      "imageSlug": "hp-ee-gatos-plataforma",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 23,
+      "imageSlug": "hp-ee-chapeu-seletor",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 24,
+      "imageSlug": "hp-ee-portas-salao",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 25,
+      "imageSlug": "hp-ee-mesa-professores",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 9,
+      "imageSlug": "hp-ee-mcgonagall-dumbledore",
+      "caption": "Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "hp-ee-carta-quarto",
+      "caption": "O novo endereço nas cartas. Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 19,
+      "imageSlug": "hp-ee-harry-ve-gina",
+      "caption": "Harry repara em Gina na multidão. Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 19,
+      "imageSlug": "hp-ee-gina-trem",
+      "caption": "Gina corre ao lado do Expresso de Hogwarts. Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    }
+  ]
+},
+{
   "categorySlug": "filmes",
   "slug": "monster-salman-khan-titulo-previa-27-maio-2027",
   "imageSlug": "monster-salman-khan-titulo-previa-27-maio-2027",
