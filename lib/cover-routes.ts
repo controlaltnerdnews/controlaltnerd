@@ -2,6 +2,18 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "vingadores-doutor-destino-teaser-visual-quadrinhos": "capas6",
+  "vingadores-doutor-destino-posters-internacionais": "capas6",
+  "como-a-magia-e-feita-bastidores-harry-potter-estreia-hoje": "capas6",
+  "como-a-magia-e-feita-hagrid-bastidores": "capas6",
+  "kingdom-come-deliverance-2-tres-premios-tchecos": "capas6",
+  "avengers-incursions-1-thanos-vingadores-originais-27-janeiro": "capas6",
+  "avengers-incursions-1-previa-pagina-1": "capas6",
+  "avengers-incursions-1-previa-pagina-2": "capas6",
+  "next-gridman-project-anunciado-trif-studio-trailer": "capas6",
+  "bloom-trailer-terror-botanico-flor-sangue-fevereiro": "capas6",
+  "china-primeira-lei-geral-ia-81-artigos-primeira-leitura": "capas6",
+  "reinaldo-jaqueline-89-melhor-2026-cultura-pop": "capas6",
   "pigeons-must-die-analise-nota-7": "capas6",
   "pigeons-must-die-loja-armas-amuletos": "capas6",
   "mortal-kombat-2-prime-video-hoje-johnny-cage": "capas6",

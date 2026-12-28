@@ -86,6 +86,320 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "excerpt": "A Marvel Studios soltou nesta segunda (28) um teaser de Vingadores: Doutor Destino que sobrepõe a arte dos quadrinhos aos personagens do filme.",
+  "imageAlt": "Arte variante de Leonel Castellani com heróis da Marvel diante do Doutor Destino",
+  "imageSlug": "vingadores-doutor-destino-teaser-visual-quadrinhos",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "caption": "Pôsteres internacionais de Vingadores: Doutor Destino. Imagem: Marvel Studios/divulgação via Bleeding Cool",
+      "imageSlug": "vingadores-doutor-destino-posters-internacionais"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Com o filme ainda lotando salas, a Marvel resolveu lembrar de onde tudo isso veio. Nesta segunda-feira, 28 de dezembro, Vingadores: Doutor Destino ganhou um novo teaser promocional que revisita o visual dos personagens com a estética dos quadrinhos, alternando imagens do longa com ilustrações inspiradas nas HQs.",
+    "O clipe tem cerca de 22 segundos. Em uma das sequências, Thor aparece com o capacete alado clássico, o manto vermelho e o Mjolnir em meio a raios — o visual direto das páginas. O encerramento volta ao universo do filme, com um plano de trono iluminado em verde e dourado. A Marvel Studios divulgou o vídeo com a legenda \"O evento cinematográfico da temporada\" no X:",
+    "Não é anúncio de animação nem de uma nova versão do filme: a proposta é celebrar a origem dos heróis nos quadrinhos e deixar o fã reconhecer uniformes e poses clássicas. Não é a primeira ação do tipo — em outubro, a Marvel Comics lançou uma capa variante de Avengers: Armageddon nº 5, de Leonel Castellani, reunindo heróis de diferentes equipes diante do Doutor Destino, arte que ilustra a capa desta matéria.",
+    "Dirigido pelos irmãos Anthony e Joe Russo, o filme reúne Vingadores, Quarteto Fantástico, X-Men e personagens de Wakanda, com Robert Downey Jr. de volta ao MCU como Victor von Doom. Estreou no Brasil em 16 de dezembro e segue em cartaz. E aí: qual visual clássico você queria ver no próximo teaser? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:14:00-03:00",
+  "slug": "vingadores-doutor-destino-teaser-visual-quadrinhos",
+  "sources": [
+    {
+      "nome": "SuperHero Brasil — teaser com visual dos quadrinhos",
+      "url": "https://superherobrasil.com.br/2026/12/28/vingadores-doutor-destino-teaser-quadrinhos/"
+    },
+    {
+      "nome": "Bleeding Cool — TV spot com arte dos quadrinhos",
+      "url": "https://bleedingcool.com/movies/avengers-doomsday-tv-spot-with-comic-art-overlaying-the-characters/"
+    }
+  ],
+  "subtitle": "Vídeo de 22 segundos da Marvel Studios mistura cenas do filme com ilustrações das HQs, com o longa ainda em cartaz",
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel Studios",
+    "Thor",
+    "quadrinhos",
+    "teaser"
+  ],
+  "title": "Vingadores: Doutor Destino ganha teaser com visual dos quadrinhos — Thor de capacete alado e tudo",
+  "tweetAfterParagraph": 1,
+  "tweetUrl": "https://x.com/MarvelStudios/status/2137595241654051167"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "Estreia hoje, 28 de dezembro, às 22h, Como a Magia é Feita, documentário de bastidores da série Harry Potter, com dois episódios de uma vez na HBO Max.",
+  "imageAlt": "Salão Principal de Hogwarts em imagem de divulgação dos bastidores de Harry Potter",
+  "imageSlug": "como-a-magia-e-feita-bastidores-harry-potter-estreia-hoje",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "caption": "Bastidores da série Harry Potter. Imagem: HBO/divulgação via Estação Nerd",
+      "imageSlug": "como-a-magia-e-feita-hagrid-bastidores"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Quem maratonou os dois primeiros episódios de Harry Potter no Natal ganha hoje o complemento perfeito. Como a Magia é Feita: Nos Bastidores de Harry Potter e a Pedra Filosofal estreia nesta segunda-feira, 28 de dezembro, às 22h (horário de Brasília), na HBO Max, com os episódios 1 e 2 liberados juntos.",
+    "São oito episódios documentais no total, um para cada capítulo da primeira temporada. A proposta é mostrar a escala e o artesanato de tirar o Mundo Bruxo do papel: cenários construídos, figurinos, objetos de cena, criaturas práticas, efeitos e o trabalho de elenco e equipe dentro dos estúdios. O trailer oficial, divulgado pela HBO Max Brasil em 22 de dezembro, você confere logo abaixo.",
+    "Depois da estreia dupla, o ritmo fica semanal: os próximos bastidores chegam às segundas-feiras, às 22h, no dia seguinte a cada episódio novo da série principal. Vale não confundir o calendário — o episódio 3 da história chega no domingo, 3 de janeiro, também às 22h, e o bastidor correspondente entra na segunda, dia 4.",
+    "Na grade americana, os dois primeiros capítulos do documentário têm cerca de 40 e 38 minutos, então reserve algo em torno de uma hora e vinte para a noite de hoje. Vai assistir aos bastidores logo depois de rever os episódios? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:13:00-03:00",
+  "slug": "como-a-magia-e-feita-bastidores-harry-potter-estreia-hoje",
+  "sources": [
+    {
+      "nome": "Estação Nerd — bastidores de Harry Potter hoje na HBO Max",
+      "url": "https://estacaonerd.com/harry-potter-bastidores-como-a-magia-e-feita-hbo-max"
+    },
+    {
+      "nome": "Maratona Mágica — estreia hoje às 22h",
+      "url": "https://www.maratonamagica.com/2026/12/como-a-magia-e-feita-estreia-hoje-22h-hbo-max.html"
+    },
+    {
+      "nome": "YouTube — trailer oficial HBO Max Brasil",
+      "url": "https://www.youtube.com/watch?v=WfBozUbwF28"
+    }
+  ],
+  "subtitle": "Série documental libera os episódios 1 e 2 juntos nesta segunda (28); depois, um por segunda, sempre após o capítulo novo da série",
+  "tags": [
+    "Harry Potter",
+    "Como a Magia é Feita",
+    "HBO Max",
+    "bastidores",
+    "documentário"
+  ],
+  "title": "Como a Magia é Feita estreia hoje às 22h na HBO Max: os bastidores de Harry Potter em dose dupla",
+  "youtubeAfterParagraph": 1,
+  "youtubeUrl": "https://www.youtube.com/watch?v=WfBozUbwF28"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Kingdom Come: Deliverance II venceu três categorias do Czech Game Awards: Melhor Jogo Tcheco de 2025, Melhor Design de 2025 e o prêmio do público.",
+  "imageAlt": "Combate de espadas em primeira pessoa em Kingdom Come: Deliverance II",
+  "imageSlug": "kingdom-come-deliverance-2-tres-premios-tchecos",
+  "isRumor": false,
+  "paragraphs": [
+    "Santo de casa fazendo milagre — com espada e armadura. A Warhorse Studios anunciou no canal oficial do jogo no Steam, no domingo (27), que Kingdom Come: Deliverance II levou três troféus do Czech Game Awards, a premiação dos jogos feitos na República Tcheca.",
+    "Os prêmios foram Melhor Jogo Tcheco de 2025, Melhor Design de 2025 e o People's Choice, o voto do público. Como não houve premiação no ano anterior, esta foi uma edição dupla, cobrindo 2024 e 2025: o jogo tcheco de 2024 foi o shooter retrô KVARK, e o RPG medieval da Warhorse dominou a parte de 2025, com júri especializado e jogadores concordando.",
+    "Para um estúdio tcheco, o reconhecimento em casa tem peso especial, como a própria Warhorse destacou ao agradecer a quem acreditou, apoiou e simplesmente jogou. Lançado em 4 de fevereiro de 2025 para PC, PlayStation 5 e Xbox Series X|S, o jogo segue a jornada de Henry na Boêmia do século XV, com o realismo histórico que virou marca da série.",
+    "Quem ainda não entrou na Boêmia tem uma janela boa: a franquia está em promoção na Steam Winter Sale até 4 de janeiro de 2027, com Kingdom Come: Deliverance II com até 70% de desconto. Você já jogou ou vai aproveitar a promoção? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:12:00-03:00",
+  "slug": "kingdom-come-deliverance-2-tres-premios-tchecos",
+  "sources": [
+    {
+      "nome": "Steam — anúncio oficial da Warhorse",
+      "url": "https://store.steampowered.com/news/app/1771300/view/649244263790413624"
+    },
+    {
+      "nome": "Gamereactor — três prêmios tchecos",
+      "url": "https://www.gamereactor.eu/kingdom-come-deliverance-2-three-czech-game-awards/"
+    },
+    {
+      "nome": "VisionGame — resultados do Czech Game of the Year",
+      "url": "https://visiongame.cz/en/ceska-hra-roku-2024-2025-vysledky"
+    }
+  ],
+  "subtitle": "Warhorse celebrou no Steam os troféus do Czech Game Awards, em edição dupla que premiou 2024 e 2025 de uma vez",
+  "tags": [
+    "Kingdom Come: Deliverance II",
+    "Warhorse Studios",
+    "Czech Game Awards",
+    "RPG",
+    "Steam"
+  ],
+  "title": "Kingdom Come: Deliverance II leva três prêmios tchecos — melhor jogo, melhor design e voto do público"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A Marvel mostrou a prévia de Avengers: Incursions nº 1, one-shot de Al Ewing que joga a formação original dos Vingadores contra a Terra dominada por Thanos, em 27 de janeiro de 2027.",
+  "imageAlt": "Capitão América e Vespa enfrentando Thanos e a Cabala em arte de Avengers: Incursions nº 1",
+  "imageSlug": "avengers-incursions-1-thanos-vingadores-originais-27-janeiro",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Página da prévia de Avengers: Incursions nº 1. Arte: Fran Mariscal Mancilla/Marvel Comics via ComicBook",
+      "imageSlug": "avengers-incursions-1-previa-pagina-1"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Página da prévia de Avengers: Incursions nº 1. Arte: Fran Mariscal Mancilla/Marvel Comics via ComicBook",
+      "imageSlug": "avengers-incursions-1-previa-pagina-2"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "É o começo contra o fim. A Marvel Comics divulgou a prévia de Avengers: Incursions nº 1, one-shot escrito por Al Ewing com arte de Fran Mariscal Mancilla e capa de Francesco Mobili, que chega às comic shops dos Estados Unidos em 27 de janeiro de 2027, com 32 páginas por US$ 4,99. As páginas da prévia você confere nesta matéria.",
+    "A história volta ao período de Time Runs Out, a contagem regressiva para Guerras Secretas (2015), quando Terras de universos diferentes colidiam nas incursões. De um lado, um mundo onde os primeiros dias da Marvel nunca acabaram: os Vingadores ainda são a formação original de 1963 — Homem de Ferro, Thor, Hulk, Homem-Formiga (Hank Pym) e Vespa — e Peter Parker ainda está no ensino médio. Do outro, uma Terra dominada por Thanos e pelos vilões da Cabala.",
+    "\"É o comecinho da Marvel contra o fim dela — daquele universo Marvel, pelo menos\", resumiu Ewing ao ComicBook, ao explicar o apelo de juntar as duas pontas de uma era inteira. O roteirista também elogiou Mancilla por misturar o clima sombrio dos anos 2010 com o balanço dos anos 60 a ponto de ele recuar numa página dupla de ação, no estilo clássico de Stan Lee.",
+    "O especial fecha a linha de one-shots Incursions, que revisita colisões não contadas daquele período — a mesma onda que já rendeu edições do Quarteto Fantástico e dos X-Men. A data também mudou: originalmente solicitada para 20 de janeiro, a edição foi confirmada para o dia 27 na prévia e nas listagens atualizadas. Quem você acha que sai vivo dessa: os heróis de 1963 ou a Cabala? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:11:00-03:00",
+  "slug": "avengers-incursions-1-thanos-vingadores-originais-27-janeiro",
+  "sources": [
+    {
+      "nome": "ComicBook — prévia exclusiva e entrevista com Al Ewing",
+      "url": "https://comicbook.com/comics/news/marvels-best-face-off-with-marvels-worst-in-avengers-incursions-1-first-look-exclusive/"
+    },
+    {
+      "nome": "Collider — Thanos volta contra os Vingadores",
+      "url": "https://collider.com/thanos-returns-avengers-incursions-marvel-january-2027/"
+    }
+  ],
+  "subtitle": "One-shot de Al Ewing e Fran Mariscal Mancilla volta à era de Guerras Secretas: o começo da Marvel contra o fim daquele universo",
+  "tags": [
+    "Avengers: Incursions",
+    "Thanos",
+    "Al Ewing",
+    "Marvel Comics",
+    "Guerras Secretas"
+  ],
+  "title": "Prévia: Avengers: Incursions nº 1 coloca os Vingadores originais contra Thanos e a Cabala em 27 de janeiro"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A Tsuburaya Productions anunciou nesta segunda (28) o Next Gridman Project, novo anime produzido pelo TriF Studio, com primeiro trailer e visual conceitual.",
+  "imageAlt": "Visual conceitual em preto e branco do Next Gridman Project, com estudante ao lado do pé gigante de Gridman",
+  "imageSlug": "next-gridman-project-anunciado-trif-studio-trailer",
+  "isRumor": false,
+  "paragraphs": [
+    "Gridman vai recomeçar do zero — de novo, mas de outro jeito. A Tsuburaya Productions anunciou nesta segunda-feira, 28 de dezembro, o Next Gridman Project, um novo anime em produção no TriF Studio, revelado durante o evento Ultraman × Gridman Special Night \"Dream Hero Show\", em Tóquio. O anúncio veio com primeiro trailer, visual conceitual e equipe principal, que você confere logo abaixo.",
+    "A direção é de Okamoto, criador de Mecha-Ude: Mechanical Arms, com composição de série e roteiros de Toshizo Nemoto (Macross Delta), música de Kow Otani (Mobile Suit Gundam Wing) e supervisão de efeitos especiais de Takanori Tsujimoto. O visual conceitual, desenhado por Nurikabe, é quase todo em preto e branco: uma estudante de costas, ao lado da perna e do pé gigantes de Gridman.",
+    "A proposta é um mundo novo para o personagem, em direção diferente das obras do Studio Trigger — SSSS.Gridman (2018), SSSS.Dynazenon (2021) e o filme Gridman Universe (2023). A franquia nasceu no tokusatsu Gridman the Hyper Agent, de 1993. Akira Amemiya, diretor das obras da Trigger, comemorou o anúncio dizendo estar feliz por voltar a acompanhar Gridman como espectador.",
+    "Por enquanto, é só isso: a Tsuburaya ainda não anunciou data de estreia, elenco de vozes nem se o projeto será série de TV ou filme. Quando sair a próxima novidade, a gente conta aqui. Você prefere o Gridman da Trigger ou está curioso com a nova fase? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:10:00-03:00",
+  "slug": "next-gridman-project-anunciado-trif-studio-trailer",
+  "sources": [
+    {
+      "nome": "Anime News Network — anúncio do Next Gridman Project",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299"
+    },
+    {
+      "nome": "Anime Updates — trailer e equipe principal",
+      "url": "https://animeupdates.com/news/tsuburaya-announces-new-gridman-anime-reveals-first-trailer-and-main-staff"
+    },
+    {
+      "nome": "YouTube — PV oficial da Tsuburaya",
+      "url": "https://www.youtube.com/watch?v=_S5xozPB4t8"
+    }
+  ],
+  "subtitle": "Tsuburaya revelou o projeto em evento em Tóquio nesta segunda (28), com visual conceitual em preto e branco e equipe principal",
+  "tags": [
+    "Gridman",
+    "Next Gridman Project",
+    "Tsuburaya",
+    "TriF Studio",
+    "anime"
+  ],
+  "title": "Next Gridman Project é anunciado: novo anime do herói sai da Trigger e vai para o TriF Studio, com trailer",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=_S5xozPB4t8"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O trailer de Bloom foi revelado nesta segunda (28): Lily herda um viveiro no deserto do Arizona e encontra uma flor vermelha que cresce com sangue.",
+  "imageAlt": "Protagonista de Bloom segurando a flor vermelha no cartaz do trailer oficial",
+  "imageSlug": "bloom-trailer-terror-botanico-flor-sangue-fevereiro",
+  "isRumor": false,
+  "paragraphs": [
+    "Nem todo terror precisa de escuridão — alguns florescem no sol do deserto. O trailer de Bloom foi revelado nesta segunda-feira, 28 de dezembro, e você confere logo abaixo. O thriller de terror escrito e dirigido por Stefan Colson chega para aluguel e compra digital em 9 de fevereiro de 2027, em plataformas como Prime Video, Apple TV e Google Play, após a estreia mundial no Tubi FrightFest 2026.",
+    "Na história, Lily herda o viveiro decadente da tia-avó no deserto do Arizona e decide trazê-lo de volta à vida, guiada pelo zelador idoso Ray. O jardim floresce — até ela descobrir uma flor vermelho-sangue chamada Scarlet Widow, que cresce a partir de sangue. A vontade de proteger a planta e continuar cultivando-a começa a consumi-la, e as tentativas cada vez mais drásticas de colher sangue para alimentá-la marcam sua descida à loucura.",
+    "\"No fundo, Bloom é uma história visualmente rica sobre a atração irresistível e o custo invisível do poder e do controle\", disse Colson em comunicado, prometendo também que, acima de tudo, o filme é muito divertido. No elenco estão Meghan Carrasquillo no papel principal, Jadon Cal Fitzpatrick e Robert Craighead.",
+    "É o tipo de premissa simples e venenosa que costuma render bem no terror independente: uma planta, uma obsessão e sangue demais. Vai entrar na sua lista de fevereiro? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:09:00-03:00",
+  "slug": "bloom-trailer-terror-botanico-flor-sangue-fevereiro",
+  "sources": [
+    {
+      "nome": "ComingSoon — trailer exclusivo de Bloom",
+      "url": "https://www.comingsoon.net/guides/news/2252537-bloom-trailer-pleasant-garden-nightmare-horror-movie"
+    },
+    {
+      "nome": "YouTube — trailer oficial Jackrabbit Media",
+      "url": "https://www.youtube.com/watch?v=DJtp0rvSQpM"
+    }
+  ],
+  "subtitle": "Filme de Stefan Colson, estreado no FrightFest, mostra viveiro no deserto virando pesadelo ensolarado",
+  "tags": [
+    "Bloom",
+    "terror",
+    "trailer",
+    "Stefan Colson",
+    "FrightFest"
+  ],
+  "title": "Bloom ganha trailer: o terror botânico da flor que se alimenta de sangue estreia no digital em 9 de fevereiro",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=DJtp0rvSQpM"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A China submeteu nesta segunda (28) seu primeiro projeto de lei geral de inteligência artificial ao Legislativo, com 81 artigos em seis capítulos, segundo a Xinhua.",
+  "imageAlt": "Arte do Ctrl+Alt+NERD sobre o projeto de lei de IA da China, com 81 artigos em seis capítulos",
+  "imageSlug": "china-primeira-lei-geral-ia-81-artigos-primeira-leitura",
+  "isRumor": false,
+  "paragraphs": [
+    "A China deu nesta segunda-feira, 28 de dezembro, o primeiro passo formal para ter uma lei nacional única de inteligência artificial. Segundo a agência estatal Xinhua, o projeto de Lei de Inteligência Artificial foi submetido à primeira leitura no Comitê Permanente do Congresso Nacional do Povo, o principal órgão legislativo do país, que se reúne em Pequim de 28 a 31 de dezembro.",
+    "São 81 artigos em seis capítulos, cobrindo desenvolvimento, governança e cooperação internacional. Pelo resumo oficial, o texto prevê um mecanismo nacional de coordenação, prevenção de riscos de segurança ao longo de todo o ciclo de vida dos sistemas, governança escalonada por níveis e categorias, diretrizes éticas e regras especiais para a chamada \"IA crítica\" — sem definir ainda o que entra nessa categoria.",
+    "O projeto também estabelece responsabilidade legal para quem descumprir obrigações de segurança, causar riscos ou consequências graves, ou comprometer a segurança dos próprios sistemas de IA. Mas atenção ao estágio: primeira leitura é o começo da tramitação, não aprovação. O texto completo não foi publicado, e definições, faixas de risco, penalidades e data de vigência seguem desconhecidos.",
+    "A expectativa de quem acompanha o Legislativo chinês é de três leituras antes da votação, com aprovação possivelmente só no fim de 2027. Até lá, o que existe é a direção: regular por risco, com deveres de segurança e punição prevista. Você acha que o Brasil deveria seguir um modelo parecido? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T20:08:00-03:00",
+  "slug": "china-primeira-lei-geral-ia-81-artigos-primeira-leitura",
+  "sources": [
+    {
+      "nome": "TechNode — projeto de lei de IA em primeira leitura (Reuters/Xinhua)",
+      "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/"
+    },
+    {
+      "nome": "AI Files — 81 artigos em primeira leitura",
+      "url": "https://artificialintelligencefiles.com/news/china-draft-ai-law-first-reading"
+    }
+  ],
+  "subtitle": "Projeto entrou em primeira leitura nesta segunda (28) em Pequim; texto completo, penalidades e data de vigência ainda não foram publicados",
+  "tags": [
+    "China",
+    "inteligência artificial",
+    "lei de IA",
+    "Xinhua",
+    "regulação"
+  ],
+  "title": "China leva ao Legislativo sua primeira lei geral de IA: 81 artigos, regras por nível de risco e responsabilidade por falhas de segurança"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O podcast brasileiro de cultura pop Reinaldo Jaqueline publicou nesta segunda (28) o episódio 89, retrospectiva com o melhor de 2026 para assistir nas férias.",
+  "imageAlt": "Arte do episódio 89 do Reinaldo Jaqueline, com os três apresentadores e a pergunta sobre o melhor filme do ano",
+  "imageSlug": "reinaldo-jaqueline-89-melhor-2026-cultura-pop",
+  "isRumor": false,
+  "paragraphs": [
+    "Retrospectiva boa é a que vira lista para as férias. O Reinaldo Jaqueline, podcast brasileiro de cultura pop que queria ser programa de auditório, publicou nesta segunda-feira, 28 de dezembro, o episódio 89, \"O Melhor de 2026\", já disponível no Spotify.",
+    "A proposta é assumidamente otimista: depois de um ano com muita coisa ruim, os três apresentadores — Nicolas Queiros, Príncipe Vidane e Vitor Soares — se juntam para falar do que teve de bom na cultura pop em 2026, com direito a um ou outro filminho nota 7 entrando na conversa. A recomendação do próprio programa é pegar a caderneta e anotar as dicas para assistir nas férias.",
+    "É o formato clássico de fim de ano que a gente também adora por aqui: balanço, ranking afetivo e aquela discussão saudável sobre o que merecia mais atenção. O episódio está no Spotify e nas plataformas do programa, que mantém financiamento coletivo e site próprio para quem quiser acompanhar.",
+    "E para você, qual foi o melhor filme, série ou jogo de 2026? Conta nos comentários — e aproveita para ouvir a lista dos três e discordar com estilo."
+  ],
+  "publishedAt": "2026-12-28T20:07:00-03:00",
+  "slug": "reinaldo-jaqueline-89-melhor-2026-cultura-pop",
+  "sources": [
+    {
+      "nome": "Spotify — episódio 89, O Melhor de 2026",
+      "url": "https://open.spotify.com/episode/6s4stVBlzE8NVBB7Sx77Ux"
+    }
+  ],
+  "subtitle": "Edição \"O Melhor de 2026\" saiu nesta segunda (28) no Spotify, com lista de dicas para as férias",
+  "tags": [
+    "Reinaldo Jaqueline",
+    "podcast",
+    "retrospectiva 2026",
+    "cultura pop",
+    "Spotify"
+  ],
+  "title": "Reinaldo Jaqueline fecha 2026 com o episódio 89: os três apresentadores elegem o melhor da cultura pop no ano"
+},
+{
   "categorySlug": "criticas",
   "excerpt": "Às vezes, tudo o que precisamos é de um jogo simples, divertido e que nos ajude a desligar um pouco a cabeça. E é justamente nessa proposta que Pigeons Must Die! encontra seu espaço.",
   "imageSlug": "pigeons-must-die-analise-nota-7",

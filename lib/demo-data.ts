@@ -8,6 +8,30 @@ import type { Episode, Launch } from "./types";
  */
 
 export const DEMO_LAUNCHES: Launch[] = [
+  {
+    id: "launch-avengers-incursions-1",
+    slug: "avengers-incursions-1",
+    title: "Avengers: Incursions nº 1",
+    excerpt: "Al Ewing e Fran Mariscal Mancilla colocam os Vingadores originais contra Thanos e a Cabala.",
+    imageUrl: "/api/capas/avengers-incursions-1-thanos-vingadores-originais-27-janeiro",
+    date: "2027-01-27T12:00:00-03:00",
+    type: "Quadrinhos",
+    platform: "Comic shops (EUA)",
+    category: "Quadrinhos",
+    articleSlug: "avengers-incursions-1-thanos-vingadores-originais-27-janeiro",
+  },
+  {
+    id: "launch-bloom-digital",
+    slug: "bloom",
+    title: "Bloom",
+    excerpt: "Terror botânico de Stefan Colson chega ao aluguel e compra digital.",
+    imageUrl: "/api/capas/bloom-trailer-terror-botanico-flor-sangue-fevereiro",
+    date: "2027-02-09T12:00:00-03:00",
+    type: "Filme",
+    platform: "Digital (Prime Video, Apple TV e Google Play)",
+    category: "Terror",
+    articleSlug: "bloom-trailer-terror-botanico-flor-sangue-fevereiro",
+  },
 {
   "id": "launch-neuromancer-apple-tv",
   "slug": "neuromancer-apple-tv",
