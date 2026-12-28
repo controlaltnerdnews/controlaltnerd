@@ -513,6 +513,66 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
       "afterParagraph": 19,
       "imageSlug": "hp-ee-gina-trem",
       "caption": "Gina corre ao lado do Expresso de Hogwarts. Imagem: HBO/Warner Bros. Discovery via Wizarding Press"
+    },
+    {
+      "afterParagraph": 1,
+      "imageSlug": "hp-ee-voldemort-godric",
+      "caption": "Voldemort encapuzado diante da casa dos Potter em Godric's Hollow. Imagem: HBO/Warner Bros. Discovery"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "hp-ee-camiseta-ace-sport",
+      "caption": "Harry com a camiseta 'Ace Sport' herdada de Duda. Imagem: HBO/Warner Bros. Discovery"
+    },
+    {
+      "afterParagraph": 10,
+      "imageSlug": "hp-ee-hans-zimmer",
+      "caption": "Hans Zimmer, autor do novo tema da série. Imagem: divulgação via MuggleNet"
+    },
+    {
+      "afterParagraph": 11,
+      "imageSlug": "hp-ee-cartas-dursley",
+      "caption": "O caos das cartas na casa dos Dursley. Imagem: HBO/Warner Bros. Discovery via Harry Potter Fan Zone"
+    },
+    {
+      "afterParagraph": 14,
+      "imageSlug": "hp-ee-gringotts-hagrid",
+      "caption": "Hagrid no salão de Gringotes. Imagem: HBO/Warner Bros. Discovery via Wizarding World"
+    },
+    {
+      "afterParagraph": 15,
+      "imageSlug": "hp-ee-quirrell-sem-turbante",
+      "caption": "Quirrell ainda sem turbante no Beco Diagonal. Imagem: HBO/Warner Bros. Discovery"
+    },
+    {
+      "afterParagraph": 16,
+      "imageSlug": "hp-ee-draco-malkin",
+      "caption": "Harry e Draco se encaram na loja de Madame Malkin. Imagem: HBO/Warner Bros. Discovery via Harry Potter Fan Zone"
+    },
+    {
+      "afterParagraph": 17,
+      "imageSlug": "hp-ee-edwiges-filhote",
+      "caption": "Edwiges ainda filhote, escolhendo Harry. Imagem: HBO/Warner Bros. Discovery via Potterish"
+    },
+    {
+      "afterParagraph": 21,
+      "imageSlug": "hp-ee-perebas",
+      "caption": "Perebas, o rato animatrônico de Rony. Imagem: HBO/Warner Bros. Discovery via The Direct"
+    },
+    {
+      "afterParagraph": 22,
+      "imageSlug": "hp-ee-cartao-dumbledore",
+      "caption": "O cartão de Dumbledore do Sapo de Chocolate da série. Imagem: réplica oficial/Harry Potter Shop"
+    },
+    {
+      "afterParagraph": 26,
+      "imageSlug": "hp-ee-hogwarts-lago",
+      "caption": "Hogwarts vista da travessia do lago. Imagem: HBO/Warner Bros. Discovery"
+    },
+    {
+      "afterParagraph": 27,
+      "imageSlug": "hp-ee-sala-comum",
+      "caption": "A sala comum da Grifinória, cheia de detalhes escondidos. Imagem: HBO/Warner Bros. Discovery via Harry Potter Fan Zone"
     }
   ]
 },
