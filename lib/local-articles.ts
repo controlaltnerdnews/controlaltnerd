@@ -12258,6 +12258,56 @@ function escapeHtml(text: string): string {
     .replaceAll("'", "&#39;");
 }
 
+/**
+ * Curiosidades (Lufe, 2026-12-28, prévia aprovada): o título de cada
+ * tópico numerado sai do parágrafo e vira destaque próprio — barra
+ * amarela, número em bloco preto/amarelo e título maior em negrito.
+ * O texto e as imagens continuam iguais. Formatos aceitos:
+ * "1. Título. Texto", "1. Título — Texto" e
+ * "1. Título — data/obra. Texto". Se não der para separar com
+ * segurança, devolve null e o parágrafo sai como antes.
+ */
+function curiosityTopicHtml(paragraph: string): string | null {
+  const numbered = paragraph.match(/^(\d{1,2})\.\s+([\s\S]+)$/);
+  if (!numbered) return null;
+  const [, number, rest] = numbered;
+  const sentenceEnd = rest.match(/([.?!])\s+(?=[A-ZÀ-Ú0-9“"'])/);
+  const dash = rest.indexOf(" — ");
+  let title = "";
+  let body = "";
+  if (dash !== -1 && (!sentenceEnd || dash < (sentenceEnd.index ?? 0))) {
+    const afterDash = sentenceEnd
+      ? rest.slice(dash + 3, sentenceEnd.index)
+      : "";
+    const dashIsPartOfTitle =
+      sentenceEnd &&
+      ((afterDash.length <= 50 &&
+        (rest.startsWith('"') ||
+          rest.startsWith("“") ||
+          rest.startsWith("'") ||
+          /^[a-zà-ú0-9“"]/.test(afterDash))) ||
+        /^[a-zà-ú0-9]/.test(afterDash));
+    if (dashIsPartOfTitle && sentenceEnd) {
+      title = rest.slice(0, sentenceEnd.index);
+      body = rest.slice((sentenceEnd.index ?? 0) + sentenceEnd[0].length);
+      if (sentenceEnd[1] !== ".") title += sentenceEnd[1];
+    } else {
+      title = rest.slice(0, dash);
+      body = rest.slice(dash + 3);
+    }
+  } else if (sentenceEnd) {
+    title = rest.slice(0, sentenceEnd.index);
+    body = rest.slice((sentenceEnd.index ?? 0) + sentenceEnd[0].length);
+    if (sentenceEnd[1] !== ".") title += sentenceEnd[1];
+  } else {
+    return null;
+  }
+  title = title.trim();
+  body = body.trim();
+  if (!title || title.length > 110 || !body) return null;
+  return `<h2 class="curiosity-topic"><span class="curiosity-topic-number">${number}</span><span>${escapeHtml(title)}</span></h2><p>${escapeHtml(body)}</p>`;
+}
+
 export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const category = CATEGORIES.find((c) => c.slug === seed.categorySlug) ?? CATEGORIES[0];
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
@@ -12294,7 +12344,13 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           })
           .join("");
         const bold = seed.boldParagraphs?.includes(index);
-        return `<p>${bold ? `<strong>${html}</strong>` : html}</p>${tweet}${instagram}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
+        const topic =
+          seed.categorySlug === "curiosidades" && !bold
+            ? curiosityTopicHtml(paragraph)
+            : null;
+        const paragraphHtml =
+          topic ?? `<p>${bold ? `<strong>${html}</strong>` : html}</p>`;
+        return `${paragraphHtml}${tweet}${instagram}${video}${images ? `\n${images}` : ""}${inlineVideos}`;
       })
       .join("\n"),
     imageUrl: image?.imageUrl,
