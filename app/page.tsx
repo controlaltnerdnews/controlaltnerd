@@ -23,10 +23,10 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const PINNED_HERO_SLUG = "harry-potter-serie-primeiras-impressoes-dani-video";
 const PINNED_HERO_UNTIL = new Date("2026-12-28T12:00:00-03:00").getTime();
-// Card fixado a pedido de Lufe (2026-12-21): Curiosidades de Natal entre
-// o destaque e "Últimas notícias", até o fim de 24/12/2026 (Brasília).
-const PINNED_CARD_SLUG = "classicos-geek-natal-para-rever";
-const PINNED_CARD_UNTIL = new Date("2026-12-24T23:59:59-03:00").getTime();
+// Card fixado a pedido de Lufe (2026-12-28): análise de Pigeons Must Die!
+// logo abaixo do destaque da home, até o fim de 30/12/2026 (Brasília).
+const PINNED_CARD_SLUG = "pigeons-must-die-analise-nota-7";
+const PINNED_CARD_UNTIL = new Date("2026-12-30T23:59:59-03:00").getTime();
 
 export default async function HomePage() {
   const [articles, launches, episodes] = await Promise.all([getArticles(24), getLaunches(), getEpisodes()]);
@@ -111,14 +111,14 @@ export default async function HomePage() {
       )}
 
       {pinnedCard && (
-        <section aria-label="Curiosidades em destaque" className="group mt-8 grid overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 sm:grid-cols-2">
+        <section aria-label="Matéria em destaque" className="group mt-8 grid overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-hard transition hover:-translate-y-0.5 sm:grid-cols-2">
           <Link href={`/noticia/${pinnedCard.slug}`} className="block aspect-video overflow-hidden">
             <CoverArt article={pinnedCard} large />
           </Link>
           <div className="flex flex-col justify-center p-6 sm:p-8">
             <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
-              <span className="rounded bg-brand px-2 py-1 text-ink">Curiosidades</span>
-              <span className="rounded bg-ink px-2 py-1 text-brand">Especial de Natal</span>
+              <span className="rounded bg-brand px-2 py-1 text-ink">{pinnedCard.categories[0]?.name}</span>
+              <span className="rounded bg-ink px-2 py-1 text-brand">Análise · Nota 7/10</span>
             </div>
             <h2 className="mt-4 font-display text-2xl leading-tight sm:text-4xl">
               <Link href={`/noticia/${pinnedCard.slug}`} className="hover:underline">{pinnedCard.title}</Link>

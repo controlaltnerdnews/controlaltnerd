@@ -2,6 +2,8 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "pigeons-must-die-analise-nota-7": "capas6",
+  "pigeons-must-die-loja-armas-amuletos": "capas6",
   "mortal-kombat-2-prime-video-hoje-johnny-cage": "capas6",
   "mortal-kombat-2-poster-oficial": "capas6",
   "neuromancer-poster-inedito-apple-tv-estreia-janeiro": "capas6",

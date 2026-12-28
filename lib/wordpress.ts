@@ -121,6 +121,7 @@ function mapPost(post: WpPost): Article {
 }
 
 const ARTICLE_AUTHORS: Record<string, string> = {
+  "pigeons-must-die-analise-nota-7": "Bruno Godoy",
   "vingadores-doutor-destino-primeiras-impressoes-bruno-video": "Bruno",
   "harry-potter-serie-primeiras-impressoes-dani-video": "Dani",
 };

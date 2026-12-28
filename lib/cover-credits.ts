@@ -1,4 +1,6 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "pigeons-must-die-analise-nota-7": { credit: "Imagem: Decaf Bagel Games/divulgação", alt: "Arte de Pigeons Must Die! com pombos e o título do jogo, imagem inteira sem corte" },
+  "pigeons-must-die-loja-armas-amuletos": { credit: "Imagem: Decaf Bagel Games/divulgação", alt: "Tela da loja de Pigeons Must Die! com armas, amuletos e atributos" },
   "mortal-kombat-2-prime-video-hoje-johnny-cage": { credit: "Imagem: divulgação/Warner Bros. Pictures", alt: "Kitana com leque de lâminas em Mortal Kombat II, imagem inteira sem corte" },
   "mortal-kombat-2-poster-oficial": { credit: "Cartaz: Warner Bros. Pictures/divulgação", alt: "Cartaz oficial de Mortal Kombat II, imagem inteira sem corte" },
   "neuromancer-poster-inedito-apple-tv-estreia-janeiro": { credit: "Imagem: thumbnail do teaser oficial/Apple TV no YouTube", alt: "Case de perfil no teaser oficial de Neuromancer, imagem inteira sem corte" },
