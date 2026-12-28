@@ -86,6 +86,323 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "excerpt": "Mortal Kombat II estreou no Prime Video nesta segunda-feira, 28 de dezembro, com Karl Urban como Johnny Cage e Adeline Rudolph como Kitana.",
+  "imageSlug": "mortal-kombat-2-prime-video-hoje-johnny-cage",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "caption": "Cartaz oficial de Mortal Kombat II. Imagem: Warner Bros. Pictures/divulgação",
+      "imageSlug": "mortal-kombat-2-poster-oficial"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Finish him — agora no streaming. Mortal Kombat II entrou no catálogo do Prime Video nesta segunda-feira, 28 de dezembro, incluído na assinatura, segundo a ScreenRant e um guia brasileiro de lançamentos do dia. É a chance de ver (ou rever) o torneio que o primeiro filme só prometeu.",
+    "A grande novidade do elenco é Karl Urban como Johnny Cage, ao lado de Adeline Rudolph como Kitana e Martyn Ford como Shao Kahn. A direção é de Simon McQuoid, com roteiro de Jeremy Slater, e o filme tem 1h56 de duração e classificação de 18 anos no Brasil — fatalities incluídos, como manda o figurino.",
+    "Nos cinemas, o filme estreou em maio de 2026 e somou US$ 129,5 milhões no mundo, a maior bilheteria da franquia, embora abaixo do ideal para um orçamento relatado de US$ 80 milhões. A crítica ficou em 63% no Rotten Tomatoes e o público, bem mais generoso, em 86%. Um Mortal Kombat III ainda não foi oficialmente anunciado, então o futuro da franquia segue em aberto.",
+    "Um aviso prático: no Brasil, o filme também continua na HBO Max segundo o guia local, inclusive em versão com Libras — vale conferir nos dois aplicativos antes de apertar o play. Confira o trailer oficial acima e conta nos comentários: o Johnny Cage do Karl Urban convenceu você?"
+  ],
+  "publishedAt": "2026-12-28T15:14:00-03:00",
+  "slug": "mortal-kombat-2-prime-video-hoje-johnny-cage",
+  "sources": [
+    {
+      "nome": "ScreenRant — Mortal Kombat II no Prime Video",
+      "url": "https://screenrant.com/mortal-kombat-ii-stream-prime-video-december-2026/"
+    },
+    {
+      "nome": "Lançamentos de hoje nos streamings — 28 de dezembro de 2026",
+      "url": "https://www.ygorfreitas.com.br/2026/12/lancamentos-de-hoje-nos-streamings-28-dezembro-2026.html"
+    },
+    {
+      "nome": "Collider — Mortal Kombat 2 no Prime Video",
+      "url": "https://collider.com/mortal-kombat-2-streaming-prime-video-december-28-2026/"
+    }
+  ],
+  "subtitle": "Filme entrou no catálogo nesta segunda (28), incluído na assinatura; no Brasil, segue também na HBO Max segundo guia local",
+  "tags": [
+    "Mortal Kombat 2",
+    "Prime Video",
+    "Karl Urban",
+    "Johnny Cage",
+    "Warner Bros."
+  ],
+  "title": "Mortal Kombat 2 chegou hoje ao Prime Video — com Johnny Cage de Karl Urban e o torneio finalmente acontecendo",
+  "youtubeAfterParagraph": 1,
+  "youtubeUrl": "https://www.youtube.com/watch?v=b24oG7qCwp4"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A Apple TV divulgou um pôster inédito de Neuromancer nesta segunda (28); a série estreia em 22 de janeiro de 2027 com dois episódios.",
+  "imageSlug": "neuromancer-poster-inedito-apple-tv-estreia-janeiro",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Arte de divulgação de Neuromancer. Imagem: Apple TV/divulgação",
+      "imageSlug": "neuromancer-poster-apple-tv"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O pai do cyberpunk está chegando ao streaming. A Apple TV divulgou nesta segunda-feira, 28 de dezembro, um pôster inédito de Neuromancer, série baseada no romance de William Gibson publicado em 1984 — o livro que praticamente inventou a estética e o vocabulário do gênero. O pôster você confere logo abaixo.",
+    "Callum Turner vive Case, o super-hacker traumatizado protagonista da história, e Briana Middleton é Molly, a assassina implacável que o recruta para um assalto contra uma poderosa dinastia corporativa. O elenco ainda tem Mark Strong como Armitage, além de Peter Sarsgaard, Clémence Poésy, Joseph Lee, Emma Laird, Dane DeHaan e Max Irons.",
+    "A criação é de Graham Roland, que também é o showrunner, ao lado de J.D. Dillard, e o próprio Gibson participa como produtor executivo. A estreia está marcada para 22 de janeiro de 2027, com dois episódios de uma vez; a temporada terá 10 episódios, lançados semanalmente às sextas até 19 de março.",
+    "Confira acima o teaser oficial Introducing Bridge, divulgado pela Apple TV, e conta nos comentários: Neuromancer finalmente vai ganhar a adaptação que o livro merece?"
+  ],
+  "publishedAt": "2026-12-28T15:13:00-03:00",
+  "slug": "neuromancer-poster-inedito-apple-tv-estreia-janeiro",
+  "sources": [
+    {
+      "nome": "Omelete — pôster inédito de Neuromancer",
+      "url": "https://www.omelete.com.br/series-tv/neuromancer-adaptacao-apple-tv-callum-turner-novo-poster"
+    },
+    {
+      "nome": "Collider — data de estreia de Neuromancer",
+      "url": "https://collider.com/neuromancer-release-date-apple-tv-january-2027/"
+    },
+    {
+      "nome": "Poltrona Geek — Neuromancer",
+      "url": "https://www.poltronageek.com.br/blog/posts/neuromancer-serie-1e549cbfbcbc"
+    }
+  ],
+  "subtitle": "Adaptação do clássico de William Gibson tem Callum Turner como Case e Briana Middleton como Molly",
+  "tags": [
+    "Neuromancer",
+    "Apple TV",
+    "William Gibson",
+    "Callum Turner",
+    "cyberpunk"
+  ],
+  "title": "Neuromancer ganha pôster inédito na Apple TV — a série cyberpunk estreia em 22 de janeiro",
+  "youtubeAfterParagraph": 2,
+  "youtubeUrl": "https://www.youtube.com/watch?v=PdsH5UWTePs"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O primeiro teaser oficial de Wolf Cre3k foi divulgado nesta segunda-feira, 28 de dezembro, com John Jarratt de volta ao papel de Mick Taylor.",
+  "imageSlug": "wolf-cre3k-teaser-john-jarratt-mick-taylor",
+  "isRumor": false,
+  "paragraphs": [
+    "Ele está de volta ao Outback. O primeiro teaser oficial de Wolf Cre3k foi divulgado nesta segunda-feira, 28 de dezembro, e traz John Jarratt novamente como Mick Taylor, o caçador que ele interpreta desde Wolf Creek, de 2005 — quase 13 anos depois do último filme da franquia. Confira o teaser oficial logo abaixo.",
+    "A direção é de Sean Lahiff, montador de Wolf Creek 2, com roteiro de Duncan Samarasinghe e produção de Greg McLean, criador da franquia. No teaser, uma jovem ferida atravessa o deserto australiano, uma caminhonete surge na paisagem e Mick aparece com rifle e besta, soltando a frase: “You've got to love the ones that run” — algo como “tem que amar os que fogem”.",
+    "Na sinopse oficial, uma família de turistas americanos entra no território de caça de Mick; os pais se sacrificam para salvar os filhos, que ficam sozinhos e caçados no deserto. O elenco também tem Ditch Davey, Laura Gordon, Stacy Clausen e Charli Penton, entre outros.",
+    "A estreia nos cinemas norte-americanos está marcada para 19 de março de 2027, pela Cineverse. Para o Brasil, ainda não há data anunciada. Você encara mais uma caçada do Mick Taylor? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-28T15:12:00-03:00",
+  "slug": "wolf-cre3k-teaser-john-jarratt-mick-taylor",
+  "sources": [
+    {
+      "nome": "Collider — primeiro teaser de Wolf Cre3k",
+      "url": "https://collider.com/wolf-cre3k-teaser-trailer-john-jarratt/"
+    },
+    {
+      "nome": "Bloody Disgusting — teaser de Wolf Cre3k",
+      "url": "https://bloody-disgusting.com/movie/3979604/mick-taylor-is-back-first-wolf-cre3k-teaser-unleashes-the-outback-killer-on-brutal-new-hunt/"
+    },
+    {
+      "nome": "iHorror — Mick Taylor retorna",
+      "url": "https://ihorror.com/mick-taylor-returns-to-the-outback-in-first-wolf-cre3k-teaser/"
+    }
+  ],
+  "subtitle": "Teaser oficial saiu nesta segunda (28); estreia nos cinemas norte-americanos está marcada para 19 de março de 2027",
+  "tags": [
+    "Wolf Cre3k",
+    "John Jarratt",
+    "Mick Taylor",
+    "Cineverse",
+    "terror australiano"
+  ],
+  "title": "Wolf Cre3k ganha primeiro teaser: John Jarratt volta como Mick Taylor quase 13 anos depois",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=d1Wt7QS3AS0"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "O anime de RuriDragon, da Kyoto Animation, ganhou o primeiro teaser nesta segunda-feira, 28 de dezembro, com estreia no outono japonês de 2027.",
+  "imageSlug": "ruridragon-teaser-kyoto-animation-outono-2027",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "caption": "Visual teaser oficial de RuriDragon. Imagem: © Masaoki Shindō/Shueisha, Kyoto Animation — divulgação",
+      "imageSlug": "ruridragon-visual-teaser"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Um ano depois do anúncio da adaptação, RuriDragon finalmente mostrou a cara. O site oficial do anime abriu nesta segunda-feira, 28 de dezembro — aniversário da protagonista — revelando o primeiro teaser, o visual teaser, o elenco principal e a equipe. A estreia está marcada para o outono japonês de 2027, a temporada de outubro, em rede nacional no Japão; data exata e streaming fora do Japão ainda não foram anunciados. Confira o teaser oficial logo abaixo.",
+    "Chiaki Omigawa volta como Ruri Aoki, papel que já fazia no voice comic do mangá. A direção é de Takuya Yamamura, de Tsurune, com composição de série de Nanami Higuchi, design de personagens de Miku Kadowaki, de Miss Kobayashi's Dragon Maid, e música de Tomggg. É a primeira colaboração da Kyoto Animation com a Weekly Shonen Jump.",
+    "A história acompanha Ruri Aoki, estudante do primeiro ano do ensino médio que acorda com chifres crescendo na cabeça e descobre ser meio dragão. O teaser mostra o cotidiano dela reagindo aos chifres, e o visual teaser a coloca em “pose de dragão”, cercada de doces, batatas fritas e morangos que insinuam poderes futuros — o visual você confere abaixo.",
+    "O mangá de Masaoki Shindō é publicado na Weekly Shonen Jump desde junho de 2022 e o sexto volume saiu no Japão em 4 de dezembro; no Brasil, a edição é da Panini. Você já lê RuriDragon ou vai conhecer pelo anime? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T15:11:00-03:00",
+  "slug": "ruridragon-teaser-kyoto-animation-outono-2027",
+  "sources": [
+    {
+      "nome": "Anime News Network — teaser e equipe de RuriDragon",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296"
+    },
+    {
+      "nome": "Oricon — RuriDragon",
+      "url": "https://www.oricon.co.jp/news/2503093/full/"
+    },
+    {
+      "nome": "JWave — RuriDragon ganha primeiro teaser",
+      "url": "https://www.jwave.com.br/2026/12/ruri-dragon-ganha-primeiro-teaser-e-estreia-em-2027-com-producao-da-kyoto-animation/"
+    },
+    {
+      "nome": "Site oficial do anime",
+      "url": "https://ruridra-anime.jp/news/"
+    }
+  ],
+  "subtitle": "Site oficial abriu nesta segunda (28) com teaser, visual, elenco e equipe; Chiaki Omigawa volta como Ruri Aoki",
+  "tags": [
+    "RuriDragon",
+    "Kyoto Animation",
+    "Chiaki Omigawa",
+    "Shonen Jump",
+    "Panini"
+  ],
+  "title": "RuriDragon ganha primeiro teaser: anime da Kyoto Animation estreia no outono japonês de 2027",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=WMi8t4szhok"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "O VRChat atingiu 89.979 jogadores simultâneos no Steam em 26 de dezembro, novo recorde histórico da plataforma social em realidade virtual.",
+  "imageSlug": "vrchat-recorde-steam-90-mil-jogadores",
+  "isRumor": false,
+  "paragraphs": [
+    "Quase uma década depois do lançamento, o VRChat teve o maior dia da sua história no Steam. A plataforma social em realidade virtual atingiu 89.979 jogadores simultâneos em 26 de dezembro — a apenas 21 jogadores da marca dos 90 mil —, segundo dados do SteamDB reportados pela PC Gamer. Quando a matéria foi escrita, no dia 27, ainda havia 58.820 pessoas online ao mesmo tempo.",
+    "O detalhe que torna o número ainda maior: ele conta só quem joga pelo Steam. O VRChat é gratuito, não exige headset de VR e também roda fora do Steam, em aparelhos como o Quest e o celular — ou seja, o total real de gente dentro dos mundos virtuais naquele momento era maior que o recorde registrado.",
+    "O pico caiu no dia de uma apresentação dentro do jogo com personagens do filme de anime Cosmic Princess Kaguya!, realizada em 26 de dezembro. A PC Gamer também relaciona os picos de fim de ano a quem ganhou headset de presente de Natal e foi testar o brinquedo novo — explicação sugerida, não causa comprovada.",
+    "E a festa continua: o próximo evento oficial é um show gratuito de Ano-Novo do rapper bbno$ com a streamer Ironmouse, em 31 de dezembro, às 23h40 no horário da costa leste dos Estados Unidos. Você frequenta o VRChat ou só observa de longe? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T15:10:00-03:00",
+  "slug": "vrchat-recorde-steam-90-mil-jogadores",
+  "sources": [
+    {
+      "nome": "PC Gamer — recorde do VRChat no Steam",
+      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+    },
+    {
+      "nome": "GamerQuant — pico de quase 90 mil",
+      "url": "https://gamerquant.com/news/vrchat-sets-new-all-time-steam-peak-near-90k-ahead-of-new-years-eve/"
+    },
+    {
+      "nome": "Página oficial no Steam",
+      "url": "https://store.steampowered.com/app/438100/VRChat/"
+    }
+  ],
+  "subtitle": "Pico de 89.979 jogadores em 26 de dezembro, segundo o SteamDB; número conta só o Steam, sem Quest e celular",
+  "tags": [
+    "VRChat",
+    "Steam",
+    "SteamDB",
+    "realidade virtual",
+    "recorde"
+  ],
+  "title": "VRChat bate recorde histórico no Steam com quase 90 mil jogadores simultâneos, quase uma década após o lançamento"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Scott Snyder detalhou a segunda metade de Absolute Batman: a edição 26 foca em Barbara Gordon e a 27 inicia o arco The Demon Child, em 10 de fevereiro de 2027.",
+  "imageSlug": "absolute-batman-segunda-metade-demon-child-27",
+  "isRumor": false,
+  "paragraphs": [
+    "Absolute Batman chegou à metade do caminho. Com a edição 25 já nas bancas americanas, Scott Snyder detalhou, em perguntas e respostas no Substack dele repercutidas pelo Bleeding Cool, como será a segunda metade do plano de 50 edições que ele toca com o desenhista Nick Dragotta — e adiantou que já tem ideias para depois da edição 50.",
+    "Na nova fase, que começa com Beyond Ark-M, Bruce percebe que o Coringa não é só uma pessoa, mas um sistema, um legado e uma ideologia de longa data: o confronto deixa de ser contra um homem e passa a ser contra essa estrutura. A edição 26 funciona como ponte, focada em Barbara Gordon investigando o assassinato do pai, com arte de Cliff Chiang; ela foi adiada em uma semana e sai em 20 de janeiro de 2027, por US$ 4,99.",
+    "Aviso de spoilers da edição 25 a partir daqui: o arco seguinte se chama The Demon Child e começa na edição 27, em 10 de fevereiro de 2027, com Snyder e Dragotta. A edição 25 mostra a Mulher-Gato Absoluta grávida, e Snyder trata a criança como filha de Bruce — um Batman com algo a perder, num arco sobre paternidade. A edição 28, em 10 de março, traz a revelação da “criança demônio” e um novo aliado.",
+    "A capa da edição 27, de Nick Dragotta, você confere na imagem desta matéria. E aí: Absolute Batman segue sendo o melhor título da DC hoje? Conta nos comentários da matéria."
+  ],
+  "publishedAt": "2026-12-28T15:09:00-03:00",
+  "slug": "absolute-batman-segunda-metade-demon-child-27",
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Snyder detalha a segunda metade",
+      "url": "https://bleedingcool.com/comics/scott-snyder-details-the-second-half-of-absolute-batman-from-26-50/"
+    },
+    {
+      "nome": "Know-It-All News — Absolute Batman nº 26 em 20 de janeiro",
+      "url": "https://knowitallnation.com/news/absolute-batman-26-release-date-january-20-cliff-chiang-barbara-gordon"
+    }
+  ],
+  "subtitle": "Plano de 50 edições entra na reta final com o Coringa como sistema — e um Bruce com algo a perder (com spoilers da edição 25)",
+  "tags": [
+    "Absolute Batman",
+    "Scott Snyder",
+    "Nick Dragotta",
+    "DC Comics",
+    "The Demon Child"
+  ],
+  "title": "Scott Snyder detalha a segunda metade de Absolute Batman: arco The Demon Child começa na edição 27"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Google anunciou salvaguardas no Gemini para impedir o uso da IA na quebra de criptografia amplamente usada, começando pelos modelos Carbon e Neon.",
+  "imageSlug": "google-gemini-proibido-quebrar-criptografia",
+  "isRumor": false,
+  "paragraphs": [
+    "A inteligência artificial ficou boa demais em matemática — e o Google resolveu colocar uma trava. Em anúncio oficial publicado em 27 de dezembro, a DeepMind revelou salvaguardas dedicadas de criptoanálise para o Gemini, já em aplicação nos modelos mais recentes, citados nominalmente como Carbon e Neon.",
+    "As travas impedem três coisas: quebrar esquemas criptográficos amplamente usados, enfraquecer as hipóteses de dificuldade que sustentam a criptografia e reduzir a distância entre classes de complexidade computacional de um jeito que impacte essa segurança. O Google também vai atualizar a política de uso proibido da sua IA generativa para deixar a proibição explícita, após discussões com defensores de segurança e com o governo dos Estados Unidos.",
+    "O contexto é um alerta de 2 de dezembro da NSA, da CISA e do escritório nacional de cibersegurança dos EUA pedindo migração acelerada para criptografia pós-quântica; o Google diz ter se juntado a outras sete empresas e laboratórios nesse compromisso. Segundo o The Hacker News, Anthropic e OpenAI tomaram medidas semelhantes nas semanas anteriores. Vale registrar: o Google não afirmou que o Gemini tenha quebrado alguma criptografia.",
+    "O uso defensivo continua liberado: migrar código para criptografia pós-quântica, proteger software com bibliotecas criptográficas, fazer revisões de segurança e estudar criptoanálise em nível educacional. A empresa admite que as travas podem gerar recusas desnecessárias e diz estar refinando o sistema. Você acha que essas travas seguram quem quer fazer o mal? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-28T15:08:00-03:00",
+  "slug": "google-gemini-proibido-quebrar-criptografia",
+  "sources": [
+    {
+      "nome": "Google DeepMind — salvaguardas de criptoanálise do Gemini (oficial)",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "nome": "The Hacker News — Google proíbe Gemini de quebrar criptografia",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    }
+  ],
+  "subtitle": "Salvaguardas dedicadas de criptoanálise foram anunciadas pela DeepMind em 27 de dezembro, após alerta de agências dos EUA",
+  "tags": [
+    "Google",
+    "Gemini",
+    "DeepMind",
+    "criptografia",
+    "inteligência artificial"
+  ],
+  "title": "Google proíbe usar o Gemini para quebrar criptografia — e já começou a travar os modelos Carbon e Neon"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O Safe Room, podcast semanal de jogos de terror do Bloody Disgusting, lançou nesta segunda-feira, 28 de dezembro, o episódio com seus 10 jogos de terror favoritos de 2026.",
+  "imageSlug": "safe-room-goty-2026-jogos-terror-favoritos",
+  "isRumor": false,
+  "paragraphs": [
+    "Retrospectiva de fim de ano também se faz com susto. O Safe Room, podcast semanal de videogames de terror do Bloody Disgusting, lançou nesta segunda-feira, 28 de dezembro, o episódio GOTY 2026, em que os apresentadores Neil Bolt e Jay Krieger compartilham os 10 jogos de terror favoritos deles no ano.",
+    "O episódio tem 2h22 de duração e já está no Spotify — o link oficial está nas fontes desta matéria. A descrição do episódio não entrega a lista de títulos, então o jeito é ouvir para descobrir quais jogos entraram e, principalmente, quais ficaram de fora.",
+    "O especial fecha uma sequência de retrospectivas do programa: na semana passada, em 21 de dezembro, o episódio Horror Bytes of 2026 passou pelos jogos curtos de terror do ano, como IGOR, Death Spiral e Don't Stare. O Safe Room sai toda segunda-feira e é uma das referências para quem acompanha o terror nos games.",
+    "E para você: qual foi o jogo de terror de 2026 que mais te pegou? Conta nos comentários da matéria — e, se discordar da lista do Neil e do Jay, queremos saber o porquê."
+  ],
+  "publishedAt": "2026-12-28T15:07:00-03:00",
+  "slug": "safe-room-goty-2026-jogos-terror-favoritos",
+  "sources": [
+    {
+      "nome": "Spotify — Safe Room: GOTY 2026 (episódio oficial)",
+      "url": "https://open.spotify.com/episode/1bfcCg6bkArseUWW2irszj"
+    },
+    {
+      "nome": "RadioGuide — Safe Room",
+      "url": "https://www.radioguide.fm/podcast/safe-room"
+    }
+  ],
+  "subtitle": "Episódio GOTY 2026 saiu nesta segunda (28) no Spotify, com 2h22 de conversa entre Neil e Jay",
+  "tags": [
+    "Safe Room",
+    "Bloody Disgusting",
+    "podcast",
+    "jogos de terror",
+    "GOTY 2026"
+  ],
+  "title": "Safe Room, podcast de terror do Bloody Disgusting, elege seus 10 jogos de terror favoritos de 2026"
+},
+{
   "categorySlug": "series",
   "slug": "harry-potter-serie-lidera-hbo-max-natal-flixpatrol",
   "imageSlug": "harry-potter-serie-lidera-hbo-max-natal-flixpatrol",

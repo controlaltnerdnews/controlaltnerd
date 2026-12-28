@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-neuromancer-apple-tv",
+  "slug": "neuromancer-apple-tv",
+  "title": "Neuromancer (Apple TV)",
+  "excerpt": "Série cyberpunk baseada em William Gibson, com Callum Turner como Case e Briana Middleton como Molly.",
+  "imageUrl": "/api/capas6/neuromancer-poster-inedito-apple-tv-estreia-janeiro",
+  "date": "2027-01-22T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Apple TV",
+  "category": "Séries",
+  "articleSlug": "neuromancer-poster-inedito-apple-tv-estreia-janeiro"
+},
+{
+  "id": "launch-wolf-cre3k",
+  "slug": "wolf-cre3k",
+  "title": "Wolf Cre3k",
+  "excerpt": "John Jarratt volta como Mick Taylor no terror australiano; estreia nos cinemas norte-americanos, sem data brasileira.",
+  "imageUrl": "/api/capas6/wolf-cre3k-teaser-john-jarratt-mick-taylor",
+  "date": "2027-03-19T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (EUA)",
+  "category": "Terror",
+  "articleSlug": "wolf-cre3k-teaser-john-jarratt-mick-taylor"
+},
+{
   "id": "launch-better-later-bbc",
   "slug": "better-later-bbc",
   "title": "Better Later (BBC)",

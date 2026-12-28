@@ -2,6 +2,17 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "mortal-kombat-2-prime-video-hoje-johnny-cage": "capas6",
+  "mortal-kombat-2-poster-oficial": "capas6",
+  "neuromancer-poster-inedito-apple-tv-estreia-janeiro": "capas6",
+  "neuromancer-poster-apple-tv": "capas6",
+  "wolf-cre3k-teaser-john-jarratt-mick-taylor": "capas6",
+  "ruridragon-teaser-kyoto-animation-outono-2027": "capas6",
+  "ruridragon-visual-teaser": "capas6",
+  "vrchat-recorde-steam-90-mil-jogadores": "capas6",
+  "absolute-batman-segunda-metade-demon-child-27": "capas6",
+  "google-gemini-proibido-quebrar-criptografia": "capas6",
+  "safe-room-goty-2026-jogos-terror-favoritos": "capas6",
   "monster-salman-khan-titulo-previa-27-maio-2027": "capas6",
   "better-later-trailer-bbc-6-janeiro-2027": "capas6",
   "better-later-ruth-jones-steve-speirs": "capas6",
