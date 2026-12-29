@@ -87,6 +87,434 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "Digger estreou hoje (29) para compra e aluguel digital nos EUA, menos de três meses depois de chegar aos cinemas e decepcionar nas bilheterias.",
+  "imageAlt": "Cartaz oficial de Digger com Tom Cruise de terno azul segurando uma pá",
+  "imageSlug": "digger-tom-cruise-digital-hoje-maior-fracasso-2026",
+  "isRumor": false,
+  "paragraphs": [
+    "A segunda chance de Digger começa hoje. Nesta terça-feira, 29 de dezembro, o novo filme de Tom Cruise chegou às plataformas digitais nos Estados Unidos para compra e aluguel — Apple TV, Prime Video e Fandango at Home, entre outras —, menos de três meses depois da estreia nos cinemas, em 2 de outubro. A Warner Bros. ainda não anunciou data para o streaming por assinatura, então, por enquanto, assistir em casa significa pagar pela cópia digital. Confira o trailer final oficial:",
+    "O lançamento caseiro chega com um rótulo pesado: na retrospectiva publicada na segunda (28), a Entertainment Weekly elegeu Digger o maior fracasso de bilheteria de 2026. Segundo o Box Office Mojo, o longa arrecadou cerca de US$ 51,3 milhões no mundo todo, sendo apenas US$ 18,3 milhões nos Estados Unidos. Para comparar, a Associated Press reportou custo de produção de pelo menos US$ 150 milhões, sem contar o marketing.",
+    "Cruise interpreta Digger Rockwell, um magnata do petróleo excêntrico cujas ações ameaçam disparar uma catástrofe ambiental — e que tenta convencer o mundo de que é a solução para a crise que ele mesmo ajudou a criar. A comédia sombria de Alejandro G. Iñárritu, vencedor do Oscar por Birdman e O Regresso, ainda traz Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, Emma D'Arcy, Sophie Wilde e Jesse Plemons no elenco.",
+    "Nem tudo foi desastre: a crítica ficou dividida (52% de aprovação no Rotten Tomatoes), o público reagiu melhor, com 77%, e o filme garantiu duas indicações ao Globo de Ouro de 2027 — Cruise como ator em comédia ou musical e Iñárritu como diretor. Quem prefere mídia física espera mais um pouco: as edições em 4K UHD, Blu-ray e DVD chegam em 13 de abril de 2027. E aí, Digger é injustiçado ou fracasso merecido? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:14:00-03:00",
+  "slug": "digger-tom-cruise-digital-hoje-maior-fracasso-2026",
+  "sources": [
+    {
+      "nome": "Parade — Digger chega ao digital em 29 de dezembro",
+      "url": "https://parade.com/movies/tom-cruises-biggest-box-office-flop-of-2026-is-finally-coming-to-digital"
+    },
+    {
+      "nome": "Media Play News — lançamentos de 29 de dezembro de 2026",
+      "url": "https://www.mediaplaynews.com/new-releases-for-dec-29-2026/"
+    },
+    {
+      "nome": "Warner Bros. no YouTube — trailer final oficial de Digger",
+      "url": "https://www.youtube.com/watch?v=job8V254NAE"
+    }
+  ],
+  "subtitle": "Filme de Alejandro G. Iñárritu fez só US$ 51,3 milhões no mundo todo, mas segue vivo na temporada de prêmios com duas indicações ao Globo de Ouro",
+  "tags": [
+    "Digger",
+    "Tom Cruise",
+    "Alejandro G. Iñárritu",
+    "Warner Bros.",
+    "bilheteria",
+    "streaming"
+  ],
+  "title": "Digger, com Tom Cruise, chegou hoje ao digital — depois de virar o maior fracasso de bilheteria de 2026",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=job8V254NAE"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "A produção da temporada final de Black Clover foi aprovada e ganhou visual de Asta no País do Sol; data de estreia e número de episódios ainda não foram anunciados.",
+  "imageAlt": "Visual oficial da Final Season de Black Clover com Asta de hakama entre folhas vermelhas",
+  "imageSlug": "black-clover-final-season-anunciada-asta",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "caption": "Visual oficial completo da Final Season de Black Clover. Imagem: © Yūki Tabata/Shueisha, TV Tokyo, Black Clover Project",
+      "imageSlug": "black-clover-final-season-teaser-visual"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "A história de Asta vai ter um fim animado. Logo após a exibição do 13º e último episódio da 2ª temporada, no sábado, 26 de dezembro, o site oficial de Black Clover anunciou que a produção da Final Season foi aprovada. A notícia veio acompanhada de um visual inédito: Asta de parte de cima de quimono branco e hakama escuro, espada fincada no chão, diante de uma cidade-castelo de Hinokuni enquanto folhas vermelhas de bordo caem ao redor. Veja o visual completo logo abaixo.",
+    "Segundo a descrição oficial, a imagem mostra o crescimento de Asta depois de tantas batalhas, e a história entra agora em sua fase final. O visual aponta para o arco do País do Sol, terra natal de Yami, onde o protagonista treina após uma derrota decisiva. O anúncio também revelou o design de Lucius Zogratis, figura-chave da trama, com voz de Toshiyuki Morikawa, e um vídeo de agradecimento com mensagens de nove dubladores, ao som de Yellow Brick Road, tema de encerramento da 2ª temporada.",
+    "O que ainda não se sabe: data de estreia, número de episódios, equipe e streaming da temporada final não foram anunciados. A 2ª temporada, exibida de outubro a dezembro de 2026 pelo Studio Pierrot, marcou o retorno do anime após cinco anos — a série original, de 2017 a 2021, teve 170 episódios. O mangá de Yūki Tabata já foi concluído, com 38 volumes, então a Final Season tem o caminho livre para adaptar o desfecho completo.",
+    "Para quem acompanha desde 2017, é a promessa de ver Asta disputar de verdade o título de Rei Mago. Você acha que a temporada final deve adaptar tudo o que resta do mangá de uma vez? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:13:00-03:00",
+  "slug": "black-clover-final-season-anunciada-asta",
+  "sources": [
+    {
+      "nome": "Hypebeast — Black Clover Final Season em produção",
+      "url": "https://hypebeast.com/2026/12/black-clover-final-season-anime-in-production-studio-pierrot-info"
+    },
+    {
+      "nome": "Anime Updates — Final Season anunciada após o fim da 2ª temporada",
+      "url": "https://animeupdates.com/news/black-clover-final-season-announced"
+    },
+    {
+      "nome": "Screen Rant — Black Clover confirma temporada final",
+      "url": "https://screenrant.com/black-clover-final-season-confirmed/"
+    }
+  ],
+  "subtitle": "Anúncio saiu logo após o episódio final da 2ª temporada, com visual inédito de Asta de hakama entre folhas de bordo em Hinokuni",
+  "tags": [
+    "Black Clover",
+    "Asta",
+    "Studio Pierrot",
+    "anime",
+    "Final Season",
+    "Yūki Tabata"
+  ],
+  "title": "Black Clover confirma a Final Season: Asta volta para a fase final da história, ainda sem data"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A minissérie The Corrections, com Meryl Streep e Kevin Kline como o casal Lambert, ganhou Betty Gilpin como Caroline e distribuição confirmada da Netflix.",
+  "imageAlt": "Capa da edição de 25 anos de The Corrections, de Jonathan Franzen",
+  "imageSlug": "the-corrections-netflix-betty-gilpin-elenco-meryl-streep",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa da edição de 25 anos do romance The Corrections. Imagem: Picador/divulgação",
+      "imageSlug": "the-corrections-capa-romance-franzen"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "A família Lambert está completa. Na segunda-feira, 28 de dezembro, o Deadline confirmou que a Netflix garantiu a distribuição de The Corrections, minissérie baseada no romance de Jonathan Franzen vencedor do National Book Award, e que Betty Gilpin é a mais nova integrante do elenco, como Caroline Lambert, esposa de Gary. Ela se junta a um time liderado por Meryl Streep como Enid Lambert e Kevin Kline como Alfred, o patriarca da família.",
+    "Os três filhos adultos também já têm rosto: Alden Ehrenreich é Chip, professor caído em desgraça e endividado com a irmã; Ebon Moss-Bachrach vive Gary, o mais velho, dividido entre a mãe e a própria família; e Sarah Pidgeon interpreta Denise, chef celebridade de vida pessoal complicada. Carrie Coon participa como convidada recorrente no papel de Robin Passafaro. Abaixo, a capa da edição comemorativa do romance que originou a série.",
+    "A história acompanha Enid em sua missão de reunir os filhos adultos para um último Natal em família, enquanto Alfred enfrenta os efeitos do envelhecimento. O próprio Franzen escreveu a adaptação, e Cord Jefferson, roteirista vencedor do Oscar por American Fiction, dirige todos os episódios. A produção é da Paramount Television Studios, com CBS Studios e wiip.",
+    "Não é a primeira tentativa de adaptar o livro: em 2011, a HBO encomendou um piloto com Ewan McGregor, Maggie Gyllenhaal e Greta Gerwig, que nunca virou série. Desta vez, a Netflix ainda não anunciou data de estreia nem número de episódios. Com esse elenco, você aposta que agora vai? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:12:00-03:00",
+  "slug": "the-corrections-netflix-betty-gilpin-elenco-meryl-streep",
+  "sources": [
+    {
+      "nome": "Deadline via CDS News — elenco de The Corrections na Netflix",
+      "url": "https://cdsnews.com/article/meryl-streep-leads-netflix-s-the-corrections-adaptation-661938/"
+    },
+    {
+      "nome": "MoviesDock — elenco, personagens e a falta de data",
+      "url": "https://www.moviesdock.com/2026/12/netflixs-corrections-cast-characters.html"
+    }
+  ],
+  "subtitle": "Deadline confirmou na segunda (28) a distribuição pela Netflix da minissérie baseada no romance de Jonathan Franzen, ainda sem data de estreia",
+  "tags": [
+    "The Corrections",
+    "Netflix",
+    "Meryl Streep",
+    "Kevin Kline",
+    "Betty Gilpin",
+    "Jonathan Franzen",
+    "Cord Jefferson"
+  ],
+  "title": "The Corrections fecha o elenco na Netflix: Betty Gilpin entra para a série com Meryl Streep e Kevin Kline"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "A Marvel planeja um grande evento dos X-Men para o fim de 2027, edições especiais de X-Men nº 350 e Uncanny X-Men nº 750, e uma pausa no Hellfire Gala.",
+  "imageAlt": "Capa de Uncanny X-Men nº 20, arte de David Marquez, com Wolverine em ação",
+  "imageSlug": "x-men-2027-crossover-sem-hellfire-gala-350-750",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa completa de Uncanny X-Men nº 20. Arte: David Marquez/Marvel Comics",
+      "imageSlug": "x-men-uncanny-20-capa-marquez"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Os mutantes vão fechar 2027 em festa — mas não a de sempre. Na última edição de 2026 da coluna X-Men Monday, do AIPT, publicada na segunda-feira, 28 de dezembro, o editor executivo Tom Brevoort revelou que a Marvel está planejando um grande evento dos X-Men para o fim de 2027. Por enquanto, o crossover fica restrito à linha mutante, embora isso possa mudar conforme a história toma forma.",
+    "Antes do evento, duas marcas históricas: X-Men nº 350 e Uncanny X-Men nº 750 serão edições especiais, com desenvolvimentos de consequências duradouras para as duas séries. Brevoort também provocou duas novas séries mensais — uma muito esperada e outra impossível de prever —, além de uma releitura dos X-Men por uma dupla popular de criadores, um projeto visualmente ambicioso a partir de uma história clássica e uma série de dupla improvável sob um título conhecido dos fãs. Abaixo, uma capa recente de Uncanny X-Men.",
+    "O brasileiro Rogê Antônio aparece nos planos: uma continuação da minissérie Cyclops, de Alex Paknadel e Rogê, está prevista para por volta de abril, com revelação marcada para 11 de janeiro na X-Men Monday. E quem esperava outra edição do Hellfire Gala pode tirar o figurino da agenda: a tradição anual criada na era Krakoa vai tirar 2027 de folga, porque o escritório dos X-Men tem outra coisa planejada para aquela janela do calendário.",
+    "Na mesma coluna, o editor Jordan D. White confirmou planos ligados a Krakoa dentro de Midnight X-Men, série de terror de Jonathan Hickman fora da continuidade principal. Qual das provocações de Brevoort você mais quer ver sair do papel? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:11:00-03:00",
+  "slug": "x-men-2027-crossover-sem-hellfire-gala-350-750",
+  "sources": [
+    {
+      "nome": "AIPT — Marvel provoca crossover e duas novas séries dos X-Men para 2027",
+      "url": "https://aiptcomics.com/2026/12/28/marvel-major-x-men-crossover-event/"
+    },
+    {
+      "nome": "AIPT — X-Men Monday nº 362, resultados da pesquisa de 2026",
+      "url": "https://aiptcomics.com/2026/12/28/x-men-monday-362-2026-reader-survey-results/"
+    },
+    {
+      "nome": "Bleeding Cool — Krakoa, crossover e novas séries dos X-Men em 2027",
+      "url": "https://bleedingcool.com/comics/midnight-krakoa-x-men-crossover-new-x-books-from-marvel-in-2027/"
+    }
+  ],
+  "subtitle": "Editor Tom Brevoort detalhou os planos dos mutantes na última X-Men Monday de 2026, incluindo duas séries mensais misteriosas",
+  "tags": [
+    "X-Men",
+    "Marvel Comics",
+    "Tom Brevoort",
+    "Uncanny X-Men",
+    "Hellfire Gala",
+    "Rogê Antônio"
+  ],
+  "title": "X-Men em 2027: Marvel prepara crossover no fim do ano, edições 350 e 750 — e nada de Hellfire Gala"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "O novo vídeo de Fate/EXTRA Record explora as Arenas do RPG, da primeira rodada a áreas inéditas, a um mês do lançamento mundial em 28 de janeiro de 2027.",
+  "imageAlt": "Mestres e Servos se enfrentando em ruínas esverdeadas em Fate/EXTRA Record",
+  "imageSlug": "fate-extra-record-video-arenas-28-janeiro-2027",
+  "isRumor": false,
+  "paragraphs": [
+    "Falta um mês para a Guerra do Santo Graal da Lua recomeçar. Na segunda-feira, 28 de dezembro, a TYPE-MOON Games divulgou um novo vídeo de Fate/EXTRA Record dedicado às Arenas, as masmorras onde Mestres e Servos se preparam para os duelos. Com quase quatro minutos, o material passa pela primeira rodada — já jogável na demo gratuita — e avança para áreas que só aparecem no jogo completo. Assista ao vídeo oficial:",
+    "Na abertura, um Mestre e seu Servo exploram a masmorra e encontram um baú de tesouro, antes de um encontro com um personagem rival. Depois, Archer sugere lidar com um inimigo próximo a partir de uma ponte e chama atenção para uma árvore incomum protegida por magia, propondo interromper o fluxo de energia mágica para remover o obstáculo. A parte final muda de andar: calor intenso e inimigos chamados Destroyers entram em cena.",
+    "Explorar a Arena faz parte do ciclo de sete dias da competição: os Mestres precisam coletar duas chaves dentro do prazo para chegar ao Coliseu, enquanto inimigos e armadilhas fortalecem o Servo antes do duelo — e facções rivais podem desafiar o jogador no caminho. O vídeo também mostra penteados e roupas alternativas do protagonista, que exigem o DLC pago de figurinos.",
+    "Fate/EXTRA Record, remake do clássico de PSP com supervisão de Kinoko Nasu, lança mundialmente em 28 de janeiro de 2027 para PS4, PS5, Nintendo Switch, Switch 2 e PC via Steam. A demo gratuita já está disponível, com transferência de save para o jogo completo. Você vai de Saber, Archer ou Caster? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:10:00-03:00",
+  "slug": "fate-extra-record-video-arenas-28-janeiro-2027",
+  "sources": [
+    {
+      "nome": "Gamizm — Fate/EXTRA Record mostra as Arenas refeitas",
+      "url": "https://gamizm.com/en/fateextra-record-shows-its-reimagined-arenas"
+    },
+    {
+      "nome": "TYPE-MOON GAMES no YouTube — vídeo oficial das Arenas",
+      "url": "https://www.youtube.com/watch?v=OHRt2vSwaGs"
+    }
+  ],
+  "subtitle": "TYPE-MOON detalhou as masmorras da Guerra do Santo Graal da Lua, incluindo áreas além da demo gratuita já disponível",
+  "tags": [
+    "Fate/EXTRA Record",
+    "TYPE-MOON",
+    "Aniplex",
+    "RPG",
+    "Steam",
+    "PlayStation",
+    "Nintendo Switch"
+  ],
+  "title": "Fate/EXTRA Record mostra as Arenas em vídeo novo de quase 4 minutos — lançamento é em 28 de janeiro",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=OHRt2vSwaGs"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "A demo pública de JIAOHUN já está disponível no Steam, com um trecho do capítulo Rising Tide ambientado no Hotel Emerald em 31 de dezembro de 1999.",
+  "imageAlt": "Thumbnail do trailer oficial de JIAOHUN com o Hotel Emerald à noite",
+  "imageSlug": "jiaohun-demo-steam-terror-psicologico-chines",
+  "isRumor": false,
+  "paragraphs": [
+    "Que tal passar a virada do milênio preso num hotel assombrado? O estúdio chinês 12AM BLACKOUT liberou a demo pública de JIAOHUN no Steam, disponível no mundo todo. O terror psicológico em primeira pessoa se passa em 31 de dezembro de 1999, na outrora vibrante Fairy Town, agora reduzida a ruínas. Veja o trailer oficial da demo:",
+    "O título faz referência a uma prática tradicional do folclore chinês de chamar de volta a alma de quem sofreu um susto ou trauma. Na prática, o jogador explora ambientes bonitos e perturbadores, resolve quebra-cabeças e foge de demônios inspirados nesse folclore para descobrir a verdade por trás da queda da cidade.",
+    "Cada um dos quatro capítulos principais gira em torno de um personagem diferente, e a demo traz um trecho do segundo capítulo, Rising Tide. Nela, Bai Xingrong acorda de um pesadelo preso no Hotel Emerald, com as memórias congeladas em 1992, pouco antes do fechamento da mina de carvão Seven Star — enquanto demônios caçam o protagonista e ex-colegas mortos se materializam diante dele.",
+    "JIAOHUN é o jogo de estreia da 12AM BLACKOUT, de Xangai, equipe que cresceu assistindo a filmes cult de terror que nunca foram lançados oficialmente em algumas regiões — a ideia, dizem eles, é a sensação de encontrar uma fita VHS que você nunca deveria ter visto. O lançamento completo está previsto para 2027, no Steam e no PlayStation 5. Vai encarar a demo antes do Ano Novo? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:09:00-03:00",
+  "slug": "jiaohun-demo-steam-terror-psicologico-chines",
+  "sources": [
+    {
+      "nome": "Capsule Computers — demo de JIAOHUN lançada no Steam",
+      "url": "https://www.capsulecomputers.com.au/2026/12/new-demo-for-first-person-chinese-psychological-horror-game-jiaohun-launches-worldwide-on-steam/"
+    },
+    {
+      "nome": "JIAOHUN no YouTube — trailer oficial da demo",
+      "url": "https://www.youtube.com/watch?v=S1OzOCk-2m8"
+    }
+  ],
+  "subtitle": "Jogo de estreia do estúdio 12AM BLACKOUT mistura folclore chinês e cidade fantasma, com lançamento previsto para 2027 no PC e PS5",
+  "tags": [
+    "JIAOHUN",
+    "terror psicológico",
+    "Steam",
+    "demo",
+    "12AM BLACKOUT",
+    "PlayStation 5"
+  ],
+  "title": "JIAOHUN libera demo no Steam: terror psicológico chinês te prende num hotel na última noite de 1999",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=S1OzOCk-2m8"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A Anthropic confirmou o teste de prevenção de fraude no Claude Desktop, desligou a verificação, removeu o código na atualização e está deletando os dados coletados.",
+  "imageAlt": "Arte sobre a remoção do teste oculto Umber Finch do Claude Desktop",
+  "imageSlug": "anthropic-remove-teste-oculto-claude-desktop-umber-finch",
+  "isRumor": false,
+  "paragraphs": [
+    "A Anthropic veio a público explicar o arquivo misterioso que desenvolvedores encontraram dentro do Claude Desktop. Em artigo oficial da central de ajuda, atualizado nesta terça-feira, 29 de dezembro, a empresa confirmou que rodou um teste de prevenção de fraude entre 15 e 27 de dezembro, alcançando menos de 10% das contas Free, Pro, Max e Ultra do aplicativo. O teste já foi desligado para todo mundo, e os dados coletados estão sendo apagados.",
+    "Segundo a empresa, o objetivo era identificar contas falsas criadas em massa para revenda a pessoas banidas ou de regiões não atendidas. A Anthropic afirma que a verificação não leu conversas, documentos nem nada do que foi digitado, e que nunca rodou em contas Team, Enterprise, de API ou no Claude Code do terminal. Ao mesmo tempo, admitiu o problema: o código incluído no aplicativo era mais amplo do que o teste exigia e poderia ter permitido acesso a dados que, segundo ela, não foram coletados.",
+    "O módulo, conhecido pelo nome de arquivo Umber Finch, foi descoberto por desenvolvedores independentes que desmontaram o aplicativo no fim de semana do Natal, gerando forte reação da comunidade. A empresa diz que a simples presença do arquivo não significa que a verificação rodou na sua máquina: ele era criado quando o aplicativo pedia permissão aos servidores, antes de qualquer coleta.",
+    "Para remover o código inativo, basta atualizar o Claude Desktop — a versão 20.3155.2 no canal estável já vem sem o teste, e os aplicativos de iOS e Android, que tinham código parecido também desligado, recebem a remoção nas próximas atualizações. A Anthropic promete ser mais transparente em testes futuros. Você acha a explicação suficiente? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:08:00-03:00",
+  "slug": "anthropic-remove-teste-oculto-claude-desktop-umber-finch",
+  "sources": [
+    {
+      "nome": "Anthropic/Claude Help Center — removendo um teste de prevenção de fraude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "nome": "FreshSynapse — Anthropic remove a verificação Umber Finch",
+      "url": "https://freshsynapse.com/articles/anthropic-claude-desktop-umber-finch-removal-2026-12-29/"
+    }
+  ],
+  "subtitle": "Verificação de dispositivo rodou de 15 a 27 de dezembro em menos de 10% das contas pessoais; empresa admite que o código era mais amplo que o necessário",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Claude Desktop",
+    "privacidade",
+    "inteligência artificial",
+    "Umber Finch"
+  ],
+  "title": "Anthropic desliga teste oculto no Claude Desktop e apaga os dados coletados de usuários"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O especial de Natal 2026 do Retronauts, episódio 816, revisita Koopa Klaus, episódio de The Super Mario Bros. Super Show em que o rei Koopa enfrenta o Papai Noel.",
+  "imageAlt": "Arte do episódio 816 do Retronauts com Mario, Luigi, Peach e Toad no Polo Norte",
+  "imageSlug": "retronauts-816-especial-natal-koopa-klaus-mario",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Arte completa do episódio 816 do Retronauts. Arte: Nick Daniel/Retronauts",
+      "imageSlug": "retronauts-816-arte-episodio-nick-daniel"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Tradição é tradição: o Retronauts, um dos podcasts de games clássicos mais longevos do mundo, soltou seu especial anual de Natal. O episódio 816, publicado na segunda-feira, 28 de dezembro, coloca Bob Mackey, Henry Gilbert e Drew Mackie na misteriosa cabana remota de fim de ano para dissecar Koopa Klaus, episódio de The Super Mario Bros. Super Show em que o rei Koopa bate de frente com o Papai Noel e Mario e companhia precisam resgatar o Natal.",
+    "São 2 horas e 20 minutos de análise profunda — e bem-humorada — de um desenho que, como os próprios apresentadores admitem, já tinha sido tema de Natais passados do programa. A descrição oficial promete uma avaliação prolongada e especializada do episódio em que os heróis sacrificam até pranchas de snowboard pela causa natalina. Abaixo, a arte completa do episódio, de Nick Daniel.",
+    "O Retronauts é financiado pelos ouvintes via Patreon, com episódios antecipados e exclusivos para apoiadores — o especial chegou uma semana antes para quem apoia. Para o público geral, o episódio está disponível em MP3 no site oficial e nos principais agregadores de podcast.",
+    "Se você cresceu assistindo ao desenho do Mario na TV, esse é o programa perfeito para fechar 2026 com nostalgia e risada. Qual especial de Natal de desenho de game você colocaria na cabana do Retronauts? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T08:07:00-03:00",
+  "slug": "retronauts-816-especial-natal-koopa-klaus-mario",
+  "sources": [
+    {
+      "nome": "Retronauts — episódio 816, especial de Natal 2026",
+      "url": "https://retronauts.com/article/2603/retronauts-episode-816-holiday-special-2026-the-super-mario-bros-super-shows-koopa-klaus"
+    },
+    {
+      "nome": "Audioboom — Retronauts, especial de Natal 2026",
+      "url": "https://audioboom.com/posts/8993046-holiday-special-2026-the-super-mario-bros-super-show-s-koopa-klaus"
+    }
+  ],
+  "subtitle": "Episódio 816 reúne Bob Mackey, Henry Gilbert e Drew Mackie na tradicional cabana de fim de ano do podcast de games clássicos",
+  "tags": [
+    "Retronauts",
+    "podcast",
+    "Mario",
+    "Koopa Klaus",
+    "games clássicos",
+    "especial de Natal"
+  ],
+  "title": "Retronauts fecha o ano com 2h20 sobre Koopa Klaus, o episódio de Natal do desenho do Mario"
+},
+{
+  "categorySlug": "curiosidades",
+  "excerpt": "Com spoilers de clássicos: as reviravoltas que mudaram o cinema, de Psicose e Planeta dos Macacos a O Sexto Sentido e Clube da Luta.",
+  "imageAlt": "Colagem com cartazes de Psicose, O Império Contra-Ataca, O Sexto Sentido e Clube da Luta",
+  "imageSlug": "maiores-plot-twists-cinema-spoilers",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cartaz de Psicose (1960). Imagem: cartaz de divulgação/Paramount Pictures",
+      "imageSlug": "twist-psicose-cartaz"
+    },
+    {
+      "afterParagraph": 2,
+      "caption": "Cartaz de Planeta dos Macacos (1968). Imagem: cartaz de divulgação/20th Century Fox",
+      "imageSlug": "twist-planeta-dos-macacos-cartaz"
+    },
+    {
+      "afterParagraph": 3,
+      "caption": "Cartaz de Star Wars: Episódio V — O Império Contra-Ataca (1980). Imagem: cartaz de divulgação/Lucasfilm",
+      "imageSlug": "twist-imperio-contra-ataca-cartaz"
+    },
+    {
+      "afterParagraph": 4,
+      "caption": "Cartaz de Os Suspeitos (1995). Imagem: cartaz de divulgação/Gramercy Pictures",
+      "imageSlug": "twist-suspeitos-cartaz"
+    },
+    {
+      "afterParagraph": 5,
+      "caption": "Cartaz de Seven: Os Sete Crimes Capitais (1995). Imagem: cartaz de divulgação/New Line Cinema",
+      "imageSlug": "twist-seven-cartaz"
+    },
+    {
+      "afterParagraph": 6,
+      "caption": "Cartaz de O Sexto Sentido (1999). Imagem: cartaz de divulgação/Buena Vista Pictures",
+      "imageSlug": "twist-sexto-sentido-cartaz"
+    },
+    {
+      "afterParagraph": 7,
+      "caption": "Cartaz de Clube da Luta (1999). Imagem: cartaz de divulgação/20th Century Fox",
+      "imageSlug": "twist-clube-da-luta-cartaz"
+    },
+    {
+      "afterParagraph": 8,
+      "caption": "Cartaz de Os Outros (2001). Imagem: cartaz de divulgação/Dimension Films",
+      "imageSlug": "twist-os-outros-cartaz"
+    },
+    {
+      "afterParagraph": 9,
+      "caption": "Cartaz de Oldboy (2003). Imagem: cartaz de divulgação/Show East",
+      "imageSlug": "twist-oldboy-cartaz"
+    },
+    {
+      "afterParagraph": 10,
+      "caption": "Cartaz de Ilha do Medo (2010). Imagem: cartaz de divulgação/Paramount Pictures",
+      "imageSlug": "twist-ilha-do-medo-cartaz"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "AVISO DE SPOILERS: esta lista entrega as reviravoltas de dez clássicos do cinema. São filmes antigos e amplamente discutidos, mas, se você ainda não viu algum deles e quer a surpresa intacta, pare aqui, assista e volte depois. Dito isso, vamos às viradas que fizeram plateias inteiras soltarem um sonoro o quê?! na sala escura — e que redefiniram o que um final pode fazer com tudo o que veio antes.",
+    "1. Psicose (1960) — Alfred Hitchcock matou a protagonista no chuveiro antes da metade do filme. Marion Crane parecia ser o centro da história, e a cena do chuveiro virou o momento mais famoso do suspense; depois dela, o filme muda de eixo para Norman Bates, e a revelação final de que a mãe dele está morta há anos, preservada e incorporada pelo filho, fecha o clássico que inventou regras novas para o gênero.",
+    "2. Planeta dos Macacos (1968) — O astronauta Taylor passa o filme tentando fugir de um planeta dominado por macacos e, no fim, encontra a Estátua da Liberdade enterrada na areia: ele nunca saiu da Terra. A imagem virou um dos finais mais citados da ficção científica e transformou uma aventura em comentário sobre o futuro da humanidade.",
+    "3. Star Wars: Episódio V — O Império Contra-Ataca (1980) — No meio do duelo, Darth Vader solta a frase que mudou a cultura pop: ele é o pai de Luke Skywalker. A revelação, guardada a sete chaves na época, redefiniu a saga inteira, transformou o vilão em personagem trágico e virou a reviravolta mais parodiada da história do cinema.",
+    "4. Os Suspeitos (1995) — O coxo e falante Verbal Kint conta à polícia como sobreviveu a um massacre ordenado pelo misterioso Keyser Söze. No fim, o investigador percebe que a história inteira foi montada a partir de detalhes do mural do escritório — e Verbal, andando sem mancar, é o próprio Söze. O maior truque do diabo foi convencer o mundo de que ele não existe.",
+    "5. Seven: Os Sete Crimes Capitais (1995) — Depois de caçar um assassino que mata pelos sete pecados capitais, os detetives Somerset e Mills recebem uma caixa entregue no meio do nada. Dentro está a cabeça da esposa de Mills, e o assassino, de joelhos, espera o detetive virar a Ira e completar a obra. Um final tão sombrio que o estúdio tentou mudá-lo — e perdeu.",
+    "6. O Sexto Sentido (1999) — O psicólogo Malcolm Crowe ajuda o garoto Cole, que vê pessoas mortas, enquanto a esposa parece ignorá-lo o tempo todo. A virada: Malcolm morreu na primeira cena, baleado por um antigo paciente, e o silêncio da esposa é luto. Cada cena anterior ganha um segundo sentido, e o filme virou o exemplo definitivo de final que pede uma segunda sessão imediata.",
+    "7. Clube da Luta (1999) — O Narrador insone encontra em Tyler Durden tudo o que queria ser: confiante, livre e perigoso. A revelação é que Tyler é uma personalidade criada pela mente do próprio Narrador, que comandou o clube e o Projeto Mayhem sem saber. O filme inteiro se relê como um homem lutando — literalmente — consigo mesmo.",
+    "8. Os Outros (2001) — Grace protege os filhos fotossensíveis numa mansão onde portas precisam ficar fechadas e cortinas, cerradas. As aparições que assombram a casa são, na verdade, os moradores vivos: Grace e as crianças estão mortos desde o início, e os intrusos são eles. Um terror gótico que usa a virada para falar de luto e negação.",
+    "9. Oldboy (2003) — Oh Dae-su passa 15 anos preso num quarto sem saber por quê e sai em busca de vingança. A resposta do vilão é uma das revelações mais cruéis do cinema coreano: a jovem com quem ele se envolveu é a própria filha, e tudo foi arquitetado como punição por um boato do passado. Um soco no estômago que consagrou Park Chan-wook no mundo todo.",
+    "10. Ilha do Medo (2010) — O detetive Teddy Daniels investiga um desaparecimento num hospital psiquiátrico isolado, convencido de uma conspiração. A verdade: ele é Andrew Laeddis, paciente do lugar, que matou a esposa após ela afogar os filhos, e toda a investigação é uma encenação terapêutica para fazê-lo encarar o trauma. A última fala dele deixa a dúvida mais famosa dos anos 2010 no ar.",
+    "E aí, qual dessas reviravoltas pegou você de surpresa na primeira vez — e qual filme merecia entrar na lista? Conta nos comentários, mas avisa do spoiler para não estragar a surpresa de ninguém."
+  ],
+  "publishedAt": "2026-12-29T07:50:00-03:00",
+  "slug": "maiores-plot-twists-cinema-spoilers",
+  "sources": [
+    {
+      "nome": "Cineplayers — os 7 maiores plot twists do cinema",
+      "url": "https://www.cineplayers.com/artigos/7/7-os-maiores-plot-twists-do-cinema"
+    },
+    {
+      "nome": "Odisseia Pop — reviravoltas marcantes do cinema que mudaram as regras",
+      "url": "https://odisseiapop.com.br/reviravoltas-marcantes-do-cinema-que-mudaram-tudo/"
+    },
+    {
+      "nome": "Fluency — plot twist: significado, tipos e exemplos",
+      "url": "https://fluency.io/br/blog/plot-twist/"
+    }
+  ],
+  "subtitle": "Aviso de spoilers: só clássicos consagrados, do pai de Luke ao homem que sempre esteve morto — leia por sua conta e risco",
+  "tags": [
+    "plot twist",
+    "cinema",
+    "spoilers",
+    "O Sexto Sentido",
+    "Clube da Luta",
+    "Star Wars",
+    "Psicose"
+  ],
+  "title": "Com spoilers: os 10 maiores plot twists da história do cinema"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "A Marvel Studios soltou nesta segunda (28) um teaser de Vingadores: Doutor Destino que sobrepõe a arte dos quadrinhos aos personagens do filme.",
   "imageAlt": "Arte variante de Leonel Castellani com heróis da Marvel diante do Doutor Destino",
   "imageSlug": "vingadores-doutor-destino-teaser-visual-quadrinhos",
