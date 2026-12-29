@@ -11,17 +11,15 @@ import { getArticles, getEpisodes, getLaunches } from "@/lib/wordpress";
 import { getPopularArticles } from "@/lib/views";
 import { formatLaunchDate, splitLaunches } from "@/lib/launches";
 
-// Hero mantido até 30/12/2026 para a análise de Pigeons Must Die!
-// ficar logo abaixo do destaque da home, a pedido de Lufe (2026-12-28).
-// A entrevista com Gabriella Vergani saiu da posição fixa logo abaixo
-// do hero a pedido de Lufe em 2026-12-20 e volta à ordem normal.
+// Destaques mudam a cada atualização de notícias (Lufe, 2026-12-29):
+// hero e grade 2x2 seguem as matérias mais recentes da rodada, na ordem
+// de relevância gravada no publishedAt. Sem hero fixo. Só o card de
+// Pigeons Must Die! segue fixado abaixo do destaque até 30/12/2026.
 // O revalidate abaixo garante a regeneração periódica da página.
 export const revalidate = 300;
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-const PINNED_HERO_SLUG = "mortal-kombat-2-prime-video-hoje-johnny-cage";
-const PINNED_HERO_UNTIL = new Date("2026-12-30T23:59:59-03:00").getTime();
 // Card fixado a pedido de Lufe (2026-12-28): análise de Pigeons Must Die!
 // logo abaixo do destaque da home, até o fim de 30/12/2026 (Brasília).
 const PINNED_CARD_SLUG = "pigeons-must-die-analise-nota-7";
@@ -45,28 +43,16 @@ export default async function HomePage() {
     ...withViews.filter(({ article }) => !isEvergreen(article)),
     ...withViews.filter(({ article }) => isEvergreen(article)),
   ].slice(0, 5);
-  const pinnedHero =
-    Date.now() < PINNED_HERO_UNTIL
-      ? byRecency.find((a) => a.slug === PINNED_HERO_SLUG && !isEvergreen(a))
-      : undefined;
-  const hero = pinnedHero ?? byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
+  const hero = byRecency.find((a) => !isEvergreen(a)) ?? byRecency[0];
   const pinnedCard =
     Date.now() <= PINNED_CARD_UNTIL
       ? byRecency.find((a) => a.slug === PINNED_CARD_SLUG && a.slug !== hero?.slug)
       : undefined;
   const rest = byRecency.filter((a) => a.slug !== hero?.slug && a.slug !== pinnedCard?.slug);
-  // Com o destaque fixado (matéria de outro dia), "Últimas notícias" segue
-  // priorizando as notícias do dia mais recente, não o dia do hero.
-  const heroDay = pinnedHero
-    ? (rest.find((a) => !isEvergreen(a))?.publishedAt.slice(0, 10) ?? hero?.publishedAt.slice(0, 10))
-    : hero?.publishedAt.slice(0, 10);
+  const heroDay = hero?.publishedAt.slice(0, 10);
   const hotToday = rest
     .filter((a) => !isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay)
-    .sort(
-      (a, b) =>
-        (viewsBySlug.get(b.slug) ?? 0) - (viewsBySlug.get(a.slug) ?? 0) ||
-        b.publishedAt.localeCompare(a.publishedAt),
-    );
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const evergreenToday = rest.filter(
     (a) => isEvergreen(a) && a.publishedAt.slice(0, 10) === heroDay,
   );

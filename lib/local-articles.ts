@@ -104,7 +104,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "E no Brasil? Por aqui o caminho é outro: Um Novo Dia está na HBO Max desde 27 de novembro, mas na versão original dos cinemas. Até o momento, não há data anunciada para a versão estendida no streaming brasileiro, e a lista de estreias de janeiro da plataforma não traz a troca de corte. Quem viu o relançamento nos cinemas brasileiros no começo de dezembro já conferiu o material extra na tela grande.",
     "A recepção inicial ao corte estendido lá fora foi mista, com parte dos fãs preferindo o ritmo da versão de cinema — o que não apaga o tamanho do fenômeno: o filme fechou a carreira nos cinemas como um dos maiores sucessos de 2026. E você, prefere versão estendida ou o corte original? Conta nos comentários, sem spoiler das cenas novas."
   ],
-  "publishedAt": "2026-12-29T15:14:00-03:00",
+  "publishedAt": "2026-12-29T15:13:00-03:00",
   "slug": "homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil",
   "sources": [
     {
@@ -151,7 +151,7 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
     "O impacto foi além da audiência: a estreia rendeu o maior dia de novas assinaturas da história da HBO Max e ainda puxou os filmes da franquia, cuja audiência na plataforma saltou mais de 110% na semana. Dominic McLaughlin vive Harry, com Arabella Stanton como Hermione e Alastair Stout como Ron.",
     "Com episódios semanais aos domingos, a temporada segue até fevereiro — e a pergunta agora é se o ritmo se sustenta depois do efeito estreia. Você já viu os dois primeiros episódios? Conta nos comentários o que achou, sem spoiler para quem ainda vai começar."
   ],
-  "publishedAt": "2026-12-29T15:13:00-03:00",
+  "publishedAt": "2026-12-29T15:14:00-03:00",
   "slug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
   "sources": [
     {
