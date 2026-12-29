@@ -8,6 +8,30 @@ import type { Episode, Launch } from "./types";
  */
 
 export const DEMO_LAUNCHES: Launch[] = [
+{
+  "id": "launch-symbie-1",
+  "slug": "amazing-spider-man-symbie-1",
+  "title": "Amazing Spider-Man: Symbie nº 1",
+  "excerpt": "Joe Kelly e Zé Carlos contam a origem do simbionte mirim, com capa de Pepe Larraz.",
+  "imageUrl": "/api/capas6/amazing-spider-man-symbie-1-origem-simbionte-mirim",
+  "date": "2026-12-30T12:00:00-03:00",
+  "type": "Quadrinhos",
+  "platform": "Comic shops (EUA)",
+  "category": "Quadrinhos",
+  "articleSlug": "amazing-spider-man-symbie-1-origem-simbionte-mirim"
+},
+{
+  "id": "launch-truebadour-festival",
+  "slug": "truebadour",
+  "title": "Trüebadour (estreia em festival)",
+  "excerpt": "Terror de IA de Jennifer Zhang, com Ryan Bergara, abre o Dances With Films NYC; sem data geral anunciada.",
+  "imageUrl": "/api/capas6/truebadour-trailer-terror-ia-jamie-lee-curtis",
+  "date": "2027-01-07T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Festival Dances With Films NYC (Nova York)",
+  "category": "Terror",
+  "articleSlug": "truebadour-trailer-terror-ia-jamie-lee-curtis"
+},
   {
     id: "launch-avengers-incursions-1",
     slug: "avengers-incursions-1",
