@@ -13821,7 +13821,12 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   const fallbackImage = LOCAL_ARTICLE_IMAGES[seed.categorySlug];
   // ?v= fura o cache de quem viu a capa quebrada no PC em 2026-12-24;
   // a rota da capa ignora a query e serve o JPEG direto.
-  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=20261226c`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  // Capas da rodada da tarde de 2026-12-29 foram recentralizadas nos
+  // mesmos bytes/URL: versão nova força navegador/CDN a buscar a arte nova
+  // (cache de capa é de 1 ano, immutable).
+  const COVER_CACHE_BUST = new Set(["homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil", "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias", "gta-6-ator-processa-rockstar-boobie-ike-imagem", "demon-slayer-filme-ia-fa-sony-derruba-copyright", "playstation-politica-privacidade-dados-treinar-ia", "amazing-spider-man-symbie-1-origem-simbionte-mirim", "truebadour-trailer-terror-ia-jamie-lee-curtis", "godmode-duna-de-janeiro-episodio-749"]);
+  const coverVersion = (slug: string) => (COVER_CACHE_BUST.has(slug) ? "20261229centro" : "20261226c");
+  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=${coverVersion(seed.imageSlug)}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
   const coverKey = image?.imageUrl.replace(/^\/api\/capas[0-9]*\//, "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
@@ -13837,7 +13842,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .map((img) => {
             const meta = COVER_CREDITS[img.imageSlug];
             const caption = img.caption || meta?.credit || "";
-            return `<figure class="article-inline-image"><img src="/api/${COVER_ROUTES[img.imageSlug] ?? "capas"}/${img.imageSlug}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
+            return `<figure class="article-inline-image"><img src="/api/${COVER_ROUTES[img.imageSlug] ?? "capas"}/${img.imageSlug}?v=${coverVersion(img.imageSlug)}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
           })
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');
