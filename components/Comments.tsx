@@ -196,7 +196,7 @@ export default function Comments({ slug }: { slug: string }) {
                 <p className="flex flex-wrap items-center gap-2 font-black">
                   {c.name}
                   {isTeam(c.name) && (
-                    <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-black uppercase">Equipe</span>
+                    <span className="inline-flex items-center justify-center rounded-full bg-brand px-2 py-0.5 text-center text-xs font-black uppercase">Equipe</span>
                   )}
                 </p>
                 <p className="mt-1 whitespace-pre-wrap break-words">{c.text}</p>
@@ -216,7 +216,7 @@ export default function Comments({ slug }: { slug: string }) {
                       <p className="flex flex-wrap items-center gap-2 font-black">
                         {r.name}
                         {isTeam(r.name) && (
-                          <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-black uppercase">Equipe</span>
+                          <span className="inline-flex items-center justify-center rounded-full bg-brand px-2 py-0.5 text-center text-xs font-black uppercase">Equipe</span>
                         )}
                       </p>
                       <p className="mt-1 whitespace-pre-wrap break-words">{r.text}</p>

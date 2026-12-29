@@ -123,7 +123,7 @@ export default function WeeklyPoll() {
                   <p className="font-black leading-snug">
                     {option.label}
                     {votedFor === option.id && (
-                      <span className="ml-2 rounded bg-ink px-2 py-0.5 text-xs font-black uppercase text-brand">
+                      <span className="ml-2 inline-flex items-center justify-center rounded bg-ink px-2 py-0.5 text-center text-xs font-black uppercase text-brand">
                         Seu voto
                       </span>
                     )}

@@ -100,9 +100,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="flex flex-wrap items-center gap-2 text-xs font-black uppercase">
         {article.categories.map((c) => (
-          <Link key={c.slug} href={`/categoria/${c.slug}`} className="rounded bg-brand px-2 py-1 text-ink">{c.name}</Link>
+          <Link key={c.slug} href={`/categoria/${c.slug}`} className="inline-flex items-center justify-center rounded bg-brand px-2 py-1 text-center text-ink">{c.name}</Link>
         ))}
-        {article.isRumor && <span className="rounded bg-red-600 px-2 py-1 text-white">Rumor — não confirmado</span>}
+        {article.isRumor && <span className="inline-flex items-center justify-center rounded bg-red-600 px-2 py-1 text-center text-white">Rumor — não confirmado</span>}
         {article.isDemo && <DemoBadge />}
       </div>
       <h1 className="mt-4 font-display text-3xl leading-tight sm:text-5xl">{article.title}</h1>
@@ -192,7 +192,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
         {article.tags.length > 0 && (
           <p className="flex flex-wrap gap-2">
-            {article.tags.map((t) => <Link key={t} href={`/busca?q=${encodeURIComponent(t)}`} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold hover:bg-brand">#{t}</Link>)}
+            {article.tags.map((t) => <Link key={t} href={`/busca?q=${encodeURIComponent(t)}`} className="inline-flex items-center justify-center rounded-full bg-smoke px-3 py-1 text-center text-sm font-bold hover:bg-brand">#{t}</Link>)}
           </p>
         )}
         <ShareButtons title={article.title} url={url} imageUrl={article.imageUrl} category={article.categories[0]?.name} subtitle={article.subtitle} />

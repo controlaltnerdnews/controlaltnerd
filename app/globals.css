@@ -3,6 +3,13 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
+
+/* Regra de Lufe (2026-12-29): tudo centralizado horizontal e
+   verticalmente em todo o site, sempre — faixas de capa, selos,
+   botões e textos de chamada; padrão visual consistente, alinhado
+   e bonitinho, sem elemento fora do padrão. Corpo de matéria segue
+   leitura normal. */
+
 body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 
 /* Rolagem horizontal sem barra visível (menu de categorias) */
@@ -34,7 +41,7 @@ body { background: #fff; color: #0a0a0a; overflow-x: clip; }
 /* Curiosidades: título de cada tópico em destaque (prévia aprovada
    por Lufe em 2026-12-28) — barra amarela, número em bloco
    preto/amarelo e título maior em negrito; o resto fica igual. */
-.article-body h2.curiosity-topic { display: flex; align-items: flex-start; gap: 0.75rem; border-left: 10px solid #ffd400; padding-left: 0.9rem; font-size: 1.55rem; line-height: 1.2; margin: 2.25rem 0 0.85rem; }
+.article-body h2.curiosity-topic { display: flex; align-items: center; gap: 0.75rem; border-left: 10px solid #ffd400; padding-left: 0.9rem; font-size: 1.55rem; line-height: 1.2; margin: 2.25rem 0 0.85rem; }
 .article-body .curiosity-topic-number { flex: 0 0 auto; min-width: 2.4rem; text-align: center; background: #0a0a0a; color: #ffd400; border-radius: 0.55rem; padding: 0.12rem 0.55rem; font-size: 1.35rem; line-height: 1.25; }
 @media (max-width: 640px) {
   .article-body h2.curiosity-topic { gap: 0.6rem; border-left-width: 8px; padding-left: 0.7rem; font-size: 1.35rem; }

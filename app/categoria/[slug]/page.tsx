@@ -37,7 +37,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         <h1 className="mt-3 font-display text-4xl uppercase leading-tight sm:text-5xl">{category.name}</h1>
         <p className="mt-4 max-w-2xl text-lg text-zinc-300">{category.description}</p><FollowCategoryButton slug={category.slug} name={category.name} />
         {slug === "podcast" && (
-          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
+          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center rounded-full text-center bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
             Abrir no Spotify
           </a>
         )}

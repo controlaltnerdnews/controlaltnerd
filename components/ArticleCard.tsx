@@ -19,7 +19,7 @@ export function CoverArt({ article, large = false, priority = false }: { article
   }
   const category = article.categories[0]?.name || "Cultura Pop";
   return (
-    <div className="flex h-full w-full flex-col justify-between bg-[radial-gradient(circle_at_20%_20%,#FFE45C,transparent_45%),linear-gradient(135deg,#FFD400,#B8860B)] p-5 text-ink" aria-hidden="true">
+    <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-[radial-gradient(circle_at_20%_20%,#FFE45C,transparent_45%),linear-gradient(135deg,#FFD400,#B8860B)] p-5 text-center text-ink" aria-hidden="true">
       <span className="font-display text-sm uppercase tracking-widest">CTRL+ALT+NERD</span>
       <span className={`font-display uppercase leading-none ${large ? "text-6xl" : "text-4xl"}`}>{category}</span>
       <span className="text-xs font-bold uppercase">Cultura pop sem precisar reiniciar</span>
@@ -28,7 +28,7 @@ export function CoverArt({ article, large = false, priority = false }: { article
 }
 
 export function DemoBadge() {
-  return <span className="rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-black uppercase text-white">Demonstração</span>;
+  return <span className="inline-flex items-center justify-center rounded bg-zinc-800 px-2 py-0.5 text-center text-[11px] font-black uppercase text-white">Demonstração</span>;
 }
 
 export default function ArticleCard({ article, large = false }: { article: Article; large?: boolean }) {
@@ -44,7 +44,7 @@ export default function ArticleCard({ article, large = false }: { article: Artic
           <Link href={`/categoria/${article.categories[0]?.slug}`} className="text-amber-700 hover:underline">
             {article.categories[0]?.name}
           </Link>
-          {article.isRumor && <span className="rounded bg-red-600 px-2 py-0.5 text-white">Rumor</span>}
+          {article.isRumor && <span className="inline-flex items-center justify-center rounded bg-red-600 px-2 py-0.5 text-center text-white">Rumor</span>}
           {article.isDemo && <DemoBadge />}
         </div>
         <h3 className={`mt-2 text-lg font-black leading-snug ${large ? "xl:mt-3 xl:text-2xl" : ""}`}>

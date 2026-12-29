@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="mx-auto mt-3 max-w-md text-zinc-600">
         Parece que esse episódio saiu do ar. Volte para a home e continue navegando pela cultura pop.
       </p>
-      <Link href="/" className="mt-8 inline-block rounded-full bg-ink px-8 py-3 font-black uppercase text-brand">
+      <Link href="/" className="mt-8 inline-flex items-center justify-center rounded-full text-center bg-ink px-8 py-3 font-black uppercase text-brand">
         Voltar para a home
       </Link>
     </div>

@@ -126,7 +126,7 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
   }
 
   const buttonClass =
-    "rounded-full border-2 border-ink px-3 py-1 text-sm font-bold hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark";
+    "inline-flex items-center justify-center rounded-full border-2 border-ink px-3 py-1 text-center text-sm font-bold hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark";
 
   return (
     <div className="flex flex-wrap items-center gap-2" aria-label="Compartilhar matéria">

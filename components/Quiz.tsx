@@ -100,7 +100,7 @@ export default function Quiz() {
                 key={opt.label}
                 type="button"
                 onClick={() => answer(opt.resultId)}
-                className="rounded-2xl bg-brand px-5 py-4 text-left text-base font-black text-ink transition hover:bg-brand-light sm:text-lg"
+                className="flex items-center justify-center rounded-2xl bg-brand px-5 py-4 text-center text-base font-black text-ink transition hover:bg-brand-light sm:text-lg"
               >
                 {opt.label}
               </button>

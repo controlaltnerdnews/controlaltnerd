@@ -34,7 +34,7 @@ export default function Footer() {
         <div>
           <p className="font-black uppercase text-white">Ouça o podcast</p>
           <p className="mt-3 text-sm">Episódios novos e o acervo completo no Spotify.</p>
-          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-full bg-brand px-5 py-2 text-sm font-black uppercase text-ink hover:bg-brand-light">
+          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center justify-center rounded-full text-center bg-brand px-5 py-2 text-sm font-black uppercase text-ink hover:bg-brand-light">
             Abrir no Spotify
           </a>
           <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="mt-3 block text-sm font-bold text-zinc-300 hover:text-brand">

@@ -25,7 +25,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <div className="mt-5 flex flex-wrap items-center gap-2" aria-label="Buscas sugeridas">
         <span className="text-sm font-black uppercase text-zinc-500">Em alta:</span>
         {suggestions.map((term) => (
-          <Link key={term} href={`/busca?q=${encodeURIComponent(term)}`} className="rounded-full bg-smoke px-3 py-1 text-sm font-bold hover:bg-brand">
+          <Link key={term} href={`/busca?q=${encodeURIComponent(term)}`} className="inline-flex items-center justify-center rounded-full bg-smoke px-3 py-1 text-center text-sm font-bold hover:bg-brand">
             {term}
           </Link>
         ))}

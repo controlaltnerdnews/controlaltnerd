@@ -28,7 +28,7 @@ function LaunchCard({ l }: { l: Launch }) {
       )}
       <div className="p-5">
         <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
-          {l.type && <span className="rounded bg-brand px-2 py-1">{l.type}</span>}
+          {l.type && <span className="inline-flex items-center justify-center rounded bg-brand px-2 py-1 text-center">{l.type}</span>}
           {l.isDemo && <DemoBadge />}
         </div>
         <h3 className="mt-3 text-xl font-black leading-snug">{l.articleSlug ? <Link href={`/noticia/${l.articleSlug}`} className="hover:underline">{l.title}</Link> : l.title}</h3>

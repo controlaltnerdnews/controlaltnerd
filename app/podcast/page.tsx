@@ -34,7 +34,7 @@ export default async function PodcastPage() {
             Conversas sobre filmes, séries, games, quadrinhos, animes, terror e tecnologia — cultura pop sem precisar reiniciar.
             Dê o play no player ou abra o programa completo no Spotify.
           </p>
-          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
+          <a href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center rounded-full text-center bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
             Abrir no Spotify
           </a>
         </div>

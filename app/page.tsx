@@ -74,12 +74,12 @@ export default async function HomePage() {
           <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-ink shadow-hard transition hover:-translate-y-0.5 lg:col-span-3">
             <Link href={`/noticia/${hero.slug}`} className="relative block aspect-video overflow-hidden">
               <CoverArt article={hero} large priority />
-              <span className="absolute left-3 top-3 rounded-sm bg-brand px-2 py-1 text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
+              <span className="absolute left-3 top-3 inline-flex items-center justify-center rounded-sm bg-brand px-2 py-1 text-center text-xs font-black uppercase text-ink lg:hidden">{hero.categories[0]?.name}</span>
             </Link>
             <div className="flex flex-1 flex-col bg-ink p-4 text-white lg:p-6 xl:p-8">
               <div className="hidden flex-wrap gap-2 text-xs font-black uppercase lg:flex">
-                <span className="rounded-sm bg-brand px-2 py-1 text-ink">{hero.categories[0]?.name}</span>
-                {hero.isRumor && <span className="rounded-sm bg-red-600 px-2 py-1 text-white">Rumor</span>}
+                <span className="inline-flex items-center justify-center rounded-sm bg-brand px-2 py-1 text-center text-ink">{hero.categories[0]?.name}</span>
+                {hero.isRumor && <span className="inline-flex items-center justify-center rounded-sm bg-red-600 px-2 py-1 text-center text-white">Rumor</span>}
                 {hero.isDemo && <DemoBadge />}
               </div>
               <h1 className="font-display text-3xl leading-tight lg:mt-3 lg:text-4xl xl:text-5xl">
@@ -102,8 +102,8 @@ export default async function HomePage() {
           </Link>
           <div className="flex flex-col justify-center p-5 sm:p-8">
             <div className="flex flex-wrap gap-2 text-xs font-black uppercase">
-              <span className="rounded bg-brand px-2 py-1 text-ink">{pinnedCard.categories[0]?.name}</span>
-              <span className="rounded bg-ink px-2 py-1 text-brand">Análise · Nota 7/10</span>
+              <span className="inline-flex items-center justify-center rounded bg-brand px-2 py-1 text-center text-ink">{pinnedCard.categories[0]?.name}</span>
+              <span className="inline-flex items-center justify-center rounded bg-ink px-2 py-1 text-center text-brand">Análise · Nota 7/10</span>
             </div>
             <h2 className="mt-4 font-display text-3xl leading-tight lg:text-4xl">
               <Link href={`/noticia/${pinnedCard.slug}`} className="hover:underline">{pinnedCard.title}</Link>
@@ -204,7 +204,7 @@ export default async function HomePage() {
               </p>
             </div>
           )}
-          <Link href="/podcast" className="mt-6 inline-block rounded-full bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
+          <Link href="/podcast" className="mt-6 inline-flex items-center justify-center rounded-full text-center bg-brand px-6 py-3 font-black uppercase text-ink hover:bg-brand-light">
             Ver todos os episódios
           </Link>
         </div>
