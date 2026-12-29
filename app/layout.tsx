@@ -28,7 +28,9 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png?v=20261216", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/manifest.webmanifest",
-  robots: { index: true, follow: true },
+  // max-image-preview:large é requisito do Google Discover para mostrar
+  // a capa grande da matéria no feed (Ultron, 2026-12-29).
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   verification: { google: ["WWbVqFKFpX5RRzJuIXmkHmyUOmp7CRSj81I_vPe_sbA", "FOEa_MJROo1vABzPmkaIx8I8YdVk0mWsV0SRIwDJFhU"] },
 };
 
