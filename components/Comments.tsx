@@ -50,8 +50,11 @@ export default function Comments({ slug }: { slug: string }) {
   const [replyNotice, setReplyNotice] = useState<string | null>(null);
   const [replyError, setReplyError] = useState<string | null>(null);
 
-  const load = useCallback(async () => {
-    const res = await fetch(`/api/comentarios?slug=${encodeURIComponent(slug)}`, { cache: "no-store" });
+  const load = useCallback(async (fresh = false) => {
+    // Leitura normal usa o cache curto do CDN (poupa a função na Vercel);
+    // após postar, `fresh` fura o cache para o comentário aparecer na hora.
+    const suffix = fresh ? `&fresh=${Date.now()}` : "";
+    const res = await fetch(`/api/comentarios?slug=${encodeURIComponent(slug)}${suffix}`, fresh ? { cache: "no-store" } : undefined);
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error || "erro");
     setEnabled(data.enabled !== false);
@@ -86,7 +89,7 @@ export default function Comments({ slug }: { slug: string }) {
         setNotice("Comentário enviado! Ele tem link ou palavra que precisa de aprovação da equipe antes de aparecer.");
       } else {
         setNotice("Comentário publicado. Valeu por participar!");
-        await load().catch(() => undefined);
+        await load(true).catch(() => undefined);
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Não conseguimos enviar agora.");
@@ -104,7 +107,7 @@ export default function Comments({ slug }: { slug: string }) {
         setReplyNotice("Resposta enviada! Ela tem link ou palavra que precisa de aprovação da equipe antes de aparecer.");
       } else {
         setReplyTo(null);
-        await load().catch(() => undefined);
+        await load(true).catch(() => undefined);
       }
     } catch (err) {
       setReplyError(err instanceof Error ? err.message : "Não conseguimos enviar agora.");

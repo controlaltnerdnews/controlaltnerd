@@ -1,3 +1,4 @@
+import { coverNotFound, coverResponse } from "@/lib/cover-response";
 import { COVER_IMAGES_223 } from "@/lib/cover-images-223";
 import { COVER_IMAGES_224 } from "@/lib/cover-images-224";
 import { COVER_IMAGES_225 } from "@/lib/cover-images-225";
@@ -159,11 +160,6 @@ export async function GET(
 ) {
   const { slug } = await params;
   const base64 = ALL_COVER_IMAGES[slug];
-  if (!base64) return new Response("Capa não encontrada", { status: 404 });
-  return new Response(Buffer.from(base64, "base64"), {
-    headers: {
-      "Content-Type": slug === "logo-transparente" ? "image/png" : "image/jpeg",
-      "Cache-Control": "public, max-age=31536000, immutable",
-    },
-  });
+  if (!base64) return coverNotFound();
+  return coverResponse(request, slug, base64);
 }

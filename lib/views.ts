@@ -7,7 +7,7 @@ import type { Article } from "./types";
  *
  * - Incremento: no navegador, ao abrir a matéria (components/ViewTracker),
  *   uma vez por sessão e ignorando robôs óbvios pelo user-agent.
- * - Leitura: aqui, no servidor, com readOnly=true e cache de 5 min.
+ * - Leitura: aqui, no servidor, com readOnly=true e cache de 1h.
  * - Se o serviço falhar ou ainda não houver visualizações, a home degrada
  *   para as matérias mais recentes, sem quebrar.
  * Nenhum dado pessoal é enviado: só o slug da matéria.
@@ -24,7 +24,7 @@ async function fetchViews(slug: string): Promise<number> {
   try {
     const res = await fetch(
       `https://counterapi.com/api/${encodeURIComponent(COUNTER_NAMESPACE)}/view/${encodeURIComponent(slug)}?readOnly=true`,
-      { next: { revalidate: 300 }, signal: AbortSignal.timeout(3000), headers: { Accept: "application/json" } },
+      { next: { revalidate: 3600 }, signal: AbortSignal.timeout(3000), headers: { Accept: "application/json" } },
     );
     if (!res.ok) return 0;
     const data = (await res.json()) as { value?: unknown };

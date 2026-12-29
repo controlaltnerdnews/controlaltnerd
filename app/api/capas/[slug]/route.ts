@@ -1,3 +1,4 @@
+import { coverRedirect, coverResponse } from "@/lib/cover-response";
 import { COVER_IMAGES_BASE64 } from "@/lib/cover-images";
 import { BANNER_TOPO_BASE64 } from "@/lib/banner-topo-image";
 import { QUIZ_CHAPEU_SELETOR_BASE64 } from "@/lib/quiz-chapeu-seletor-image";
@@ -29,15 +30,6 @@ export async function GET(
 ) {
   const { slug } = await params;
   const base64 = ALL_COVER_IMAGES[slug];
-  if (!base64) {
-    const url = new URL(request.url);
-    url.pathname = `/api/capas2/${slug}`;
-    return Response.redirect(url, 307);
-  }
-  return new Response(Buffer.from(base64, "base64"), {
-    headers: {
-      "Content-Type": slug === "logo-transparente" ? "image/png" : "image/jpeg",
-      "Cache-Control": "public, max-age=31536000, immutable",
-    },
-  });
+  if (!base64) return coverRedirect(request, slug, "capas2");
+  return coverResponse(request, slug, base64);
 }

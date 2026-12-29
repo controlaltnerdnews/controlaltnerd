@@ -12,7 +12,18 @@ export async function GET(req: Request) {
   const slug = new URL(req.url).searchParams.get("slug") || "";
   if (!SLUG_RE.test(slug)) return NextResponse.json({ error: "Matéria inválida." }, { status: 400 });
   try {
-    return NextResponse.json({ comments: await listComments(slug), enabled: true });
+    // Cache curto no CDN: leitura de comentários é a rota dinâmica mais
+    // chamada (toda visita a matéria); 15s poupa função+banco sem atrasar
+    // quem acabou de comentar (o cliente força leitura fresca após postar).
+    return NextResponse.json(
+      { comments: await listComments(slug), enabled: true },
+      {
+        headers: {
+          "Cache-Control":
+            "public, max-age=15, s-maxage=15, stale-while-revalidate=60",
+        },
+      },
+    );
   } catch {
     return NextResponse.json({ error: "Comentários indisponíveis agora." }, { status: 503 });
   }

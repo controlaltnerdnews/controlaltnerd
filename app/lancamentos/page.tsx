@@ -12,7 +12,9 @@ export const metadata: Metadata = {
   description: "Próximos lançamentos de filmes, séries, games, animes e quadrinhos acompanhados pelo CTRL+ALT+NERD.",
 };
 
-export const revalidate = 300;
+// Agenda muda pouco; regenerar de hora em hora poupa CPU da Vercel
+// (deploy novo continua atualizando na hora).
+export const revalidate = 3600;
 
 function LaunchCard({ l }: { l: Launch }) {
   return (

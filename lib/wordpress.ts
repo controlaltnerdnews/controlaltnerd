@@ -58,7 +58,7 @@ async function wpFetch<T>(path: string): Promise<T | null> {
   if (!API) return null;
   try {
     const res = await fetch(`${API}${path}`, {
-      next: { revalidate: 300 },
+      next: { revalidate: 3600 },
       signal: AbortSignal.timeout(8000),
       headers: { Accept: "application/json" },
     });

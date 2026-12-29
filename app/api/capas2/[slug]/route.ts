@@ -1,3 +1,4 @@
+import { coverRedirect, coverResponse } from "@/lib/cover-response";
 import { COVER_IMAGES_20 } from "@/lib/cover-images-20";
 import { COVER_IMAGES_21 } from "@/lib/cover-images-21";
 import { COVER_IMAGES_22 } from "@/lib/cover-images-22";
@@ -27,15 +28,6 @@ export async function GET(
 ) {
   const { slug } = await params;
   const base64 = ALL_COVER_IMAGES[slug];
-  if (!base64) {
-    const url = new URL(request.url);
-    url.pathname = `/api/capas3/${slug}`;
-    return Response.redirect(url, 307);
-  }
-  return new Response(Buffer.from(base64, "base64"), {
-    headers: {
-      "Content-Type": slug === "logo-transparente" ? "image/png" : "image/jpeg",
-      "Cache-Control": "public, max-age=31536000, immutable",
-    },
-  });
+  if (!base64) return coverRedirect(request, slug, "capas3");
+  return coverResponse(request, slug, base64);
 }
