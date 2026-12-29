@@ -87,6 +87,352 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "excerpt": "A versão estendida de Homem-Aranha: Um Novo Dia chegou nesta terça (29) à Netflix dos Estados Unidos. No Brasil, o filme segue na HBO Max na versão original dos cinemas, sem data anunciada para as cenas novas.",
+  "imageAlt": "Homem-Aranha agachado sobre Nova York em arte de divulgação de Um Novo Dia, imagem inteira sem corte",
+  "imageSlug": "homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Arte de divulgação de Homem-Aranha: Um Novo Dia. Imagem: Sony Pictures/Marvel Studios",
+      "imageSlug": "homem-aranha-um-novo-dia-arte-divulgacao"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O Homem-Aranha ganhou um presente de fim de ano — mas só para quem está nos Estados Unidos. Nesta terça-feira, 29 de dezembro, a versão estendida de Homem-Aranha: Um Novo Dia estreou na Netflix americana, marcando a chegada do filme ao streaming por assinatura por lá. É o mesmo corte que a Sony relançou nos cinemas no começo de dezembro, com cerca de 10 minutos a mais em relação à versão original.",
+    "O material extra inclui uma cena com Rosario Dawson de volta como Claire Temple, a enfermeira que cuidava dos heróis nas séries da Marvel da era Netflix, uma cena a mais entre Peter e MJ, sequências de luta estendidas e cenas novas durante e depois dos créditos — sem spoiler por aqui. Abaixo, a arte de divulgação do filme.",
+    "E no Brasil? Por aqui o caminho é outro: Um Novo Dia está na HBO Max desde 27 de novembro, mas na versão original dos cinemas. Até o momento, não há data anunciada para a versão estendida no streaming brasileiro, e a lista de estreias de janeiro da plataforma não traz a troca de corte. Quem viu o relançamento nos cinemas brasileiros no começo de dezembro já conferiu o material extra na tela grande.",
+    "A recepção inicial ao corte estendido lá fora foi mista, com parte dos fãs preferindo o ritmo da versão de cinema — o que não apaga o tamanho do fenômeno: o filme fechou a carreira nos cinemas como um dos maiores sucessos de 2026. E você, prefere versão estendida ou o corte original? Conta nos comentários, sem spoiler das cenas novas."
+  ],
+  "publishedAt": "2026-12-29T15:14:00-03:00",
+  "slug": "homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil",
+  "sources": [
+    {
+      "nome": "Polygon — versão estendida na Netflix e reação dos fãs",
+      "url": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/"
+    },
+    {
+      "nome": "Collider — versão estendida chega à Netflix dos EUA em 29 de dezembro",
+      "url": "https://collider.com/spider-man-brand-new-day-extended-cut-netflix-release-date/"
+    },
+    {
+      "nome": "Distrito Nerd — estendido na Netflix dos EUA, corte original na HBO Max do Brasil",
+      "url": "https://distritonerd.com.br/artigos/homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil/"
+    }
+  ],
+  "subtitle": "Versão com cerca de 10 minutos a mais traz Claire Temple de volta e cenas de créditos novas; por aqui, ainda não há data para o material extra no streaming",
+  "tags": [
+    "Homem-Aranha",
+    "Um Novo Dia",
+    "Marvel",
+    "Sony",
+    "Netflix",
+    "HBO Max",
+    "Tom Holland"
+  ],
+  "title": "Homem-Aranha: Um Novo Dia estendido estreou hoje na Netflix dos EUA — no Brasil, segue o corte original na HBO Max"
+},
+{
+  "categorySlug": "series",
+  "excerpt": "A série Harry Potter somou 46,8 milhões de espectadores no mundo nos três primeiros dias, a maior estreia de uma série da HBO, superando os 28,8 milhões de A Casa do Dragão no mesmo período.",
+  "imageAlt": "Harry Potter lendo um livro ao lado da gaiola de Edwiges na série da HBO, imagem inteira sem corte",
+  "imageSlug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Foto de divulgação da série Harry Potter. Imagem: Aidan Monaghan/HBO",
+      "imageSlug": "harry-potter-serie-hbo-foto-divulgacao"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "A magia funcionou — e com folga. Os números divulgados nesta segunda-feira, 28 de dezembro, mostram que o episódio de estreia da série Harry Potter, lançado no Natal junto com o segundo episódio, somou 46,8 milhões de espectadores no mundo em três dias, somando dados da Nielsen e números internos da Warner Bros. Discovery. É a maior estreia de série da história da HBO e da HBO Max.",
+    "O recorde anterior era de A Casa do Dragão, que fez 28,8 milhões no mesmo período — ou seja, Harry Potter estreou mais de 60% acima da marca antiga. O segundo episódio também voou: 43,1 milhões em três dias. Abaixo, foto de divulgação da série.",
+    "O impacto foi além da audiência: a estreia rendeu o maior dia de novas assinaturas da história da HBO Max e ainda puxou os filmes da franquia, cuja audiência na plataforma saltou mais de 110% na semana. Dominic McLaughlin vive Harry, com Arabella Stanton como Hermione e Alastair Stout como Ron.",
+    "Com episódios semanais aos domingos, a temporada segue até fevereiro — e a pergunta agora é se o ritmo se sustenta depois do efeito estreia. Você já viu os dois primeiros episódios? Conta nos comentários o que achou, sem spoiler para quem ainda vai começar."
+  ],
+  "publishedAt": "2026-12-29T15:13:00-03:00",
+  "slug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
+  "sources": [
+    {
+      "nome": "TheWrap — Harry Potter bate recorde de estreia da HBO",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+    },
+    {
+      "nome": "Entertainment Weekly — audiência de Harry Potter supera A Casa do Dragão",
+      "url": "https://ew.com/harry-potter-ratings-beat-house-of-the-dragon-12424891"
+    },
+    {
+      "nome": "USA Today — estreia de Harry Potter quebra recordes",
+      "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/28/harry-potter-series-hbo-tv-show-premiere-breaks-records-viewers/93396410007/"
+    }
+  ],
+  "subtitle": "Episódio de estreia superou A Casa do Dragão e ainda rendeu recorde de novas assinaturas da HBO Max, segundo números divulgados pela Warner",
+  "tags": [
+    "Harry Potter",
+    "HBO",
+    "HBO Max",
+    "audiência",
+    "recorde",
+    "série"
+  ],
+  "title": "Harry Potter vira a maior estreia da história da HBO: 46,8 milhões em três dias"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "Um ator processou Rockstar e Take-Two em Nova York alegando uso indevido da própria imagem em Boobie Ike, de GTA 6. Não há decisão judicial: por enquanto, são alegações dos dois lados.",
+  "imageAlt": "Boobie Ike entre duas mulheres em clube noturno em arte promocional de GTA 6, imagem inteira sem corte",
+  "imageSlug": "gta-6-ator-processa-rockstar-boobie-ike-imagem",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Arte promocional de GTA 6 com Boobie Ike. Imagem: Rockstar Games/divulgação",
+      "imageSlug": "gta-6-boobie-ike-arte-promocional"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "GTA 6 nem saiu e já tem briga na Justiça. O ator George Anthony Richardson processou a Rockstar Games, a Take-Two Interactive e a Take 2 Productions em Nova York, alegando que o personagem Boobie Ike — e as artes promocionais dele — usam a imagem do ator sem a classificação, o crédito ou a compensação adequados. O processo foi divulgado na segunda-feira, 28 de dezembro.",
+    "Segundo Richardson, ele trabalhou no jogo desde 2022 fazendo voz, captura de movimento e escaneamento do rosto e do corpo. A posição atribuída à Rockstar é outra: ele teria sido contratado como parte da “população local”, apenas para voz de personagens não jogáveis, sem captura visual. Abaixo, a arte promocional de Boobie Ike.",
+    "A história ganhou um capítulo nesta terça (29): Mike Forbs, o ator oficialmente creditado como Boobie Ike, respondeu publicamente afirmando ser ele o verdadeiro intérprete do personagem. Ou seja, há versões conflitantes e nenhuma decisão da Justiça até aqui — tudo deve ser tratado como alegação.",
+    "Casos assim costumam girar em torno de contrato: o que foi assinado, para qual uso e com qual pagamento. Enquanto o processo não anda, GTA 6 segue como o lançamento mais aguardado dos games. Você acha que o personagem lembra o ator que processou? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:12:00-03:00",
+  "slug": "gta-6-ator-processa-rockstar-boobie-ike-imagem",
+  "sources": [
+    {
+      "nome": "Kotaku — ator processa a Rockstar por Boobie Ike",
+      "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446"
+    },
+    {
+      "nome": "Parade — o processo de George Anthony Richardson",
+      "url": "https://parade.com/news/gta-6-boobie-ike-lawsuit-george-anthony-richardson"
+    },
+    {
+      "nome": "New York Post — ator processa os criadores de GTA 6",
+      "url": "https://nypost.com/2026/12/29/business/broadway-actor-george-richardson-sues-gta-6-makers-for-allegedly-using-face-for-strip-club-owner-without-permission/"
+    }
+  ],
+  "subtitle": "George Anthony Richardson diz ter feito voz, captura de movimento e escaneamento desde 2022; ator creditado como Boobie Ike respondeu que ele é o verdadeiro personagem",
+  "tags": [
+    "GTA 6",
+    "Rockstar",
+    "Take-Two",
+    "Boobie Ike",
+    "processo"
+  ],
+  "title": "Ator processa a Rockstar alegando que Boobie Ike, de GTA 6, usa a imagem dele sem crédito nem pagamento"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Um fã montou sozinho um “filme” de 103 minutos do arco final de Demon Slayer com IA e viralizou. A Sony mandou derrubar por copyright — e o criador reconheceu o erro.",
+  "imageAlt": "Tanjiro em ação com a espada em arte de Demon Slayer, imagem inteira sem corte",
+  "imageSlug": "demon-slayer-filme-ia-fa-sony-derruba-copyright",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Arte de divulgação de Demon Slayer. Imagem: Crunchyroll/divulgação",
+      "imageSlug": "demon-slayer-tanjiro-arte-divulgacao"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "A ansiedade pelo final de Demon Slayer rendeu um caso que mistura fandom, IA e copyright. Um criador conhecido como Ezjie publicou um vídeo não oficial de 103 minutos adaptando o arco final do mangá, montado sozinho em cerca de cinco dias a partir de 1.519 clipes gerados por inteligência artificial, com voz em japonês e legendas. O post chegou a quase 17 milhões de visualizações.",
+    "Não durou: nesta segunda-feira, 28 de dezembro, o vídeo foi removido do YouTube por reclamação de copyright da Sony Music Entertainment (Japan), controladora da Aniplex, e desativado no X por denúncia do detentor dos direitos. Abaixo, arte de divulgação de Demon Slayer.",
+    "O próprio criador reconheceu o problema e disse que o próximo projeto será uma história própria, sem usar a obra de terceiros. É o limite clássico do fan film levado ao extremo pela IA: gerar as imagens ficou fácil, mas os personagens, o roteiro e o universo continuam sendo de alguém.",
+    "Enquanto isso, os filmes oficiais restantes da trilogia do Castelo Infinito seguem sem data anunciada — o que ajuda a explicar a fome dos fãs por qualquer final, mesmo um feito por IA. Você assistiria a um filme de fã assim ou prefere esperar o oficial? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:11:00-03:00",
+  "slug": "demon-slayer-filme-ia-fa-sony-derruba-copyright",
+  "sources": [
+    {
+      "nome": "Just Jared — Sony derruba filme de fã de Demon Slayer feito com IA",
+      "url": "https://www.justjared.com/2026/12/28/demon-slayer-ai-generated-fan-movie-sony-copyright-takedown/"
+    },
+    {
+      "nome": "Variety — Sony tira do ar filme de fã de Demon Slayer",
+      "url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/"
+    }
+  ],
+  "subtitle": "Vídeo não oficial, montado com 1.519 clipes gerados por IA, chegou a quase 17 milhões de visualizações antes de sair do ar por copyright",
+  "tags": [
+    "Demon Slayer",
+    "Kimetsu no Yaiba",
+    "Sony",
+    "Aniplex",
+    "inteligência artificial",
+    "copyright"
+  ],
+  "title": "Sony derruba filme de fã de Demon Slayer feito com IA que adaptava o final do mangá em 103 minutos"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "A política de privacidade da PlayStation agora permite usar informações pessoais dos jogadores para desenvolver e treinar modelos de IA. O problema: não há uma chave clara para ficar de fora.",
+  "imageAlt": "E-mail de atualização da política de privacidade da PlayStation ao lado de um PS5 e controle DualSense, imagem inteira sem corte",
+  "imageSlug": "playstation-politica-privacidade-dados-treinar-ia",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "O e-mail de atualização da política global de privacidade da PlayStation. Imagem: Notebookcheck",
+      "imageSlug": "playstation-email-politica-privacidade"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Se você tem conta na PlayStation, vale ler o e-mail que a Sony mandou no fim de dezembro. A empresa avisou que atualizou a política de privacidade para uma versão global única, em vigor desde 29 de setembro de 2026 — e o texto novo permite usar informações pessoais dos usuários para “desenvolver e treinar modelos de inteligência artificial e machine learning”, além de otimizar interface e desempenho dos jogos.",
+    "O ponto que gerou reação é a falta de saída: segundo a cobertura da Polygon, não há um mecanismo claro de opt-out específico para o treinamento de IA. Existem os níveis de compartilhamento “Full” e “Limited” nas configurações de privacidade e a opção de sair do conteúdo personalizado, mas nada que diga, com todas as letras, “não use meus dados para treinar IA”. Abaixo, o e-mail de aviso da PlayStation.",
+    "A categoria “informações pessoais” é ampla: inclui dados de contato, nome de usuário, cobrança, data de nascimento, perfil, mensagens de voz e texto, conteúdo gerado pelo usuário e atividade nos jogos. Importante: a política permite o uso; isso não prova que o treinamento com dados de jogadores já começou, e a Sony não detalhou quais dados seriam usados.",
+    "A Polygon procurou a Sony Interactive Entertainment e aguardava resposta. Até lá, fica o alerta: a mudança vale há três meses e o aviso chegou depois. Você se importa de seus dados treinarem IA se isso melhorar os jogos, ou quer uma chave para desligar? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:10:00-03:00",
+  "slug": "playstation-politica-privacidade-dados-treinar-ia",
+  "sources": [
+    {
+      "nome": "Polygon — PlayStation muda a política e dados podem treinar IA",
+      "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/"
+    },
+    {
+      "nome": "Notebookcheck — nova política da PlayStation e IA sem opt-out",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    }
+  ],
+  "subtitle": "Nova política global vale desde 29 de setembro, mas o aviso por e-mail só chegou no fim de dezembro; Sony ainda não explicou quais dados entram no treinamento",
+  "tags": [
+    "PlayStation",
+    "Sony",
+    "privacidade",
+    "inteligência artificial",
+    "dados pessoais"
+  ],
+  "title": "PlayStation muda a política de privacidade e passa a poder usar seus dados pessoais para treinar IA — sem opt-out claro"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Symbie, o simbionte mirim de Spidey and His Amazing Friends, ganha edição própria nesta quarta (30), com a origem dele ligada aos Klyntar.",
+  "imageAlt": "Capa de Amazing Spider-Man: Symbie nº 1 com Homem-Aranha e Symbie, imagem inteira sem corte",
+  "imageSlug": "amazing-spider-man-symbie-1-origem-simbionte-mirim",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa completa de Amazing Spider-Man: Symbie nº 1, de Pepe Larraz. Imagem: Marvel Comics/divulgação",
+      "imageSlug": "symbie-1-capa-pepe-larraz"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O mascote mais improvável da Marvel vai ganhar passado. Amazing Spider-Man: Symbie nº 1 chega às lojas americanas nesta quarta-feira, 30 de dezembro, como edição única de US$ 4,99 escrita por Joe Kelly e desenhada por Zé Carlos, com história bônus de Jacob Chabot e capa de Pepe Larraz.",
+    "Symbie nasceu em Spidey and His Amazing Friends, o desenho infantil do Homem-Aranha, como uma versão mirim e fofa de um simbionte. A edição promete revelar a origem do personagem e a ligação dele com os Klyntar, a espécie dos simbiontes — ou seja, o bichinho de desenho vai entrar de vez na mitologia dos quadrinhos. Abaixo, a capa completa da edição.",
+    "A estreia acontece na última semana de lançamentos de 2026 das comic shops, fechando o ano com uma aposta clara: transformar um sucesso do público infantil em porta de entrada para novos leitores, sem deixar os fãs antigos de fora.",
+    "É a Marvel fazendo o caminho inverso do usual: em vez de o quadrinho virar desenho, o desenho vira quadrinho. Você curte o Symbie ou simbionte bom é simbionte assustador, tipo Venom? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:09:00-03:00",
+  "slug": "amazing-spider-man-symbie-1-origem-simbionte-mirim",
+  "sources": [
+    {
+      "nome": "GameUNC — Symbie ganha história de origem",
+      "url": "https://www.gameunc.com/anime-comics/symbie-gets-an-origin-story-and-die-loaded-ends-in-this-week-s-comics/"
+    },
+    {
+      "nome": "Comic Crusaders — destaques de 29 e 30 de dezembro",
+      "url": "https://comiccrusaders.com/comics/hottest-comics-december-29-30-2026/"
+    }
+  ],
+  "subtitle": "One-shot de Joe Kelly e Zé Carlos, com capa de Pepe Larraz, promete revelar de onde veio o mascote que nasceu no desenho do Homem-Aranha",
+  "tags": [
+    "Homem-Aranha",
+    "Symbie",
+    "Marvel",
+    "quadrinhos",
+    "simbionte"
+  ],
+  "title": "Amazing Spider-Man: Symbie nº 1 conta a origem do simbionte mirim — edição sai nesta quarta (30)"
+},
+{
+  "categorySlug": "terror",
+  "excerpt": "O primeiro trailer de Trüebadour saiu nesta semana: terror psicológico sobre uma máquina que arranca histórias da mente das pessoas, com Jamie Lee Curtis na produção executiva. Confira o teaser oficial:",
+  "imageAlt": "Dois personagens assustados em cenário decadente em cena de Trüebadour, imagem inteira sem corte",
+  "imageSlug": "truebadour-trailer-terror-ia-jamie-lee-curtis",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cena de divulgação de Trüebadour. Imagem: divulgação via iHorror",
+      "imageSlug": "truebadour-cena-divulgacao"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Um estúdio de games testa uma máquina capaz de extrair histórias de dentro da mente dos funcionários — e, junto com as histórias, vêm os segredos. Essa é a premissa de Trüebadour, thriller de terror psicológico escrito e dirigido por Jennifer Zhang que ganhou o primeiro trailer nesta semana, com exclusividade no Collider na segunda-feira, 28 de dezembro. Confira o teaser oficial:",
+    "O filme marca a estreia de Ryan Bergara, conhecido pelos programas de investigação paranormal do BuzzFeed Unsolved e do Ghost Files, como protagonista de um longa. O elenco traz ainda Kevin Kreider, Tom Herrick, Gina Su, Matt Gottlieb e a própria Jennifer Zhang. Jamie Lee Curtis assina a produção executiva, ao lado de Benny Luo — ela não está no elenco confirmado.",
+    "A estrutura é de antologia interligada: cada mente acessada rende uma história, e os segredos expostos vão se conectando. Com 93 minutos, o filme faz a estreia mundial abrindo o festival Dances With Films NYC em 7 de janeiro de 2027, no Regal Union Square, em Nova York. Ainda não há data geral de cinema ou streaming anunciada.",
+    "Terror sobre IA que lê a mente é o medo perfeito para fechar 2026: a máquina não precisa invadir sua casa se pode invadir suas memórias. Você deixaria uma empresa extrair uma história da sua cabeça? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:08:00-03:00",
+  "slug": "truebadour-trailer-terror-ia-jamie-lee-curtis",
+  "sources": [
+    {
+      "nome": "Collider — trailer exclusivo de Trüebadour",
+      "url": "https://collider.com/truebadour-exclusive-trailer-ryan-bergara-jamie-lee-curtis/"
+    },
+    {
+      "nome": "iHorror — terror de IA com Jamie Lee Curtis ganha trailer",
+      "url": "https://ihorror.com/jamie-lee-curtis-backed-ai-horror-truebadour-drops-first-trailer/"
+    },
+    {
+      "nome": "Trüebadour no YouTube — teaser trailer oficial",
+      "url": "https://www.youtube.com/watch?v=thM1vTNatdc"
+    }
+  ],
+  "subtitle": "Filme de Jennifer Zhang coloca Ryan Bergara como protagonista e imagina uma máquina que extrai histórias de dentro da mente dos funcionários",
+  "tags": [
+    "Trüebadour",
+    "terror",
+    "trailer",
+    "Jamie Lee Curtis",
+    "Ryan Bergara",
+    "inteligência artificial"
+  ],
+  "title": "Trüebadour ganha primeiro trailer: terror de IA com produção executiva de Jamie Lee Curtis estreia em janeiro",
+  "youtubeAfterParagraph": 0,
+  "youtubeUrl": "https://www.youtube.com/watch?v=thM1vTNatdc"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O Godmode soltou o episódio 749, “Duna de Janeiro”, com 2h22 de conversa sobre calor no Rio, e-mails dos ouvintes e os assuntos de cultura pop do fim de ano.",
+  "imageAlt": "Capa do episódio Duna de Janeiro do Godmode, com dunas e o Cristo Redentor, imagem inteira sem corte",
+  "imageSlug": "godmode-duna-de-janeiro-episodio-749",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa completa do episódio Duna de Janeiro, do Godmode. Imagem: Godmode via Spotify",
+      "imageSlug": "godmode-duna-de-janeiro-capa-episodio"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O Godmode fechou 2026 do jeito que o carioca conhece: reclamando do calor. O episódio 749, “Duna de Janeiro”, publicado na segunda-feira, 28 de dezembro, reúne Paulo, Domica, Thiago e Arthur para 2 horas e 22 minutos de conversa — começando pelo caos do calor no Rio de Janeiro e passando pela leitura de e-mails, incluindo o episódio final da “fanfiq” com Paulo e Ashtar Sheran.",
+    "Na pauta de cultura pop, a descrição oficial promete Mewgenics, Anéis do Poder, Lanternas, o DCU de James Gunn, jogos feitos com IA, Paradox, Final Fantasy XV, Ray Gunn, Wildwood e Duna: Parte 3 — que dá nome ao episódio, numa mistura de deserto de Arrakis com verão carioca. Abaixo, a capa completa do episódio.",
+    "Também entra na conversa Vingadores: Doutor Destino, o assunto inevitável deste fim de ano — aqui no Ctrl+Alt+NERD a gente já debateu o filme no episódio 074, então vale comparar as impressões sem spoiler para quem ainda não viu.",
+    "O episódio está disponível no Spotify e nos agregadores de podcast. Qual foi o melhor episódio do Godmode em 2026 para você? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T15:07:00-03:00",
+  "slug": "godmode-duna-de-janeiro-episodio-749",
+  "sources": [
+    {
+      "nome": "Spotify — Godmode, episódio Duna de Janeiro",
+      "url": "https://open.spotify.com/episode/4RortDhiyfsNYfOJPTSZPg"
+    }
+  ],
+  "subtitle": "Episódio 749 reúne Paulo, Domica, Thiago e Arthur falando de Mewgenics, Lanternas, James Gunn, jogos com IA e Duna: Parte 3",
+  "tags": [
+    "Godmode",
+    "podcast",
+    "Duna de Janeiro",
+    "cultura pop"
+  ],
+  "title": "Godmode fecha o ano com “Duna de Janeiro”: calor no Rio, e-mails e o melhor da cultura pop em 2h22"
+},
+{
+  "categorySlug": "filmes",
   "excerpt": "Digger estreou hoje (29) para compra e aluguel digital nos EUA, menos de três meses depois de chegar aos cinemas e decepcionar nas bilheterias.",
   "imageAlt": "Cartaz oficial de Digger com Tom Cruise de terno azul segurando uma pá",
   "imageSlug": "digger-tom-cruise-digital-hoje-maior-fracasso-2026",
