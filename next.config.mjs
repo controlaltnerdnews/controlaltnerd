@@ -16,6 +16,11 @@ const nextConfig = {
         destination: "https://www.controlaltnerd.com.br/:path*",
         permanent: true,
       },
+      {
+        source: "/quiz",
+        destination: "/categoria/quiz",
+        permanent: true,
+      },
     ];
   },
   async headers() {
