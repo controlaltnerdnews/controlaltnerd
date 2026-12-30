@@ -26,85 +26,163 @@ export type Quiz = {
 };
 
 export const CURRENT_QUIZ: Quiz = {
-  id: "qual-pokemon-inicial-parceiro-ideal-20261227",
-  title: "Qual Pokémon inicial é o seu parceiro ideal?",
-  imageSlug: "pokemon-hbo-max-the-beginning-jornadas-dezembro",
-  imageAlt: "Ash, Pikachu, Goh e Pokémon em arte de Pokémon Jornadas",
-  imageCredit: "Imagem: divulgação/The Pokémon Company via Sportskeeda",
+  id: "qual-lado-da-forca-voce-e-20261230",
+  title: "Qual lado da Força você é? Descubra seu personagem de Star Wars",
+  imageSlug: "kotor-remake-trailer-switch-2-nintendo",
+  imageAlt: "Arte de divulgação de Star Wars: Knights of the Old Republic Remake",
+  imageCredit: "Imagem: arte de divulgação de Star Wars: Knights of the Old Republic Remake",
   intro:
-    "O Professor Carvalho chamou você ao laboratório! Responda 5 perguntas e descubra se o seu parceiro ideal é o elétrico Pikachu, o tranquilo Bulbasaur, o corajoso Charmander ou o zoeiro Squirtle. Quiz novo a cada 3 dias!",
+    "Numa galáxia muito, muito distante... Responda 5 perguntas e descubra se você é o esperançoso Luke, a líder Leia, o malandro Han Solo ou o temido Darth Vader. Que a Força esteja com você! Quiz novo a cada 3 dias!",
   questions: [
     {
-      question: "Sua jornada Pokémon vai começar. Qual é o seu plano?",
+      question: "A rebelião chamou você pra uma missão impossível. Sua resposta:",
       options: [
-        { label: "Sair correndo atrás da primeira aventura, sem olhar pra trás", resultId: "pikachu" },
-        { label: "Preparar tudo com calma e cuidar bem de quem vai comigo", resultId: "bulbasaur" },
-        { label: "Mirar alto desde o dia um: quero ser o melhor que já existiu", resultId: "charmander" },
-        { label: "Ir sem pressa, curtindo o caminho e rindo dos imprevistos", resultId: "squirtle" },
+        { label: "Aceito na hora: alguém precisa ter esperança", resultId: "luke" },
+        { label: "Organizo o plano, distribuo as tarefas e lidero a equipe", resultId: "leia" },
+        { label: "Pergunto quanto pagam... mas no fundo já topei", resultId: "han-solo" },
+        { label: "Impossível é só uma palavra pra quem não tem poder", resultId: "darth-vader" },
       ],
     },
     {
-      question: "Na sua equipe, você costuma ser quem...",
+      question: "Na sua nave, você é quem...",
       options: [
-        { label: "Mantém todo mundo unido e resolve o clima pesado", resultId: "bulbasaur" },
-        { label: "Puxa o grupo pra frente quando o desafio aperta", resultId: "charmander" },
-        { label: "Alivia a tensão com uma piada na hora certa", resultId: "squirtle" },
-        { label: "Anima a galera e não deixa ninguém desistir", resultId: "pikachu" },
+        { label: "Mantém todo mundo calmo e acredita até o fim", resultId: "luke" },
+        { label: "Resolve a negociação difícil sem baixar a cabeça", resultId: "leia" },
+        { label: "Pilota no improviso e sai de qualquer encrenca", resultId: "han-solo" },
+        { label: "Entra na sala e o silêncio faz o resto", resultId: "darth-vader" },
       ],
     },
     {
-      question: "Escolha um lugar pra acampar depois de um dia de batalhas:",
+      question: "Escolha um destino pra passar uns dias:",
       options: [
-        { label: "Perto de uma cachoeira, pra relaxar e recarregar", resultId: "squirtle" },
-        { label: "Numa clareira florida, com sombra e brisa boa", resultId: "bulbasaur" },
-        { label: "Numa colina aberta, de olho na próxima cidade", resultId: "pikachu" },
-        { label: "Ao redor de uma fogueira, planejando a próxima vitória", resultId: "charmander" },
+        { label: "Um planeta tranquilo pra treinar e meditar", resultId: "luke" },
+        { label: "A capital da galáxia, onde as decisões acontecem", resultId: "leia" },
+        { label: "Uma cantina movimentada, com jogo e histórias pra contar", resultId: "han-solo" },
+        { label: "Minha fortaleza, longe de qualquer distração", resultId: "darth-vader" },
       ],
     },
     {
-      question: "Um rival apareceu desafiando você pra batalha. Sua reação:",
+      question: "Um amigo está em perigo do outro lado da galáxia. Você...",
       options: [
-        { label: "Aceito na hora: desafio é o meu combustível", resultId: "charmander" },
-        { label: "Sorrio, analiso o oponente e espero a brecha certa", resultId: "squirtle" },
-        { label: "Confio na ligação com meu parceiro e vou com tudo", resultId: "pikachu" },
-        { label: "Mantenho a calma e uso a estratégia que treinei", resultId: "bulbasaur" },
+        { label: "Vou resgatar, nem que precise enfrentar o Império inteiro", resultId: "luke" },
+        { label: "Monto a operação de resgate com estratégia e coragem", resultId: "leia" },
+        { label: "Reclamo o caminho todo, mas chego atirando pra ajudar", resultId: "han-solo" },
+        { label: "Uso a situação a meu favor: todo mundo tem um preço", resultId: "darth-vader" },
       ],
     },
     {
-      question: "Qual frase combina mais com o seu jeito de treinar?",
+      question: "Qual frase combina mais com você?",
       options: [
-        { label: "\"Devagar e sempre, crescendo um pouco a cada dia\"", resultId: "bulbasaur" },
-        { label: "\"Se der errado, a gente ri, aprende e tenta de novo\"", resultId: "squirtle" },
-        { label: "\"Amizade de verdade não cabe dentro de uma Pokébola\"", resultId: "pikachu" },
-        { label: "\"Minha chama não apaga: cada derrota me deixa mais forte\"", resultId: "charmander" },
+        { label: "\"Eu sou um Jedi, como meu pai antes de mim\"", resultId: "luke" },
+        { label: "\"Alguém tem que salvar a nossa pele!\"", resultId: "leia" },
+        { label: "\"Nunca me diga as probabilidades\"", resultId: "han-solo" },
+        { label: "\"Eu acho sua falta de fé perturbadora\"", resultId: "darth-vader" },
       ],
     },
   ],
   results: [
     {
-      id: "pikachu",
-      name: "Pikachu",
-      text: "Energia pura e lealdade sem tamanho! Você é o parceiro que topa qualquer aventura, defende os amigos com um Choque do Trovão e transforma qualquer jornada em história pra contar. Só não tente te colocar numa Pokébola: você nasceu pra andar lado a lado. Compartilhe e escolha você também!",
+      id: "luke",
+      name: "Luke Skywalker",
+      text: "Esperança é o seu superpoder! Você acredita nas pessoas mesmo quando todo mundo desistiu, encara o lado sombrio de frente e nunca perde a fé de que dá pra virar o jogo. A galáxia precisa de mais gente assim. Compartilhe e que a Força esteja com você!",
     },
     {
-      id: "bulbasaur",
-      name: "Bulbasaur",
-      text: "Calmo, confiável e dono de um coração gigante. Você cuida de quem está por perto, cresce no seu ritmo e floresce quando menos esperam. Na batalha e na vida, sua força é a constância — e todo mundo quer você na equipe. Compartilhe e mostre seu parceiro!",
+      id: "leia",
+      name: "Leia Organa",
+      text: "Liderança, coragem e zero paciência pra bobagem. Você organiza a rebelião, negocia com o Senado e ainda pega no blaster quando precisa. Princesa, general e a pessoa mais competente da sala — sempre. Compartilhe e assuma o comando!",
     },
     {
-      id: "charmander",
-      name: "Charmander",
-      text: "Coragem acesa e ambição do tamanho de um Charizard! Você encara desafios de frente, aprende com cada queda e nunca deixa a chama apagar. Quem te subestima no começo se surpreende no final. Compartilhe e assuma sua evolução!",
+      id: "han-solo",
+      name: "Han Solo",
+      text: "Malandro com coração de ouro! Você finge que só pensa em si (e nos créditos), mas na hora do aperto aparece pra salvar todo mundo — reclamando, claro. Improviso é seu nome do meio e sorte, sua copilota. Compartilhe e faça a corrida de Kessel!",
     },
     {
-      id: "squirtle",
-      name: "Squirtle",
-      text: "Tranquilo, esperto e com o humor sempre carregado. Você resolve encrenca sem perder a pose, sabe a hora de avançar e a hora de relaxar na beira do lago. Leve por fora, casca dura por dentro. Compartilhe e entre pro esquadrão!",
+      id: "darth-vader",
+      name: "Darth Vader",
+      text: "Presença que impõe respeito (e um certo medo) só de entrar na sala. Você é intenso, determinado e não aceita perder — cuidado só pra não deixar o lado sombrio mandar em você. A Força é forte neste aqui. Compartilhe... se tiver coragem!",
     },
   ],
 };
 
 export const PAST_QUIZZES: Quiz[] = [
+  {
+    id: "qual-pokemon-inicial-parceiro-ideal-20261227",
+    title: "Qual Pokémon inicial é o seu parceiro ideal?",
+    imageSlug: "pokemon-hbo-max-the-beginning-jornadas-dezembro",
+    imageAlt: "Ash, Pikachu, Goh e Pokémon em arte de Pokémon Jornadas",
+    imageCredit: "Imagem: divulgação/The Pokémon Company via Sportskeeda",
+    intro:
+      "O Professor Carvalho chamou você ao laboratório! Responda 5 perguntas e descubra se o seu parceiro ideal é o elétrico Pikachu, o tranquilo Bulbasaur, o corajoso Charmander ou o zoeiro Squirtle. Quiz novo a cada 3 dias!",
+    questions: [
+      {
+        question: "Sua jornada Pokémon vai começar. Qual é o seu plano?",
+        options: [
+          { label: "Sair correndo atrás da primeira aventura, sem olhar pra trás", resultId: "pikachu" },
+          { label: "Preparar tudo com calma e cuidar bem de quem vai comigo", resultId: "bulbasaur" },
+          { label: "Mirar alto desde o dia um: quero ser o melhor que já existiu", resultId: "charmander" },
+          { label: "Ir sem pressa, curtindo o caminho e rindo dos imprevistos", resultId: "squirtle" },
+        ],
+      },
+      {
+        question: "Na sua equipe, você costuma ser quem...",
+        options: [
+          { label: "Mantém todo mundo unido e resolve o clima pesado", resultId: "bulbasaur" },
+          { label: "Puxa o grupo pra frente quando o desafio aperta", resultId: "charmander" },
+          { label: "Alivia a tensão com uma piada na hora certa", resultId: "squirtle" },
+          { label: "Anima a galera e não deixa ninguém desistir", resultId: "pikachu" },
+        ],
+      },
+      {
+        question: "Escolha um lugar pra acampar depois de um dia de batalhas:",
+        options: [
+          { label: "Perto de uma cachoeira, pra relaxar e recarregar", resultId: "squirtle" },
+          { label: "Numa clareira florida, com sombra e brisa boa", resultId: "bulbasaur" },
+          { label: "Numa colina aberta, de olho na próxima cidade", resultId: "pikachu" },
+          { label: "Ao redor de uma fogueira, planejando a próxima vitória", resultId: "charmander" },
+        ],
+      },
+      {
+        question: "Um rival apareceu desafiando você pra batalha. Sua reação:",
+        options: [
+          { label: "Aceito na hora: desafio é o meu combustível", resultId: "charmander" },
+          { label: "Sorrio, analiso o oponente e espero a brecha certa", resultId: "squirtle" },
+          { label: "Confio na ligação com meu parceiro e vou com tudo", resultId: "pikachu" },
+          { label: "Mantenho a calma e uso a estratégia que treinei", resultId: "bulbasaur" },
+        ],
+      },
+      {
+        question: "Qual frase combina mais com o seu jeito de treinar?",
+        options: [
+          { label: "\"Devagar e sempre, crescendo um pouco a cada dia\"", resultId: "bulbasaur" },
+          { label: "\"Se der errado, a gente ri, aprende e tenta de novo\"", resultId: "squirtle" },
+          { label: "\"Amizade de verdade não cabe dentro de uma Pokébola\"", resultId: "pikachu" },
+          { label: "\"Minha chama não apaga: cada derrota me deixa mais forte\"", resultId: "charmander" },
+        ],
+      },
+    ],
+    results: [
+      {
+        id: "pikachu",
+        name: "Pikachu",
+        text: "Energia pura e lealdade sem tamanho! Você é o parceiro que topa qualquer aventura, defende os amigos com um Choque do Trovão e transforma qualquer jornada em história pra contar. Só não tente te colocar numa Pokébola: você nasceu pra andar lado a lado. Compartilhe e escolha você também!",
+      },
+      {
+        id: "bulbasaur",
+        name: "Bulbasaur",
+        text: "Calmo, confiável e dono de um coração gigante. Você cuida de quem está por perto, cresce no seu ritmo e floresce quando menos esperam. Na batalha e na vida, sua força é a constância — e todo mundo quer você na equipe. Compartilhe e mostre seu parceiro!",
+      },
+      {
+        id: "charmander",
+        name: "Charmander",
+        text: "Coragem acesa e ambição do tamanho de um Charizard! Você encara desafios de frente, aprende com cada queda e nunca deixa a chama apagar. Quem te subestima no começo se surpreende no final. Compartilhe e assuma sua evolução!",
+      },
+      {
+        id: "squirtle",
+        name: "Squirtle",
+        text: "Tranquilo, esperto e com o humor sempre carregado. Você resolve encrenca sem perder a pose, sabe a hora de avançar e a hora de relaxar na beira do lago. Leve por fora, casca dura por dentro. Compartilhe e entre pro esquadrão!",
+      },
+    ],
+  },
   {
     id: "qual-personagem-classico-natal-geek-20261224",
     title: "Qual personagem clássico de Natal geek você é?",
