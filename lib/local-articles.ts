@@ -86,6 +86,372 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "tecnologia",
+  "slug": "lei-streaming-sancionada-vetos-cota-10-condecine",
+  "title": "Lei do streaming é sancionada com vetos: Netflix, Prime Video, Disney+ e HBO Max terão cota de 10% de obras brasileiras",
+  "subtitle": "Lei nº 15.616/2026 cria a Condecine do streaming e derruba as dispensas da cota; regra só entra em vigor no fim de 2027, começando com 2% do catálogo",
+  "excerpt": "Lula sancionou com vetos a lei que regulamenta as plataformas de streaming no Brasil. Na prática, Netflix, Prime Video, Disney+, HBO Max e rivais terão de reservar, aos poucos, 10% do catálogo para obras brasileiras e pagar uma contribuição de até 3% sobre a receita no país — mas nada muda de imediato: a lei só vale a partir do fim de dezembro de 2027.",
+  "paragraphs": [
+    "Agora é lei: o presidente Lula sancionou, com vetos, a regulamentação das plataformas de streaming no Brasil. O texto virou a Lei nº 15.616/2026, publicada em edição extra do Diário Oficial da União de terça-feira (29), a partir do Projeto de Lei nº 2.331/2022 aprovado pelo Senado no início do mês. Abaixo, os logos das plataformas atingidas pela nova regra.",
+    "O que muda para quem assina? Para serviços como Netflix, Prime Video, Disney+ e HBO Max, a lei cria duas obrigações principais. A primeira é a cota: pelo menos 10% do catálogo terá de ser de obras brasileiras ou produzidas por produtoras brasileiras independentes contratadas pelo serviço, e metade dessa cota precisa ser conteúdo brasileiro independente. A segunda é dinheiro: uma nova modalidade da Condecine, a contribuição que financia o cinema nacional, de até 3% da receita bruta anual obtida no Brasil (incluindo publicidade); plataformas de compartilhamento de vídeo, como YouTube e TikTok, pagam até 0,8%. Quem fatura pouco fica isento, e as empresas podem abater até 60% da contribuição investindo direto em obras brasileiras independentes.",
+    "Os vetos foram o ponto mais polêmico. Lula derrubou as brechas que aliviavam a cota: caiu a dispensa para catálogos com mais de 700 obras brasileiras, caiu a contagem de cada episódio como uma obra separada e caiu a isenção automática para serviços com menos de 200 mil usuários no Brasil ou catálogos temáticos. Também foram vetados o abatimento de 1% a 3% da Condecine com capacitação feita pela própria empresa e dispositivos que davam à Ancine poderes de fiscalização e cobrança que o governo considera papel da Receita Federal. Abaixo, o presidente Lula, que sancionou a lei com os vetos.",
+    "Para o cinema e as séries brasileiras, a promessa é de mais espaço no catálogo e mais dinheiro no Fundo Setorial do Audiovisual, para onde vai a arrecadação da nova Condecine. As plataformas, por outro lado, criticam a cota em percentual sem regra clara de contagem e alertam que isso pode reduzir a oferta de títulos estrangeiros. Nada muda amanhã: a lei só entra em vigor um ano após a publicação, no fim de dezembro de 2027, com a cota começando em 2% e subindo 1,6 ponto percentual por ano até chegar aos 10%. Antes disso, o Congresso ainda pode manter ou derrubar cada veto. E aí, você acha que a cota vai fortalecer a produção brasileira ou encarecer sua assinatura? Conta nos comentários."
+  ],
+  "tags": [
+    "Lei do Streaming",
+    "Netflix",
+    "Prime Video",
+    "Disney+",
+    "HBO Max",
+    "Condecine",
+    "cinema brasileiro",
+    "Ancine"
+  ],
+  "sources": [
+    {
+      "nome": "O Globo — Lula sanciona com vetos lei que regulamenta plataformas de streaming",
+      "url": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/30/lula-sanciona-com-vetos-lei-que-regulamenta-plataformas-de-streaming-no-brasil.ghtml"
+    },
+    {
+      "nome": "TELA VIVA News — Lula sanciona Lei do Streaming com vetos significativos",
+      "url": "https://telaviva.com.br/30/12/2026/lula-sanciona-lei-do-streaming-com-vetos-significativos/"
+    },
+    {
+      "nome": "Agência Senado via Panorama MT — sancionada com vetos lei do streaming",
+      "url": "https://panoramamt.com.br/noticias/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil-187b87"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lei-streaming-sancionada-vetos-cota-10-condecine",
+  "imageAlt": "Logos de Disney+, Netflix, Prime Video e HBO Max em grade, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "lei-streaming-lula-sanciona-vetos",
+      "caption": "O presidente Lula sancionou a Lei nº 15.616/2026 com vetos às dispensas da cota. Imagem: reprodução"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
+  "slug": "dc-studios-rumor-foco-cinema-menos-series-latcham",
+  "title": "Rumor: nova DC de Jeremy Latcham vai focar nos cinemas e ter menos séries — duas já estariam em desenvolvimento",
+  "subtitle": "Insider Daniel Richtman aponta virada de planejamento após a saída de James Gunn e Peter Safran da chefia; DC Studios e Skydance ainda não confirmaram nada oficialmente",
+  "excerpt": "Um novo rumor sobre os bastidores da DC Studios indica que, na gestão de Jeremy Latcham, o foco será os filmes para os cinemas, com séries de streaming em número menor do que o planejado por James Gunn — e duas já estariam em desenvolvimento. Nada foi confirmado oficialmente pelo estúdio.",
+  "paragraphs": [
+    "Rumor na área — e dos que mexem com o futuro da DC. Segundo o insider Daniel Richtman, citado pelo O Vício e por veículos internacionais, o planejamento da DC Studios na gestão de Jeremy Latcham deve dar mais peso aos filmes de cinema e reduzir o número de séries em relação ao plano de James Gunn e Peter Safran. As séries não acabam: Richtman afirma que duas já estão em desenvolvimento, mas não diz quais são. Abaixo, Superman e Lanterna Verde em arte de divulgação da DC.",
+    "Latcham, ex-executivo da Marvel Studios que trabalhou em Homem de Ferro e Os Vingadores, assumiu a presidência e a direção criativa da DC Studios em 1º de dezembro, depois que a Skydance — nova dona da Warner Bros. — anunciou a saída de Gunn e Safran da chefia. Os dois seguem no lado criativo: Gunn escreve e dirige Homem do Amanhã, continuação de Superman prevista para julho de 2027, e a dupla produz The Batman: Parte II, com Robert Pattinson. Abaixo, David Corenswet como Superman.",
+    "No streaming, o que já está confirmado segue de pé por enquanto: The People v. Gorilla Grodd, série de oito episódios da HBO Max com Skyler Gisondo como Jimmy Olsen, é esperada para 2027, e a segunda temporada de Comando das Criaturas continua nos planos divulgados. Projetos anunciados e ainda não filmados, como Senhor Milagre, Gladiador Dourado e uma possível nova temporada de Lanternas, são justamente os que ficam em dúvida com a troca de comando — fãs torcem para que estejam entre as duas séries do rumor, mas isso é especulação.",
+    "Vale o aviso: é rumor, não anúncio. Nem a DC Studios nem a Skydance detalharam oficialmente o novo planejamento, e a expectativa de primeiros anúncios da gestão Latcham no começo de 2027 também vem dos bastidores, sem confirmação. Até lá, o que está valendo é o calendário já divulgado. E aí, você prefere a DC focada no cinema ou com séries conectadas ao universo dos filmes? Conta nos comentários."
+  ],
+  "tags": [
+    "DC Studios",
+    "Jeremy Latcham",
+    "James Gunn",
+    "Superman",
+    "Homem do Amanhã",
+    "rumor",
+    "Skydance"
+  ],
+  "sources": [
+    {
+      "nome": "O Vício — DC Studios: atualização revela planejamento na gestão de Jeremy Latcham",
+      "url": "https://ovicio.com.br/dc-studios-atualizacao-revela-planejamento-para-series-e-filmes-na-gestao-de-jeremy-latcham/"
+    },
+    {
+      "nome": "GeekTyrant — novo DCU de Jeremy Latcham pode priorizar filmes sobre TV",
+      "url": "https://geektyrant.com/news/jeremy-latchams-new-dcu-may-prioritize-movies-over-tv-as-dc-studios-enters-its-next-era"
+    },
+    {
+      "nome": "Mandatory — atualização de insider sobre o futuro das séries da DC",
+      "url": "https://www.mandatory.com/tv/1925734-dc-fans-troubling-insider-update-tv-shows-james-gunn-exit"
+    }
+  ],
+  "isRumor": true,
+  "imageSlug": "dc-studios-rumor-foco-cinema-menos-series-latcham",
+  "imageAlt": "Superman e Lanterna Verde em arte de divulgação da DC Studios, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "dc-studios-superman-corenswet-cena",
+      "caption": "David Corenswet como Superman, que volta em Homem do Amanhã. Imagem: DC Studios/Warner Bros., divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "ps-plus-janeiro-2027-jogos-ghost-yotei-legends-kena",
+  "title": "PS Plus de janeiro tem 4 jogos: Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2 chegam em 5 de janeiro",
+  "subtitle": "Sony anunciou a primeira leva mensal de 2027 para todos os planos do PlayStation Plus; atenção: Legends é só o multiplayer, sem a campanha de Ghost of Yōtei",
+  "excerpt": "A Sony revelou os jogos mensais do PlayStation Plus de janeiro de 2027: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter, disponíveis para todos os assinantes de 5 de janeiro a 1º de fevereiro.",
+  "paragraphs": [
+    "A Sony fechou o ano anunciando os jogos mensais do PlayStation Plus de janeiro de 2027 — e são quatro, um a mais que o costume. Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter ficam disponíveis para todos os assinantes, de qualquer plano, a partir de terça-feira, 5 de janeiro, e podem ser adicionados à biblioteca até segunda-feira, 1º de fevereiro. Abaixo, a arte oficial da leva de janeiro.",
+    "O nome de maior peso é Ghost of Yōtei Legends, o modo cooperativo online em que até quatro jogadores enfrentam versões demoníacas dos Seis de Yōtei, com missões de história para dois jogadores, Incursões e o modo Sobrevivência. Mas atenção ao detalhe que a própria Sony destaca: a versão do PS Plus é uma experiência standalone, ou seja, não inclui o jogo base Ghost of Yōtei nem a campanha. Abaixo, Kena: Bridge of Spirits, outro destaque do mês.",
+    "Kena: Bridge of Spirits, para PS5 e PS4, é a aventura de ação da guia espiritual Kena e seus ajudantes Rot, com exploração e combates rápidos num mundo lindo de ver. Party Animals, só para PS5, é o jogo de festa de física maluca em que cachorrinhos, gatinhos e outras criaturas fofas se espancam no sofá ou online. Fechando a lista, Tails of Iron 2: Whiskers of Winter, para PS5 e PS4, traz o rato guerreiro Arlo numa aventura de ação puxada em terras congeladas.",
+    "Quem ainda não pegou os jogos de dezembro — Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker — tem até segunda-feira, 4 de janeiro, para adicionar à biblioteca. A Sony avisa que a lista pode variar por região, então vale conferir a PS Store brasileira no dia 5. E aí, qual dos quatro você vai baixar primeiro? Conta nos comentários."
+  ],
+  "tags": [
+    "PlayStation Plus",
+    "PS Plus",
+    "Ghost of Yōtei Legends",
+    "Kena",
+    "Party Animals",
+    "Tails of Iron 2",
+    "PS5",
+    "PS4"
+  ],
+  "sources": [
+    {
+      "nome": "PlayStation Blog — jogos mensais do PlayStation Plus de janeiro",
+      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    {
+      "nome": "Polygon — jogos de janeiro de 2027 do PS Plus revelados",
+      "url": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/"
+    },
+    {
+      "nome": "Gematsu — lista de janeiro de 2027 do PlayStation Plus anunciada",
+      "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "ps-plus-janeiro-2027-jogos-ghost-yotei-legends-kena",
+  "imageAlt": "Arte oficial dos jogos mensais de janeiro do PlayStation Plus, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:12:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "ps-plus-janeiro-2027-kena-bridge-of-spirits",
+      "caption": "Kena: Bridge of Spirits chega ao PS Plus para PS5 e PS4. Imagem: Ember Lab/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "brothers-apple-tv-cancelada-uma-temporada-mcconaughey-harrelson",
+  "title": "Brothers é cancelada após uma temporada: comédia de McConaughey e Harrelson não terá 2ª temporada no Apple TV",
+  "subtitle": "Deadline colocou a série na lista de cancelamentos silenciosos de 2026; Apple não fez anúncio oficial e os oito episódios seguem no catálogo",
+  "excerpt": "Brothers, comédia do Apple TV em que Matthew McConaughey e Woody Harrelson vivem versões ficcionais de si mesmos, foi cancelada após uma única temporada, segundo o Deadline. A Apple não confirmou oficialmente, e a série segue disponível com seus oito episódios.",
+  "paragraphs": [
+    "A dúvida se Matthew McConaughey e Woody Harrelson são irmãos vai ficar só na primeira temporada. Segundo o Deadline, Brothers foi cancelada pelo Apple TV após uma única temporada, entrando na lista de séries encerradas silenciosamente em 2026 — sem anúncio oficial da Apple, como virou costume no streaming. Abaixo, o cartaz oficial da série.",
+    "Na comédia, os dois amigos de longa data interpretam versões ficcionais de si mesmos, cuja amizade é posta à prova quando decidem morar juntos, com as famílias, no rancho de McConaughey no Texas, depois que o casamento da filha de Harrelson desanda — tudo temperado pelo rumor real de que eles poderiam ser meio-irmãos. A temporada teve oito episódios, lançados entre 23 de setembro e 4 de novembro de 2026. Abaixo, os dois em cena da série.",
+    "O começo até foi forte: os dois primeiros episódios somaram 2,2 milhões de visualizações nos Estados Unidos em dois dias, segundo dados da Luminate citados pelo Deadline. Depois, a audiência caiu ao longo da temporada e as críticas foram mornas, combinação que costuma selar o destino de séries caras de streaming. Brothers não foi a única: a mesma lista de cancelamentos silenciosos traz Sugar, Dark Matter e Star City no Apple TV, além de títulos de Netflix, Peacock e Prime Video.",
+    "Vale registrar: até o momento, é um reporte forte da imprensa especializada, não um comunicado da Apple — a empresa não confirmou o cancelamento publicamente. Para quem quiser conferir, os oito episódios continuam no catálogo do Apple TV, e a temporada foi pensada para se fechar em si mesma. E aí, você assistiu a Brothers ou a série passou batida? Conta nos comentários."
+  ],
+  "tags": [
+    "Brothers",
+    "Apple TV",
+    "Matthew McConaughey",
+    "Woody Harrelson",
+    "cancelamento",
+    "séries"
+  ],
+  "sources": [
+    {
+      "nome": "MacRumors — Apple TV cancela silenciosamente 8 séries, segundo o Deadline",
+      "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
+    },
+    {
+      "nome": "Screen Rant — Apple TV cancela Sugar, Dark Matter, Brothers e Star City",
+      "url": "https://screenrant.com/apple-tv-cancellations-sugar-dark-matter-brothers-star-city-report/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "brothers-apple-tv-cancelada-uma-temporada-mcconaughey-harrelson",
+  "imageAlt": "Cartaz de Brothers com Matthew McConaughey e Woody Harrelson, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "brothers-apple-tv-cena-rancho",
+      "caption": "McConaughey e Harrelson em cena de Brothers. Imagem: Apple TV/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "kevin-feige-canon-map-podcast-huge-conversations-marvel",
+  "title": "Kevin Feige revela no podcast HUGE Conversations o Canon Map, a ferramenta da Marvel para organizar a continuidade do MCU",
+  "subtitle": "Presidente da Marvel Studios contou a Cleo Abram que o estúdio está construindo um banco de dados para roteiristas consultarem qualquer fato dos 39 filmes e séries",
+  "excerpt": "Em participação no podcast HUGE Conversations, de Cleo Abram, Kevin Feige revelou que a Marvel Studios está desenvolvendo o Canon Map, uma ferramenta para roteiristas acessarem e referenciarem qualquer detalhe da continuidade do MCU — bem na véspera do reset de Vingadores: Guerras Secretas.",
+  "paragraphs": [
+    "Como é que a Marvel controla quase duas décadas de filmes, séries, especiais e animações interligados? A resposta de Kevin Feige veio num podcast: em participação no HUGE Conversations, apresentado por Cleo Abram, o presidente da Marvel Studios revelou que o estúdio está construindo uma ferramenta chamada Canon Map. Abaixo, Feige em evento da Marvel.",
+    "Perguntado se existe um mapa, um caderno ou uma plataforma para acompanhar personagens, tramas e conexões, Feige respondeu que parte disso já existe no setor de quadrinhos da Marvel e que as tecnologias estão se juntando: o sonho, nas palavras dele, é poder abrir, acessar e referenciar qualquer coisa a qualquer momento — e eles estão chegando perto disso com o Canon Map. Na prática, é um banco de dados central para roteiristas, atores e diretores conferirem o que já foi estabelecido antes de escrever a próxima história. Abaixo, o logo de Vingadores: Guerras Secretas.",
+    "O momento não é por acaso. O MCU soma 39 filmes, com Vingadores: Doutor Destino nos cinemas, e Vingadores: Guerras Secretas chega em dezembro de 2027 como o 40º filme, fechando a Saga do Multiverso. Feige repetiu na conversa que, depois de Guerras Secretas, as coisas voltam a se simplificar num universo único, em que todas as escolhas têm consequências — um reset no estilo do que os quadrinhos fazem quando a continuidade sai do controle.",
+    "O que ainda não se sabe: quando o Canon Map fica pronto, como ele funciona por dentro e se o público um dia vai poder espiar a ferramenta — por enquanto, é instrumento interno de trabalho, sem data anunciada. Para quem acompanha o MCU, o teste real vai ser a coerência dos filmes depois do reset. E aí, você acha que o MCU precisa mesmo de um mapa do cânone ou o multiverso já bagunçou tudo de vez? Conta nos comentários."
+  ],
+  "tags": [
+    "Kevin Feige",
+    "Marvel Studios",
+    "MCU",
+    "Canon Map",
+    "HUGE Conversations",
+    "podcast",
+    "Vingadores Guerras Secretas"
+  ],
+  "sources": [
+    {
+      "nome": "JoBlo — Marvel Studios desenvolve o banco de dados Canon Map",
+      "url": "https://www.joblo.com/mcu-canon-map/"
+    },
+    {
+      "nome": "GeekTyrant — Marvel constrói o Canon Map para roteiristas do MCU",
+      "url": "https://geektyrant.com/news/marvel-studios-is-building-a-canon-map-database-to-help-screenwriters-navigate-the-mcus-massive-continuity"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "kevin-feige-canon-map-podcast-huge-conversations-marvel",
+  "imageAlt": "Kevin Feige de boné da Marvel Studios em evento, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "canon-map-avengers-secret-wars-logo",
+      "caption": "Logo de Avengers: Secret Wars, o filme que fecha a Saga do Multiverso. Imagem: Marvel Studios/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "archie-4-85-anos-fabio-moon-hoje-riverdale",
+  "title": "Archie faz 85 anos hoje: edição especial nº 4 chega às lojas com Fábio Moon e um novo rival para o ruivo de Riverdale",
+  "subtitle": "Especial de 48 páginas da Oni Press e da Archie Comics traz história principal de Ben H. Winters e Fábio Moon, convidados de peso e a reimpressão da estreia de 1941",
+  "excerpt": "Archie Andrews completa 85 anos nesta quarta (30) com o lançamento de Archie nº 4, edição especial de aniversário da Oni Press e da Archie Comics, com história principal do brasileiro Fábio Moon e a estreia de Arnie Adams, novo rival do personagem.",
+  "paragraphs": [
+    "O adolescente mais famoso dos quadrinhos faz aniversário hoje. Archie nº 4, a edição especial de 85 anos do personagem, chega às lojas americanas nesta quarta-feira (30), pela Oni Press em parceria com a Archie Comics: são 48 páginas por US$ 7,99, pensadas como porta de entrada para novos leitores e festa para os antigos. Abaixo, a capa principal, de Joe Quinones.",
+    "A história principal é de Ben H. Winters com arte do brasileiro Fábio Moon, de Daytripper, e apresenta Arnie Adams, um novo rival para Archie — um sujeito estranhamente familiar que bagunça a vida do ruivo em Riverdale. A edição funciona sozinha, sem exigir leitura prévia da nova série mensal, e ainda revisita as várias eras que o personagem atravessou em oito décadas e meia. Abaixo, a capa variante de Fábio Moon.",
+    "A festa tem convidados de peso: Kelly Sue DeConnick e Leonardo Romero, Ryan North e Derek Charm, Caroline Cash, Dan Parent — lenda viva da Archie Comics — e Jay Stephens assinam histórias novas na edição. Para fechar o pacote de aniversário, o especial traz pin-ups, passatempos e a reapresentação caprichada da primeira aparição de Archie, em Pep Comics nº 22, publicada originalmente em dezembro de 1941.",
+    "Para o leitor brasileiro, por enquanto é importação: não há anúncio de edição nacional do especial, que sai nos Estados Unidos em capa principal de Joe Quinones e variante de Fábio Moon. Fica a torcida para uma editora daqui embarcar no aniversário — afinal, tem brasileiro desenhando a história principal. E aí, você conheceu o Archie pelos quadrinhos, pelo desenho ou por Riverdale? Conta nos comentários."
+  ],
+  "tags": [
+    "Archie",
+    "Archie Comics",
+    "Oni Press",
+    "Fábio Moon",
+    "quadrinhos",
+    "Riverdale",
+    "85 anos"
+  ],
+  "sources": [
+    {
+      "nome": "Screen Rant — Archie faz 85 anos e ganha novo rival, Arnie Adams",
+      "url": "https://screenrant.com/archie-85th-anniversary-new-rival-arnie-adams/"
+    },
+    {
+      "nome": "Comics Beat — solicitações da Oni Press de dezembro de 2026",
+      "url": "https://www.comicsbeat.com/oni-press-december-2026-solicitations/"
+    },
+    {
+      "nome": "Simon & Schuster — página oficial de Archie nº 4",
+      "url": "https://www.simonandschuster.com/books/Archie-4/Ben-H-Winters/Archie/9798894882789"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "archie-4-85-anos-fabio-moon-hoje-riverdale",
+  "imageAlt": "Capa de Archie nº 4, edição de 85 anos, com a turma de Riverdale, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "archie-4-capa-variante-fabio-moon",
+      "caption": "Capa variante de Archie nº 4 desenhada por Fábio Moon. Imagem: Oni Press/Archie Comics, divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "animes-estreiam-hoje-crunchyroll-elfo-1000-anos-star-gate",
+  "title": "Dois animes estreiam hoje na Crunchyroll: o elfo reencarnado de 1.000 anos e Star Gate, com estreia dupla",
+  "subtitle": "Temporada de janeiro de 2027 começa ainda em dezembro no Brasil, com episódios legendados em português e sem dublagem anunciada para os dois títulos",
+  "excerpt": "A Crunchyroll estreia nesta quarta (30) dois animes no Brasil: The Reincarnated Elf, sobre um homem reencarnado como elfo com 1.000 anos de vida, e Star Gate, donghua chinês que chega com dois episódios de uma vez, ambos legendados em português.",
+  "paragraphs": [
+    "A temporada de janeiro de 2027 nem começou e já tem estreia na Crunchyroll brasileira. Nesta quarta-feira (30) chegam dois títulos novos ao catálogo: The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend — sim, o nome é esse tamanho todo — e Star Gate. Os dois entram legendados em português, sem dublagem brasileira anunciada por enquanto. Abaixo, o visual oficial do anime do elfo.",
+    "O elfo reencarnado estreou com o episódio 1 marcado para as 12h de Brasília, uma semana antes da TV japonesa, que só exibe a série a partir de 6 de janeiro. A história acompanha Liese, um homem comum cuja vida é abreviada de repente e que renasce como elfo com expectativa de vida de 1.000 anos — tempo de sobra para dominar magia e virar lenda. A animação é do Studio Palette, com direção e roteiro de Yuki Inaba e voz de Daiki Yamashita no protagonista; o catálogo lista 12 episódios, com o segundo chegando em 6 de janeiro.",
+    "Já Star Gate, também chamado de Xing Men, é um donghua chinês do estúdio Qiyuan Yinghua, baseado numa web novel, e chega com estreia dupla: os dois primeiros episódios de uma vez nesta quarta. A trama mistura ação, fantasia e mistério em torno de um homem que investiga a morte de um amigo e descobre ser o próximo alvo. Abaixo, o pôster oficial de Star Gate.",
+    "Os dois títulos abrem a leva de inverno da Crunchyroll, que segue com estreias na virada do ano e ao longo de janeiro. Como sempre, horários e disponibilidade podem variar no catálogo brasileiro, então vale conferir a página de cada anime na plataforma. E aí, você vai de elfo milenar ou de mistério chinês para fechar 2026? Conta nos comentários."
+  ],
+  "tags": [
+    "Crunchyroll",
+    "anime",
+    "The Reincarnated Elf",
+    "Star Gate",
+    "donghua",
+    "estreia",
+    "temporada de inverno"
+  ],
+  "sources": [
+    {
+      "nome": "BySpeed — dois animes estreiam hoje (30) na Crunchyroll",
+      "url": "https://byspeed.com.br/dois-animes-estreiam-hoje-30-na-crunchyroll-elfo-de-1-000-anos-as-12h-e-star-gate/"
+    },
+    {
+      "nome": "Critical Hits — os 9 animes que estreiam na virada de 2026 para 2027",
+      "url": "https://criticalhits.com.br/anime/os-9-animes-que-estreiam-na-virada-de-2026-para-2027/"
+    },
+    {
+      "nome": "Siliconera — line-up de inverno de 2027 da Crunchyroll",
+      "url": "https://www.siliconera.com/crunchyroll-winter-2027-anime-lineup-shared/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "animes-estreiam-hoje-crunchyroll-elfo-1000-anos-star-gate",
+  "imageAlt": "Visual oficial de The Reincarnated Elf com Liese e companheiras na floresta, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "star-gate-xing-men-poster-crunchyroll",
+      "caption": "Pôster oficial de Star Gate (Xing Men), donghua que estreia com dois episódios. Imagem: divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "vampyr-trailer-edvard-munch-assassino-rotterdam",
+  "title": "Vampyr ganha trailer: e se Edvard Munch, o pintor de O Grito, fosse um assassino em série?",
+  "subtitle": "Terror norueguês de Arild Fröhlich estreia no Festival de Rotterdam em janeiro e chega aos cinemas da Noruega em 26 de fevereiro de 2027, ainda sem data no Brasil",
+  "excerpt": "O primeiro trailer de Vampyr, terror norueguês que imagina o pintor Edvard Munch como assassino em série, foi divulgado pelo Festival de Rotterdam. O filme estreia no festival em janeiro de 2027 e ainda não tem data brasileira.",
+  "paragraphs": [
+    "E se o autor de O Grito tivesse um segredo bem mais sombrio que a própria pintura? Essa é a provocação de Vampyr, terror norueguês do diretor Arild Fröhlich que ganhou o primeiro trailer oficial divulgado pelo Festival Internacional de Cinema de Rotterdam. Veja o trailer oficial abaixo.",
+    "Na história, ambientada na Oslo de hoje, o especialista em Munch Steffen, vivido por Pål Sverre Hagen, prepara uma grande exposição no Museu Munch quando encontra um diário do século XIX afirmando que o pintor assassinava jovens mulheres. Quando alguém ligado ao museu aparece morto de um jeito parecido com os casos do diário, a suspeita começa a recair sobre o próprio Steffen. Abaixo, uma imagem do trailer.",
+    "O filme adapta a obra do quadrinista norueguês Steffen Kverneland e mistura investigação policial com horror barroco, usando animação para mergulhar no passado de Munch e de uma Noruega sombria. O elenco traz ainda Ane Dahl Torp, Carl Martin Eggesbø, Kristine Kujath Thorp e Ingvild Holthe Bygdnes, com roteiro de Aleksander Kirkwood Brown, Jørgen Færøy Flasnes e do próprio Fröhlich. Vale deixar claro: é ficção — não existe evidência histórica de que Munch tenha matado alguém.",
+    "Vampyr terá estreia mundial na competição Big Screen do Festival de Rotterdam, que acontece de 28 de janeiro a 7 de fevereiro de 2027, e chega aos cinemas da Noruega em 26 de fevereiro de 2027. Por enquanto, não há data nem distribuidora confirmadas para o Brasil. E aí, a ideia de transformar Munch em vilão de terror te fisgou ou passou do ponto? Conta nos comentários."
+  ],
+  "tags": [
+    "Vampyr",
+    "Edvard Munch",
+    "terror",
+    "trailer",
+    "Festival de Rotterdam",
+    "cinema norueguês"
+  ],
+  "sources": [
+    {
+      "nome": "GeekTyrant — primeiro trailer de Vampyr imagina Edvard Munch como assassino",
+      "url": "https://geektyrant.com/news/creepy-first-trailer-for-vampyr-reimagines-famous-artist-edvard-munch-as-a-serial-killer"
+    },
+    {
+      "nome": "Horror Nerd Online — trailer de Vampyr no Rotterdam 2027",
+      "url": "https://horrornerdonline.com/2026/12/rotterdam-2027-unveils-trailer-for-norwegian-thriller-vampyr-in-which-a-journal-suggests-edvard-munch-killed-young-women/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vampyr-trailer-edvard-munch-assassino-rotterdam",
+  "imageAlt": "Cartaz de Vampyr com pintura de Munch escorrendo sangue na parede vermelha, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T15:07:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=P5Op4JryfQw",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "vampyr-trailer-cena-museu-munch",
+      "caption": "Imagem do trailer oficial de Vampyr divulgado pelo Festival de Rotterdam. Imagem: IFFR/divulgação"
+    }
+  ]
+},
+{
   "categorySlug": "terror",
   "slug": "exorcista-martyrs-trailer-2-scarlett-johansson-mike-flanagan",
   "title": "O Exorcista: Martyrs ganha novo trailer: Scarlett Johansson é a detetive que encara o mal de Mike Flanagan",

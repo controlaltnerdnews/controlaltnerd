@@ -16,8 +16,16 @@ import { COVER_IMAGES_399 } from "@/lib/cover-images-399";
 import { COVER_IMAGES_400 } from "@/lib/cover-images-400";
 import { COVER_IMAGES_401 } from "@/lib/cover-images-401";
 import { COVER_IMAGES_402 } from "@/lib/cover-images-402";
+import { COVER_IMAGES_403 } from "@/lib/cover-images-403";
+import { COVER_IMAGES_404 } from "@/lib/cover-images-404";
+import { COVER_IMAGES_405 } from "@/lib/cover-images-405";
+import { COVER_IMAGES_406 } from "@/lib/cover-images-406";
+import { COVER_IMAGES_407 } from "@/lib/cover-images-407";
+import { COVER_IMAGES_408 } from "@/lib/cover-images-408";
+import { COVER_IMAGES_409 } from "@/lib/cover-images-409";
+import { COVER_IMAGES_410 } from "@/lib/cover-images-410";
 
-const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_386, ...COVER_IMAGES_387, ...COVER_IMAGES_388, ...COVER_IMAGES_389, ...COVER_IMAGES_390, ...COVER_IMAGES_391, ...COVER_IMAGES_392, ...COVER_IMAGES_393, ...COVER_IMAGES_394, ...COVER_IMAGES_395, ...COVER_IMAGES_396, ...COVER_IMAGES_397, ...COVER_IMAGES_398, ...COVER_IMAGES_399, ...COVER_IMAGES_400, ...COVER_IMAGES_401, ...COVER_IMAGES_402 };
+const ALL_COVER_IMAGES: Record<string, string> = { ...COVER_IMAGES_386, ...COVER_IMAGES_387, ...COVER_IMAGES_388, ...COVER_IMAGES_389, ...COVER_IMAGES_390, ...COVER_IMAGES_391, ...COVER_IMAGES_392, ...COVER_IMAGES_393, ...COVER_IMAGES_394, ...COVER_IMAGES_395, ...COVER_IMAGES_396, ...COVER_IMAGES_397, ...COVER_IMAGES_398, ...COVER_IMAGES_399, ...COVER_IMAGES_400, ...COVER_IMAGES_401, ...COVER_IMAGES_402, ...COVER_IMAGES_403, ...COVER_IMAGES_404, ...COVER_IMAGES_405, ...COVER_IMAGES_406, ...COVER_IMAGES_407, ...COVER_IMAGES_408, ...COVER_IMAGES_409, ...COVER_IMAGES_410 };
 
 export async function GET(
   request: Request,

@@ -9,6 +9,42 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-ps-plus-janeiro-2027",
+  "slug": "ps-plus-janeiro-2027-jogos-mensais",
+  "title": "PlayStation Plus — jogos mensais de janeiro de 2027",
+  "excerpt": "Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2 para todos os assinantes.",
+  "imageUrl": "/api/capas7/ps-plus-janeiro-2027-jogos-ghost-yotei-legends-kena",
+  "date": "2027-01-05T12:00:00-03:00",
+  "type": "Jogo",
+  "platform": "PS5 e PS4 (PS Plus)",
+  "category": "Games",
+  "articleSlug": "ps-plus-janeiro-2027-jogos-ghost-yotei-legends-kena"
+},
+{
+  "id": "launch-vampyr-2027",
+  "slug": "vampyr-2027-filme",
+  "title": "Vampyr",
+  "excerpt": "Terror norueguês imagina Edvard Munch como assassino em série; estreia em Rotterdam e depois nos cinemas da Noruega.",
+  "imageUrl": "/api/capas7/vampyr-trailer-edvard-munch-assassino-rotterdam",
+  "date": "2027-02-26T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (Noruega)",
+  "category": "Terror",
+  "articleSlug": "vampyr-trailer-edvard-munch-assassino-rotterdam"
+},
+{
+  "id": "launch-archie-4-85-anos",
+  "slug": "archie-4-85-anos",
+  "title": "Archie nº 4 — edição de 85 anos",
+  "excerpt": "Especial de aniversário com Fábio Moon e a estreia do rival Arnie Adams.",
+  "imageUrl": "/api/capas7/archie-4-85-anos-fabio-moon-hoje-riverdale",
+  "date": "2026-12-30T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "archie-4-85-anos-fabio-moon-hoje-riverdale"
+},
+{
   "id": "launch-angry-birds-3-brasil",
   "slug": "angry-birds-3-o-filme",
   "title": "Angry Birds 3: O Filme",

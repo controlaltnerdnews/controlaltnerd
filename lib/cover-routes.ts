@@ -2,6 +2,22 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "lei-streaming-sancionada-vetos-cota-10-condecine": "capas7",
+  "lei-streaming-lula-sanciona-vetos": "capas7",
+  "dc-studios-rumor-foco-cinema-menos-series-latcham": "capas7",
+  "dc-studios-superman-corenswet-cena": "capas7",
+  "ps-plus-janeiro-2027-jogos-ghost-yotei-legends-kena": "capas7",
+  "ps-plus-janeiro-2027-kena-bridge-of-spirits": "capas7",
+  "brothers-apple-tv-cancelada-uma-temporada-mcconaughey-harrelson": "capas7",
+  "brothers-apple-tv-cena-rancho": "capas7",
+  "kevin-feige-canon-map-podcast-huge-conversations-marvel": "capas7",
+  "canon-map-avengers-secret-wars-logo": "capas7",
+  "archie-4-85-anos-fabio-moon-hoje-riverdale": "capas7",
+  "archie-4-capa-variante-fabio-moon": "capas7",
+  "animes-estreiam-hoje-crunchyroll-elfo-1000-anos-star-gate": "capas7",
+  "star-gate-xing-men-poster-crunchyroll": "capas7",
+  "vampyr-trailer-edvard-munch-assassino-rotterdam": "capas7",
+  "vampyr-trailer-cena-museu-munch": "capas7",
   "digger-tom-cruise-digital-hoje-maior-fracasso-2026": "capas6",
   "black-clover-final-season-anunciada-asta": "capas6",
   "black-clover-final-season-teaser-visual": "capas6",
