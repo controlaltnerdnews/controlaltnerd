@@ -9,6 +9,54 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-angry-birds-3-brasil",
+  "slug": "angry-birds-3-o-filme",
+  "title": "Angry Birds 3: O Filme",
+  "excerpt": "Red pai de família e Sonic na área: animação estreia nos cinemas brasileiros, com pré-estreias desde 30 de dezembro.",
+  "imageUrl": "/api/capas7/angry-birds-3-pre-estreia-hoje-estreia-1-janeiro-brasil",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (Brasil)",
+  "category": "Filmes",
+  "articleSlug": "angry-birds-3-pre-estreia-hoje-estreia-1-janeiro-brasil"
+},
+{
+  "id": "launch-o-gemeo-netflix",
+  "slug": "o-gemeo-netflix",
+  "title": "O Gêmeo (Netflix)",
+  "excerpt": "Jamie Dornan em dose dupla na minissérie de suspense de 6 episódios, com Mackenzie Davis.",
+  "imageUrl": "/api/capas7/o-gemeo-netflix-jamie-dornan-estreia-1-janeiro",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Netflix",
+  "category": "Séries",
+  "articleSlug": "o-gemeo-netflix-jamie-dornan-estreia-1-janeiro"
+},
+{
+  "id": "launch-exorcista-martyrs",
+  "slug": "the-exorcist-martyrs",
+  "title": "The Exorcist: Martyrs",
+  "excerpt": "Scarlett Johansson é a detetive de Mike Flanagan no novo capítulo de O Exorcista; sem data brasileira confirmada.",
+  "imageUrl": "/api/capas7/exorcista-martyrs-trailer-2-scarlett-johansson-mike-flanagan",
+  "date": "2027-03-12T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (EUA)",
+  "category": "Terror",
+  "articleSlug": "exorcista-martyrs-trailer-2-scarlett-johansson-mike-flanagan"
+},
+{
+  "id": "launch-die-loaded-12",
+  "slug": "die-loaded-12",
+  "title": "DIE: Loaded nº 12",
+  "excerpt": "Edição final da série de Kieron Gillen e Stephanie Hans pela Image Comics.",
+  "imageUrl": "/api/capas7/die-loaded-12-final-hoje-gillen-hans-image",
+  "date": "2026-12-30T12:00:00-03:00",
+  "type": "Quadrinhos",
+  "platform": "Comic shops (EUA)",
+  "category": "Quadrinhos",
+  "articleSlug": "die-loaded-12-final-hoje-gillen-hans-image"
+},
+{
   "id": "launch-symbie-1",
   "slug": "amazing-spider-man-symbie-1",
   "title": "Amazing Spider-Man: Symbie nº 1",

@@ -86,6 +86,442 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "terror",
+  "slug": "exorcista-martyrs-trailer-2-scarlett-johansson-mike-flanagan",
+  "title": "O Exorcista: Martyrs ganha novo trailer: Scarlett Johansson é a detetive que encara o mal de Mike Flanagan",
+  "subtitle": "Segundo trailer oficial mostra a policial Julie Miller de volta ao caso do assassino satânico Padre Sunday; estreia nos cinemas em 12 de março de 2027",
+  "excerpt": "A Universal divulgou o segundo trailer oficial de The Exorcist: Martyrs, novo capítulo da franquia escrito e dirigido por Mike Flanagan, com Scarlett Johansson como uma detetive de Nova York perseguida por um mal ligado ao passado. O filme estreia em 12 de março de 2027.",
+  "paragraphs": [
+    "O mal voltou — e agora ele escreve o nome da detetive em sangue. A Universal Pictures divulgou o segundo trailer oficial de The Exorcist: Martyrs, novo capítulo da franquia O Exorcista escrito e dirigido por Mike Flanagan, o criador de A Maldição da Residência Hill e Missa da Meia-Noite. Veja o trailer oficial abaixo.",
+    "Scarlett Johansson vive Julie Miller, detetive de homicídios de Nova York que, treze anos atrás, encerrou o reinado de terror do assassino em série satânico Padre Sunday. Quando um novo assassino deixa o nome dela escrito em sangue nas paredes da cripta de uma igreja, Miller é arrastada de volta ao caso que a transformou em heroína. Abaixo, uma imagem do trailer.",
+    "Na investigação, ela se junta ao Padre William, vivido por Chiwetel Ejiofor — ex-capelão de prisão que ouviu a confissão final do Padre Sunday — e à detetive novata Gina Restrepo, papel de Sasha Calle. O elenco ainda traz Diane Lane, Jacobi Jupe, Scoot McNairy, Gil Bellows, Laurence Fishburne e John Leguizamo. A produção é de David Robinson, Jason Blum e do próprio Flanagan.",
+    "Em vez de refazer o clássico de 1973, Flanagan aposta num thriller policial sobrenatural sobre uma ligação perturbadora entre gerações de assassinos — com o perigo se aproximando de quem Miller ama. The Exorcist: Martyrs estreia exclusivamente nos cinemas em 12 de março de 2027; ainda não há data brasileira confirmada nem previsão de streaming. E aí, você confia no Flanagan para ressuscitar O Exorcista? Conta nos comentários."
+  ],
+  "tags": [
+    "O Exorcista",
+    "The Exorcist: Martyrs",
+    "Scarlett Johansson",
+    "Mike Flanagan",
+    "terror",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "The Arts Shelf — trailer de The Exorcist: Martyrs",
+      "url": "https://theartsshelf.com/2026/12/29/the-exorcist-martyrs-trailer-scarlett-johansson-mike-flanagans/"
+    },
+    {
+      "nome": "Dread Central — novo trailer e pôster de The Exorcist: Martyrs",
+      "url": "https://www.dreadcentral.com/news/601748/the-exorcist-martyrs-trailer-2-poster/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "exorcista-martyrs-trailer-2-scarlett-johansson-mike-flanagan",
+  "imageAlt": "Cartaz de The Exorcist: Martyrs com o rosto de Scarlett Johansson, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "exorcista-martyrs-trailer-2-cena",
+      "caption": "Scarlett Johansson como a detetive Julie Miller no trailer. Imagem: Universal Pictures/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
+  "slug": "angry-birds-3-pre-estreia-hoje-estreia-1-janeiro-brasil",
+  "title": "Angry Birds 3 tem pré-estreia hoje no Brasil e estreia oficial em 1º de janeiro — com Sonic no meio da confusão",
+  "subtitle": "Animação da Paramount traz Red pai de família, Marcelo Adnet e Fábio Porchat de volta à dublagem e uma corrida entre Sonic e Chuck",
+  "excerpt": "Angry Birds 3: O Filme já tem sessões de pré-estreia nesta quarta (30) em algumas redes brasileiras e estreia oficialmente em 1º de janeiro de 2027, só nos cinemas. Red agora é pai — e Sonic aparece para disputar uma corrida com Chuck.",
+  "paragraphs": [
+    "O bando está de volta para abrir 2027. Angry Birds 3: O Filme já exibe sessões de pré-estreia nesta quarta-feira (30) em algumas redes brasileiras, com sessões também no dia 31, e estreia oficialmente na sexta-feira, 1º de janeiro de 2027, exclusivamente nos cinemas, com distribuição da Paramount Pictures. Veja o trailer oficial dublado abaixo.",
+    "Depois de salvar a Ilha dos Pássaros duas vezes, o rabugento Red precisa equilibrar a rotina de pai ao lado de Silver e dos três filhos com mais uma missão para proteger o bando. A grande surpresa do material de divulgação é Sonic, o ouriço da SEGA — hoje dona dos direitos de Angry Birds —, que aparece disputando uma corrida em alta velocidade com Chuck. Abaixo, Red no trailer.",
+    "Na versão original voltam Jason Sudeikis (Red), Josh Gad (Chuck), Rachel Bloom (Silver) e Danny McBride (Bomba), com Walker Scobell, Emma Myers e Psalm West como os filhos do casal. Para o público brasileiro, Marcelo Adnet e Fábio Porchat retornam à dublagem como Red e Chuck, e Julia Faria estreia na franquia como a Profª. Sheila Pernalta.",
+    "A direção é de John Rice, que já comandou o segundo filme, com roteiro de Thurop Van Orman, de Hora da Aventura. Ainda não há previsão de streaming anunciada: por enquanto, é só cinema — e a programação varia por cidade, então vale conferir a grade da sua rede. Quem aí vai começar o ano com o bando? Conta nos comentários."
+  ],
+  "tags": [
+    "Angry Birds 3",
+    "Paramount",
+    "animação",
+    "Sonic",
+    "cinema",
+    "estreia"
+  ],
+  "sources": [
+    {
+      "nome": "Plateia 360 — Angry Birds 3 estreia nos cinemas do Brasil em 1º de janeiro",
+      "url": "https://plateia360.com.br/angry-birds-3-estreia-cinemas-brasil/"
+    },
+    {
+      "nome": "Minuto POP — estreias nos cinemas na quinta-feira (31)",
+      "url": "https://minutopop.com.br/2026/12/30/estreias-nos-cinemas-veja-os-filmes-que-chegam-nesta-quinta-feira-31/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "angry-birds-3-pre-estreia-hoje-estreia-1-janeiro-brasil",
+  "imageAlt": "Sonic correndo ao lado de Chuck em cena de divulgação de Angry Birds 3, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WG1ltE2rryM",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "angry-birds-3-trailer-red",
+      "caption": "Red no trailer oficial dublado de Angry Birds 3. Imagem: Paramount Pictures/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "o-gemeo-netflix-jamie-dornan-estreia-1-janeiro",
+  "title": "O Gêmeo estreia em 1º de janeiro na Netflix: Jamie Dornan em dose dupla no suspense que ocupa o lugar de Harlan Coben",
+  "subtitle": "Minissérie britânica de 6 episódios traz Mackenzie Davis num casamento sem amor abalado pelo retorno do cunhado gêmeo",
+  "excerpt": "A Netflix abre 2027 com O Gêmeo, minissérie de suspense de 6 episódios em que Jamie Dornan interpreta os irmãos Adam e Lee, ao lado de Mackenzie Davis. A estreia é em 1º de janeiro, na vaga tradicional dos thrillers de Ano-Novo da plataforma.",
+  "paragraphs": [
+    "Ano novo, maratona nova: O Gêmeo estreia nesta sexta-feira, 1º de janeiro de 2027, na Netflix, ocupando a vaga que a plataforma costuma reservar aos suspenses de virada de ano. Jamie Dornan, de Cinquenta Tons de Cinza, interpreta em dose dupla os irmãos gêmeos Adam e Lee. Veja o trailer oficial abaixo.",
+    "A história acompanha Nicola, vivida por Mackenzie Davis, presa num casamento sem amor com Adam numa cidade costeira remota das Terras Altas da Escócia. Tudo muda quando Lee, o gêmeo afastado e antigo amor de Nicola, reaparece — e, depois de um acidente terrível, ela toma uma decisão desesperada para proteger os filhos, dando início a uma rede de segredos e mentiras. Abaixo, uma cena do trailer.",
+    "A minissérie tem 6 episódios, direção de Jeremy Lovering e roteiros liderados por Sarah Dollard, de Doctor Who. É uma adaptação britânica da série norueguesa Twin, criada por Kristoffer Metcalfe, e antes era conhecida pelo título The Undertow. Iain De Caestecker e Gary Lewis completam o elenco principal.",
+    "Com paixão, crueldade e escolhas extremas em apenas seis capítulos, O Gêmeo tem tudo para ser a primeira maratona de suspense de 2027. E você, vai dar o play logo no dia 1º ou deixar para o fim de semana? Conta nos comentários, sem spoiler."
+  ],
+  "tags": [
+    "O Gêmeo",
+    "The Twin",
+    "Netflix",
+    "Jamie Dornan",
+    "Mackenzie Davis",
+    "suspense"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — O Gêmeo ganha trailer e data na Netflix",
+      "url": "https://www.omelete.com.br/series-tv/o-gemeo-netflix-serie-suspense-jamie-dornan-trailer-data"
+    },
+    {
+      "nome": "AdoroCinema — Netflix fica sem Harlan Coben no Réveillon",
+      "url": "https://www.adorocinema.com/noticias/series/noticia-1000239113/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "o-gemeo-netflix-jamie-dornan-estreia-1-janeiro",
+  "imageAlt": "Jamie Dornan em paisagem costeira escocesa em imagem de divulgação de O Gêmeo, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:12:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=OCdw-QVXUbU",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "o-gemeo-trailer-netflix-cena",
+      "caption": "Jamie Dornan no trailer oficial de O Gêmeo. Imagem: Netflix/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "after-the-end-trailer-cinematico-ragnarok-demo-pc",
+  "title": "After the End ganha trailer cinemático: RPG top-down num mundo devastado pelo Ragnarok já tem demo no PC",
+  "subtitle": "Vídeo mostra o começo da jornada e as áreas de inspiração viking; dá para jogar como Guerreiro, Ladino ou Vidente",
+  "excerpt": "After the End, RPG de ação e aventura em visão top-down ambientado depois do Ragnarok, ganhou um novo trailer cinemático. O jogo já tem demo disponível para PC, mas ainda não tem data de lançamento.",
+  "paragraphs": [
+    "O que sobra depois do fim do mundo? After the End, RPG de ação e aventura em visão top-down, ganhou um novo trailer cinemático que explora o começo da jornada num mundo devastado pelo Ragnarok, o apocalipse da mitologia nórdica. Veja o trailer oficial abaixo.",
+    "O vídeo abre com o protagonista acordando inconsciente na praia e apresenta as áreas de inspiração viking do jogo, com visual pixelado que remete aos clássicos de computador. Segundo a página do jogo no Steam, dá para lutar como Guerreiro, Ladino ou Vidente: o trailer mostra o Ladino arqueiro rolando para longe de lobos e atirando à distância, enquanto o Guerreiro encara os inimigos de frente, batendo no chão. Abaixo, uma imagem do gameplay.",
+    "Na história, os sobreviventes da região de Skjolthorp discutem como viver e quanto arriscar ao reconstruir o que restou. Cabe ao jogador aceitar missões na cidade ou explorar regiões mais distantes em busca de um propósito — e de respostas sobre o que o mundo era, o que ele virou e por quê.",
+    "After the End já tem demo disponível para PC; a data de lançamento da versão completa ainda não foi anunciada. E aí, você encara um Ragnarok em pixel art? Conta nos comentários."
+  ],
+  "tags": [
+    "After the End",
+    "RPG",
+    "Ragnarok",
+    "Steam",
+    "demo",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "mxdwn Games — After the End ganha trailer cinemático",
+      "url": "https://games.mxdwn.com/news/after-the-end-a-top-down-action-adventure-rpg-has-received-a-cinematic-trailer/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "after-the-end-trailer-cinematico-ragnarok-demo-pc",
+  "imageAlt": "Logo de After the End ao lado de árvore estilizada no trailer oficial, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:11:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GVEE4lM2hkk",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "after-the-end-gameplay-top-down",
+      "caption": "Gameplay top-down de After the End. Imagem: divulgação via mxdwn Games"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "die-loaded-12-final-hoje-gillen-hans-image",
+  "title": "DIE: Loaded chega ao fim hoje: edição 12 de Gillen e Hans decide quem volta para casa — e quem sobrevive",
+  "subtitle": "Final da série de fantasia sombria da Image Comics sai nesta quarta (30) nos EUA, com capa variante de Joe Quesada",
+  "excerpt": "DIE: Loaded nº 12, final da série de Kieron Gillen e Stephanie Hans, chega hoje (30) às comic shops dos EUA pela Image Comics. O grupo precisa decidir se volta para casa — e quem estará vivo para votar.",
+  "paragraphs": [
+    "A última rolagem de dados é hoje. DIE: Loaded nº 12, edição final da série de Kieron Gillen e Stephanie Hans, chega nesta quarta-feira (30) às comic shops dos Estados Unidos pela Image Comics, por US$ 3,99. A pergunta que fecha a história é simples e cruel: o grupo vai voltar para casa — e quem estará vivo para tomar essa decisão?",
+    "A série mistura fantasia sombria, terror e RPG de mesa: jogadores presos dentro do próprio jogo precisam encarar as consequências das escolhas que fizeram como personagens. Abaixo, a capa variante da edição final, desenhada por Joe Quesada; a capa principal é da própria Stephanie Hans.",
+    "A recepção do desfecho já começou forte: o AIPT deu nota 9,5 à edição, chamando o final de um soco no estômago e elogiando o trabalho de personagens de Gillen e a arte de Hans. Nos bastidores da edição, Gillen conta que tem ideias para uma terceira série de DIE, mas ainda precisa amadurecê-las — e Hans tem um projeto próprio a caminho.",
+    "Para quem acompanha desde o primeiro DIE, é o encerramento de um dos quadrinhos de fantasia mais elogiados dos últimos anos. E você, já leu ou vai esperar a edição encadernada? Conta nos comentários, sem spoiler do final."
+  ],
+  "tags": [
+    "DIE: Loaded",
+    "Kieron Gillen",
+    "Stephanie Hans",
+    "Image Comics",
+    "quadrinhos",
+    "RPG"
+  ],
+  "sources": [
+    {
+      "nome": "Bleeding Cool — prévia de DIE: Loaded nº 12",
+      "url": "https://bleedingcool.com/comics/die-loaded-12-preview-can-the-party-go-home/"
+    },
+    {
+      "nome": "AIPT — review de DIE: Loaded nº 12",
+      "url": "https://aiptcomics.com/2026/12/29/die-loaded-12-review/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "die-loaded-12-final-hoje-gillen-hans-image",
+  "imageAlt": "Capa principal de DIE: Loaded nº 12, de Stephanie Hans, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "die-loaded-12-capa-variante-quesada",
+      "caption": "Capa variante de DIE: Loaded nº 12, de Joe Quesada. Imagem: Image Comics/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "arknights-rise-from-ember-anime-anunciado-yostar",
+  "title": "Arknights: Rise From Ember é anunciado: novo anime da franquia volta com a Yostar Pictures",
+  "subtitle": "Site oficial revelou visual teaser e vídeo promocional; ainda não há data de estreia nem formato detalhado",
+  "excerpt": "O site oficial do anime de Arknights anunciou Arknights: Rise From Ember, nova série de TV da franquia, com visual teaser e vídeo promocional. A Yostar Pictures, do anime anterior, retorna na produção.",
+  "paragraphs": [
+    "O universo de Arknights vai ganhar um novo anime. O site oficial da franquia anunciou Arknights: Rise From Ember, nova série de televisão, revelando um visual teaser e um vídeo promocional de anúncio. Veja o PV oficial abaixo.",
+    "A produção fica novamente com a Yostar Pictures, estúdio das temporadas anteriores. A primeira, Arknights: Prelude to Dawn, foi ao ar no outono japonês de 2022, e a segunda, Perish in Frost, no outono de 2023 — cada uma com oito episódios, exibidos pela Crunchyroll com legendas em inglês no mundo todo, exceto na Ásia. Abaixo, uma imagem do vídeo de anúncio.",
+    "O anime é baseado no jogo para celular da Hypergryph, lançado na China em maio de 2019 e no resto do mundo no ano seguinte, que mistura defesa de torre e estratégia num mundo de fantasia sombria. A franquia também prepara o spin-off Arknights: Endfield, para PC e celular, anunciado em 2022.",
+    "Por enquanto, o anúncio não trouxe data de estreia, elenco nem confirmação de exibição no Brasil — qualquer data circulando agora é especulação. E você, joga Arknights ou só acompanha o anime? Conta nos comentários."
+  ],
+  "tags": [
+    "Arknights",
+    "Rise From Ember",
+    "anime",
+    "Yostar Pictures",
+    "Hypergryph"
+  ],
+  "sources": [
+    {
+      "nome": "MyAnimeList News via AniWave — Arknights: Rise From Ember anunciado",
+      "url": "https://aniwave.cx/news/anime-news-mal-70947489"
+    },
+    {
+      "nome": "Site oficial do anime de Arknights",
+      "url": "https://arknights-anime.jp/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "arknights-rise-from-ember-anime-anunciado-yostar",
+  "imageAlt": "Visual teaser oficial de Arknights: Rise From Ember com personagens da franquia, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=6CEean4iX0M",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "arknights-rise-from-ember-pv",
+      "caption": "Imagem do vídeo promocional de anúncio de Arknights: Rise From Ember. Imagem: Yostar Pictures/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "senado-cota-ia-nuvem-98-mil-senadores",
+  "title": "Senado libera até R$ 9,8 mil por mês da cota para cada senador contratar IA e nuvem",
+  "subtitle": "Autorização de Davi Alcolumbre vale desde 23 de dezembro para os 81 senadores; não é verba nova, sai do cotão que os gabinetes já têm",
+  "excerpt": "Senadores brasileiros já podem usar parte da cota parlamentar para contratar ferramentas de inteligência artificial e computação em nuvem, com teto atual de cerca de R$ 9,1 mil mensais por gabinete, subindo para R$ 9,8 mil em fevereiro de 2027.",
+  "paragraphs": [
+    "ChatGPT, Claude e nuvem agora entram oficialmente na conta do Senado. O presidente da Casa, Davi Alcolumbre, autorizou os 81 senadores a usar recursos da cota parlamentar para contratar serviços de inteligência artificial e computação em nuvem. A medida está em vigor desde 23 de dezembro, quando foi publicada no Boletim Administrativo.",
+    "O teto corresponde a 25% do menor valor da Cota para o Exercício da Atividade Parlamentar dos Senadores (CEAPS), a dos representantes do Distrito Federal. Hoje isso equivale a cerca de R$ 9.145 por mês por gabinete; com o reajuste da cota previsto para 1º de fevereiro de 2027, o limite sobe para aproximadamente R$ 9,8 mil mensais. Importante: não é dinheiro novo — a despesa é descontada do cotão que cada gabinete já recebe.",
+    "A regra vale para serviços contratados no Brasil ou no exterior, por assinatura ou pagamento conforme o consumo, desde que apoiem o exercício do mandato. Não há lista de plataformas autorizadas: entram assistentes de IA generativa, ferramentas de análise de informação e serviços de armazenamento e processamento de dados. Para fornecedores estrangeiros, basta apresentar a fatura e o comprovante de pagamento, sem nota fiscal brasileira.",
+    "O Senado já tinha ferramentas próprias de IA, como o Copiloto Alice, usado desde 2025 no apoio a emendas e consultas de gastos. Agora, a novidade é poder assinar também as plataformas comerciais com dinheiro público — e as despesas podem ser acompanhadas pelo Portal da Transparência da Casa. E você, acha justo o cotão pagar assinatura de IA? Conta nos comentários."
+  ],
+  "tags": [
+    "Senado",
+    "inteligência artificial",
+    "cota parlamentar",
+    "ChatGPT",
+    "nuvem",
+    "Brasil"
+  ],
+  "sources": [
+    {
+      "nome": "TudoCelular — Senado libera até R$ 9,8 mil mensais para IA",
+      "url": "https://www.tudocelular.com/mercado/noticias/n270551/cotao-de-ia-senado-libera-ate-r-98-mil-mensais.html"
+    },
+    {
+      "nome": "Guia de TI — Senado autoriza reembolso de IA e nuvem pela cota",
+      "url": "https://guiadeti.com.br/noticias/senado-autoriza-gastos-ia-nuvem-cota-parlamentar/amp/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "senado-cota-ia-nuvem-98-mil-senadores",
+  "imageAlt": "Notebook com logotipo de assistente de IA diante do Congresso Nacional, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "pod-meets-world-melhores-momentos-2026-episodio-hoje",
+  "title": "Pod Meets World fecha 2026 hoje com os melhores momentos do ano — e a festa de 50 anos do Will",
+  "subtitle": "Episódio especial de 34 minutos relembra a expansão do podcast para livros e documentários e a recapitulação do final de Boy Meets World",
+  "excerpt": "O Pod Meets World, podcast que revisita a série Boy Meets World com o elenco, lançou hoje (30) seu episódio de melhores momentos de 2026, com 34 minutos, antes da virada para 2027.",
+  "paragraphs": [
+    "Antes da bola cair no Réveillon, tem retrospectiva nostálgica no ar. O Pod Meets World lançou hoje, quarta-feira (30), o episódio especial com os melhores momentos de 2026 do programa, que revisita a clássica série Boy Meets World — conhecida no Brasil como O Mundo é dos Jovens — com gente do próprio elenco.",
+    "Em 34 minutos, o episódio relembra um ano em que o podcast se expandiu para o mundo dos livros, dos documentários e de uma grande plataforma de streaming, além da recapitulação do episódio final da série original. Abaixo, o logo de Boy Meets World, a série que deu origem ao podcast.",
+    "Entre os destaques da retrospectiva está a história da festa de formatura de aniversário de 50 anos de Will Friedle, o Eric da série, e o retorno dele às redes sociais. É aquele episódio feito para quem acompanhou o ano inteiro — e também uma porta de entrada rápida para quem quer conhecer o clima do programa.",
+    "O episódio já está disponível no Spotify, no link das fontes abaixo. E você, assistia a Boy Meets World ou conheceu a série depois? Conta nos comentários."
+  ],
+  "tags": [
+    "Pod Meets World",
+    "Boy Meets World",
+    "podcast",
+    "Spotify",
+    "nostalgia"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — Pod Meets World's Best-est Moments Yet 2026",
+      "url": "https://open.spotify.com/episode/6YYJpdAu9oqilLnKiwl9Zg"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "pod-meets-world-melhores-momentos-2026-episodio-hoje",
+  "imageAlt": "Arte oficial do podcast Pod Meets World com os apresentadores, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T08:07:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "boy-meets-world-logo-serie",
+      "caption": "Logo de Boy Meets World, série revisitada pelo podcast. Imagem: divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "aniversarios-geek-2027-8-franquias",
+  "title": "2027 é ano de festa geek: 8 franquias que completam aniversário redondo no ano que vem",
+  "subtitle": "De Star Wars fazendo 50 anos a GTA, Fallout e Buffy chegando aos 30 — prepare a agenda (e a nostalgia)",
+  "excerpt": "2027 concentra aniversários redondos de franquias gigantes: Star Wars completa 50 anos, Final Fantasy, Mega Man e Street Fighter fazem 40, e Harry Potter, Buffy, GTA e Fallout chegam aos 30.",
+  "paragraphs": [
+    "Se 2026 foi o ano dos retornos, 2027 promete ser o ano dos bolos de aniversário. Várias franquias que moldaram a cultura pop completam idades redondas no ano que vem — daquelas que costumam render relançamentos, eventos e, claro, muita nostalgia. Confira a lista e marque no calendário.",
+    "1. Star Wars faz 50 anos — O filme original de George Lucas estreou nos Estados Unidos em 25 de maio de 1977 e mudou o cinema para sempre: efeitos especiais, merchandising e a ideia de universo expandido nasceram ali. Meio século depois, a saga segue rendendo séries, filmes e debates acalorados entre fãs.",
+    "2. Harry Potter e a Pedra Filosofal faz 30 anos — O primeiro livro de J.K. Rowling foi publicado no Reino Unido em 26 de junho de 1997, depois de ser recusado por várias editoras. Trinta anos depois, Hogwarts continua recebendo novas gerações — inclusive com a série da HBO no ar agora.",
+    "3. Final Fantasy faz 40 anos — O primeiro jogo da Square chegou ao Famicom japonês em 18 de dezembro de 1987, com o nome dramático de quem apostava as últimas fichas. A aposta virou uma das franquias de RPG mais longevas e influentes dos games.",
+    "4. Mega Man faz 40 anos — O robozinho azul da Capcom estreou no Japão em 17 de dezembro de 1987, um dia antes de Final Fantasy. Quatro décadas depois, Mega Man segue como mascote da Capcom e sinônimo de plataforma desafiadora.",
+    "5. Street Fighter faz 40 anos — O primeiro Street Fighter chegou aos arcades em agosto de 1987, ainda longe do fenômeno que Street Fighter II viraria em 1991. Mesmo assim, é ali que nascem Ryu, Ken e a base de todo jogo de luta moderno.",
+    "6. Buffy, a Caça-Vampiros faz 30 anos — A série de Joss Whedon estreou na TV americana em 10 de março de 1997 e redefiniu o terror televisivo, misturando monstros da semana com os dramas de crescer. Trinta anos depois, segue referência obrigatória do gênero.",
+    "7. Grand Theft Auto faz 30 anos — O primeiro GTA, ainda em visão de cima, saiu em 1997 para PC e PlayStation. Quem diria que aquele joguinho polêmico viraria a franquia de entretenimento mais lucrativa do planeta, com GTA 6 a caminho.",
+    "8. Fallout faz 30 anos — O RPG pós-apocalíptico original chegou ao PC em 10 de outubro de 1997, com seu humor ácido e escolhas morais pesadas. Três décadas depois, a franquia vive um novo auge com a série de TV e os jogos modernos. E aí, qual desses aniversários você vai comemorar jogando ou maratonando? Conta nos comentários."
+  ],
+  "tags": [
+    "aniversários geek",
+    "Star Wars",
+    "Harry Potter",
+    "Final Fantasy",
+    "GTA",
+    "Fallout",
+    "2027"
+  ],
+  "sources": [
+    {
+      "nome": "Wikipedia — Star Wars (filme de 1977)",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+    },
+    {
+      "nome": "Wikipedia — Harry Potter and the Philosopher's Stone",
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone"
+    },
+    {
+      "nome": "Wikipedia — Final Fantasy (jogo de 1987)",
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)"
+    },
+    {
+      "nome": "Wikipedia — Mega Man (jogo de 1987)",
+      "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)"
+    },
+    {
+      "nome": "Wikipedia — Street Fighter (jogo de 1987)",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)"
+    },
+    {
+      "nome": "Wikipedia — Buffy the Vampire Slayer",
+      "url": "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer"
+    },
+    {
+      "nome": "Wikipedia — Grand Theft Auto (jogo de 1997)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+    },
+    {
+      "nome": "Wikipedia — Fallout (jogo de 1997)",
+      "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "aniversarios-geek-2027-8-franquias",
+  "imageAlt": "Montagem com cartaz de Star Wars, capa de Harry Potter e caixas de Final Fantasy e GTA, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T07:50:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "star-wars-50-anos-2027-cartaz",
+      "caption": "Cartaz original de Star Wars (1977). Imagem: divulgação/Lucasfilm"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "harry-potter-livro-30-anos-2027-capa",
+      "caption": "Capa da primeira edição britânica de Harry Potter e a Pedra Filosofal. Imagem: divulgação/Bloomsbury"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "final-fantasy-40-anos-2027-caixa",
+      "caption": "Caixa americana do primeiro Final Fantasy. Imagem: divulgação/Square"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "mega-man-40-anos-2027-caixa",
+      "caption": "Caixa japonesa do primeiro Rockman/Mega Man. Imagem: divulgação/Capcom"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "street-fighter-40-anos-2027-flyer",
+      "caption": "Flyer do primeiro Street Fighter de arcade. Imagem: divulgação/Capcom"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "buffy-30-anos-2027-logo",
+      "caption": "Logo de Buffy, a Caça-Vampiros. Imagem: divulgação"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "gta-30-anos-2027-caixa",
+      "caption": "Caixa do primeiro Grand Theft Auto. Imagem: divulgação/Rockstar"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "fallout-30-anos-2027-caixa",
+      "caption": "Caixa do primeiro Fallout. Imagem: divulgação/Interplay"
+    }
+  ]
+},
+{
   "categorySlug": "series",
   "excerpt": "Pela terceira semana consecutiva, RAULS é a série de língua não-inglesa mais assistida da Netflix no mundo, segundo comunicado da Netflix Brasil desta terça (29), com Top 10 em 49 países.",
   "imageAlt": "Elenco de RAULS olhando para a câmera entre notas voando em arte de divulgação da Netflix, imagem inteira sem corte",
