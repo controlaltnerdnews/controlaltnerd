@@ -54,8 +54,23 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const popular = (await getPopularArticles(others, 5)).map(({ article: a }) => a);
   const latest = [...others].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 4);
   const embed = youtubeEmbedUrl(article.youtubeUrl);
+  // Regra de Lufe (2026-12-29): a foto da capa NÃO se repete dentro da
+  // matéria — vale para todas, não só Críticas com vídeo. A capa segue nos
+  // cards, destaque/hero, categoria e compartilhamento/OG. Imagens inline
+  // diferentes da capa continuam; se a inline for a mesma da capa, sai.
+  const coverPath = article.imageUrl?.split("?")[0];
+  const contentHtml = coverPath
+    ? article.contentHtml
+        .replace(/<figure class="article-inline-image">[\s\S]*?<\/figure>/g, (figure) => {
+          const src = figure.match(/<img[^>]+src="([^"]+)"/)?.[1]?.split("?")[0];
+          return src === coverPath ? "" : figure;
+        })
+        .replace(/<img[^>]+src="([^"]+)"[^>]*>/g, (img, src: string) =>
+          src.split("?")[0] === coverPath ? "" : img,
+        )
+    : article.contentHtml;
   // Corpo dividido pelos marcadores de embed (tweet/vídeo entre parágrafos).
-  const bodyParts = article.contentHtml.split(
+  const bodyParts = contentHtml.split(
     new RegExp(`(${TWEET_EMBED_MARKER}|${INSTAGRAM_EMBED_MARKER}|<!--can-youtube-embed(?::[A-Za-z0-9_-]+)?-->)`, "g"),
   );
   const hasTweetMarker = bodyParts.includes(TWEET_EMBED_MARKER);
@@ -66,10 +81,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     article.categories.some((c) => c.slug === "podcast") &&
     article.youtubeAfterParagraph === undefined &&
     !hasVideoMarker;
-  // Críticas (Lufe, 2026-12-26): dentro da matéria não repetir a capa —
-  // só o vídeo incorporado. A capa segue nos cards/destaque/compartilhamento.
-  const hideCoverInArticle =
-    article.categories.some((c) => c.slug === "criticas") && Boolean(embed || hasVideoMarker);
   const url = `${SITE_URL}/noticia/${article.slug}`;
   const absoluteImage = article.imageUrl ? (article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`) : `${SITE_URL}/images/logo.jpg`;
   const youtubeId = article.youtubeUrl?.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/)?.[1];
@@ -116,20 +127,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
       <div className="mt-6 grid items-start gap-10 lg:grid-cols-3">
       <div className="min-w-0 lg:col-span-2">
-      {!hideCoverInArticle && (
-        <figure>
-          <div className="aspect-[16/9] overflow-hidden rounded-3xl border-2 border-ink">
-            <CoverArt article={article} large priority />
-          </div>
-          {article.imageCredit && (
-            <figcaption className="mt-2 text-right text-xs font-bold uppercase text-zinc-500">{article.imageCredit}</figcaption>
-          )}
-        </figure>
-      )}
-
-
+      {/* Sem capa dentro da matéria (Lufe, 2026-12-29): capa só em
+          cards/destaque/categoria/OG. */}
       {showPodcastPlayer && (
-        <section aria-label="Ouça o episódio" className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
+        <section aria-label="Ouça o episódio" className="mb-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
             <div>
               <p className="text-xs font-black uppercase tracking-widest text-brand">Ouça agora</p>
