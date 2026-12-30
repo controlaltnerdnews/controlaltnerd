@@ -86,6 +86,370 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "slug": "motoqueiro-fantasma-connor-storrie-vilao-ryan-gosling-deadline",
+  "title": "Motoqueiro Fantasma: Connor Storrie será o vilão de Ryan Gosling, diz o Deadline",
+  "subtitle": "Ator de Rivalidade Ardente entra para o filme da Marvel dirigido por Shawn Levy; estúdio ainda não anunciou a escalação nem revelou qual vilão ele interpreta",
+  "excerpt": "O filme do Motoqueiro Fantasma da Marvel ganhou seu vilão: segundo o Deadline, Connor Storrie, o Ilya Rozanov de Rivalidade Ardente, vai enfrentar o herói de Ryan Gosling. A Marvel ainda não confirmou oficialmente — e o papel exato segue em segredo.",
+  "paragraphs": [
+    "O Motoqueiro Fantasma de Ryan Gosling já tem um oponente à altura. Segundo o Deadline, em matéria publicada nesta quarta-feira (30) sobre os grandes papéis a serem escalados em 2027, Connor Storrie está confirmado como o vilão do filme da Marvel. Storrie é o nome do momento: ele explodiu como Ilya Rozanov, o jogador de hóquei russo de Rivalidade Ardente (Heated Rivalry), série que virou fenômeno no fim de 2026. Abaixo, Ryan Gosling, o rosto do novo Motoqueiro.",
+    "Vale separar o que está confirmado do que ainda é mistério. O Deadline trata a escalação como fato consumado e diz que mais nomes devem entrar em breve, incluindo o interesse amoroso do protagonista. Mas a Marvel ainda não fez anúncio oficial e não revelou qual vilão Storrie interpreta. Quando os relatos de negociação surgiram, em outubro, Kevin Feige tratou o assunto como rumor. Abaixo, o Coração Negro dos quadrinhos, um dos candidatos mais especulados pelos fãs — por enquanto, só especulação.",
+    "O filme foi anunciado no painel da Marvel na San Diego Comic-Con 2026, com direção de Shawn Levy, de Deadpool & Wolverine, e roteiro de Jonathan Tropper. A estreia está marcada para 28 de julho de 2028. Nem a identidade do Motoqueiro de Gosling foi confirmada oficialmente — a aposta é Johnny Blaze, o piloto de moto que faz pacto com o demônio e vira o Espírito da Vingança, mas o estúdio não cravou.",
+    "Se a escalação se confirmar no anúncio oficial, Storrie sai direto do romance esportivo para o terror sobrenatural do MCU, num papel que pode render o vilão mais comentado da próxima fase. E aí, quem você acha que ele vai interpretar: Coração Negro, Mephisto jovem ou alguém totalmente novo? Conta nos comentários."
+  ],
+  "tags": [
+    "Motoqueiro Fantasma",
+    "Connor Storrie",
+    "Ryan Gosling",
+    "Marvel",
+    "Shawn Levy",
+    "Rivalidade Ardente",
+    "MCU"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — Motoqueiro Fantasma: Connor Storrie será o vilão",
+      "url": "https://www.omelete.com.br/filmes/motoqueiro-fantasma-connor-storrie"
+    },
+    {
+      "nome": "Polygon — filme do Motoqueiro Fantasma escala seu vilão, segundo o Deadline",
+      "url": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/"
+    },
+    {
+      "nome": "SuperHero Brasil — Connor Storrie será o vilão do Motoqueiro Fantasma",
+      "url": "https://superherobrasil.com.br/2026/12/30/connor-storrie-vilao-motoqueiro-fantasma-ryan-gosling/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "motoqueiro-fantasma-connor-storrie-vilao-ryan-gosling-deadline",
+  "imageAlt": "Ryan Gosling em imagem de divulgação, cotado como o Motoqueiro Fantasma do MCU, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "motoqueiro-fantasma-coracao-negro-quadrinhos",
+      "caption": "Coração Negro nos quadrinhos: um dos nomes especulados pelos fãs, sem confirmação. Imagem: Marvel Comics, reprodução"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "emily-em-paris-em-numeros-575-milhoes-visualizacoes-netflix",
+  "title": "Emily em Paris em números: 575 milhões de visualizações e uma despedida no topo do mundo",
+  "subtitle": "Netflix divulga o balanço do fenômeno: 6ª e última temporada estreou em 1º no Top 10 global em inglês, com 12,7 milhões de visualizações e Top 10 em 92 países",
+  "excerpt": "Emily em Paris se despede gigante. Segundo a Netflix, a série somou mais de 575 milhões de visualizações em seis temporadas, e a temporada final estreou em 1º lugar no Top 10 global em inglês, com 12,7 milhões de visualizações.",
+  "paragraphs": [
+    "Au revoir, Emily — e com números de fenômeno. A Netflix divulgou nesta quarta-feira (30) um balanço de Emily em Paris, que encerrou sua trajetória com a sexta e última temporada, estreada em 24 de dezembro. Ao longo de seis temporadas, 60 episódios e mais de 1.800 minutos, a série criada por Darren Star acumulou mais de 575 milhões de visualizações no mundo todo. Abaixo, o elenco no evento de lançamento da temporada final, em Nova York.",
+    "A despedida foi no topo: a sexta temporada estreou em 1º lugar no Top 10 global de séries em inglês, com 12,7 milhões de visualizações, entrando no Top 10 de 92 países e liderando em 51 deles. E tem um recorde que é só dela: Emily em Paris é a única comédia de episódios de meia hora a chegar ao Top 10 em todos os 93 países monitorados pela Netflix, alcançando o 1º lugar em 87 países numa mesma semana. Abaixo, Lily Collins com fãs no evento da última temporada.",
+    "O efeito Emily foi muito além da tela. Uma pesquisa do Centro Nacional do Cinema da França apontou que 38% das pessoas que visitaram Paris citaram a série como um dos motivos da viagem, e as buscas por viagens à capital francesa saltaram 200% na Expedia. Na moda, as buscas por looks da série no Pinterest dispararam 242% após a primeira temporada, e peças vistas na tela esgotaram nas lojas. Foram mais de 44 indicações a prêmios, incluindo 11 ao Emmy e duas ao Globo de Ouro.",
+    "No elenco, o salto nas redes resume o tamanho do fenômeno: Lily Collins foi de 19 para 28 milhões de seguidores no Instagram desde a estreia, e Ashley Park, a Mindy, saiu de 153 mil para 4,4 milhões. Todas as seis temporadas estão na Netflix. E aí, Emily em Paris merecia uma sétima temporada ou fechou na hora certa? Conta nos comentários."
+  ],
+  "tags": [
+    "Emily em Paris",
+    "Netflix",
+    "Lily Collins",
+    "audiência",
+    "Top 10",
+    "série final"
+  ],
+  "sources": [
+    {
+      "nome": "Netflix Brasil — Emily em Paris em números: dados de impacto do fenômeno (pauta oficial recebida em 30/12/2026)",
+      "url": "https://www.netflix.com/br/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "emily-em-paris-em-numeros-575-milhoes-visualizacoes-netflix",
+  "imageAlt": "Elenco de Emily em Paris em evento de lançamento da sexta temporada em Nova York, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "emily-em-paris-lily-collins-fas-evento",
+      "caption": "Lily Collins com fãs no evento da temporada final. Imagem: Netflix, divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "stalker-2-teaser-make-a-wish-monolith-proximo-capitulo",
+  "title": "S.T.A.L.K.E.R. 2 ganha teaser misterioso: \"Make a Wish\" coloca o Monolith no centro do próximo capítulo",
+  "subtitle": "GSC Game World solta vídeo de Ano Novo de mais de 5 minutos, sem gameplay, e chama de \"apenas um vislumbre\" do que vem aí — nome, data e plataformas não foram anunciados",
+  "excerpt": "A GSC Game World fechou o ano com um teaser enigmático de S.T.A.L.K.E.R. 2: \"Make a Wish\" mostra a facção Monolith em oração ao Wish Granter e promete um próximo capítulo — sem revelar nome, data ou se é expansão.",
+  "paragraphs": [
+    "A Zona voltou a sussurrar. A GSC Game World publicou nesta quarta-feira (30) o teaser \"Make a Wish\", de pouco mais de cinco minutos, no canal oficial do estúdio e na página de S.T.A.L.K.E.R. 2 na Steam. Junto, uma mensagem de Ano Novo descreve o vídeo como apenas um vislumbre do próximo capítulo do jogo. Confira o teaser oficial abaixo.",
+    "O vídeo não mostra gameplay: são figuras da facção Monolith reunidas ao redor de uma fogueira em ruínas, em oração ao Wish Granter, fechando com a frase \"Monolith, ouça minhas palavras\". Para quem conhece a lore, é um sinal claro de que o culto fanático da Zona vai ganhar peso na história. Abaixo, a arte de Cost of Hope, a primeira expansão.",
+    "O que o teaser não diz é justamente o que todo mundo quer saber: nome do próximo capítulo, data, plataformas e preço seguem sem anúncio. Parte da cobertura lê o vídeo como a segunda expansão de história, com janela em 2027, mas a GSC não confirmou nem que é expansão, nem janela — o 2027 pode ser só o cumprimento de Ano Novo. Vale tratar como leitura da imprensa, não como fato.",
+    "Contexto: Cost of Hope, a primeira expansão, saiu em 20 de agosto de 2026 com mais de 20 horas de história, e uma segunda expansão já foi mencionada pelo estúdio antes. S.T.A.L.K.E.R. 2 está no PC, PS5 e Xbox Series X|S. E aí, você quer o Monolith como aliado, vilão ou jogável? Conta nos comentários."
+  ],
+  "tags": [
+    "S.T.A.L.K.E.R. 2",
+    "GSC Game World",
+    "teaser",
+    "Monolith",
+    "Make a Wish",
+    "expansão"
+  ],
+  "sources": [
+    {
+      "nome": "Respawn Diário — S.T.A.L.K.E.R. 2: teaser Make a Wish e o próximo capítulo",
+      "url": "https://respawndiario.com.br/posts/stalker-2-teaser-make-a-wish-proximo-capitulo-monolith/"
+    },
+    {
+      "nome": "Pixel Herald — S.T.A.L.K.E.R. 2 mostra seu próximo capítulo",
+      "url": "https://pixelherald.com/s-t-a-l-k-e-r-2-heart-of-chornobyl-shows-its-next-chapter/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "stalker-2-teaser-make-a-wish-monolith-proximo-capitulo",
+  "imageAlt": "Arte oficial de S.T.A.L.K.E.R. 2: Heart of Chornobyl, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:12:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "stalker-2-cost-of-hope-arte-oficial",
+      "caption": "Cost of Hope, a primeira expansão. Imagem: GSC Game World, divulgação"
+    }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=eOLl4i7ljXE",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "star-wars-marvel-hope-assembles-1-adiado-20-janeiro",
+  "title": "Crossover Star Wars/Marvel é adiado: Hope Assembles #1 sai de 13 para 20 de janeiro",
+  "subtitle": "Marvel avisou os lojistas nesta quarta (30) que o atraso é de envio e distribuição, não de produção; lojas com evento de meia-noite podem manter a festa na nova data",
+  "excerpt": "O primeiro crossover oficial entre Star Wars e o Universo Marvel vai demorar uma semana a mais: Hope Assembles #1, de Kevin Smith e David Marquez, foi adiado de 13 para 20 de janeiro de 2027 por atrasos de distribuição.",
+  "paragraphs": [
+    "Uma semana a mais de espera para ver Darth Vader encarando o Doutor Destino. A Marvel avisou os lojistas nesta quarta-feira (30) que Star Wars/Marvel: Hope Assembles #1 foi adiado de 13 para 20 de janeiro de 2027. O motivo, segundo o comunicado, são atrasos inesperados de envio e distribuição — não é problema criativo nem de produção. Abaixo, a capa principal, de David Marquez.",
+    "A editora pediu desculpas especialmente às lojas que planejavam eventos de lançamento à meia-noite e autorizou manter a festa na nova data. Na mesma leva de adiamentos entraram DoomQuest #7, Immortal Soldiers #1, Midnight Spider-Man #4 e algumas reimpressões. Abaixo, a capa variante do brasileiro Rafael Albuquerque, com Vader usando a Manopla do Infinito.",
+    "Hope Assembles é o primeiro crossover oficial entre Star Wars e o Universo Marvel, feito para os 50 anos da saga de George Lucas. O roteiro é de Kevin Smith e a arte, de David Marquez. Na premissa, um feitiço faz os eventos de Uma Nova Esperança acontecerem na Terra-616, colocando Vingadores, Homem-Aranha, Luke, Leia, Han, Vader e Doutor Destino no mesmo tabuleiro. A edição nº 1 tem 40 páginas e custa US$ 5,99 nos Estados Unidos.",
+    "Para o leitor brasileiro, o adiamento é só dos Estados Unidos por enquanto — a Panini ainda não anunciou a edição nacional. E aí, qual encontro você quer ver primeiro: Vader contra Destino ou Luke ao lado do Capitão América? Conta nos comentários."
+  ],
+  "tags": [
+    "Star Wars",
+    "Marvel",
+    "Hope Assembles",
+    "Kevin Smith",
+    "David Marquez",
+    "Rafael Albuquerque",
+    "crossover"
+  ],
+  "sources": [
+    {
+      "nome": "Bleeding Cool — crossover oficial Marvel/Star Wars adiado para 20 de janeiro",
+      "url": "https://bleedingcool.com/comics/official-marvel-star-wars-crossover-delayed-until-the-20th-of-january/"
+    },
+    {
+      "nome": "ComicList — comunicado da Marvel aos lojistas sobre os adiamentos",
+      "url": "https://comiclist.info/2026/12/30/marvel-delays-doomquest-7-hope.html"
+    },
+    {
+      "nome": "Marvel (oficial) — Hope Assembles: entrevista com Kevin Smith",
+      "url": "https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "star-wars-marvel-hope-assembles-1-adiado-20-janeiro",
+  "imageAlt": "Capa de Star Wars/Marvel: Hope Assembles nº 1, de David Marquez, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "hope-assembles-1-capa-variante-rafael-albuquerque",
+      "caption": "A variante do brasileiro Rafael Albuquerque: Vader com a Manopla do Infinito. Imagem: Marvel Comics/Lucasfilm Publishing, divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "lobis-homem-werwulf-certificacao-recusada-india-relatos",
+  "title": "Lobis-Homem, de Robert Eggers, tem certificação recusada na Índia, segundo relatos",
+  "subtitle": "Órgão censor indiano teria barrado o filme por \"satanismo, canibalismo e violência extrema\"; não há confirmação oficial pública, e o Brasil segue com estreia em 21 de janeiro",
+  "excerpt": "Relatos da imprensa indiana dizem que o órgão censor do país recusou a certificação de Lobis-Homem, novo terror de Robert Eggers. Sem confirmação oficial até agora, o filme segue marcado para 21 de janeiro nos cinemas brasileiros.",
+  "paragraphs": [
+    "O novo terror de Robert Eggers esbarrou na censura — pelo menos segundo a imprensa indiana. Relatos publicados nesta quarta-feira (30) afirmam que o CBFC, órgão responsável pela classificação de filmes na Índia, recusou a certificação de Lobis-Homem (Werwulf), citando elementos de satanismo, canibalismo e violência extrema. Abaixo, Aaron Taylor-Johnson em cena do filme.",
+    "Importante: até o fechamento das matérias, não há confirmação oficial pública do CBFC. A Filmfare, ouvindo fontes, diz que o requerente teria aceitado a recusa, e não se sabe se a Universal vai recorrer. Ou seja, é relato consistente de vários veículos, mas ainda sem o carimbo oficial do órgão. Abaixo, outra cena de divulgação.",
+    "Lobis-Homem se passa na Inglaterra do século XIV, em 1305, e traz Aaron Taylor-Johnson como um camponês amaldiçoado que se transforma em criatura a cada lua cheia, com Lily-Rose Depp e Willem Dafoe no elenco. O filme estreou nos Estados Unidos em 25 de dezembro, pela Focus Features, dividindo a crítica — como contamos na rodada de Natal.",
+    "Para o Brasil, nada muda por enquanto: a estreia segue marcada para 21 de janeiro de 2027, pela Universal Pictures. E aí, polêmica de censura aumenta ou diminui sua vontade de ver o filme? Conta nos comentários."
+  ],
+  "tags": [
+    "Lobis-Homem",
+    "Werwulf",
+    "Robert Eggers",
+    "Aaron Taylor-Johnson",
+    "censura",
+    "Índia",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — Lobis-Homem é banido na Índia, segundo relatos",
+      "url": "https://www.omelete.com.br/filmes/lobis-homem-werwulf-banido-india-satanismo-canibalismo-violencia-extrema"
+    },
+    {
+      "nome": "Filmfare — Werwulf tem certificação recusada na Índia",
+      "url": "https://www.filmfare.com/news/bollywood/robert-eggers-werwulf-denied-certification-in-india-over-alleged-satanism-and-cannibalism-87979.html"
+    },
+    {
+      "nome": "Zoom TV — Werwulf e a certificação do CBFC",
+      "url": "https://www.zoomtventertainment.com/hollywood/robert-eggers-werwulf-denied-cbfc-certification-india-article-156740466"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lobis-homem-werwulf-certificacao-recusada-india-relatos",
+  "imageAlt": "Personagem em cena de Lobis-Homem, terror de Robert Eggers, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "lobis-homem-werwulf-cena-divulgacao",
+      "caption": "Cena de divulgação de Lobis-Homem. Imagem: divulgação via Zoom TV"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "green-yuri-primeiras-imagens-episodio-1-8-janeiro-crunchyroll",
+  "title": "Green Yuri ganha primeiras imagens do episódio 1 e estreia em 8 de janeiro na Crunchyroll",
+  "subtitle": "The Guy She Was Interested In Wasn't a Guy at All revela prévias, sinopse e equipe do primeiro episódio; abertura é \"Breed\", do Nirvana",
+  "excerpt": "Um dos animes mais aguardados do inverno japonês mostrou a cara: Green Yuri divulgou as primeiras imagens do episódio 1, que estreia em 8 de janeiro de 2027 com transmissão internacional pela Crunchyroll.",
+  "paragraphs": [
+    "O queridinho do inverno japonês finalmente mostrou cenas do episódio de estreia. The Guy She Was Interested In Wasn't a Guy at All, o famoso Green Yuri, divulgou nesta quarta-feira (30) as imagens de prévia, a sinopse oficial e a equipe do episódio 1, intitulado \"There's Someone I'm Interested In\". As primeiras imagens estão incorporadas nesta matéria, logo abaixo e ao longo do texto.",
+    "A estreia é em 8 de janeiro de 2027, às 23h45 no Japão, na Nippon TV, com transmissão internacional pela Crunchyroll — ou seja, dá para acompanhar do Brasil. A premissa: Aya Osawa, fã de rock ocidental, se apaixona pelo atendente estiloso todo de preto da loja de discos, sem saber que ele é, na verdade, Mitsuki Koga, sua colega quieta de classe, que mantém a identidade em segredo.",
+    "A produção é do estúdio CloverWorks, com direção de Masashi Ishihama, que também assina o storyboard do primeiro episódio. As vozes são de Mariya Ise, como Mitsuki, e Akari Kito, como Aya. E a trilha é um evento à parte: a abertura é \"Breed\", do Nirvana, e o encerramento é \"NO DOUBT\", de otoha. Confira o trailer principal oficial abaixo.",
+    "O mangá de Sumiko Arai venceu o Next Manga Award 2023 na categoria web mangá, passa de 3,6 milhões de cópias no mundo e foi eleito o anime mais aguardado do inverno de 2027 em enquete do Anime Corner. E aí, Green Yuri entra na sua lista de janeiro? Conta nos comentários."
+  ],
+  "tags": [
+    "Green Yuri",
+    "anime",
+    "Crunchyroll",
+    "CloverWorks",
+    "Nirvana",
+    "estreia"
+  ],
+  "sources": [
+    {
+      "nome": "Anime Corner — Green Yuri: imagens de prévia e sinopse do episódio 1",
+      "url": "https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-episode-1-preview-images-synopsis/"
+    },
+    {
+      "nome": "Site oficial do anime — sinopse e equipe do episódio 1",
+      "url": "https://kinioto-anime.com/story/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "green-yuri-primeiras-imagens-episodio-1-8-janeiro-crunchyroll",
+  "imageAlt": "Imagem de prévia do episódio 1 de Green Yuri, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "green-yuri-episodio-1-previa-aya-mitsuki",
+      "caption": "Prévia do episódio 1 de Green Yuri. Imagem: divulgação oficial"
+    },
+    {
+      "afterParagraph": 1,
+      "imageSlug": "green-yuri-episodio-1-previa-loja-discos",
+      "caption": "Outra prévia do episódio de estreia. Imagem: divulgação oficial"
+    }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=ImHierNNwFQ",
+  "youtubeAfterParagraph": 2
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "marbles-on-stream-ia-generativa-boicote-streamers-steam",
+  "title": "Estúdio de Marbles on Stream mantém IA generativa apesar de boicote de streamers e tombo no Steam",
+  "subtitle": "Avaliações recentes caíram para 11% positivas após o estúdio admitir uso de IA em artes sazonais e telas de carregamento; CEO diz que não vai abandonar as ferramentas",
+  "excerpt": "O jogo de corridas de bolinhas que vive das lives virou campo de batalha sobre IA: o estúdio admitiu usar IA generativa, streamers anunciaram boicote, as avaliações recentes despencaram para 11% positivas — e o CEO bateu o pé.",
+  "paragraphs": [
+    "Marbles on Stream, o jogo de corridas de bolinhas em que o chat da Twitch entra na pista com o comando !play, virou o novo caso de guerra cultural sobre inteligência artificial nos games. Em 23 de dezembro, a Pixel by Pixel Studios, equipe de apenas seis pessoas, declarou na página do Steam que usa IA generativa em artes sazonais, telas de carregamento e material promocional, com direção e revisão da equipe. Abaixo, o gameplay do jogo.",
+    "A reação foi imediata: as avaliações recentes no Steam caíram para 11% positivas, o selo de \"extremamente negativas\", embora a nota histórica siga majoritariamente positiva. Streamers da Twitch anunciaram boicote a partir de 27 de dezembro, incentivando alternativas sem IA — um golpe direto num jogo que vive das lives e está em sua 74ª temporada. Abaixo, a arte oficial do game.",
+    "O CEO do estúdio, conhecido como Unknown Marbler, respondeu no X que respeita quem decidir parar de jogar, mas não abandonará ferramentas que ajudam uma equipe tão pequena. Segundo ele, a IA já ajudou até a corrigir um crash antigo, e os artistas seguem responsáveis por modelos, texturas, mapas e animações, sem cortes de vagas. O jogo continua gratuito no Steam, sem mudança de política anunciada.",
+    "O caso expõe o dilema de estúdios minúsculos: para uns, IA é sobrevivência; para parte do público, é linha vermelha. E aí, de que lado você fica: boicote ou compreensão com a equipe de seis pessoas? Conta nos comentários."
+  ],
+  "tags": [
+    "Marbles on Stream",
+    "IA generativa",
+    "Steam",
+    "Twitch",
+    "boicote",
+    "indie"
+  ],
+  "sources": [
+    {
+      "nome": "GamesHub — Marbles on Stream: estúdio não recua no uso de IA",
+      "url": "https://www.gameshub.com/news/article/marbles-on-stream-ai-backlash-dev-refuses-backdown-2950541/"
+    },
+    {
+      "nome": "Gamereactor — avaliação no Steam desaba para 11%",
+      "url": "https://www.gamereactor.eu/marbles-on-stream-dev-refuses-to-drop-ai-tools-as-steam-rating-collapses-to-11/"
+    },
+    {
+      "nome": "GameHall — Marbles on Stream recebe críticas pelo uso de IA",
+      "url": "https://gamehall.com.br/marbles-on-stream-steam-criticas-uso-ia/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "marbles-on-stream-ia-generativa-boicote-streamers-steam",
+  "imageAlt": "Gameplay de corrida de bolinhas em Marbles on Stream, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "marbles-on-stream-arte-oficial-steam",
+      "caption": "A arte oficial de Marbles on Stream. Imagem: Pixel by Pixel Studios via Steam"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "pika-pals-podcast-fa-pokemon-vinheta-narrador-original",
+  "title": "Podcast de fã de Pokémon ganha vinheta gravada pelo narrador original da série",
+  "subtitle": "Rodger Parsons, a voz que narrava o anime em inglês, gravou a abertura e o encerramento do Pika Pals, podcast que revisita a série episódio por episódio — e soltou o episódio 70 hoje",
+  "excerpt": "Um podcast de fã viveu o sonho de qualquer fã: Rodger Parsons, narrador original de Pokémon em inglês, gravou a vinheta de abertura e encerramento do Pika Pals. O episódio 70 do programa saiu hoje, 30 de dezembro.",
+  "paragraphs": [
+    "Imagina fazer um podcast de fã e, um dia, a voz oficial da sua infância gravar a sua vinheta. Foi o que aconteceu com Jed Bennett, criador do Pika Pals, podcast que há 18 meses celebra Pokémon revisitando o anime original episódio por episódio, com direito a brinquedos, cartas, videogames e rumores de parquinho da era da Pokémania. Abaixo, a logo do programa.",
+    "Rodger Parsons, o narrador original da série de TV em inglês — aquela voz que abria e fechava as aventuras de Ash —, primeiro entrou em contato com Bennett oferecendo conselhos e incentivo. Agora, foi além: gravou a abertura e o encerramento oficiais do podcast. Abaixo, Jed Bennett, o apresentador.",
+    "O momento é de crescimento: Bennett relatou ao Podnews um salto de audiência no último mês ao apostar no Instagram, com uma série interativa que combina seguidores com Pokémon conforme personalidade e interesses, incluindo uma \"Pokédex de fãs\". O programa já soma 70 episódios, e o de número 70, um especial sobre Diggersby, saiu hoje, 30 de dezembro.",
+    "Vale o aviso: é projeto de fã, sem afiliação com Nintendo, Game Freak ou The Pokémon Company — o que torna a participação de Parsons ainda mais especial. Dá para ouvir no Apple Podcasts e nas principais plataformas. E aí, qual voz da sua infância você queria narrando o seu podcast? Conta nos comentários."
+  ],
+  "tags": [
+    "Pokémon",
+    "podcast",
+    "Pika Pals",
+    "Rodger Parsons",
+    "anime",
+    "fã"
+  ],
+  "sources": [
+    {
+      "nome": "Podnews — Pika Pals ganha vinheta do narrador original de Pokémon",
+      "url": "https://podnews.net/update/pika-pals-podcast?utm_source=csbuddy.dev&utm_medium=referral&utm_campaign=rss&utm_content=article_detail"
+    },
+    {
+      "nome": "Apple Podcasts — página oficial do Pika Pals Podcast",
+      "url": "https://podcasts.apple.com/us/podcast/pika-pals-podcast-pok%C3%A9mon-forever/id1806404947"
+    },
+    {
+      "nome": "TuneIn — episódios do Pika Pals, incluindo o nº 70 de 30/12/2026",
+      "url": "https://tunein.com/podcasts/Arts--Culture-Podcasts/Pika-Pals-Podcast-Pokemon-Nostalgia-p4679776/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "pika-pals-podcast-fa-pokemon-vinheta-narrador-original",
+  "imageAlt": "Logo do Pika Pals Podcast: Pokémon Forever, imagem inteira sem corte",
+  "publishedAt": "2026-12-30T20:07:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "pika-pals-jed-bennett-apresentador",
+      "caption": "Jed Bennett, criador do Pika Pals. Imagem: Podnews/Jed Bennett"
+    }
+  ]
+},
+{
   "categorySlug": "tecnologia",
   "slug": "lei-streaming-sancionada-vetos-cota-10-condecine",
   "title": "Lei do streaming é sancionada com vetos: Netflix, Prime Video, Disney+ e HBO Max terão cota de 10% de obras brasileiras",
