@@ -54,10 +54,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const popular = (await getPopularArticles(others, 5)).map(({ article: a }) => a);
   const latest = [...others].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 4);
   const embed = youtubeEmbedUrl(article.youtubeUrl);
-  // Regra de Lufe (2026-12-29): a foto da capa NÃO se repete dentro da
-  // matéria — vale para todas, não só Críticas com vídeo. A capa segue nos
-  // cards, destaque/hero, categoria e compartilhamento/OG. Imagens inline
-  // diferentes da capa continuam; se a inline for a mesma da capa, sai.
+  // Regra de Lufe (esclarecida em 2026-12-29): a capa PODE aparecer
+  // dentro da matéria; o proibido é duplicar — a imagem inline do corpo
+  // tem que ser diferente da capa. Se a inline for a mesma da capa, sai.
+  // Exceção anterior (2026-12-26): Crítica com vídeo não repete a capa
+  // dentro — dentro fica só o vídeo.
   const coverPath = article.imageUrl?.split("?")[0];
   const contentHtml = coverPath
     ? article.contentHtml
@@ -127,8 +128,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
       <div className="mt-6 grid items-start gap-10 lg:grid-cols-3">
       <div className="min-w-0 lg:col-span-2">
-      {/* Sem capa dentro da matéria (Lufe, 2026-12-29): capa só em
-          cards/destaque/categoria/OG. */}
+      {/* Capa dentro da matéria (Lufe, esclarecido em 2026-12-29): pode
+          aparecer; inline do corpo é que tem que ser diferente dela.
+          Crítica com vídeo segue sem capa dentro (2026-12-26). */}
+      {!(article.categories.some((c) => c.slug === "criticas") && (embed || hasVideoMarker)) && (
+        <figure className="mb-8">
+          <div className="aspect-video overflow-hidden rounded-3xl border-2 border-ink">
+            <CoverArt article={article} large />
+          </div>
+          {article.imageCredit && (
+            <figcaption className="mt-2 text-center text-xs text-zinc-500">{article.imageCredit}</figcaption>
+          )}
+        </figure>
+      )}
       {showPodcastPlayer && (
         <section aria-label="Ouça o episódio" className="mb-8 rounded-3xl bg-ink p-5 text-white sm:p-8">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
