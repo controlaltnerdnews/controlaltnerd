@@ -86,6 +86,326 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "series",
+  "excerpt": "Pela terceira semana consecutiva, RAULS é a série de língua não-inglesa mais assistida da Netflix no mundo, segundo comunicado da Netflix Brasil desta terça (29), com Top 10 em 49 países.",
+  "imageAlt": "Elenco de RAULS olhando para a câmera entre notas voando em arte de divulgação da Netflix, imagem inteira sem corte",
+  "imageSlug": "rauls-top1-global-netflix-terceira-semana-49-paises",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cena de RAULS. Imagem: Netflix/divulgação",
+      "imageSlug": "rauls-biel-richard-cena-netflix"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "É bigode mesmo — e o mundo inteiro já sabe. Pela terceira semana consecutiva, RAULS garantiu o Top 1 global entre as séries de língua não-inglesa mais assistidas da Netflix, segundo comunicado oficial da Netflix Brasil divulgado nesta terça-feira, 29 de dezembro. Desde a estreia, em 9 de dezembro, a produção brasileira marcou presença no Top 10 da plataforma em 49 países.",
+    "Na semana encerrada em 27 de dezembro, foram mais 3,6 milhões de visualizações e 26,9 milhões de horas assistidas, segundo o ranking global do Tudum, o site oficial da Netflix. Somando as três semanas no topo — 6 milhões na estreia e 7,5 milhões na segunda —, RAULS já acumula 17,1 milhões de visualizações e 127,4 milhões de horas. Abaixo, uma cena da série.",
+    "A história acompanha Biel (Samuel Naor), jovem da periferia de São Paulo que encontra nos golpes digitais uma chance de mudar de vida, ao lado de Giovanna Cremonezi (Patrícia), Traplaudo (Richard), Nath Fischer (Lara), Thais Lago (Sônia) e Bruno Gagliasso como o vilão Guilherme Botelho, com participações de MC Chaverin, MC Dricka, MC GP e MC Nilo. A série foi criada por Kaique Alves, Felipe Braga e Konrad Dantas, desenvolvida pela LB Entertainment e pela KondZilla e produzida pela Manas Filmes.",
+    "Aqui no Ctrl+Alt+NERD, o Dani avaliou a temporada com nota 4 de 5 — e o público, pelo visto, concordou. A segunda temporada já está oficialmente confirmada desde 22 de dezembro, como noticiamos aqui; o fato novo de hoje é a audiência, que não dá sinal de esfriar. E você, já caiu no golpe ou ainda vai maratonar? Conta nos comentários, sem spoiler."
+  ],
+  "publishedAt": "2026-12-29T20:14:00-03:00",
+  "slug": "rauls-top1-global-netflix-terceira-semana-49-paises",
+  "sources": [
+    {
+      "nome": "Pipoca Moderna — Rauls mantém liderança mundial da Netflix pela 3ª semana",
+      "url": "https://pipocamoderna.com.br/2026/12/rauls-tres-semanas-lideranca/"
+    },
+    {
+      "nome": "Portal Rap Mais — Rauls lidera a Netflix no mundo pela terceira semana seguida",
+      "url": "https://portalrapmais.com/rauls-lidera-netflix-terceira-semana/"
+    },
+    {
+      "nome": "O Capacitor — RAULS lidera audiência global na Netflix pela terceira semana seguida",
+      "url": "https://ocapacitor.com/rauls-lidera-audiencia-global-na-netflix-pela-terceira-semana-seguida/"
+    }
+  ],
+  "subtitle": "Série brasileira segue no Top 1 global entre as produções de língua não-inglesa, com presença no Top 10 de 49 países; Dani, do Ctrl+Alt+NERD, deu nota 4 de 5",
+  "tags": [
+    "RAULS",
+    "Netflix",
+    "série brasileira",
+    "KondZilla",
+    "Bruno Gagliasso",
+    "audiência"
+  ],
+  "title": "RAULS lidera a Netflix no mundo pela terceira semana seguida — e já soma 17,1 milhões de visualizações"
+},
+{
+  "categorySlug": "games",
+  "excerpt": "O Brasfoot, clássico brasileiro de gerenciamento de futebol, ganhará nova versão oficial para iPhone, iPad e Mac, com trailer divulgado nesta semana e chegada em breve à App Store.",
+  "imageAlt": "Logo do Brasfoot sobre a tela de resultados do jogo, com selo Em breve na App Store, imagem inteira sem corte",
+  "imageSlug": "brasfoot-volta-iphone-ipad-mac-trailer-nostalgia",
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "caption": "Imagem do trailer oficial do novo Brasfoot. Imagem: Caio Agra Lemos/YouTube",
+      "imageSlug": "brasfoot-trailer-iphone-tela"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Se você foi criança ou adolescente nos anos 2000, provavelmente já perdeu uma tarde inteira — ou um fim de semana — escalando o time do coração no Brasfoot. Era o ritual: abrir o jogo no PC da família ou na lan house, montar a escalação, clicar para avançar a rodada e acompanhar os resultados placar a placar, com um lanche do lado e a certeza de que, daquela vez, o título vinha. Pois prepare o coração: o Brasfoot está de volta, agora no bolso.",
+    "A nova versão oficial foi anunciada na véspera de Natal, 24 de dezembro, e ganhou trailer de 40 segundos na segunda-feira, 28 de dezembro. O projeto é de Caio Agra Lemos, com licenciamento de Emmanuel dos Santos, criador original do jogo, lançado em 2003. Veja o trailer oficial abaixo.",
+    "A edição nova é voltada ao ecossistema Apple — iPhone, iPad e Mac — com visual reformulado, temporada 2027, estaduais atualizados, editor de times com criador de camisas, busca de jogadores aprimorada, o inédito modo Super Técnico, salvamento contínuo entre os aparelhos e uma base com mais de 8 mil clubes, segundo a divulgação. Abaixo, uma imagem do trailer.",
+    "Segundo o Omelete e a Critical Hits, o jogo será gratuito para baixar e chega em breve à App Store e à Mac App Store — mas ainda não há data confirmada, então nada de inventar dia no calendário. Hoje, as versões oficiais existentes são a de Windows (edição 22-23) e a de Android, e o site oficial do Brasfoot informa que não há previsão de nova versão para PC. E aí, qual time você vai escalar primeiro quando ele sair? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T20:13:00-03:00",
+  "slug": "brasfoot-volta-iphone-ipad-mac-trailer-nostalgia",
+  "sources": [
+    {
+      "nome": "Omelete — Brasfoot está de volta: jogo de técnico de futebol ganhará versão mobile; veja trailer",
+      "url": "https://www.omelete.com.br/games/brasfoot-volta-versao-mobile-iphone-ipad-mac-trailer"
+    },
+    {
+      "nome": "Rap Mídia — Brasfoot para iPhone: trailer, novidades e quando sai",
+      "url": "https://rapmidia.com.br/brasfoot-para-iphone-trailer-ios-mac/"
+    },
+    {
+      "nome": "Critical Hits — Brasfoot ganhará versão mobile com temporada 2027 para iPhone, iPad e Mac",
+      "url": "https://criticalhits.com.br/games/brasfoot-ganhara-versao-mobile-com-temporada-2027-para-iphone-ipad-e-mac/"
+    }
+  ],
+  "subtitle": "Nova edição oficial, licenciada pelo criador Emmanuel dos Santos, traz temporada 2027, editor de camisas e modo Super Técnico; ainda não há data de lançamento",
+  "tags": [
+    "Brasfoot",
+    "games",
+    "iPhone",
+    "iPad",
+    "Mac",
+    "futebol",
+    "nostalgia"
+  ],
+  "title": "Brasfoot está de volta: o clássico dos anos 2000 ganha versão para iPhone, iPad e Mac — e o trailer bate forte na nostalgia",
+  "youtubeAfterParagraph": 1,
+  "youtubeUrl": "https://www.youtube.com/watch?v=r9tGBi8r-gc"
+},
+{
+  "categorySlug": "filmes",
+  "excerpt": "As novas regras da Cota de Tela para 2027 foram definidas pelo Decreto nº 13.214: sessões de filmes brasileiros só contam a partir das 13h, com exceção para formação de público.",
+  "imageAlt": "Identidade visual da Ancine, Agência Nacional do Cinema, imagem inteira sem corte",
+  "imageSlug": "cota-de-tela-2027-novas-regras-sessoes-13h",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Identidade visual da Ancine. Imagem: Ancine/divulgação",
+      "imageSlug": "cota-de-tela-2027-ancine-divulgacao"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O cinema brasileiro ganhou novas regras para ocupar as telas em 2027. O Decreto nº 13.214, de 23 de dezembro de 2026, publicado no Diário Oficial da União e assinado pelo presidente Lula e pela ministra da Cultura, Margareth Menezes, define como vai funcionar a Cota de Tela no próximo ano — a obrigação de os cinemas exibirem longas-metragens brasileiros na programação comercial.",
+    "A mudança mais chamativa é o horário: só contam para a cota as sessões iniciadas a partir das 13h. Ou seja, nada de cumprir a obrigação escondendo o filme nacional na sessão das 11h da manhã. A única exceção são as exibições ligadas a programas de formação de público, nos termos que a Ancine ainda vai regulamentar — pela primeira vez, a agência vai criar uma política desse tipo voltada ao circuito exibidor. Abaixo, a identidade visual da Ancine.",
+    "O cálculo continua proporcional ao porte do grupo exibidor, mas ganha um ingrediente novo: o Índice de Capacidade de Cumprimento, o ICC, que considera o tamanho dos complexos. Cada complexo também terá de exibir um número mínimo de títulos brasileiros diferentes ao longo do ano: de 4, nos cinemas de sala única, até 32, nos complexos com 16 ou mais salas. E a exibição precisa ser distribuída ao longo de 2027, sem concentrar tudo num mês só.",
+    "A trava contra a concentração de um único sucesso continua valendo para filmes de qualquer nacionalidade: um mesmo título pode ocupar no máximo 66% das sessões diárias em complexos de 3 a 5 salas e 50% nos de 6 ou mais salas — o que passar disso vira obrigação extra de sessões brasileiras no ano. Complexos de 1 ou 2 salas ficam fora da trava, mas seguem sujeitos à cota. A Cota de Tela, restabelecida pela Lei nº 14.814, de 2024, vale até 31 de dezembro de 2033, com monitoramento e fiscalização da Ancine. E você, acha que a regra das 13h ajuda o cinema nacional a aparecer de verdade? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T20:12:00-03:00",
+  "slug": "cota-de-tela-2027-novas-regras-sessoes-13h",
+  "sources": [
+    {
+      "nome": "Planalto — Decreto nº 13.214, de 23 de dezembro de 2026 (texto oficial)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13214.htm"
+    },
+    {
+      "nome": "Omelete — Cota de Tela: novas regras para 2027 exigem sessões após as 13h e mais",
+      "url": "https://www.omelete.com.br/filmes/cota-de-tela-novas-regras-para-2027-exigem-sessoes-apos-13h-e-mais"
+    },
+    {
+      "nome": "Revista de Cinema — Publicado decreto que regulamenta a Cota de Tela para 2027",
+      "url": "https://revistadecinema.com.br/2026/12/publicado-decreto-que-regulamenta-a-cota-de-tela-para-2027/"
+    }
+  ],
+  "subtitle": "Decreto nº 13.214, publicado no DOU, define a exibição obrigatória de longas nacionais em 2027, com novo índice de cálculo e mínimo de 4 a 32 títulos por complexo",
+  "tags": [
+    "Cota de Tela",
+    "cinema brasileiro",
+    "Ancine",
+    "filmes",
+    "decreto"
+  ],
+  "title": "Cota de Tela 2027: filme brasileiro só conta na cota em sessão a partir das 13h — entenda as novas regras"
+},
+{
+  "categorySlug": "quadrinhos",
+  "excerpt": "Scott Snyder detalhou os planos para Absolute Crisis, grande evento da DC que coloca a Terra Zero em rota de colisão com o Universo Absolute, previsto para o fim de 2027 ou meados de 2028.",
+  "imageAlt": "Arte da DC com Darkseid e o anúncio de uma crise de proporções absolutas, imagem inteira sem corte",
+  "imageSlug": "absolute-crisis-dc-scott-snyder-terra-zero-universo-absolute",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Arte da DC anunciando a crise. Imagem: DC Comics/divulgação",
+      "imageSlug": "absolute-crisis-arte-dc-comics"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "A DC está cozinhando o próximo grande evento dos quadrinhos — e o nome, por enquanto, é Absolute Crisis. Quem contou os planos foi o próprio Scott Snyder, em uma sessão de perguntas e respostas no Substack dele, repercutida nesta terça-feira, 29 de dezembro. Atenção: o título ainda é provisório, e a janela prevista vai do fim de 2027 a meados de 2028, sem data exata.",
+    "A ideia coloca a Terra Zero em rota de colisão com o Universo Absolute, como culminação do plano maior de Darkseid. Snyder descreveu o Coringa e o Brainiac absolutos como quase sumos sacerdotes do que Darkseid representa nesse universo. Abaixo, a arte que anuncia a crise.",
+    "O planejamento é feito com a DC, Josh Williamson e a equipe editorial, em escala de grande evento. Nos temas, Snyder promete pluralidade, coletivismo e rejeição a mitos de salvadores — um contraste deliberado com o formato de DC K.O.",
+    "Antes da crise, o terreno começa a ser preparado em maio de 2027 com Absolute Justice, o primeiro crossover dos títulos principais do Universo Absolute. E você, está acompanhando a linha Absolute ou vai esperar o evento para entrar? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T20:11:00-03:00",
+  "slug": "absolute-crisis-dc-scott-snyder-terra-zero-universo-absolute",
+  "sources": [
+    {
+      "nome": "O Vício — DC: Scott Snyder detalha planos ambiciosos para a Absolute Crisis",
+      "url": "https://ovicio.com.br/dc-scott-snyder-detalha-planos-ambiciosos-para-a-absolute-crisis/"
+    },
+    {
+      "nome": "Bleeding Cool — Scott Snyder on Absolute Crisis in 2027 or 2028",
+      "url": "https://bleedingcool.com/comics/scott-snyder-on-absolute-crisis-in-2027-or-2028/"
+    }
+  ],
+  "subtitle": "Evento, ainda com título provisório, é planejado para entre o fim de 2027 e meados de 2028, com Darkseid no centro e Absolute Justice abrindo o caminho em maio de 2027",
+  "tags": [
+    "DC Comics",
+    "Absolute Crisis",
+    "Scott Snyder",
+    "Darkseid",
+    "quadrinhos"
+  ],
+  "title": "DC prepara Absolute Crisis: Scott Snyder detalha a colisão entre a Terra Zero e o Universo Absolute"
+},
+{
+  "categorySlug": "tecnologia",
+  "excerpt": "O Google anunciou nesta terça (29) uma invasão ocorrida no Natal a um ambiente de testes isolado, com cópia de código de versões dos modelos Gemini 4 Hydrogen e Carbon.",
+  "imageAlt": "Logo do Google em fundo claro, imagem inteira sem corte",
+  "imageSlug": "google-gemini-codigo-roubado-invasao-natal",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Logo do Google. Imagem: Google/divulgação",
+      "imageSlug": "google-logo-blog-oficial-gemini"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Nem o Natal escapou da guerra dos modelos de IA. O Google anunciou nesta terça-feira, 29 de dezembro, que sofreu uma intrusão nos dias 24 e 25 de dezembro em um ambiente de testes em nuvem isolado que hospedava modelos Gemini. Segundo a empresa, o invasor explorou uma vulnerabilidade ligada à credencial de um funcionário e obteve cópias de código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon.",
+    "Os dois modelos já estavam amplamente disponíveis: o Carbon foi anunciado em outubro e liberado ao público a partir de novembro, e o Hydrogen foi lançado em novembro. O Google afirma ter bloqueado o acesso e diz não haver sinais de adulteração dos modelos, participação interna ou acesso a dados de clientes, usuários ou de treinamento — nem a outros modelos, incluindo os de próxima geração ainda não lançados. Abaixo, o logo da empresa.",
+    "A companhia trabalha com autoridades para identificar o invasor e enquadra o caso numa série de tentativas de acessar, destilar ou exfiltrar código de modelos de IA do Google e de outras empresas. A Alphabet também formalizou o incidente à SEC, a comissão de valores mobiliários dos Estados Unidos, segundo a cobertura do caso.",
+    "O que ainda não foi divulgado: quanto código saiu, se pesos dos modelos foram levados e quem está por trás da invasão. Produtos e operações, garante o Google, seguem normais. E você, usa o Gemini no dia a dia? Conta nos comentários o que achou do episódio."
+  ],
+  "publishedAt": "2026-12-29T20:10:00-03:00",
+  "slug": "google-gemini-codigo-roubado-invasao-natal",
+  "sources": [
+    {
+      "nome": "Google (oficial) — Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "nome": "Reuters — cobertura da invasão aos modelos Gemini",
+      "url": "https://www.reuters.com/pt/tecnologia/M2RV73O5XNLKNJH57JSCC332KU-2026-12-29/"
+    },
+    {
+      "nome": "9to5Google — Google intrusion: Gemini code copied",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+    },
+    {
+      "nome": "GeekZilla — Google: Gemini 4 Hydrogen e Carbon têm código roubado",
+      "url": "https://www.geekzilla.com.br/google-gemini-4-hydrogen-carbon-roubo-codigo-dezembro-2026/"
+    }
+  ],
+  "subtitle": "Intrusão em ambiente de testes isolado, nos dias 24 e 25 de dezembro, levou cópias de código do Gemini 4 Hydrogen e do Gemini 4 Carbon, já disponíveis ao público",
+  "tags": [
+    "Google",
+    "Gemini",
+    "inteligência artificial",
+    "segurança",
+    "tecnologia"
+  ],
+  "title": "Google confirma invasão no Natal e cópia de código de dois modelos Gemini"
+},
+{
+  "categorySlug": "animes",
+  "excerpt": "Jujutsu Kaisen venceu o grande prêmio do Japan Anime Trend Awards 2026 no Japão, com a terceira temporada, e ainda levou o prêmio de música com AIZO, do King Gnu.",
+  "imageAlt": "Cena da terceira temporada de Jujutsu Kaisen, imagem inteira sem corte",
+  "imageSlug": "jujutsu-kaisen-anime-ano-japao-trend-awards-2026",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Cena da terceira temporada de Jujutsu Kaisen. Imagem: divulgação",
+      "imageSlug": "jujutsu-kaisen-cena-terceira-temporada"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "O Japão já escolheu o anime do ano — e a coroa ficou com Jujutsu Kaisen. A quarta edição do Japan Anime Trend Awards, premiação da plataforma ABEMA, anunciou os vencedores em cerimônia ao vivo no dia 26 de dezembro, e o grande prêmio foi para a terceira temporada da série, The Culling Game Part 1, do estúdio MAPPA.",
+    "Não parou por aí: o prêmio de música de anime foi para AIZO, do King Gnu, abertura da temporada, que passou de 200 milhões de reproduções em streaming segundo a Oricon. Abaixo, uma cena da temporada premiada.",
+    "Os números que sustentaram a vitória impressionam: a abertura passou de 50 milhões de visualizações no YouTube, a série ficou em primeiro no ranking final de animes de inverno de 2026 da ABEMA e o episódio final chegou ao primeiro lugar nos assuntos mais comentados do mundo no X. Ao todo, a premiação teve oito categorias, combinando audiência da ABEMA, dados do X e do portal Anime! Anime!. Junya Enoki, voz do Yuji Itadori, aceitou o prêmio e contou ter gravado as falas antes de a animação estar completa.",
+    "E o futuro já está marcado: a quarta temporada, The Culling Game Part 2, estreia em outubro de 2027, como foi confirmado na Jump Festa. E você, concorda com a escolha ou outro anime merecia o título de 2026? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T20:09:00-03:00",
+  "slug": "jujutsu-kaisen-anime-ano-japao-trend-awards-2026",
+  "sources": [
+    {
+      "nome": "Rádio AMC — Jujutsu Kaisen vence o prêmio principal do Japan Anime Trend Awards 2026",
+      "url": "https://www.radioamc.com.br/news/view/373-jujutsu-kaisen-vence-o-premio-principal-do-japan-anime-trend-awards-2026"
+    },
+    {
+      "nome": "CBR — Japan Anime Trend Awards grand prize: Jujutsu Kaisen",
+      "url": "https://www.cbr.com/japan-anime-trend-awards-grand-prize-jujutsu-kaisen/"
+    },
+    {
+      "nome": "Screen Realm — Japan Anime Trend Awards 2026 winners",
+      "url": "https://screenrealm.com/japan-anime-trend-awards-2026-winners-jujutsu-kaisen/"
+    }
+  ],
+  "subtitle": "Terceira temporada venceu o grande prêmio do Japan Anime Trend Awards 2026, da ABEMA, e a abertura AIZO, do King Gnu, foi premiada como música do ano",
+  "tags": [
+    "Jujutsu Kaisen",
+    "anime",
+    "MAPPA",
+    "King Gnu",
+    "prêmio"
+  ],
+  "title": "Jujutsu Kaisen é eleito o anime do ano no Japão — e ainda leva o prêmio de melhor música"
+},
+{
+  "categorySlug": "podcast",
+  "excerpt": "O Button Mash, quadro de games do The Ringer-Verse, lançou nesta terça (29) a quarta edição anual do draft de melhores games do ano, com 2h20 de episódio.",
+  "imageAlt": "Capa do podcast Button Mash, do The Ringer-Verse, em arte pixelada, imagem inteira sem corte",
+  "imageSlug": "button-mash-draft-melhores-games-2026",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "caption": "Capa do Button Mash. Imagem: The Ringer-Verse/Spotify",
+      "imageSlug": "button-mash-capa-podcast-ringer-verse"
+    }
+  ],
+  "isRumor": false,
+  "paragraphs": [
+    "Para quem gosta de lista de fim de ano com debate de verdade, saiu episódio novo nesta terça-feira, 29 de dezembro: o Button Mash, quadro de games do podcast The Ringer-Verse, publicou a quarta edição anual do seu draft de Game of the Year, apresentado como o chefão final dos episódios do programa em 2026. São 2 horas e 20 minutos de conversa.",
+    "O apresentador Ben Lindbergh recebe Steve Ahlman, Matt James e Ethan Gach, editor-chefe do Kotaku. Abaixo, a capa do programa.",
+    "O episódio é dividido em capítulos: começa com tradições de games nas festas e a dúvida se existe um game de Natal, passa pelas tendências boas e ruins da indústria em 2026 e chega ao draft em si, em que cada participante monta seu elenco de games favoritos do ano por gênero e categoria, antes do recap final.",
+    "O episódio está disponível no Spotify e no Apple Podcasts, com link nas fontes abaixo. E você, qual game entraria no seu elenco de melhores de 2026? Conta nos comentários."
+  ],
+  "publishedAt": "2026-12-29T20:08:00-03:00",
+  "slug": "button-mash-draft-melhores-games-2026",
+  "sources": [
+    {
+      "nome": "Spotify — episódio 2026 Games of the Year Draft, do Button Mash",
+      "url": "https://open.spotify.com/episode/71LEqsTn9y78zkb0ZK1Xac"
+    },
+    {
+      "nome": "Apple Podcasts — episódio do Button Mash",
+      "url": "https://podcasts.apple.com/us/podcast/2026-games-of-the-year-draft-button-mash/id1558211702?i=1000809865521"
+    },
+    {
+      "nome": "The Ringer (oficial) — 2026 Games of the Year Draft",
+      "url": "https://www.theringer.com/podcasts/button-mash/2026/12/29/2026-games-of-the-year-draft"
+    }
+  ],
+  "subtitle": "Quarta edição anual do draft de Game of the Year do quadro de games do The Ringer-Verse saiu nesta terça (29), com Ben Lindbergh e convidados montando seus elencos",
+  "tags": [
+    "Button Mash",
+    "podcast",
+    "games",
+    "The Ringer",
+    "melhores do ano"
+  ],
+  "title": "Button Mash fecha o ano com o draft dos melhores games de 2026 em episódio de 2h20"
+},
+{
   "categorySlug": "filmes",
   "excerpt": "A versão estendida de Homem-Aranha: Um Novo Dia chegou nesta terça (29) à Netflix dos Estados Unidos. No Brasil, o filme segue na HBO Max na versão original dos cinemas, sem data anunciada para as cenas novas.",
   "imageAlt": "Homem-Aranha agachado sobre Nova York em arte de divulgação de Um Novo Dia, imagem inteira sem corte",
