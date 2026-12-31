@@ -79,7 +79,7 @@ export default function Quiz() {
       {quiz.imageSlug && (
         <figure className="mt-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/api/capas/${quiz.imageSlug}`} alt={quiz.imageAlt ?? ""} width={1280} height={720} className="aspect-video w-full rounded-2xl object-cover" />
+          <img src={`/capas/${quiz.imageSlug}.svg`} alt={quiz.imageAlt ?? ""} width={1280} height={720} className="aspect-video w-full rounded-2xl object-cover" />
           {quiz.imageCredit && <figcaption className="mt-2 text-xs text-zinc-400">{quiz.imageCredit}</figcaption>}
         </figure>
       )}

@@ -26,6 +26,14 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Capas estáticas (public/capas/*.svg): cache de 1 ano no CDN,
+        // sem função. Troca de arte exige ?v= novo (regra já vigente).
+        source: "/capas/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
         source: "/(.*)",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },

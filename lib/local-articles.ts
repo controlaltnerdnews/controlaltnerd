@@ -1,6 +1,5 @@
 import { CATEGORIES } from "./site";
 import { COVER_CREDITS } from "./cover-credits";
-import { COVER_ROUTES } from "./cover-routes";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type Article, type ArticleSource } from "./types";
 
 /**
@@ -17,7 +16,7 @@ import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER, YOUTUBE_EMBED_MARKER, type 
  * automação deve preencher `inlineImages` com uma entrada por tópico:
  * `afterParagraph` é o índice (começando em 0) do parágrafo após o qual
  * a imagem aparece; `imageSlug` aponta para a imagem embutida em
- * lib/cover-images*.ts (servida por /api/capas/<slug>) e o crédito/alt
+ * public/capas/<slug>.svg (estática; /api/capas/<slug> segue viva p/ OG/compartilhar) e o crédito/alt
  * vêm de lib/cover-credits.ts. A imagem deve casar com o fato do tópico
  * (ex.: capa da primeira revista, escudo triangular, cartaz da época).
  */
@@ -15210,35 +15209,35 @@ const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 
 const LOCAL_ARTICLE_IMAGES: Record<string, { imageUrl: string; imageAlt: string }> = {
   filmes: {
-    imageUrl: "/api/capas/filmes-dunesday",
+    imageUrl: "/capas/filmes-dunesday.svg",
     imageAlt: "Arte original de cinema com duas grandes estreias disputando a mesma semana em uma sala de exibição",
   },
   series: {
-    imageUrl: "/api/capas/series-streaming",
+    imageUrl: "/capas/series-streaming.svg",
     imageAlt: "Arte original de streaming com televisão, controle remoto e clima de maratona de séries no sofá",
   },
   games: {
-    imageUrl: "/api/capas/games-silver-palace",
+    imageUrl: "/capas/games-silver-palace.svg",
     imageAlt: "Arte original de game com um detetive em uma cidade vitoriana e elementos de RPG de ação",
   },
   animes: {
-    imageUrl: "/api/capas/animes-jump-festa",
+    imageUrl: "/capas/animes-jump-festa.svg",
     imageAlt: "Arte original de festival de animes com palco, público e telões coloridos",
   },
   quadrinhos: {
-    imageUrl: "/api/capas/quadrinhos-panini",
+    imageUrl: "/capas/quadrinhos-panini.svg",
     imageAlt: "Arte original de quadrinhos e mangás empilhados em uma livraria",
   },
   terror: {
-    imageUrl: "/api/capas/terror-resident-evil",
+    imageUrl: "/capas/terror-resident-evil.svg",
     imageAlt: "Arte original de terror com uma mansão sombria, névoa e clima de sobrevivência",
   },
   tecnologia: {
-    imageUrl: "/api/capas/tecnologia-ichi",
+    imageUrl: "/capas/tecnologia-ichi.svg",
     imageAlt: "Arte original de tecnologia e animação com artista, telas digitais e inteligência artificial",
   },
   podcast: {
-    imageUrl: "/api/capas/podcast-episodio-071",
+    imageUrl: "/capas/podcast-episodio-071.svg",
     imageAlt: "Arte original de podcast com microfones, fones de ouvido e uma mesa de gravação",
   },
 };
@@ -15312,8 +15311,8 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
   // (cache de capa é de 1 ano, immutable).
   const COVER_CACHE_BUST = new Set(["homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil", "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias", "gta-6-ator-processa-rockstar-boobie-ike-imagem", "demon-slayer-filme-ia-fa-sony-derruba-copyright", "playstation-politica-privacidade-dados-treinar-ia", "amazing-spider-man-symbie-1-origem-simbionte-mirim", "truebadour-trailer-terror-ia-jamie-lee-curtis", "godmode-duna-de-janeiro-episodio-749"]);
   const coverVersion = (slug: string) => (COVER_CACHE_BUST.has(slug) ? "20261229centro" : "20261226c");
-  const image = seed.imageSlug ? { imageUrl: `/api/${COVER_ROUTES[seed.imageSlug] ?? "capas"}/${seed.imageSlug}?v=${coverVersion(seed.imageSlug)}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
-  const coverKey = image?.imageUrl.replace(/^\/api\/capas[0-9]*\//, "").split("?")[0];
+  const image = seed.imageSlug ? { imageUrl: `/capas/${seed.imageSlug}.svg?v=${coverVersion(seed.imageSlug)}`, imageAlt: seed.imageAlt || seed.title } : fallbackImage;
+  const coverKey = image?.imageUrl.replace(/^\/capas\//, "").replace(/\.svg$/, "").split("?")[0];
   const coverMeta = coverKey ? COVER_CREDITS[coverKey] : undefined;
   return {
     id: `local-${seed.slug}`,
@@ -15328,7 +15327,7 @@ export const LOCAL_ARTICLES: Article[] = LOCAL_ARTICLE_SEEDS.map((seed) => {
           .map((img) => {
             const meta = COVER_CREDITS[img.imageSlug];
             const caption = img.caption || meta?.credit || "";
-            return `<figure class="article-inline-image"><img src="/api/${COVER_ROUTES[img.imageSlug] ?? "capas"}/${img.imageSlug}?v=${coverVersion(img.imageSlug)}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
+            return `<figure class="article-inline-image"><img src="/capas/${img.imageSlug}.svg?v=${coverVersion(img.imageSlug)}" alt="${escapeHtml(meta?.alt || seed.title)}" loading="lazy" />${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}</figure>`;
           })
           .join("\n");
         const html = escapeHtml(paragraph).replace(/^(\d{1,2})\.\s/, '<span class="fact-number">$1.</span> ');

@@ -15,7 +15,7 @@ import { useState } from "react";
  */
 export default function SafeImage({ src, alt, ...rest }: ImageProps) {
   const [failed, setFailed] = useState(false);
-  const isLocalCover = typeof src === "string" && /^\/api\/capas[0-9]*\//.test(src);
+  const isLocalCover = typeof src === "string" && /^\/(api\/capas[0-9]*|capas)\//.test(src);
   return (
     <Image
       {...rest}

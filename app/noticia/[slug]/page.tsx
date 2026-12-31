@@ -12,6 +12,7 @@ import TweetEmbed from "@/components/TweetEmbed";
 import ViewTracker from "@/components/ViewTracker";
 import { FavoriteButton } from "@/components/LibraryButtons";
 import { authorSlugForName } from "@/lib/authors";
+import { jpegCoverUrl } from "@/lib/cover-url";
 import { SITE_URL, SPOTIFY_SHOW_URL, formatDate, readingTimeLabel, youtubeEmbedUrl } from "@/lib/site";
 import { INSTAGRAM_EMBED_MARKER, TWEET_EMBED_MARKER } from "@/lib/types";
 import { getArticleBySlug, getArticles, getRelatedArticles } from "@/lib/wordpress";
@@ -39,9 +40,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
       authors: [article.author],
-      images: article.imageUrl ? [{ url: article.imageUrl, alt: article.imageAlt || article.title }] : [{ url: "/images/logo.jpg" }],
+      images: article.imageUrl ? [{ url: jpegCoverUrl(article.imageUrl) ?? article.imageUrl, alt: article.imageAlt || article.title }] : [{ url: "/images/logo.jpg" }],
     },
-    twitter: { card: "summary_large_image", title: article.title, description, images: article.imageUrl ? [article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`] : [`${SITE_URL}/images/logo.jpg`] },
+    twitter: { card: "summary_large_image", title: article.title, description, images: article.imageUrl ? [article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${jpegCoverUrl(article.imageUrl)}`] : [`${SITE_URL}/images/logo.jpg`] },
   };
 }
 
@@ -83,7 +84,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     article.youtubeAfterParagraph === undefined &&
     !hasVideoMarker;
   const url = `${SITE_URL}/noticia/${article.slug}`;
-  const absoluteImage = article.imageUrl ? (article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${article.imageUrl}`) : `${SITE_URL}/images/logo.jpg`;
+  const absoluteImage = article.imageUrl ? (article.imageUrl.startsWith("http") ? article.imageUrl : `${SITE_URL}${jpegCoverUrl(article.imageUrl)}`) : `${SITE_URL}/images/logo.jpg`;
   const youtubeId = article.youtubeUrl?.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/)?.[1];
   const jsonLd = {
     "@context": "https://schema.org",

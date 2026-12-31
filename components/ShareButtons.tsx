@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { jpegCoverUrl } from "@/lib/cover-url";
 
 export default function ShareButtons({ title, url, imageUrl, category, subtitle }: { title: string; url: string; imageUrl?: string; category?: string; subtitle?: string }) {
   const [copied, setCopied] = useState(false);
@@ -77,7 +78,7 @@ export default function ShareButtons({ title, url, imageUrl, category, subtitle 
       if (imageUrl) {
         const img = new Image();
         img.crossOrigin = "anonymous";
-        await new Promise<void>((resolve) => { img.onload = () => resolve(); img.onerror = () => resolve(); img.src = imageUrl; });
+        await new Promise<void>((resolve) => { img.onload = () => resolve(); img.onerror = () => resolve(); img.src = jpegCoverUrl(imageUrl) ?? imageUrl; });
         if (img.width) {
           const srcH = img.height * 0.88;
           const scale = Math.max(cw / img.width, ch / srcH);
