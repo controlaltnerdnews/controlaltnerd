@@ -86,6 +86,340 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "vingadores-doutor-destino-700-milhoes-eua-pantera-negra-avatar",
+  "title": "Vingadores: Doutor Destino passa Pantera Negra e Avatar 2 e vira a 7ª maior bilheteria da história nos EUA",
+  "subtitle": "US$ 700,6 milhões em 13 dias no mercado doméstico empatam o recorde de velocidade de Homem-Aranha: Um Novo Dia; no mundo, já são US$ 1,68 bilhão",
+  "excerpt": "O Doutor Destino segue atropelando recordes: nesta quinta-feira (31), Vingadores: Doutor Destino chegou a US$ 700,6 milhões nos EUA e Canadá em apenas 13 dias, deixando Pantera Negra e Avatar: O Caminho da Água para trás.",
+  "paragraphs": [
+    "A virada do ano chega com mais um recorde para a Marvel. Vingadores: Doutor Destino alcançou US$ 700,6 milhões de bilheteria doméstica (EUA e Canadá) em 13 dias de exibição, segundo números divulgados nesta quinta-feira (31) a partir de estimativas da Disney repercutidas pela imprensa especializada. Com isso, o filme ultrapassou Pantera Negra (US$ 700,4 milhões) e Avatar: O Caminho da Água (US$ 688,4 milhões) e se tornou a sétima maior bilheteria de todos os tempos no mercado norte-americano. Abaixo, o vilão que dá nome ao longa em imagem de divulgação.",
+    "O feito tem um empate curioso: os 13 dias até os US$ 700 milhões igualam o recorde de velocidade de Homem-Aranha: Um Novo Dia, também de 2026, como o filme mais rápido a atingir a marca na América do Norte — os dois deixaram para trás até Star Wars: O Despertar da Força e Vingadores: Ultimato, que precisaram de 16 dias. O detalhe é que Doutor Destino perdeu fôlego no caminho: no 13º dia, Um Novo Dia somava US$ 704,6 milhões, e a queda de 67,8% no segundo fim de semana foi uma das maiores do MCU. Abaixo, arte de divulgação do filme.",
+    "No cenário global, o longa já acumula US$ 1,68 bilhão, a 13ª maior bilheteria da história, depois de passar O Rei Leão (2019) e Jurassic World. O próximo alvo doméstico é Top Gun: Maverick, com US$ 721,99 milhões — questão de dias no ritmo atual, mesmo com a desaceleração. A expectativa da imprensa de bilheteria é que o filme se torne o nono da história a cruzar os US$ 2 bilhões no mundo.",
+    "Recordes à parte, a recepção segue dividida: a crítica aprovou só cerca de 39% no Rotten Tomatoes, a nota mais baixa da franquia, enquanto o público verificado ficou em 79%. Dinheiro de fenômeno, consenso nem tanto. E você, já viu Doutor Destino ou está esperando a poeira baixar? Conta nos comentários — sem spoilers, por favor."
+  ],
+  "tags": [
+    "Vingadores Doutor Destino",
+    "bilheteria",
+    "Marvel",
+    "Pantera Negra",
+    "Avatar 2",
+    "cinema"
+  ],
+  "sources": [
+    {
+      "nome": "ComicBook — Doutor Destino cruza novo marco e deixa dois blockbusters para trás",
+      "url": "https://comicbook.com/movies/news/avengers-doomsday-crosses-another-box-office-milestone-leaving-two-major-blockbusters-in-the-dust/"
+    },
+    {
+      "nome": "ScreenRant — Doutor Destino empata recorde de Homem-Aranha: Um Novo Dia",
+      "url": "https://screenrant.com/avengers-doomsday-box-office-700-million-domestic-milestone/"
+    },
+    {
+      "nome": "Collider — Doutor Destino passa Avatar 2 e Pantera Negra nos EUA",
+      "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vingadores-doutor-destino-700-milhoes-eua-pantera-negra-avatar",
+  "imageAlt": "Doutor Destino em imagem de divulgação de Vingadores: Doutor Destino, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal",
+      "caption": "Vingadores: Doutor Destino já havia passado de US$ 1,2 bilhão na véspera de Natal. Imagem: Marvel Studios/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "ahsoka-2-temporada-trailer-virada-ano-thrawn",
+  "title": "Ahsoka ganha trailer novo hoje à noite na virada do ano — Thrawn mandou o recado",
+  "subtitle": "Trailer completo da 2ª temporada estreia durante o especial de Ano Novo da ABC, a partir das 22h de Brasília; anúncio veio com transmissão oficial do Grão-Almirante Thrawn",
+  "excerpt": "A Lucasfilm guardou uma surpresa para a última noite de 2026: o trailer da 2ª temporada de Ahsoka estreia hoje, durante o Dick Clark's New Year's Rockin' Eve, na ABC. A temporada chega ao Disney+ em 20 de janeiro.",
+  "paragraphs": [
+    "Star Wars vai virar o ano com presente para os fãs. Nesta quinta-feira (31), as contas oficiais da franquia anunciaram que o trailer completo da 2ª temporada de Ahsoka estreia hoje à noite, durante o Dick Clark's New Year's Rockin' Eve with Ryan Seacrest, o tradicional especial de Ano Novo da ABC, que começa às 22h no horário de Brasília. Não há horário exato para o trailer dentro da transmissão — é ficar de olho na festa. Abaixo, Ahsoka em imagem de divulgação da nova temporada.",
+    "O anúncio veio em clima de provocação: um vídeo oficial curto, chamado 'Incoming Transmission', traz a mensagem de despedida que o Grão-Almirante Thrawn deixou para Ahsoka no final da 1ª temporada, sobre o brasão imperial. Confira o teaser oficial do canal de Star Wars no YouTube abaixo.",
+    "A 2ª temporada estreia em 20 de janeiro de 2027 no Disney+, com dois episódios de uma vez. Rosario Dawson volta como Ahsoka, ao lado de Hayden Christensen (Anakin), Natasha Liu Bordizzo (Sabine), Mary Elizabeth Winstead (Hera) e Eman Esfandi (Ezra); Rory McCann assume Baylan Skoll, papel de Ray Stevenson, morto em 2023. Na história, Thrawn tenta reconstruir o Império enquanto Ahsoka e Sabine buscam o caminho de volta de Peridea. Abaixo, arte de divulgação da temporada.",
+    "Foram mais de três anos de espera desde o fim da 1ª temporada, em outubro de 2023. Você vai caçar o trailer na virada ou esperar acordar em 2027 com ele já no YouTube? Conta nos comentários."
+  ],
+  "tags": [
+    "Ahsoka",
+    "Star Wars",
+    "Disney+",
+    "Thrawn",
+    "trailer",
+    "Lucasfilm"
+  ],
+  "sources": [
+    {
+      "nome": "CBR — Star Wars confirma trailer surpresa antes do fim de 2026",
+      "url": "https://www.cbr.com/star-wars-ahsoka-sesaon-2-trailer-new-years-eve/"
+    },
+    {
+      "nome": "Laughing Place — trailer da 2ª temporada de Ahsoka na virada",
+      "url": "https://www.laughingplace.com/disney-entertainment/ahsoka-season-2-trailer/"
+    },
+    {
+      "nome": "Critical Hits — Disney anuncia trailer de Ahsoka para a virada do ano",
+      "url": "https://criticalhits.com.br/cinema-e-tv/disney-anuncia-trailer-da-2a-temporada-de-ahsoka-para-a-virada-do-ano/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "ahsoka-2-temporada-trailer-virada-ano-thrawn",
+  "imageAlt": "Ahsoka Tano em imagem de divulgação da 2ª temporada, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:13:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dUbiwQIlYgI",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "ahsoka-2-temporada-special-look-anakin-lokan-disney-plus",
+      "caption": "Arte de divulgação da 2ª temporada de Ahsoka. Imagem: Lucasfilm/Disney+, divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "marvel-rivals-ano-novo-times-square-titulo-gratis",
+  "title": "Marvel Rivals fecha 2026 com festa de Ano Novo na Times Square e título grátis para quem entrar no jogo",
+  "subtitle": "Cerimônia da bola começa hoje às 22h de Brasília no hub social do jogo; quem passar pela Times Square até 3 de janeiro recebe o título 'New Year 2027' pelo correio interno",
+  "excerpt": "O último patch de 2026 de Marvel Rivals, lançado hoje (31) sem downtime, traz de volta a cerimônia de Ano Novo da Times Square, com fogos, contagem regressiva e um título gratuito para os jogadores.",
+  "paragraphs": [
+    "Quem não quer enfrentar a Times Square de verdade na virada pode comemorar dentro do jogo. A NetEase lançou hoje, 31 de dezembro, o patch 20261231 de Marvel Rivals, sem downtime dos servidores, e com ele volta a cerimônia Times Square New Year's Ball Drop: a festa no hub social do jogo começa hoje às 22h no horário de Brasília (20h em Nova York) e vai até as 3h da manhã de 1º de janeiro, com fogos e contagem regressiva. Abaixo, arte de divulgação do jogo.",
+    "O presente é simples de pegar: quem entrar na Times Square do jogo entre as 2h da manhã de 1º de janeiro e as 2h de 3 de janeiro (horário de Brasília) recebe o título 'New Year 2027' pelo correio interno. É cosmético de perfil, não traje nem moeda — mas é grátis e só aparece uma vez por ano. O evento Festive Throwback também foi prorrogado, agora até 14 de janeiro à noite no Brasil.",
+    "A atualização ainda corrige uma lista longa de bugs: projéteis refletidos do Senhor Fantástico que não registravam dano, hitbox da skin Envious Emerald do Loki, esferas de cura do Rocket Raccoon desviando do alvo, câmera travada do Deadpool e até a detecção de shader cache no PC para drivers novos da NVIDIA. Na loja, a partir de 1º de janeiro chegam os pacotes Matsuri Mech, da Peni Parker, Paws of Iron, do Punho de Ferro, e Black Queen, da Fênix.",
+    "Tudo isso é o aquecimento para a semana que vem, quando o Doutor Destino finalmente entra para o elenco jogável. Você vai passar a virada na Times Square virtual ou na vida real? Conta nos comentários."
+  ],
+  "tags": [
+    "Marvel Rivals",
+    "NetEase",
+    "Ano Novo",
+    "Times Square",
+    "patch"
+  ],
+  "sources": [
+    {
+      "nome": "ComicBook — atualização de 31 de dezembro de Marvel Rivals e notas do patch",
+      "url": "https://comicbook.com/gaming/news/marvel-rivals-update-december-31-patch-notes/"
+    },
+    {
+      "nome": "TwistedVoxel — patch de 31 de dezembro traz trajes, correções e recompensa de Ano Novo",
+      "url": "https://twistedvoxel.com/marvel-rivals-december-31-update-patch-notes/"
+    },
+    {
+      "nome": "Steam — notas oficiais do patch 20261231 de Marvel Rivals",
+      "url": "https://store.steampowered.com/news/app/2767030/view/204514440888979069"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "marvel-rivals-ano-novo-times-square-titulo-gratis",
+  "imageAlt": "Arte de divulgação de Marvel Rivals com os heróis do jogo, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:12:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "monogatari-karen-ogre-hoje-yoimonogatari-mayoi-snail-teaser",
+  "title": "Monogatari fecha 2026 com Karen Ogre e já anuncia novo especial, Yoimonogatari: Mayoi Snail, com teaser",
+  "subtitle": "Especial de Off & Monster Season foi ao ar hoje no Japão; logo depois da exibição, a Aniplex revelou outro episódio inédito, ainda sem data",
+  "excerpt": "A franquia Monogatari teve dose dupla nesta quinta-feira (31): o especial Wazamonogatari: Karen Ogre estreou na TV japonesa e, na sequência, a Aniplex anunciou Yoimonogatari: Mayoi Snail com teaser oficial.",
+  "paragraphs": [
+    "O último dia de 2026 foi movimentado para os fãs de Monogatari. O especial Wazamonogatari: Karen Ogre, parte de Monogatari Series: Off & Monster Season, foi ao ar hoje, 31 de dezembro, às 9h no horário de Brasília (21h no Japão), na Tokyo MX, BS11 e emissoras regionais, com streaming japonês logo depois. A Crunchyroll anunciou o episódio para hoje fora do Japão, mas sem listar regiões nem horário exato — a disponibilidade no Brasil não foi confirmada, então vale conferir no aplicativo. Abaixo, o cartaz oficial do especial.",
+    "Na história, Karen Araragi — agora no primeiro ano do ensino médio, com voz de Eri Kitamura, que também canta a abertura 'honey mastered' — é enviada sozinha às montanhas pelo instrutor de karatê. O episódio adapta Wazamonogatari, de NISIOISIN, com direção de Midori Yoshizawa, diretor-chefe Akiyuki Shinbo e produção do estúdio SHAFT. É um retorno pontual após os 14 episódios de 2024, não uma temporada nova completa.",
+    "E a surpresa veio logo após a exibição: a Aniplex anunciou outro episódio inédito, Yoimonogatari: Mayoi Snail, com teaser oficial divulgado no canal da empresa no YouTube. Confira o teaser abaixo. Por enquanto, não há data de estreia, plataforma nem equipe específica anunciadas para o novo especial. Abaixo, a imagem do teaser oficial.",
+    "Dois especiais em um dia mostram que a franquia segue viva mesmo sem temporada regular. Você acompanhou Karen Ogre hoje ou vai esperar a confirmação no Brasil? Conta nos comentários."
+  ],
+  "tags": [
+    "Monogatari",
+    "Karen Ogre",
+    "Yoimonogatari",
+    "Aniplex",
+    "SHAFT",
+    "anime"
+  ],
+  "sources": [
+    {
+      "nome": "Anime News Network — Monogatari ganha novo episódio Yoimonogatari",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351"
+    },
+    {
+      "nome": "Alternativa Nerd — Karen Ogre, novo episódio de Monogatari, estreia hoje",
+      "url": "https://alternativanerd.com.br/animes-mangas/karen-ogre-novo-episodio-de-monogatari-estreia-hoje/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "monogatari-karen-ogre-hoje-yoimonogatari-mayoi-snail-teaser",
+  "imageAlt": "Cartaz oficial de Wazamonogatari: Karen Ogre, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:11:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HKoHrjF4JBg",
+  "youtubeAfterParagraph": 2,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "monogatari-visual-oficial-off-monster-season",
+      "caption": "Thumbnail do teaser oficial de Yoimonogatari: Mayoi Snail. Imagem: Aniplex/YouTube"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "wytches-scott-snyder-jock-volta-2027-prime-video",
+  "title": "Scott Snyder e Jock vão trazer Wytches de volta em 2027, antes da série do Prime Video",
+  "subtitle": "Em entrevista exclusiva ao AIPT, Snyder diz que a dupla achou uma direção 'tão pessoal quanto o primeiro arco' do quadrinho de terror da Image Comics",
+  "excerpt": "Depois de anos de espera, Wytches vai voltar: Scott Snyder confirmou nesta quinta-feira (31) que ele e Jock preparam o retorno do quadrinho para 2027, antes da adaptação para o Prime Video.",
+  "paragraphs": [
+    "Um dos quadrinhos de terror mais elogiados da última década vai sair do limbo. Em entrevista exclusiva ao AIPT publicada nesta quinta-feira (31), Scott Snyder afirmou que ele e o artista Jock encontraram uma nova direção para Wytches e planejam relançar a série em 2027, antes da estreia da adaptação televisiva no Prime Video. Snyder chamou a obra de 'a coisa mais crua que já escrevi' e disse que a continuação precisava ser tão pessoal quanto o primeiro arco. Abaixo, a capa da edição encadernada mais recente.",
+    "A espera tem explicação: segundo Snyder, a dupla adiou a continuação por anos porque a adaptação seria um filme, que nunca saiu do papel. 'Hollywood anda muito devagar. E não é real até literalmente sair', resumiu o autor. Em vez de seguir esperando a tela, os dois decidiram voltar primeiro aos quadrinhos, onde a história nasceu.",
+    "Lançado pela Image Comics em 2014, Wytches reimagina as bruxas como criaturas antigas e bestiais escondidas nas florestas, numa mitologia que mistura folclore e horror corporal. O primeiro arco teve seis edições, entre 2014 e 2015, e ganhou em novembro de 2026 a Pledged Edition, encadernado de 240 páginas com o arco completo, o especial Bad Egg e material extra. Ainda não há título oficial, data nem formato anunciados para o retorno — e nenhuma confirmação de publicação no Brasil.",
+    "Com a série do Prime Video prevista para 2027, o plano é o quadrinho chegar antes e reacender o culto. Você já leu Wytches ou vai conhecer pelo streaming? Conta nos comentários."
+  ],
+  "tags": [
+    "Wytches",
+    "Scott Snyder",
+    "Jock",
+    "Image Comics",
+    "terror",
+    "Prime Video"
+  ],
+  "sources": [
+    {
+      "nome": "AIPT Comics — exclusivo: Snyder e Jock planejam trazer Wytches de volta em 2027",
+      "url": "https://aiptcomics.com/2026/12/31/exclusive-scott-snyder-jock-wytches-2027/"
+    },
+    {
+      "nome": "Simon & Schuster — Wytches Volume 1: Pledged Edition",
+      "url": "https://www.simonandschuster.com/books/Wytches-Volume-1-Pledged-Edition/Scott-Snyder/9781534342095"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "wytches-scott-snyder-jock-volta-2027-prime-video",
+  "imageAlt": "Capa da Pledged Edition de Wytches Volume 1, arte de Jock, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:10:00-03:00"
+},
+{
+  "categorySlug": "terror",
+  "slug": "little-pet-trailer-body-horror-digital-5-janeiro",
+  "title": "Little Pet ganha trailer: body horror em que uma mordida de cachorro liberta a fúria reprimida estreia no digital em 5 de janeiro",
+  "subtitle": "Estreia em longa de Alex Gruenenfelder mistura transformação corporal e cena fetichista de Los Angeles; lançamento é em VOD nos EUA, sem data brasileira confirmada",
+  "excerpt": "O trailer oficial de Little Pet, divulgado nesta semana pela Uncork'd Entertainment, apresenta um body horror sobre submissão, controle e uma transformação que começa com uma mordida de cachorro de rua.",
+  "paragraphs": [
+    "O terror de janeiro já tem seu primeiro pesadelo corporal. Little Pet, escrito e dirigido por Alex Gruenenfelder em sua estreia em longa-metragem, ganhou trailer oficial nesta semana e estreia no digital e VOD dos Estados Unidos em 5 de janeiro de 2027, pela Uncork'd Entertainment. Ainda não há data brasileira confirmada. Abaixo, o pôster oficial do filme.",
+    "A protagonista é Linda Baxter, vivida por Vivian Tran: uma jovem submissa presa num relacionamento controlador com o parceiro interpretado por John Lauri. A virada vem de onde ninguém espera — a mordida de um cachorro de rua desperta uma transformação física e psicológica, liberando a fúria que Linda reprimia, no meio da cena fetichista de Los Angeles. Confira o trailer oficial abaixo.",
+    "Gruenenfelder veio do curta slasher The Saga of Psycho Girl (2019), e o longa já circulou por festivais como o North Film Festival Barcelona e o Los Angeles Fantasy Fest. A trilha é de Andy Garfield, de Hatchet e Frozen, e o filme ainda usa gravações de Andrew Gold, incluindo duas versões de 'Thank You for Being a Friend' e a clássica 'Spooky, Scary Skeletons'. Abaixo, um frame do trailer.",
+    "Body horror sobre recuperar o próprio corpo e a própria raiva: premissa forte para começar 2027. Você encara esse tipo de terror ou prefere o susto clássico? Conta nos comentários."
+  ],
+  "tags": [
+    "Little Pet",
+    "body horror",
+    "trailer",
+    "Uncork'd Entertainment",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "Rue Morgue — Little Pet libera trailer sangrento de body horror",
+      "url": "https://rue-morgue.com/bdsm-body-horror-little-pet-unleashes-blood-soaked-trailer/"
+    },
+    {
+      "nome": "iHorror — trailer de Little Pet, da Uncork'd",
+      "url": "https://ihorror.com/little-pet-trailer-uncorkd-alex-gruenenfelder/"
+    },
+    {
+      "nome": "More Horror — trailer de Little Pet e estreia em 5 de janeiro",
+      "url": "https://www.morehorror.com/post/little-pet-trailer-body-horror-bdsm-january-5"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "little-pet-trailer-body-horror-digital-5-janeiro",
+  "imageAlt": "Pôster oficial de Little Pet, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FgPwI0WQOI0",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "little-pet-trailer-frame-oficial",
+      "caption": "Frame do trailer oficial de Little Pet. Imagem: Uncork'd Entertainment/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "xiaomi-robotics-2-robos-20-horas-3294-caixas",
+  "title": "Robôs da Xiaomi trabalham 20 horas seguidas dobrando 3.294 caixas com nova IA",
+  "subtitle": "Xiaomi-Robotics-2 promete um único modelo para mais de 200 tarefas nunca vistas no treino; números são da própria empresa e ainda sem verificação independente",
+  "excerpt": "A Xiaomi apresentou o Xiaomi-Robotics-2, modelo de fundação para robôs que, segundo a empresa, comandou dois robôs por 20 horas contínuas numa fábrica de carros elétricos e fez uma rotina completa de lavanderia sozinho.",
+  "paragraphs": [
+    "Robô trabalhando o turno inteiro sem supervisão já é realidade — pelo menos no teste da Xiaomi. A empresa lançou em 30 de dezembro o Xiaomi-Robotics-2, um modelo de fundação generalista para robôs, e mostrou dois robôs na estação de dobra de caixas da Xiaomi EV Super Factory trabalhando de forma autônoma por 20 horas contínuas, dobrando 3.294 caixas no total. Abaixo, imagem oficial do anúncio.",
+    "A proposta é 'um modelo, um conjunto de pesos': sem ajuste fino extra, o sistema seguiria comandos em linguagem natural para cumprir mais de 200 tarefas abertas em cenários nunca vistos no treino — de objetos flexíveis a ferramentas e mecanismos articulados. Em casa, um robô fez a rotina completa de lavanderia (recolher, lavar, dobrar e guardar roupas) por mais de 25 minutos sem intervenção humana, planejando os passos com um modelo de linguagem.",
+    "Na avaliação quantitativa da própria Xiaomi — 48 tarefas, 96 tentativas —, o modelo marcou 78,1% de progresso médio e 54,2% de taxa de sucesso, com uso de ferramentas como ponto fraco (27,8%). A empresa promete abrir o código e oferecer API, mas até esta quinta-feira (31) o repositório tinha só README e licença: os pesos ainda não foram publicados, e nenhum número foi reproduzido por terceiros. Vale tratar o anúncio como demonstração da fabricante, não como prova independente.",
+    "Mesmo com o pé no freio, o recado é claro: a corrida agora é pelo 'cérebro' único que serve para qualquer robô. Você deixaria um robô desses cuidando da sua lavanderia? Conta nos comentários."
+  ],
+  "tags": [
+    "Xiaomi",
+    "robótica",
+    "inteligência artificial",
+    "Xiaomi-Robotics-2",
+    "automação"
+  ],
+  "sources": [
+    {
+      "nome": "Xiaomi Robotics — página oficial do Xiaomi-Robotics-2",
+      "url": "https://robotics.xiaomi.com/zh/xiaomi-robotics-2.html"
+    },
+    {
+      "nome": "The Robotics Media — Xiaomi-Robotics-2 dobra 3.294 caixas em 20 horas",
+      "url": "https://theroboticsmedia.com/article/xiaomi-robotics-2-foundation-model-3294-bins-20-hours"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "xiaomi-robotics-2-robos-20-horas-3294-caixas",
+  "imageAlt": "Robôs da Xiaomi em imagem oficial do modelo Xiaomi-Robotics-2, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "unspooled-458-cliff-booth-fincher-tarantino",
+  "title": "Unspooled fecha 2026 debatendo Cliff Booth: Fincher dirigindo Tarantino funciona?",
+  "subtitle": "Episódio 458, publicado hoje (31) com 48 minutos, coloca Paul Scheer e Amy Nicholson para discutir o retorno ao universo de Era Uma Vez em… Hollywood",
+  "excerpt": "O Unspooled encerra o ano com o episódio 458, 'The Further Mis-Adventures of Cliff Booth', debatendo o filme de David Fincher a partir de roteiro de Quentin Tarantino, com Brad Pitt de volta ao papel do Oscar.",
+  "paragraphs": [
+    "Para fechar 2026 discutindo cinema, o Unspooled publicou hoje, 31 de dezembro, o episódio 458, 'The Further Mis-Adventures of Cliff Booth', com 48 minutos de conversa entre Paul Scheer e Amy Nicholson. O programa semanal de cinema da Realm dedica o episódio ao retorno ao universo de Era Uma Vez em… Hollywood: o novo filme de David Fincher a partir de roteiro de Quentin Tarantino, com Brad Pitt de volta ao papel que lhe rendeu o Oscar. Abaixo, a arte do episódio.",
+    "A pauta é das boas para cinéfilo: os dois comparam o filme com a novelização que o próprio Tarantino escreveu sobre Cliff Booth, discutem se os estilos de Fincher e Tarantino combinam na mesma obra e perguntam o que acontece quando se tira o amor por Hollywood de uma história sobre Hollywood. É o tipo de debate que o Unspooled faz melhor: contexto, bastidores e opinião sem pressa. Abaixo, a logo do programa.",
+    "O episódio está disponível no Apple Podcasts, no Spotify e nos principais agregadores de podcast. Vale o aviso: é programa em inglês, sem versão dublada — mas para quem acompanha cinema, a conversa rende.",
+    "Fincher dirigindo Tarantino é a combinação mais improvável do cinema recente. Você está animado para Cliff Booth ou acha que Era Uma Vez em… Hollywood devia ficar intocado? Conta nos comentários."
+  ],
+  "tags": [
+    "Unspooled",
+    "Cliff Booth",
+    "David Fincher",
+    "Quentin Tarantino",
+    "Brad Pitt",
+    "podcast"
+  ],
+  "sources": [
+    {
+      "nome": "GoLoud — Unspooled: The Further Mis-Adventures of Cliff Booth",
+      "url": "https://www.goloudnow.com/podcasts/unspooled-396/the-further-mis-adventures-of-cliff-booth-625482"
+    },
+    {
+      "nome": "radio.net — Unspooled",
+      "url": "https://ca.radio.net/podcast/unspooled"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "unspooled-458-cliff-booth-fincher-tarantino",
+  "imageAlt": "Arte do episódio 458 do Unspooled sobre Cliff Booth, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T20:07:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "unspooled-logo-oficial",
+      "caption": "Logo oficial do Unspooled, podcast de cinema de Paul Scheer e Amy Nicholson. Imagem: Realm/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "star-trek-filme-novo-capitao-veterano-jovem-imediato-deadline",
   "title": "Novo Star Trek não terá Kirk nem Spock: filme será de um capitão veterano e um jovem imediato, diz o Deadline",
   "subtitle": "Prévia de elenco de 2027 revela os dois papéis principais do longa de Jonathan Goldstein e John Francis Daley, com personagens inéditos e inspiração em Dia de Treinamento e Maré Vermelha",

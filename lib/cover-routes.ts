@@ -2,6 +2,17 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "vingadores-doutor-destino-700-milhoes-eua-pantera-negra-avatar": "capas7",
+  "ahsoka-2-temporada-trailer-virada-ano-thrawn": "capas7",
+  "marvel-rivals-ano-novo-times-square-titulo-gratis": "capas7",
+  "monogatari-karen-ogre-hoje-yoimonogatari-mayoi-snail-teaser": "capas7",
+  "wytches-scott-snyder-jock-volta-2027-prime-video": "capas7",
+  "little-pet-trailer-body-horror-digital-5-janeiro": "capas7",
+  "xiaomi-robotics-2-robos-20-horas-3294-caixas": "capas7",
+  "unspooled-458-cliff-booth-fincher-tarantino": "capas7",
+  "monogatari-visual-oficial-off-monster-season": "capas7",
+  "little-pet-trailer-frame-oficial": "capas7",
+  "unspooled-logo-oficial": "capas7",
   "star-trek-filme-novo-capitao-veterano-jovem-imediato-deadline": "capas7",
   "star-trek-alem-da-escuridao-cartaz": "capas7",
   "grok-treinado-claude-spacex-anthropic-nyt-musk": "capas7",

@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-ahsoka-2-temporada",
+  "slug": "ahsoka-2-temporada",
+  "title": "Ahsoka — 2ª temporada",
+  "excerpt": "Dois episódios na estreia no Disney+; Thrawn tenta reconstruir o Império.",
+  "imageUrl": "/capas/ahsoka-2-temporada-trailer-virada-ano-thrawn.svg",
+  "date": "2027-01-20T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Disney+",
+  "category": "Séries",
+  "articleSlug": "ahsoka-2-temporada-trailer-virada-ano-thrawn"
+},
+{
+  "id": "launch-little-pet-digital",
+  "slug": "little-pet-filme",
+  "title": "Little Pet",
+  "excerpt": "Body horror estreia no digital/VOD dos EUA; sem data brasileira confirmada.",
+  "imageUrl": "/capas/little-pet-trailer-body-horror-digital-5-janeiro.svg",
+  "date": "2027-01-05T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Digital/VOD (EUA)",
+  "category": "Terror",
+  "articleSlug": "little-pet-trailer-body-horror-digital-5-janeiro"
+},
+{
   "id": "launch-baywatch-2027-fox",
   "slug": "baywatch-2027-fox",
   "title": "Baywatch (nova série)",
