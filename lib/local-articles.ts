@@ -86,6 +86,507 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "piratas-do-caribe-6-margot-robbie-johnny-depp-negociacao",
+  "title": "Piratas do Caribe 6: Margot Robbie lidera o reboot e Johnny Depp negocia voltar como Jack Sparrow, diz o Deadline",
+  "subtitle": "Relato aponta Depp em papel coadjuvante, mas essencial, e busca por um protagonista masculino mais jovem para contracenar com Robbie em 2027; Disney ainda não confirmou elenco, diretor nem data",
+  "excerpt": "O sexto Piratas do Caribe ganhou forma nos bastidores: segundo o Deadline, Margot Robbie será a protagonista do reboot da Disney e Johnny Depp negocia retornar como Jack Sparrow em papel menor, mas essencial. O estúdio ainda não anunciou nada oficialmente.",
+  "paragraphs": [
+    "A franquia Piratas do Caribe pode finalmente sair do porto. Segundo o Deadline, em relato publicado nesta terça-feira (30), Margot Robbie será a protagonista do sexto filme, pensado como um reboot da saga da Disney. E a notícia que mexeu com os fãs: Johnny Depp estaria em negociações para voltar como Jack Sparrow, num papel descrito como terciário, mas essencial para a história. Abaixo, o capitão mais famoso dos sete mares em imagem de divulgação da franquia.",
+    "Vale separar relato de confirmação. Depp ainda não assinou, e a Disney não confirmou elenco, diretor nem data de estreia. O mesmo relato diz que o estúdio procura um protagonista masculino mais jovem para contracenar com Robbie, com as buscas previstas para 2027 — ou seja, o projeto ainda está em fase de montagem, longe de entrar em produção.",
+    "O movimento não surge do nada. Na D23 de agosto de 2026, o produtor Jerry Bruckheimer afirmou que conversava com Depp e trabalhava num roteiro para o novo filme. O último capítulo da franquia, A Vingança de Salazar, é de 2017 — quase uma década sem Sparrow nas telas, tempo em que o futuro da saga virou uma das maiores incógnitas da Disney.",
+    "Se as negociações fecharem, o desenho é curioso: Robbie à frente de uma nova tripulação e Depp passando o bastão em participações pontuais. E aí, você quer Sparrow de volta nem que seja em papel menor, ou prefere um reboot totalmente novo? Conta nos comentários."
+  ],
+  "tags": [
+    "Piratas do Caribe",
+    "Margot Robbie",
+    "Johnny Depp",
+    "Jack Sparrow",
+    "Disney",
+    "Deadline"
+  ],
+  "sources": [
+    {
+      "nome": "AdoroCinema — Piratas do Caribe 6 com Margot Robbie e Johnny Depp",
+      "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000239474/"
+    },
+    {
+      "nome": "People — Johnny Depp e o retorno como Jack Sparrow, segundo relato",
+      "url": "https://people.com/johnny-depp-pirates-caribbean-return-jack-sparrow-margot-robbie-report-12431940"
+    },
+    {
+      "nome": "Collection Meter — Piratas do Caribe 6: Robbie, Depp e o novo protagonista",
+      "url": "https://collectionmeter.com/pirates-of-the-caribbean-6-margot-robbie-johnny-depp-jack-sparrow/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "piratas-do-caribe-6-margot-robbie-johnny-depp-negociacao",
+  "imageAlt": "Johnny Depp como Jack Sparrow em imagem de divulgação de Piratas do Caribe, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "piratas-do-caribe-jack-sparrow-praia",
+      "caption": "Jack Sparrow em cena de divulgação da franquia. Imagem: Disney/divulgação via AdoroCinema"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "meccha-chameleon-22-milhoes-copias-steam-platina",
+  "title": "MECCHA CHAMELEON fecha 2026 com 22 milhões de cópias e Platina dupla no Steam",
+  "subtitle": "Fenômeno indie de esconde-esconde da LEMORION foi o único jogo nas listas Platina de Lançamentos e Mais Jogados do Steam Best of 2026",
+  "excerpt": "A LEMORION anunciou 22.092.627 cópias vendidas de MECCHA CHAMELEON em 2026. O joguinho de camuflagem de US$ 5,99 ainda levou Platina em duas listas do Steam Best of 2026 — feito que nenhum outro título repetiu.",
+  "paragraphs": [
+    "Se alguém tinha dúvida sobre o fenômeno indie de 2026, a LEMORION acabou com ela nesta terça-feira (30): MECCHA CHAMELEON vendeu 22.092.627 cópias no ano fiscal de 2026, segundo anúncio oficial da desenvolvedora. Para um jogo de esconde-esconde multiplayer em que você pinta o próprio corpo branco para se camuflar no cenário — e que custa US$ 5,99 —, é um número de blockbuster. Abaixo, a arte oficial da comemoração.",
+    "E não foi só venda. Nas listas do Steam Best of 2026, publicadas em 29 de dezembro com dados até 15 de dezembro, o jogo ficou na faixa Platina (o top 12 por receita, sem ordem divulgada dentro da faixa) tanto em Lançamentos quanto em Mais Jogados. Segundo a LEMORION, foi o único título presente nas duas listas Platina — e o único lançamento de 2026 no Platina de Mais Jogados. Ainda levou Ouro em Mais Vendidos e Bronze em Steam Deck e Steam Machine: cinco listas no total. Abaixo, gameplay oficial da camuflagem em ação.",
+    "A estimativa da GameDiscoverCo, de 18 de dezembro, já apontava o jogo como o mais vendido em cópias entre os pagos lançados no Steam em 2026, e o nono em receita bruta. Some a isso quatro troféus no Golden Joystick Awards 2026 e dá para entender por que a LEMORION fala em levar o jogo a mais plataformas e promover eventos em 2027, além de já desenvolver um novo título competitivo.",
+    "O caso virou estudo de como uma ideia simples, preço baixo e viralização em lives podem atropelar orçamentos gigantes. Você já se camuflou em MECCHA CHAMELEON ou ainda está no time dos caçadores? Conta nos comentários."
+  ],
+  "tags": [
+    "MECCHA CHAMELEON",
+    "LEMORION",
+    "Steam",
+    "indie",
+    "Steam Best of 2026"
+  ],
+  "sources": [
+    {
+      "nome": "LEMORION — site oficial do anúncio de 22 milhões de cópias",
+      "url": "https://lemorion.com/Home/lm-lang/en"
+    },
+    {
+      "nome": "Inven Global — MECCHA CHAMELEON atinge 22 milhões de cópias",
+      "url": "https://www.invenglobal.com/articles/30662/meccha-chameleon-hits-22-million-copies-as-lemorion-reveals-a-new-competitive-game-and-penguin-hotel-3"
+    },
+    {
+      "nome": "Full Cleared — MECCHA CHAMELEON vende mais de 22 milhões em 2026",
+      "url": "https://fullcleared.com/news/meccha-chameleon-sold-over-22m-copies-in-2026/"
+    },
+    {
+      "nome": "Indie Folder — 22 milhões e novo jogo competitivo da LEMORION",
+      "url": "https://indiefolder.com/en/news/meccha-chameleon-22-million-new-pvp-game/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "meccha-chameleon-22-milhoes-copias-steam-platina",
+  "imageAlt": "Arte oficial de MECCHA CHAMELEON celebrando 22.092.627 cópias vendidas, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "meccha-chameleon-gameplay-camuflagem",
+      "caption": "Gameplay oficial: o personagem pintado se camufla no quadro. Imagem: LEMORION/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "rick-and-morty-9-temporada-netflix-brasil-hoje",
+  "title": "Rick and Morty: 9ª temporada chega hoje à Netflix no Brasil com os 10 episódios de uma vez",
+  "subtitle": "Temporada exibida no Adult Swim entre maio e julho de 2026 estreia no catálogo brasileiro neste 31 de dezembro; Evil Morty volta já no episódio de abertura, segundo a imprensa especializada",
+  "excerpt": "A virada do ano tem maratona garantida: a 9ª temporada de Rick and Morty entra hoje (31) na Netflix Brasil com os 10 episódios de uma vez. A temporada já passou pelo Adult Swim em 2026 — e traz Evil Morty de volta logo de cara.",
+  "paragraphs": [
+    "Quem queria fechar 2026 com o avô mais irresponsável da animação ganhou presente: a 9ª temporada de Rick and Morty estreia hoje, 31 de dezembro, na Netflix no Brasil, com os 10 episódios liberados de uma vez. É lançamento de catálogo regional — a temporada não está na Netflix dos Estados Unidos —, então vale confirmar na ficha do aplicativo, porque catálogo de streaming muda sem aviso. Abaixo, Evil Morty, que volta já no episódio de estreia segundo a imprensa especializada.",
+    "Não é temporada inédita no mundo: os episódios foram exibidos originalmente no Adult Swim entre maio e julho de 2026. Para o público brasileiro que acompanha pelo streaming, porém, é a primeira chance de maratonar tudo com legenda e dublagem no mesmo lugar. Abaixo, o pôster oficial da temporada.",
+    "As vozes originais seguem com Ian Cardoni como Rick e Harry Belden como Morty, ao lado de Chris Parnell, Spencer Grammer e Sarah Chalke. E o futuro já está desenhado: a 10ª temporada é esperada para o verão de 2027 no hemisfério norte, ainda sem data fechada.",
+    "Dez episódios de uma vez na véspera de Ano Novo é convite aberto para maratona entre a ceia e os fogos. Você vai assistir tudo de uma vez ou segurar um episódio por dia? Conta nos comentários."
+  ],
+  "tags": [
+    "Rick and Morty",
+    "Netflix",
+    "Adult Swim",
+    "animação",
+    "Evil Morty"
+  ],
+  "sources": [
+    {
+      "nome": "Ygor Freitas — Rick and Morty: 9ª temporada na Netflix",
+      "url": "https://www.ygorfreitas.com.br/2026/12/rick-and-morty-9-temporada-netflix.html"
+    },
+    {
+      "nome": "Cartaz Geek — estreias do streaming de 28 de dezembro a 3 de janeiro",
+      "url": "https://cartazgeek.com.br/estreias-streaming-28-dezembro-3-janeiro/"
+    },
+    {
+      "nome": "Critical Hits — lançamentos da Netflix entre 28 de dezembro e 3 de janeiro",
+      "url": "https://criticalhits.com.br/cinema-e-tv/34-lancamentos-da-netflix-entre-28-de-dezembro-e-3-de-janeiro/"
+    },
+    {
+      "nome": "TechnoSports — Rick and Morty na Netflix",
+      "url": "https://technosports.co.in/rick-and-morty-netflix/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "rick-and-morty-9-temporada-netflix-brasil-hoje",
+  "imageAlt": "Evil Morty em imagem de divulgação de Rick and Morty, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:12:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "rick-and-morty-9-temporada-poster",
+      "caption": "Pôster oficial da 9ª temporada de Rick and Morty. Imagem: Adult Swim/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "coringa-absolute-batman-scott-snyder-jock-2027",
+  "title": "Coringa de Absolute Batman ganha nova história de Scott Snyder e Jock em 2027",
+  "subtitle": "Autor revelou ao AIPT que prepara uma 'parte dois' focada em Jack Grimm, aprofundando a mitologia e os mecanismos de controle do vilão; título e data exata ainda não foram anunciados",
+  "excerpt": "Scott Snyder confirmou: ele e o artista Jock preparam outra história do Coringa de Absolute Batman para 2027. A nova trama promete mergulhar ainda mais fundo em Jack Grimm — e a saga do vilão deve ir até pelo menos a edição 50.",
+  "paragraphs": [
+    "O Coringa mais perturbador dos quadrinhos atuais vai ganhar um novo capítulo. Em entrevista exclusiva ao AIPT publicada nesta terça-feira (30), Scott Snyder revelou que ele e o artista Jock preparam outra história focada no Coringa de Absolute Batman para 2027. Snyder descreveu o projeto como um 'Joker part two', uma segunda parte que aprofunda a mitologia de Jack Grimm e os mecanismos de controle do personagem. Abaixo, a capa de Absolute Batman nº 27, que já adianta o próximo arco da série.",
+    "Ainda não há título, data exata nem formato anunciados, e a DC não confirmou publicação no Brasil. O antecedente direto é Absolute Batman nº 15, de dezembro de 2025, em que Snyder e Jock — com cores de Frank Martin — revelaram o passado de Jack Grimm pela investigação de Alfred, numa das edições mais elogiadas da linha Absolute. Abaixo, a capa daquela edição.",
+    "A entrevista também reforça o tamanho do plano: a saga maior do Coringa deve se estender até pelo menos Absolute Batman nº 50, com o interesse do vilão voltado para o filho de Bruce e Selina. O bebê aparece na capa da edição 27, marcada para 10 de fevereiro de 2027 e início do arco The Demon Child. Bane também deve voltar ao tabuleiro.",
+    "Entre a origem revelada na edição 15 e a ameaça ao herdeiro dos Wayne, o Coringa absoluto virou o eixo sombrio da série. Você está acompanhando Absolute Batman? O que achou desse Jack Grimm? Conta nos comentários."
+  ],
+  "tags": [
+    "Absolute Batman",
+    "Coringa",
+    "Scott Snyder",
+    "Jock",
+    "DC Comics"
+  ],
+  "sources": [
+    {
+      "nome": "AIPT Comics — Scott Snyder confirma nova história do Coringa absoluto com Jock em 2027",
+      "url": "https://aiptcomics.com/2026/12/30/exclusive-scott-snyder-absolute-joker-jock-2027/"
+    },
+    {
+      "nome": "SuperHero Brasil — Coringa de Absolute Batman terá nova história em 2027",
+      "url": "https://superherobrasil.com.br/2026/12/30/coringa-absolute-batman-scott-snyder-jock-2027/"
+    },
+    {
+      "nome": "Bleeding Cool — Snyder confirma outro quadrinho do Coringa absoluto com Jock",
+      "url": "https://bleedingcool.com/comics/scott-snyder-confirms-another-absolute-joker-comic-with-jock-in-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "coringa-absolute-batman-scott-snyder-jock-2027",
+  "imageAlt": "Capa de Absolute Batman nº 27 com o bebê de Bruce e Selina, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "absolute-batman-15-capa-coringa",
+      "caption": "Capa de Absolute Batman nº 15, a edição que revelou o passado de Jack Grimm. Capa: Jock/DC Comics, divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "pendulum-trailer-estreia-1-janeiro-2027-eua",
+  "title": "Pendulum: terror com Joseph Gordon-Levitt produzido por Aronofsky estreia amanhã nos EUA; veja o trailer oficial",
+  "subtitle": "Estreia de Mark Heyman, corroteirista de Cisne Negro, coloca casal em luto num retiro new-age isolado no Novo México; ainda não há data brasileira confirmada",
+  "excerpt": "Pendulum, terror psicológico de Mark Heyman produzido por Darren Aronofsky, estreia em 1º de janeiro de 2027 nos cinemas dos EUA. Joseph Gordon-Levitt e Phoebe Dynevor vivem um casal em luto num retiro que promete cura — e entrega paranoia.",
+  "paragraphs": [
+    "O ano de 2027 já começa com pesadelo novo nos cinemas americanos. Pendulum, terror psicológico escrito e dirigido por Mark Heyman — corroteirista de Cisne Negro, aqui estreando na direção de longa —, chega às salas dos Estados Unidos amanhã, 1º de janeiro, pela Vertical, depois de estrear nesta quarta (31) na República Tcheca e na Eslováquia. A produção é de Darren Aronofsky, pela Protozoa. Abaixo, o casal protagonista em imagem de divulgação.",
+    "A trama acompanha Patrick (Joseph Gordon-Levitt) e Abigail (Phoebe Dynevor), um casal devastado por uma tragédia que busca cura num retiro new-age isolado no Novo México, comandado pela enigmática Ella Rose (Jacki Weaver). O filme brinca com a dúvida central do gênero: é paranoia do marido ou a líder do retiro realmente exerce uma influência sombria sobre Abigail? Norman Reedus, Jena Malone e Anna Deavere Smith completam o elenco. Confira o trailer oficial abaixo.",
+    "São 109 minutos de tensão crescente, com classificação R nos EUA — ou seja, terror adulto, sem alívio cômico. O trailer oficial, divulgado pela Vertical e repercutido pela imprensa de gênero nesta semana, vende exatamente essa ambiguidade entre cura espiritual e controle mental. Abaixo, um frame do trailer.",
+    "Por enquanto, não há data de estreia brasileira confirmada nas fontes consultadas — quando houver anúncio para o Brasil, a gente atualiza. Você encararia um retiro desses em busca de cura? Conta nos comentários."
+  ],
+  "tags": [
+    "Pendulum",
+    "Joseph Gordon-Levitt",
+    "Phoebe Dynevor",
+    "Darren Aronofsky",
+    "terror",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "Pop Culture Pit — Pendulum estreia em 1º de janeiro de 2027",
+      "url": "https://popculturepit.com/pendulum-joseph-gordon-levitt-january-1-2027/"
+    },
+    {
+      "nome": "GeekTyrant — trailer de Pendulum manda Gordon-Levitt para pesadelo espiritual",
+      "url": "https://geektyrant.com/news/pendulum-trailer-sends-joseph-gordon-levitt-into-a-terrifying-spiritual-nightmare"
+    },
+    {
+      "nome": "Wikipedia — Pendulum (filme de 2027)",
+      "url": "https://en.wikipedia.org/wiki/Pendulum_(2027_film)"
+    },
+    {
+      "nome": "FanBolt — data de estreia de Pendulum no Ano Novo",
+      "url": "https://www.fanbolt.com/194386/pendulum-release-date-joseph-gordon-levitt-and-phoebe-dynevor-open-new-years-day/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "pendulum-trailer-estreia-1-janeiro-2027-eua",
+  "imageAlt": "Casal protagonista em cena de divulgação de Pendulum, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:10:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0z9o6EP6wvw",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "pendulum-trailer-cena-casal",
+      "caption": "Frame do trailer oficial de Pendulum. Imagem: Vertical/YouTube"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "fledgling-demon-lord-starter-shop-crunchyroll-hoje",
+  "title": "The Fledgling Demon Lord's Starter Shop estreia hoje na Crunchyroll, antes da TV japonesa",
+  "subtitle": "Anime da lojinha de itens do Rei Demônio chega ao Brasil legendado em português nesta quarta (31), em estreia antecipada; exibição japonesa começa em 4 de janeiro",
+  "excerpt": "Estreia antecipada na virada do ano: The Fledgling Demon Lord's Starter Shop chega hoje (31) à Crunchyroll no Brasil, legendado em português, quatro dias antes da TV japonesa. Veja o trailer oficial e conheça a premissa.",
+  "paragraphs": [
+    "A temporada de inverno dos animes começa antes do ano virar. The Fledgling Demon Lord's Starter Shop (Sudachi no Maoujou) estreia hoje, 31 de dezembro, na Crunchyroll no Brasil, com legendas em português, em estreia antecipada de streaming: a exibição na TV japonesa só começa em 4 de janeiro de 2027, na Tokyo MX e na BS11. A grade brasileira não divulga horário de Brasília, então o jeito é ficar de olho no aplicativo ao longo do dia. Abaixo, o visual oficial do anime.",
+    "A premissa é daquelas que aquecem o coração: dez anos depois de o Herói derrotar o Rei Demônio, a loja de itens de aventura que abastecia os bravos guerreiros perdeu a clientela e vive às moscas. A rotina do jovem lojista muda quando uma garota de olhos dourados aparece na porta — e, pelo título, você já imagina quem ela é. Confira o trailer oficial da Crunchyroll abaixo.",
+    "O anime adapta o mangá de Makoto Morishita, publicado na Monthly Shonen Magazine, da Kodansha, desde outubro de 2021, com 14 volumes até outubro de 2026. A produção é do estúdio project No.9, com direção de Jun Taira, roteiro de Keiichiro Ochi e design de personagens de Katsuyuki Sato. Por enquanto, não há dublagem em português confirmada, e o total de episódios não foi anunciado. Abaixo, uma cena do trailer.",
+    "Fantasia cozy com lojinha, demoninha e pós-guerra: receita perfeita para começar 2027 no modo conforto. Você vai acompanhar a estreia hoje ou esperar acumular episódios? Conta nos comentários."
+  ],
+  "tags": [
+    "The Fledgling Demon Lord's Starter Shop",
+    "Crunchyroll",
+    "anime",
+    "estreia",
+    "project No.9"
+  ],
+  "sources": [
+    {
+      "nome": "BySpeed — anime da lojinha do Rei Demônio estreia dia 31 na Crunchyroll",
+      "url": "https://byspeed.com.br/anime-da-lojinha-do-rei-demonio-estreia-amanha-31-na-crunchyroll-onde-assistir/"
+    },
+    {
+      "nome": "Critical Hits — os 9 animes que estreiam na virada de 2026 para 2027",
+      "url": "https://criticalhits.com.br/anime/os-9-animes-que-estreiam-na-virada-de-2026-para-2027/"
+    },
+    {
+      "nome": "Estação Tori — Crunchyroll anuncia lineup de inverno de 2027",
+      "url": "https://www.estacaotori.com.br/noticia/animes/crunchyroll-anuncia-a-lineup-de-animes-para-o-inverno-de-2027-com-mais-de-50-titulos-novos-e-retornando-85934"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "fledgling-demon-lord-starter-shop-crunchyroll-hoje",
+  "imageAlt": "Visual oficial de The Fledgling Demon Lord's Starter Shop na loja de itens, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:09:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7JCdAr1CsSQ",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "fledgling-demon-lord-trailer-cena",
+      "caption": "Cena do trailer oficial do anime. Imagem: Crunchyroll/YouTube"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "cgu-ia-ouvidorias-ocde-fala-br",
+  "title": "IA nas ouvidorias: três soluções da CGU entram no observatório da OCDE",
+  "subtitle": "Ferramentas que leem manifestações do Fala.BR identificam tendências, detectam variações atípicas de volume e associam relatos a serviços públicos — com 81% de acerto na primeira sugestão",
+  "excerpt": "A CGU anunciou que três iniciativas de inteligência artificial aplicadas às ouvidorias federais foram selecionadas para o observatório de políticas de IA da OCDE. As ferramentas já trabalham sobre as manifestações que os cidadãos enviam pelo Fala.BR.",
+  "paragraphs": [
+    "Inteligência artificial a serviço de quem reclama do governo: a Controladoria-Geral da União (CGU) anunciou nesta terça-feira (30) que três soluções de IA da Ouvidoria-Geral da União foram selecionadas para o Observatório de Políticas de IA da OCDE, o OECD.AI, dentro da chamada internacional Global Call for Governing with Artificial Intelligence. Abaixo, a plataforma Fala.BR, canal federal de manifestações de ouvidoria, em imagem oficial da CGU.",
+    "As três ferramentas atacam problemas reais de quem lê milhares de manifestações. A primeira identifica tendências nos textos enviados pelos cidadãos. A segunda detecta anomalias — variações atípicas de volume que podem indicar um problema emergindo — acompanhando semanalmente quase 330 entidades federais. A terceira associa cada manifestação ao serviço público correspondente: num cenário em que menos de 3% dos relatos estavam ligados a serviços específicos, o modelo foi validado com mais de 61 mil manifestações sobre 227 serviços, acertando 81% na primeira sugestão e 89% considerando as duas primeiras. Abaixo, ilustração do trabalho de análise de dados.",
+    "Os resultados já são usados internamente pela CGU e a associação a serviços está em integração ao Fala.BR, onde o próprio cidadão poderá confirmar ou corrigir a sugestão. Vale a ressalva honesta: entrar no observatório da OCDE é reconhecimento e vitrine internacional, não certificação de exatidão nem prova automática de ganho de produtividade — os números de validação não garantem o mesmo desempenho em todos os casos reais.",
+    "Para quem usa o Fala.BR, a promessa prática é manifestação classificada mais rápido e chegando ao órgão certo com menos atrito. Você já registrou alguma manifestação em ouvidoria federal? Conta nos comentários."
+  ],
+  "tags": [
+    "CGU",
+    "OCDE",
+    "inteligência artificial",
+    "Fala.BR",
+    "ouvidoria",
+    "governo digital"
+  ],
+  "sources": [
+    {
+      "nome": "gov.br/CGU — experiências de IA em ouvidorias recebem reconhecimento da OCDE",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-da-cgu-no-uso-de-inteligencia-artificial-em-ouvidorias-recebem-reconhecimento-da-ocde"
+    },
+    {
+      "nome": "A&7 News — OCDE inclui três soluções de IA da CGU em repositório internacional",
+      "url": "https://news.ae7tecnologia.com.br/noticias/2026-12-30-cgu-ocde-ia-ouvidorias-falabr"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "cgu-ia-ouvidorias-ocde-fala-br",
+  "imageAlt": "Pessoa usando celular com a plataforma Fala.BR, imagem oficial da CGU, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "cgu-ia-ouvidorias-ilustracao",
+      "caption": "Ilustração gerada por IA de análise de dados — não é registro do fato. Crédito: Redação A&7 News"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "rebobinacast-072-hora-do-rush",
+  "title": "RebobinaCast 072 revisita A Hora do Rush, o clássico de Jackie Chan e Chris Tucker",
+  "subtitle": "Episódio publicado hoje (31) tem 1h01 e mistura bastidores da dupla, a trajetória de Jackie Chan em Hollywood e nostalgia de games como Tekken 3",
+  "excerpt": "O RebobinaCast fecha 2026 rebobinando A Hora do Rush (1998): o episódio 072, publicado hoje, revisita a dupla Jackie Chan e Chris Tucker, os bastidores da produção e pergunta se aquele humor sobreviveria nos dias de hoje.",
+  "paragraphs": [
+    "Para fechar o ano no modo nostalgia, o RebobinaCast publicou hoje, 31 de dezembro, o episódio 072, dedicado a A Hora do Rush, o clássico de ação e comédia de 1998. São 1h01 de conversa com apresentação de Mister Everton e Gui Viotti e edição de Edu Aurrai, no formato que consagrou o programa brasileiro: revisitar filmes de ação e aventura dos anos 80 e 90 com carinho e zoeira na medida. Abaixo, a logo oficial do podcast.",
+    "No filme de Brett Ratner, Jackie Chan vive o inspetor Lee, de Hong Kong, e Chris Tucker é o detetive Carter, de Los Angeles — dois opostos obrigados a trabalhar juntos no resgate da filha de um diplomata chinês sequestrada. O episódio passa pela trajetória de Jackie Chan em Hollywood, pelo contexto da devolução de Hong Kong à China e pela química improvável da dupla. Abaixo, o cartaz original do filme.",
+    "Como manda a tradição do programa, sobra espaço para a nostalgia gamer — Jackie Chan Stuntmaster e Tekken 3 entram na conversa —, para o debate se o humor do filme sobreviveria hoje e para as premiações bem-humoradas da casa. É o tipo de episódio que funciona como cápsula do tempo de 1998.",
+    "Você é do time que decorou as falas de A Hora do Rush ou prefere a sequência? Conta nos comentários — e feliz Ano Novo, rebobinadores."
+  ],
+  "tags": [
+    "RebobinaCast",
+    "A Hora do Rush",
+    "Jackie Chan",
+    "Chris Tucker",
+    "podcast"
+  ],
+  "sources": [
+    {
+      "nome": "radio.net — RebobinaCast 072: A Hora do Rush (1998)",
+      "url": "https://ie.radio.net/podcast/rebobinacast"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "rebobinacast-072-hora-do-rush",
+  "imageAlt": "Logo oficial do podcast RebobinaCast, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:07:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "a-hora-do-rush-cartaz",
+      "caption": "Cartaz teatral de A Hora do Rush (1998). Imagem: New Line Cinema/divulgação via Wikimedia"
+    }
+  ]
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "retrospectiva-2026-cinema-series-games-destaques-decepcoes",
+  "title": "Retrospectiva 2026: os maiores destaques e as decepções do cinema, das séries e dos games",
+  "subtitle": "Do recorde bilionário de Vingadores ao fechamento de Highguard em 45 dias: o ano em nove tópicos, com números conferidos e opinião da casa separada dos fatos",
+  "excerpt": "2026 teve estreia de quase US$ 1 bilhão, série da HBO batendo recorde histórico, GTA VI levando o Jogo do Ano — e fracassos retumbantes. Reunimos os destaques e as decepções do cinema, das séries e dos games, com fontes para cada número.",
+  "paragraphs": [
+    "Último dia do ano é dia de balanço. Em 2026, o cinema viu um recorde que parecia impossível, as séries ganharam um novo fenômeno de audiência e os games viveram o lançamento mais aguardado da década — ao mesmo tempo em que fracassos caríssimos lembravam que hype não paga boleto. Abaixo, nove tópicos com fatos conferíveis (bilheteria, audiência, notas e prêmios, com fontes citadas ao fim) e, quando for opinião da casa, a gente avisa.",
+    "1. Cinema, destaque de bilheteria: Vingadores: Doutor Destino — A estreia mundial foi de US$ 977,2 milhões, a segunda maior da história, atrás só de Ultimato, com recorde doméstico de US$ 365 milhões nos EUA e Canadá. Em uma semana passou de US$ 1,2 bilhão e até 27 de dezembro já somava US$ 1,54 bilhão no mundo. No Brasil, foi a maior estreia da história em valores nominais: R$ 156,75 milhões e 5,96 milhões de ingressos em cinco dias, segundo a Rentrak. O contraponto: a recepção foi dividida, com CinemaScore B e cerca de 40% de aprovação da crítica no Rotten Tomatoes na estreia. Dinheiro recorde, consenso nem tanto.",
+    "2. Cinema, destaque de crítica: Duna: Parte Três — Estreando no mesmo fim de semana do gigante da Marvel, o filme de Denis Villeneuve fez US$ 181 milhões no mundo na abertura e cerca de US$ 349 milhões até 27 de dezembro, com CinemaScore A- e 77–78% no Rotten Tomatoes. No Brasil, a estreia foi bem menor que a de Vingadores (R$ 9,31 milhões de quinta a domingo), mas a opinião da casa é que, em ambição e acabamento, foi o blockbuster mais redondo do ano.",
+    "3. Cinema, decepção: Digger — O filme de Tom Cruise dirigido por Alejandro González Iñárritu, lançado em 2 de outubro, foi eleito o maior fracasso de bilheteria de 2026 pela Entertainment Weekly: US$ 51,3 milhões no mundo contra um custo de produção de pelo menos US$ 150 milhões, fora o marketing. A crítica também não abraçou (52% no Rotten Tomatoes), embora o público tenha sido mais generoso (77%) e o filme ainda tenha arrancado duas indicações ao Globo de Ouro. Chegou ao digital em 29 de dezembro tentando recuperar o prejuízo.",
+    "4. Séries, destaque de audiência: Harry Potter na HBO — A série estreou no Natal, 25 de dezembro, e somou 46,8 milhões de espectadores no mundo nos três primeiros dias: a maior estreia da história da HBO, superando os 28,8 milhões de A Casa do Dragão. Com a segunda temporada já em produção, Hogwarts provou que continua sendo a franquia mais valiosa da TV. Fato é fato: nenhum outro lançamento de série em 2026 chegou perto desses números.",
+    "5. Séries, destaque de crítica: The Pitt, 2ª temporada — Se audiência é um termômetro, nota é outro: a segunda temporada do drama médico da HBO Max fechou 2026 com Metascore 92, empatada no topo das séries do ano no Metacritic com The Lowdown, e 99% de aprovação da crítica no Rotten Tomatoes. Quinze episódios entre janeiro e abril que, na opinião da casa, consolidaram The Pitt como a série mais bem escrita do ano.",
+    "6. Séries, o lado agridoce: Emily em Paris se despede — A temporada final estreou em primeiro no Top 10 global de língua inglesa da Netflix, com 12,7 milhões de visualizações na semana de Natal, presença no Top 10 de 92 países e liderança em 51. Foi a maior abertura de 2026 entre as comédias roteirizadas que voltaram — mas também a menor estreia da própria série, abaixo dos 13,5 milhões da quinta temporada. No balanço geral, seis temporadas e mais de 575 milhões de visualizações: uma despedida digna, ainda que sem o fôlego do auge.",
+    "7. Games, o ano de GTA VI — Lançado em 19 de novembro para PS5 e Xbox Series X|S, sem versão de PC no lançamento, GTA VI rendeu US$ 3,79 bilhões em vendas no varejo só no primeiro dia, com 32,5 milhões de unidades, segundo a Take-Two: o maior lançamento de entretenimento da história. No The Game Awards, em 10 de dezembro, levou o Jogo do Ano e oito troféus em nove indicações. Depois de mais de uma década de espera, o fato é simples: 2026 foi o ano em que GTA VI finalmente existiu.",
+    "8. Games, o fenômeno indie: MECCHA CHAMELEON — Do outro lado do orçamento, o joguinho de esconde-esconde da LEMORION, vendido a US$ 5,99, fechou o ano com 22.092.627 cópias e Platina nas listas de Lançamentos e Mais Jogados do Steam Best of 2026 — único título nas duas. Na opinião da casa, foi a prova mais simpática de 2026 de que ideia boa e preço justo ainda vencem campanha milionária.",
+    "9. Games, decepção: Highguard — O shooter gratuito da Wildlight estreou em 26 de janeiro com pico de 97.249 jogadores simultâneos no Steam e mais de 2 milhões de pessoas testando. Em uma semana, perdeu cerca de 90% da audiência; em 11 de fevereiro vieram demissões em massa; em 3 de março, o anúncio do fechamento; e em 12 de março os servidores foram desligados, 45 dias após o lançamento. Um jogo somente online que simplesmente deixou de existir — o retrato mais duro do ano para quem desenvolve e para quem joga. E aí, qual foi o seu destaque e a sua decepção de 2026? Conta nos comentários e feliz Ano Novo!"
+  ],
+  "tags": [
+    "retrospectiva 2026",
+    "Vingadores Doutor Destino",
+    "Duna Parte Três",
+    "Harry Potter",
+    "The Pitt",
+    "GTA VI",
+    "MECCHA CHAMELEON",
+    "Highguard"
+  ],
+  "sources": [
+    {
+      "nome": "Pipoca Moderna — novo Vingadores faz estreia recorde no Brasil",
+      "url": "https://pipocamoderna.com.br/2026/12/novo-vingadores-estreia-recorde-brasil/"
+    },
+    {
+      "nome": "Cultureba — bilheteria de Vingadores: Doutor Destino e Duna",
+      "url": "https://cultureba.com.br/2026/12/27/vingadores-doutor-destino-bilheteria-duna/"
+    },
+    {
+      "nome": "Sedentário — bilheteria do primeiro fim de semana de Vingadores e Duna",
+      "url": "https://www.sedentario.org/cinema-series-tv/vingadores-doutor-destino-duna-parte-tres-bilheteria-primeiro-fim-de-semana-121522"
+    },
+    {
+      "nome": "Exibidor — maior abertura de 2026 no Brasil",
+      "url": "https://www.exibidor.com.br/noticias/mercado/16170-34vingadores34-faz-a-maior-abertura-e-34dunesday34-garante-2-melhor-final-de-semana-de-2026-no-brasil"
+    },
+    {
+      "nome": "Parade — o maior fracasso de bilheteria de Tom Cruise em 2026 chega ao digital",
+      "url": "https://parade.com/movies/tom-cruises-biggest-box-office-flop-of-2026-is-finally-coming-to-digital"
+    },
+    {
+      "nome": "FandomWire — Harry Potter na HBO e os números de audiência",
+      "url": "https://fandomwire.com/harry-potter-hbo-most-popular-tv-series-television-stats/"
+    },
+    {
+      "nome": "Metacritic — séries de 2026 por nota",
+      "url": "https://www.metacritic.com/browse/tv/all/all/current-year/"
+    },
+    {
+      "nome": "SuperHero Brasil — melhores séries de 2026",
+      "url": "https://superherobrasil.com.br/2026/12/30/melhores-series-de-2026/"
+    },
+    {
+      "nome": "Serious Business Network — temporada final de Emily em Paris lidera a Netflix",
+      "url": "https://seriousbusinessnetwork.io/entertainment/emily-in-paris-final-season-tops-netflix-12-7-million-views"
+    },
+    {
+      "nome": "Uncached — retrospectiva gamer de 2026",
+      "url": "https://uncached.com/2026-gaming-recap-hits-misses-and-hidden-gems/"
+    },
+    {
+      "nome": "Harbor Respawn — vencedores do The Game Awards 2026",
+      "url": "https://harborrespawn.com/game-awards-2026-winners-full-list/"
+    },
+    {
+      "nome": "LEMORION — anúncio oficial de 22 milhões de cópias de MECCHA CHAMELEON",
+      "url": "https://lemorion.com/Home/lm-lang/en"
+    },
+    {
+      "nome": "Metadata Games — Highguard e o encerramento dos servidores",
+      "url": "https://metadatagames.com/games/highguard/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "retrospectiva-2026-cinema-series-games-destaques-decepcoes",
+  "imageAlt": "Montagem de retrospectiva 2026 com Vingadores: Doutor Destino, Harry Potter e GTA VI, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T08:06:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "vingadores-doutor-destino-bilheteria-1-2-bilhao-vespera-natal",
+      "caption": "Vingadores: Doutor Destino, o recorde de bilheteria de 2026. Imagem: Marvel Studios/divulgação"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "duna-parte-tres-estreia-bilheteria-brasil",
+      "caption": "Duna: Parte Três, o blockbuster mais elogiado do ano. Imagem: Warner Bros./divulgação"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "digger-tom-cruise-digital-hoje-maior-fracasso-2026",
+      "caption": "Digger, com Tom Cruise: o maior fracasso de bilheteria de 2026. Imagem: divulgação"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
+      "caption": "Harry Potter na HBO: maior estreia da história do canal. Imagem: HBO/divulgação"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "the-pitt-3-temporada-trailer-completo-hbo-max",
+      "caption": "The Pitt, o drama médico mais bem avaliado de 2026. Imagem: HBO Max/divulgação"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "emily-em-paris-lily-collins-fas-evento",
+      "caption": "Lily Collins com fãs na despedida de Emily em Paris. Imagem: Netflix/divulgação"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "gta-6-boobie-ike-arte-promocional",
+      "caption": "Arte promocional de GTA VI, o Jogo do Ano de 2026. Imagem: Rockstar Games/divulgação"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "retrospectiva-meccha-chameleon-steam-platina",
+      "caption": "MECCHA CHAMELEON no Steam Best of 2026. Imagem: LEMORION/divulgação"
+    },
+    {
+      "afterParagraph": 9,
+      "imageSlug": "retrospectiva-highguard-key-art",
+      "caption": "Key art de Highguard, desligado 45 dias após o lançamento. Imagem: Wildlight Entertainment/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "motoqueiro-fantasma-connor-storrie-vilao-ryan-gosling-deadline",
   "title": "Motoqueiro Fantasma: Connor Storrie será o vilão de Ryan Gosling, diz o Deadline",
   "subtitle": "Ator de Rivalidade Ardente entra para o filme da Marvel dirigido por Shawn Levy; estúdio ainda não anunciou a escalação nem revelou qual vilão ele interpreta",

@@ -9,6 +9,54 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-rick-and-morty-9-netflix",
+  "slug": "rick-and-morty-9-temporada-netflix",
+  "title": "Rick and Morty — 9ª temporada",
+  "excerpt": "Os 10 episódios chegam de uma vez à Netflix no Brasil.",
+  "imageUrl": "/capas/rick-and-morty-9-temporada-netflix-brasil-hoje.svg",
+  "date": "2026-12-31T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Netflix (Brasil)",
+  "category": "Séries",
+  "articleSlug": "rick-and-morty-9-temporada-netflix-brasil-hoje"
+},
+{
+  "id": "launch-fledgling-demon-lord-crunchyroll",
+  "slug": "fledgling-demon-lord-starter-shop",
+  "title": "The Fledgling Demon Lord's Starter Shop",
+  "excerpt": "Estreia antecipada legendada na Crunchyroll, antes da TV japonesa.",
+  "imageUrl": "/capas/fledgling-demon-lord-starter-shop-crunchyroll-hoje.svg",
+  "date": "2026-12-31T12:00:00-03:00",
+  "type": "Anime",
+  "platform": "Crunchyroll (Brasil)",
+  "category": "Animes",
+  "articleSlug": "fledgling-demon-lord-starter-shop-crunchyroll-hoje"
+},
+{
+  "id": "launch-pendulum-eua",
+  "slug": "pendulum-filme",
+  "title": "Pendulum",
+  "excerpt": "Terror com Joseph Gordon-Levitt estreia nos cinemas dos EUA; sem data brasileira confirmada.",
+  "imageUrl": "/capas/pendulum-trailer-estreia-1-janeiro-2027-eua.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (EUA)",
+  "category": "Terror",
+  "articleSlug": "pendulum-trailer-estreia-1-janeiro-2027-eua"
+},
+{
+  "id": "launch-absolute-batman-27",
+  "slug": "absolute-batman-27",
+  "title": "Absolute Batman nº 27 — The Demon Child",
+  "excerpt": "Novo arco com o filho de Bruce e Selina no centro da mira do Coringa.",
+  "imageUrl": "/capas/coringa-absolute-batman-scott-snyder-jock-2027.svg",
+  "date": "2027-02-10T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "coringa-absolute-batman-scott-snyder-jock-2027"
+},
+{
   "id": "launch-ps-plus-janeiro-2027",
   "slug": "ps-plus-janeiro-2027-jogos-mensais",
   "title": "PlayStation Plus — jogos mensais de janeiro de 2027",
