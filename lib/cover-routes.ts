@@ -2,6 +2,22 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "star-trek-filme-novo-capitao-veterano-jovem-imediato-deadline": "capas7",
+  "star-trek-alem-da-escuridao-cartaz": "capas7",
+  "grok-treinado-claude-spacex-anthropic-nyt-musk": "capas7",
+  "grok-claude-logos": "capas7",
+  "payday-3-gratis-epic-games-store-ate-7-janeiro": "capas7",
+  "payday-3-arte-oficial-assalto": "capas7",
+  "baywatch-volta-3-janeiro-fox-stephen-amell-hobie": "capas7",
+  "baywatch-cartaz-fox-janeiro": "capas7",
+  "silent-hill-konami-segunda-terceira-ondas-remake": "capas7",
+  "silent-hill-townfall-arte-oficial": "capas7",
+  "moon-knight-11-reuniao-vingadores-costa-oeste": "capas7",
+  "moon-knight-capa-marvel": "capas7",
+  "final-boss-prince-estreia-1-janeiro-crunchyroll": "capas7",
+  "final-boss-prince-visual-oficial": "capas7",
+  "fala-gamer-cast-167-game-awards-2026": "capas7",
+  "fala-gamer-cast-logo": "capas7",
   "piratas-do-caribe-6-margot-robbie-johnny-depp-negociacao": "capas7",
   "meccha-chameleon-22-milhoes-copias-steam-platina": "capas7",
   "rick-and-morty-9-temporada-netflix-brasil-hoje": "capas7",

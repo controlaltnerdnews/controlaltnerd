@@ -86,6 +86,356 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "star-trek-filme-novo-capitao-veterano-jovem-imediato-deadline",
+  "title": "Novo Star Trek não terá Kirk nem Spock: filme será de um capitão veterano e um jovem imediato, diz o Deadline",
+  "subtitle": "Prévia de elenco de 2027 revela os dois papéis principais do longa de Jonathan Goldstein e John Francis Daley, com personagens inéditos e inspiração em Dia de Treinamento e Maré Vermelha",
+  "excerpt": "O próximo Star Trek nos cinemas vai trocar os rostos conhecidos por uma dupla nova: um capitão envelhecendo e um segundo em comando jovem aprendendo o ofício, segundo o Deadline. Nenhum ator foi anunciado e ainda não há data de estreia.",
+  "paragraphs": [
+    "A franquia Star Trek vai recomeçar sem Kirk e sem Spock — pelo menos por enquanto. Na prévia dos grandes papéis de cinema a serem escalados em 2027, publicada nesta terça-feira (30), o Deadline revelou os dois protagonistas do novo filme de Jonathan Goldstein e John Francis Daley: um capitão veterano, já envelhecendo no comando, e um jovem segundo em comando ainda aprendendo as cordas do ofício. Abaixo, cartaz de Star Trek: Enterprise, uma das encarnações da saga na TV.",
+    "Os personagens são inéditos, criados pela dupla de Dungeons & Dragons: Honra Entre Rebeldes e A Noite do Jogo — nada de reescalar os papéis de Chris Pine e Zachary Quinto. Daley já havia dito à Empire que o filme traz só gente nova, num futuro um pouco mais distante e fora da linha do tempo Kelvin dos filmes de J.J. Abrams. Nome, gênero e espécie dos dois protagonistas ainda não foram revelados, e nenhum ator foi anunciado.",
+    "A dinâmica veterano-e-novato não é acaso: Goldstein e Daley citam Dia de Treinamento e Maré Vermelha como inspirações, dois filmes de tensão entre um superior experiente e um subordinado jovem que batem de frente. Daley também adiantou que a história lida com 'maçãs podres' dentro da Frota Estelar e se passa quase em tempo real — um Star Trek mais claustrofóbico e de bastidores do que de exploração espacial.",
+    "Por ora, é isso: projeto em desenvolvimento, elenco por escalar em 2027, sem data de estreia nem início de produção anunciados. Faz uma década que Star Trek não chega aos cinemas. E aí, você topa uma tripulação totalmente nova ou queria Kirk e Spock de volta? Conta nos comentários."
+  ],
+  "tags": [
+    "Star Trek",
+    "Deadline",
+    "Jonathan Goldstein",
+    "John Francis Daley",
+    "Paramount",
+    "cinema"
+  ],
+  "sources": [
+    {
+      "nome": "JoBlo — detalhes dos personagens do novo Star Trek",
+      "url": "https://www.joblo.com/new-star-trek-movie-character/"
+    },
+    {
+      "nome": "MovieWeb — atualização de elenco do reboot de Star Trek",
+      "url": "https://movieweb.com/star-trek-movie-reboot-casting-update/"
+    },
+    {
+      "nome": "SlashFilm — primeiros detalhes da nova tripulação",
+      "url": "https://www.slashfilm.com/2360313/next-star-trek-movie-character-details-crew/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "star-trek-filme-novo-capitao-veterano-jovem-imediato-deadline",
+  "imageAlt": "Cartaz de Star Trek: Enterprise com a nave NX-01 sobre um planeta, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:14:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "star-trek-alem-da-escuridao-cartaz",
+      "caption": "Cartaz de Star Trek: Além da Escuridão (2013). Cartaz: Paramount Pictures/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "grok-treinado-claude-spacex-anthropic-nyt-musk",
+  "title": "SpaceX usou o Claude para treinar o Grok por mais de um ano, diz o NYT; Musk chama os exemplos de 'microscópicos'",
+  "subtitle": "Reportagem do New York Times, repercutida pela Reuters, aponta destilação do modelo da Anthropic e corte de acesso em novembro; Musk diz que foi ele quem cortou e que restaurou em dias",
+  "excerpt": "Engenheiros da SpaceX teriam usado respostas do Claude, da Anthropic, para treinar o Grok por mais de um ano, segundo o New York Times. Elon Musk respondeu que os exemplos são irrelevantes diante de 130 trilhões de tokens.",
+  "paragraphs": [
+    "A guerra das IAs ganhou um capítulo de espionagem industrial. Segundo o New York Times, em reportagem publicada nesta terça-feira (30) e repercutida pela Reuters, engenheiros da SpaceX usaram de forma sigilosa os modelos da Anthropic — o Claude — para treinar o Grok, o chatbot de Elon Musk, por mais de um ano. Abaixo, os logos dos dois rivais lado a lado.",
+    "A prática tem nome: destilação, treinar um modelo com as respostas de outro. De acordo com o jornal, as equipes comparavam as respostas do Grok e do Claude e, às vezes, alimentavam o Grok diretamente com as respostas do rival. Um projeto mirava coletar um milhão de exemplos do Claude resolvendo tarefas de programação passo a passo; parou em cerca de 100 mil quando, em novembro, a Anthropic reclamou e os projetos — que envolviam centenas de trabalhadores — foram encerrados, com o acesso cortado.",
+    "Elon Musk respondeu no X contestando a versão de quem cortou quem: ele afirma que foi ele quem desligou o acesso da Anthropic na SpaceX e na Tesla, por uma disputa sobre propriedade de dados, e que restaurou em poucos dias. Sobre o treinamento em si, Musk minimizou: o Grok treina com cerca de 130 trilhões de tokens, e um número 'microscópico' de exemplos de programação da Anthropic seria irrelevante. A reportagem ainda diz que quem treinava o Grok perdeu o acesso de vez e que a Anthropic ganhou direito de auditar o uso dos modelos.",
+    "O curioso é que as rivais também são sócias de infraestrutura: a Anthropic paga bilhões por mês para usar a capacidade de computação dos data centers de Musk. Treinar no rival, porém, é proibido pelos termos da Anthropic — e quase todo mundo na indústria faz o mesmo banimento. Você acha destilação trapaça ou só o jogo normal da IA? Conta nos comentários."
+  ],
+  "tags": [
+    "Grok",
+    "Claude",
+    "Anthropic",
+    "SpaceX",
+    "Elon Musk",
+    "inteligência artificial"
+  ],
+  "sources": [
+    {
+      "nome": "Reuters — SpaceX usou IA da Anthropic para treinar o Grok, diz o NYT",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+    },
+    {
+      "nome": "Digital Trends — SpaceX teria usado o Claude para deixar o Grok mais inteligente",
+      "url": "https://www.digitaltrends.com/computing/spacex-used-anthropics-claude-to-train-elon-musks-grok-report-says/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "grok-treinado-claude-spacex-anthropic-nyt-musk",
+  "imageAlt": "Celular exibindo o aplicativo Grok Bot, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "grok-claude-logos",
+      "caption": "Logos do Grok e do Claude. Imagem: divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "games",
+  "slug": "payday-3-gratis-epic-games-store-ate-7-janeiro",
+  "title": "PAYDAY 3 está grátis na Epic Games Store: último jogo misterioso de 2026 pode ser resgatado até 7 de janeiro",
+  "subtitle": "FPS cooperativo de assaltos da Starbreeze encerra a campanha de fim de ano da Epic e, diferente dos anteriores, fica uma semana inteira disponível para resgate no PC",
+  "excerpt": "A Epic Games Store revelou nesta quinta-feira (31), às 13h, o último jogo misterioso da campanha de fim de ano: PAYDAY 3, de graça no PC até 7 de janeiro de 2027, às 13h de Brasília.",
+  "paragraphs": [
+    "A Epic Games Store fechou 2026 com máscara de palhaço: nesta quinta-feira (31), às 13h no horário de Brasília, o último jogo misterioso da campanha de fim de ano foi revelado como PAYDAY 3. O FPS cooperativo de assaltos da Starbreeze pode ser resgatado de graça no PC até 7 de janeiro de 2027, também às 13h — e quem resgata mantém o jogo na biblioteca para sempre. Abaixo, arte oficial do assalto.",
+    "É o 16º presente da campanha e, diferente dos jogos diários anteriores, que ficavam só 24 horas na vitrine, este tem uma semana inteira de janela. Para garantir, basta entrar na conta da Epic, abrir a página de PAYDAY 3 e finalizar o pedido com total zerado. A oferta é do jogo base; pacotes extras de armas e roupas continuam pagos. Normalmente, o título custa R$ 89,99 na loja brasileira.",
+    "Lançado em setembro de 2023, PAYDAY 3 coloca você e até três amigos no papel da gangue que assalta bancos, joalherias e outros alvos em Nova York, no silêncio ou partindo para o tiroteio. O jogo recebeu uma grande atualização em meados de dezembro, com novo personagem, drones e um novo assalto — bom momento para entrar sem pagar nada.",
+    "Vale o aviso de sempre: o resgate é só no PC, pela Epic; nos consoles o jogo segue pago. E a troca do dia 7 de janeiro também marca o fim da liquidação de fim de ano da loja. Já montou sua gangue ou vai deixar o assalto passar? Conta nos comentários."
+  ],
+  "tags": [
+    "PAYDAY 3",
+    "Epic Games Store",
+    "Starbreeze",
+    "jogo grátis",
+    "PC"
+  ],
+  "sources": [
+    {
+      "nome": "Hardware.com.br — PAYDAY 3 é o último jogo misterioso grátis da Epic",
+      "url": "https://www.hardware.com.br/games/payday-3-gratis-epic-games-store/"
+    },
+    {
+      "nome": "Polygon — FPS cooperativo grátis na Epic Games Store por tempo limitado",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/"
+    },
+    {
+      "nome": "Meu Gamer — PAYDAY 3 encerra o Mystery Game 2026",
+      "url": "https://www.meugamer.com/noticias/payday-3-jogo-gratis-mystery-epic-17/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "payday-3-gratis-epic-games-store-ate-7-janeiro",
+  "imageAlt": "Arte oficial de PAYDAY 3 com a gangue mascarada em assalto, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:12:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "payday-3-arte-oficial-assalto",
+      "caption": "Arte oficial de PAYDAY 3. Arte: Starbreeze/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "baywatch-volta-3-janeiro-fox-stephen-amell-hobie",
+  "title": "Baywatch volta neste domingo (3): Stephen Amell é o novo capitão Hobie na continuação da série clássica",
+  "subtitle": "Fox antecipa a estreia para depois da rodada dupla da NFL; temporada tem 12 episódios, com Jessica Belkin como a filha que Hobie nunca conheceu",
+  "excerpt": "A nova Baywatch estreia neste domingo, 3 de janeiro de 2027, na Fox, com Stephen Amell como Hobie Buchannon, filho de Mitch, agora capitão dos salva-vidas. O horário regular é às quartas, a partir do dia 6.",
+  "paragraphs": [
+    "Pode tirar o maiô vermelho do armário: Baywatch está de volta à TV neste domingo, 3 de janeiro de 2027. A Fox antecipou a estreia da nova série para logo depois da rodada dupla da NFL, às 20h no horário da costa leste dos EUA, e o episódio se repete no horário regular, quarta-feira (6), às 21h. No streaming americano, chega ao Hulu no dia seguinte. Abaixo, o cartaz da nova temporada.",
+    "Não é um remake do zero, e sim uma continuação: Stephen Amell, o Oliver Queen de Arrow, vive Hobie Buchannon adulto, seguindo os passos do pai, Mitch (David Hasselhoff na série original, de 1989 a 2001), como capitão da equipe de salva-vidas da costa da Califórnia. A temporada tem 12 episódios e é comandada por Matt Nix, criador de Burn Notice, com direção do piloto de McG.",
+    "O coração da trama é familiar: Jessica Belkin vive Charlie Vale, a filha que Hobie nunca conheceu e que entra para a equipe de salva-vidas. Ao redor dos dois, Hassie Harrison, Shay Mitchell, Thaddeus LaGrone, Noah Beck e Brooks Nader completam o time — rescues de alto risco misturados com romance, amizade e responsabilidade, como manda o figurino da franquia.",
+    "Para o Brasil, ainda não há confirmação de onde e quando a série chega; a distribuição internacional é da Fremantle. Nostalgia suficiente para você voltar à praia, ou Baywatch devia ter ficado nos anos 90? Conta nos comentários."
+  ],
+  "tags": [
+    "Baywatch",
+    "Stephen Amell",
+    "Fox",
+    "série",
+    "Hulu"
+  ],
+  "sources": [
+    {
+      "nome": "TV Insider — elenco, trama e data de estreia do reboot de Baywatch",
+      "url": "https://www.tvinsider.com/1217187/baywatch-reboot-fox-everything-we-know/"
+    },
+    {
+      "nome": "Wikipedia — Baywatch (série de 2027)",
+      "url": "https://en.wikipedia.org/wiki/Baywatch_(2027_TV_series)"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "baywatch-volta-3-janeiro-fox-stephen-amell-hobie",
+  "imageAlt": "Nova equipe de salva-vidas de Baywatch correndo na praia ao pôr do sol, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:11:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "baywatch-cartaz-fox-janeiro",
+      "caption": "Cartaz da nova Baywatch. Imagem: Fox/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "silent-hill-konami-segunda-terceira-ondas-remake",
+  "title": "Silent Hill está longe de acabar: Konami planeja segunda e terceira ondas de jogos e promete novidades do remake",
+  "subtitle": "Produtor Motoi Okamoto revelou os planos na pesquisa de fim de ano da Famitsu; primeira onda fechou com Silent Hill 2, f e Townfall, e o remake do original segue sem data",
+  "excerpt": "O produtor Motoi Okamoto confirmou que a Konami prepara uma segunda e uma terceira onda de jogos de Silent Hill. O único título anunciado é o remake do primeiro jogo, da Bloober Team, ainda sem data.",
+  "paragraphs": [
+    "A névoa não vai baixar tão cedo. Na tradicional pesquisa de fim de ano da revista Famitsu, com mais de 180 criadores japoneses, o produtor de Silent Hill, Motoi Okamoto, escolheu como lema para 2027 'a próxima onda, e a onda depois dela' — confirmando que a Konami já planeja uma segunda e uma terceira leva de jogos da franquia de terror. Abaixo, arte de Silent Hill: Townfall, o capítulo mais recente.",
+    "O contexto é de missão cumprida: a primeira onda do renascimento da série, anunciada em outubro de 2022, foi entregue por completo — o remake de Silent Hill 2 em 2024, Silent Hill f em 2025 e Silent Hill: Townfall em 2026. Segundo Okamoto, a equipe agora trabalha para manter o embalo rumo às próximas ondas, avaliando vários projetos ainda em segredo.",
+    "O único título oficialmente anunciado é o remake do Silent Hill original, de 1999, em desenvolvimento na Bloober Team, o mesmo estúdio do remake do 2. Okamoto reconheceu a espera dos fãs e indicou que a Konami está quase pronta para falar do jogo em mais detalhes — mas sem janela de lançamento nem data para o próximo anúncio. Em dezembro de 2025, ele já havia dito que a meta é lançar cerca de um Silent Hill por ano.",
+    "Quantos jogos compõem cada onda e quem os desenvolve segue em mistério. 'A série Silent Hill está longe de acabar', resumiu o produtor. Você quer mais remakes dos clássicos ou histórias totalmente novas na cidade? Conta nos comentários."
+  ],
+  "tags": [
+    "Silent Hill",
+    "Konami",
+    "Motoi Okamoto",
+    "Bloober Team",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "Notebookcheck — Konami planeja duas novas ondas de Silent Hill",
+      "url": "https://www.notebookcheck.net/Konami-plans-two-more-waves-of-Silent-Hill-games-teases-remake-news-for-2027.1491874.0.html"
+    },
+    {
+      "nome": "DualShockers — o retorno de Silent Hill está longe de acabar",
+      "url": "https://www.dualshockers.com/silent-hill-s-comeback-is-far-from-over-and-konami-has-more-games-planned/"
+    },
+    {
+      "nome": "ComicBook — chefe de Silent Hill sugere vários jogos novos",
+      "url": "https://comicbook.com/gaming/news/silent-hill-games-future-konami-tease/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "silent-hill-konami-segunda-terceira-ondas-remake",
+  "imageAlt": "James diante da porta com a frase sobre pesadelos em Silent Hill 2, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "silent-hill-townfall-arte-oficial",
+      "caption": "Arte de Silent Hill: Townfall. Arte: Konami Digital Entertainment/divulgação via Notebookcheck"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "moon-knight-11-reuniao-vingadores-costa-oeste",
+  "title": "Moon Knight #11: a reunião dos Vingadores da Costa Oeste continua em Los Angeles — e o Culto de Kali quer o aprendiz",
+  "subtitle": "Edição de Jed MacKay e Von Randal chegou às lojas nesta quarta (30) como a mais aguardada da semana e coloca Marc Spector e Tigra contra ninjas em plena rodovia",
+  "excerpt": "Marc Spector: Moon Knight #11 saiu nesta quarta-feira (30) e foi o quadrinho mais aguardado da última semana de 2026. Na história, Marc e Tigra encaram o Culto de Kali em Los Angeles.",
+  "paragraphs": [
+    "O Cavaleiro da Lua fechou 2026 no topo: Marc Spector: Moon Knight #11, lançado nesta quarta-feira (30), foi o título mais aguardado da semana nas listas de leitura dos fãs — a primeira vez que a série lidera esse ranking, numa semana enxuta, sem lançamentos da DC. Abaixo, uma capa clássica do personagem pela Marvel.",
+    "A edição é a segunda parte do arco 'Reunião dos Vingadores da Costa Oeste', de Jed MacKay e Von Randal, com capa de Alessandro Cappuccio. Marc e Tigra estão em Los Angeles atrás de Frenchie, velho amigo do herói, enquanto o Culto de Kali exige a entrega de Moon Squire, o suposto aprendiz que Marc jura nunca ter aceitado. Para piorar, Steven Grant e Jake Lockley estão estranhamente ansiosos para se envolver no caso.",
+    "As prévias mostram a dupla emboscada por ninjas do culto e fugindo no teto de um caminhão em plena rodovia, com um aliado esperado sumindo na pior hora. São 32 páginas, classificação T+ e preço de US$ 4,99 nos EUA, com variantes incluindo uma edição virgin limitada de David Nakayama.",
+    "MacKay escreve o personagem há anos e é conhecido por equilibrar ação, humor seco e o lado psicológico de Marc. Você acompanha o Cavaleiro da Lua nos quadrinhos ou só conheceu pela série do Disney+? Conta nos comentários."
+  ],
+  "tags": [
+    "Moon Knight",
+    "Cavaleiro da Lua",
+    "Marvel Comics",
+    "Jed MacKay",
+    "quadrinhos"
+  ],
+  "sources": [
+    {
+      "nome": "Bleeding Cool — prévia de Marc Spector: Moon Knight #11",
+      "url": "https://bleedingcool.com/comics/marc-spector-moon-knight-11-preview-whose-apprentice/"
+    },
+    {
+      "nome": "Bleeding Cool — os 21 quadrinhos mais aguardados da semana",
+      "url": "https://bleedingcool.com/comics/top-21-anticipated-comics-published-on-wednesday-thats-all-of-them/"
+    },
+    {
+      "nome": "Comic Watch — prévia da reunião dos Vingadores da Costa Oeste",
+      "url": "https://comic-watch.com/news/marc-spector-moon-knight-10-preview-the-west-coast-avengers-reunion-continues"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "moon-knight-11-reuniao-vingadores-costa-oeste",
+  "imageAlt": "Cavaleiro da Lua em arte de divulgação da Marvel, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "moon-knight-capa-marvel",
+      "caption": "Capa de Moon Knight. Capa: Marvel Comics/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "final-boss-prince-estreia-1-janeiro-crunchyroll",
+  "title": "The Final-Boss Prince estreia amanhã (1º) na Crunchyroll: a vilã reencarnada que o príncipe não larga",
+  "subtitle": "Anime do Studio Lings abre a temporada de inverno de 2027 com Celine, a vilã de um romance condenada a morrer pelas mãos do príncipe — que, em vez disso, fica obcecado por ela",
+  "excerpt": "O primeiro anime de 2027 estreia nesta sexta-feira, 1º de janeiro, na Crunchyroll: The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess, do Studio Lings.",
+  "paragraphs": [
+    "O ano novo já começa com anime novo: nesta sexta-feira, 1º de janeiro de 2027, estreia na Crunchyroll The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me, o primeiro título da temporada de inverno. Abaixo, o visual oficial com os personagens principais.",
+    "A história segue a fórmula da vilã reencarnada: uma jovem morre de doença e acorda como Celine, a duquesa mimada e impopular de um romance, destinada a ser morta pelo príncipe. Determinada a escapar do destino, ela muda de comportamento e tenta viver em paz — mas o príncipe Wilfred, em vez de executá-la, desenvolve uma obsessão inesperada por ela. A direção é de Naoyuki Kuzuya, no Studio Lings, com Haruka Shiraishi como Celine e Takeo Otsuka como o príncipe.",
+    "No Japão, a primeira exibição é na AT-X no próprio dia 1º, uma semana antes da TOKYO MX; na Crunchyroll, a estreia legendada é no mesmo dia, dentro do line-up de inverno anunciado em 15 de dezembro. O horário exato de subida e a disponibilidade por região ainda não foram detalhados, então vale conferir o catálogo brasileiro no dia.",
+    "É o pontapé de uma temporada carregada, com Mashle e Shangri-La Frontier voltando na semana seguinte. Você é do time que maratona isekai de vilã ou passa longe do gênero? Conta nos comentários."
+  ],
+  "tags": [
+    "anime",
+    "Crunchyroll",
+    "Studio Lings",
+    "isekai",
+    "temporada de inverno 2027"
+  ],
+  "sources": [
+    {
+      "nome": "CBR — line-up de inverno 2027 da Crunchyroll",
+      "url": "https://www.cbr.com/crunchyroll-winter-2027-anime-lineup/"
+    },
+    {
+      "nome": "Screen Rant — isekais de dezembro de 2026 e janeiro de 2027",
+      "url": "https://screenrant.com/every-isekai-anime-streaming-december-2026-january-2027/"
+    },
+    {
+      "nome": "Anime Updates — o que assistir nesta semana",
+      "url": "https://animeupdates.com/guides/what-to-watch-this-week"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "final-boss-prince-estreia-1-janeiro-crunchyroll",
+  "imageAlt": "Visual principal de The Final-Boss Prince com Celine e o príncipe Wilfred, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "final-boss-prince-visual-oficial",
+      "caption": "Visual oficial de The Final-Boss Prince. Visual: divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "fala-gamer-cast-167-game-awards-2026",
+  "title": "Fala Gamer Cast #167 fecha o ano debatendo o The Game Awards 2026 e o momento 'Free Palestina' no palco",
+  "subtitle": "Episódio de 1h27 saiu nesta quinta (31) no Spotify, com os vencedores da premiação e o bloco clássico sobre o que a equipe está jogando",
+  "excerpt": "O Fala Gamer Cast lançou nesta quinta-feira (31) o episódio #167, dedicado ao The Game Awards 2026: o protesto no palco, os vencedores e dicas do que jogar.",
+  "paragraphs": [
+    "Para fechar 2026 ouvindo podcast de games, o Fala Gamer Cast soltou nesta quinta-feira (31) o episódio #167, com 1h27 de duração, já disponível no Spotify. O tema central é o The Game Awards 2026 e um dos momentos mais comentados da premiação. Abaixo, o logo do programa.",
+    "No primeiro bloco, a equipe analisa a manifestação política de Jake Strasser, cofundador do estúdio House House, que subiu ao palco para receber o prêmio de Games for Impact por Big Walk e fez o discurso 'Free Palestina' que dominou as conversas sobre a noite. O episódio discute os desdobramentos do momento e o lugar da política numa premiação de videogames.",
+    "O segundo bloco faz um giro pelos vencedores de algumas das principais categorias do The Game Awards 2026, e o terceiro traz o clássico bate-papo sobre o que estão jogando no momento, com dicas para a próxima jogatina. O Fala Gamer Cast está no ar desde 2018, é apresentado por Geovane Resende e também está no Apple Podcasts, Audible e principais agregadores.",
+    "É uma boa pedida para a viagem de fim de ano ou para a faxina pré-réveillon. Você assistiu ao The Game Awards ou só pegou os anúncios depois? Conta nos comentários."
+  ],
+  "tags": [
+    "Fala Gamer Cast",
+    "podcast",
+    "The Game Awards 2026",
+    "games",
+    "Spotify"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — Fala Gamer Cast #167",
+      "url": "https://open.spotify.com/episode/0N2Gt1hoU5qrWyZI3dQueg"
+    },
+    {
+      "nome": "Rephonic — Fala Gamer Cast",
+      "url": "https://rephonic.com/podcasts/fala-gamer-cast"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "fala-gamer-cast-167-game-awards-2026",
+  "imageAlt": "Arte do episódio 167 do Fala Gamer Cast sobre o The Game Awards 2026, imagem inteira sem corte",
+  "publishedAt": "2026-12-31T15:07:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "fala-gamer-cast-logo",
+      "caption": "Logo do Fala Gamer Cast. Arte: Fala Gamer Cast/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "piratas-do-caribe-6-margot-robbie-johnny-depp-negociacao",
   "title": "Piratas do Caribe 6: Margot Robbie lidera o reboot e Johnny Depp negocia voltar como Jack Sparrow, diz o Deadline",
   "subtitle": "Relato aponta Depp em papel coadjuvante, mas essencial, e busca por um protagonista masculino mais jovem para contracenar com Robbie em 2027; Disney ainda não confirmou elenco, diretor nem data",

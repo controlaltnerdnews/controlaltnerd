@@ -9,6 +9,30 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-baywatch-2027-fox",
+  "slug": "baywatch-2027-fox",
+  "title": "Baywatch (nova série)",
+  "excerpt": "Stephen Amell é Hobie Buchannon, capitão dos salva-vidas; estreia antecipada na Fox e Hulu no dia seguinte (EUA).",
+  "imageUrl": "/capas/baywatch-volta-3-janeiro-fox-stephen-amell-hobie.svg",
+  "date": "2027-01-03T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Fox/Hulu (EUA)",
+  "category": "Séries",
+  "articleSlug": "baywatch-volta-3-janeiro-fox-stephen-amell-hobie"
+},
+{
+  "id": "launch-final-boss-prince-crunchyroll",
+  "slug": "final-boss-prince-crunchyroll",
+  "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess",
+  "excerpt": "Estreia legendada na Crunchyroll abrindo a temporada de inverno de 2027.",
+  "imageUrl": "/capas/final-boss-prince-estreia-1-janeiro-crunchyroll.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Anime",
+  "platform": "Crunchyroll",
+  "category": "Animes",
+  "articleSlug": "final-boss-prince-estreia-1-janeiro-crunchyroll"
+},
+{
   "id": "launch-rick-and-morty-9-netflix",
   "slug": "rick-and-morty-9-temporada-netflix",
   "title": "Rick and Morty — 9ª temporada",
