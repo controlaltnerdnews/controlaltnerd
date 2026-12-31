@@ -1,4 +1,4 @@
-import { coverNotFound, coverRedirect, coverResponse } from "@/lib/cover-response";
+import { coverRedirect, coverResponse } from "@/lib/cover-response";
 import { COVER_IMAGES_223 } from "@/lib/cover-images-223";
 import { COVER_IMAGES_224 } from "@/lib/cover-images-224";
 import { COVER_IMAGES_225 } from "@/lib/cover-images-225";
