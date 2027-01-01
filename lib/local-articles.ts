@@ -16896,7 +16896,34 @@ function curiosityTopicHtml(paragraph: string): string | null {
   }
   title = title.trim();
   body = body.trim();
-  if (!title || title.length > 110 || !body) return null;
+  if (!title || title.length > 110 || !body) {
+    // Título com dois travessões (ex.: "4. Frankenstein: Renascimento —
+    // versão estendida (Netflix) — O cinema..."): o primeiro travessão
+    // faz parte do título e o segundo separa o texto. Sem este fallback
+    // o título estourava o limite e o tópico saía como texto comum
+    // (print do Lufe em 2027-01-01). Só entra quando a separação normal
+    // falhou, para não mudar nenhum tópico que já sai certo.
+    let recovered = false;
+    for (
+      let idx = rest.indexOf(" — ");
+      idx !== -1;
+      idx = rest.indexOf(" — ", idx + 3)
+    ) {
+      const candidateTitle = rest.slice(0, idx).trim();
+      const candidateBody = rest.slice(idx + 3).trim();
+      if (
+        candidateTitle &&
+        candidateTitle.length <= 110 &&
+        candidateBody &&
+        /^[A-ZÀ-Ú0-9“"']/.test(candidateBody)
+      ) {
+        title = candidateTitle;
+        body = candidateBody;
+        recovered = true;
+      }
+    }
+    if (!recovered) return null;
+  }
   return `<h2 class="curiosity-topic"><span class="curiosity-topic-number">${number}</span><span>${escapeHtml(title)}</span></h2><p>${escapeHtml(body)}</p>`;
 }
 
