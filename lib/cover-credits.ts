@@ -1,4 +1,6 @@
 export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
+  "harry-potter-drones-copacabana-reveillon-2027": { credit: "Imagem: HBO/divulgação via O Último Bardo", alt: "Harry, Rony e Hermione em imagem de divulgação da série Harry Potter e a Pedra Filosofal, imagem inteira sem corte" },
+  "harry-potter-serie-hbo-professores-hogwarts": { credit: "Imagem: HBO/divulgação via Poptivo", alt: "Professores de Hogwarts, com Dumbledore ao centro, em imagem de divulgação da série Harry Potter, imagem inteira sem corte" },
   "minions-monstros-hbo-max-hoje-1-janeiro": { credit: "Imagem: Illumination/Universal Pictures, divulgação via O Vício", alt: "Minions em cena de divulgação de Minions & Monstros, imagem inteira sem corte" },
   "minions-monstros-trailer-final-universal": { credit: "Thumbnail do trailer final oficial: Universal Pictures Brasil/YouTube", alt: "Thumbnail do trailer final oficial de Minions & Monstros" },
   "jennifers-body-2-amanda-seyfried-needy-roteiro-pronto": { credit: "Imagem: 20th Century Fox, divulgação via ComicBook", alt: "Megan Fox como Jennifer em imagem de divulgação de Jennifer's Body, imagem inteira sem corte" },
@@ -672,4 +674,6 @@ export const COVER_CREDITS: Record<string, { credit: string; alt: string }> = {
   "twist-os-outros-cartaz": { credit: "Imagem: cartaz de divulgação/Dimension Films", alt: "Cartaz de Os Outros (2001)" },
   "twist-oldboy-cartaz": { credit: "Imagem: cartaz de divulgação/Show East", alt: "Cartaz de Oldboy (2003)" },
   "twist-ilha-do-medo-cartaz": { credit: "Imagem: cartaz de divulgação/Paramount Pictures", alt: "Cartaz de Ilha do Medo (2010)" },
+  "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano": { credit: "Imagem: capa oficial do episódio 075/Ctrl+Alt+Nerd", alt: "Capa oficial do episódio 075, Retrospectiva 2026, com personagens de filmes e séries do ano, imagem inteira sem corte" },
+  "episodio-075-arte-oficial-programa": { credit: "Imagem: arte oficial do podcast Ctrl+Alt+Nerd", alt: "Arte oficial do podcast Ctrl+Alt+Nerd em amarelo e preto, imagem inteira sem corte" },
 };

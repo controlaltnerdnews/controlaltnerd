@@ -85,6 +85,105 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "podcast",
+  "slug": "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano",
+  "title": "Episódio 075: O Melhor de 2026 — os filmes e séries que marcaram o ano",
+  "subtitle": "Na retrospectiva do Ctrl+Alt+Nerd, Bruno, Dani e Lufe escolhem os grandes destaques de 2026 e debatem também o que decepcionou",
+  "excerpt": "O episódio 075 do Ctrl+Alt+Nerd já está no ar: em quase 57 minutos de retrospectiva, Bruno, Dani e Lufe revisitam os melhores filmes e séries de 2026, compartilham suas escolhas e comentam as produções que marcaram o ano.",
+  "paragraphs": [
+    "Chegou a hora de olhar para trás: o episódio 075 do Ctrl+Alt+Nerd, \"O Melhor de 2026: Os Filmes e Séries Que Marcaram o Ano!\", já está no ar nesta sexta-feira (1º), abrindo 2027 com a retrospectiva do ano que passou. Foi um ano cheio de estreias, grandes produções, surpresas e histórias que deram o que falar no entretenimento — e agora é o momento de separar o que realmente valeu a pena assistir.",
+    "Em 56 minutos e 58 segundos de conversa, Bruno, Dani e Lufe relembram os melhores filmes e séries de 2026, compartilham suas escolhas e debatem os grandes destaques entre blockbusters, filmes inesperados e séries que conquistaram o público. Abaixo, a arte oficial do programa.",
+    "As perguntas que guiam o episódio são as que todo fã fez na virada do ano: quais foram os melhores filmes de 2026? Qual série merece o título de destaque do ano? Será que as escolhas da mesa combinam com as suas? E quais produções acabaram decepcionando, mesmo com todo o hype?",
+    "Dá o play no player desta página ou abre o episódio no Spotify e vem com a gente nessa retrospectiva cheia de opiniões, debates e muita cultura nerd. E conta nos comentários da matéria: para você, qual foi o melhor filme e a melhor série de 2026 — e o que mais te decepcionou?"
+  ],
+  "tags": [
+    "Ctrl+Alt+Nerd",
+    "episódio 075",
+    "retrospectiva 2026",
+    "melhores de 2026",
+    "filmes",
+    "séries",
+    "Spotify"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — Episódio 075, O Melhor de 2026",
+      "url": "https://open.spotify.com/episode/6dXrxfDp0AjlKciCZubjQz"
+    },
+    {
+      "nome": "Spotify — Ctrl+Alt+Nerd",
+      "url": "https://open.spotify.com/show/7b6c82H9hRwRsrf5YpxS7h"
+    },
+    {
+      "nome": "Spotify for Podcasters — Episódio 075",
+      "url": "https://podcasters.spotify.com/pod/show/ctrlaltnerd/episodes/075---O-Melhor-de-2026-Os-Filmes-e-Sries-Que-Marcaram-o-Ano-e3vhdn7"
+    },
+    {
+      "nome": "Apple Podcasts — Ctrl+Alt+Nerd",
+      "url": "https://podcasts.apple.com/us/podcast/ctrl-alt-nerd/id1861554380?uo=4"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano",
+  "imageAlt": "Capa oficial do episódio 075, Retrospectiva 2026, com personagens de filmes e séries do ano, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "episodio-075-arte-oficial-programa"
+    }
+  ],
+  "publishedAt": "2027-01-01T09:46:00-03:00"
+},
+{
+  "categorySlug": "series",
+  "slug": "harry-potter-drones-copacabana-reveillon-2027",
+  "title": "Harry Potter tomou o céu de Copacabana: show de drones abriu a virada para 2027",
+  "subtitle": "Antes da meia-noite, a ação da HBO Max levou figuras icônicas da nova série e uma mensagem de feliz 2027 para a praia mais famosa do mundo",
+  "excerpt": "Copacabana virou Hogwarts por alguns minutos na virada: antes da meia-noite, um show de drones inspirado na série Harry Potter e a Pedra Filosofal desenhou o universo bruxo no céu do Rio e desejou feliz 2027 para a multidão na areia.",
+  "paragraphs": [
+    "A virada para 2027 em Copacabana teve magia antes mesmo dos fogos. Antes da meia-noite desta quinta-feira (31), o céu da praia mais famosa do mundo foi tomado por um show de drones inspirado na nova série original da HBO, Harry Potter e a Pedra Filosofal, segundo a Riotur. A ação promocional da HBO Max — parceira global do Rio Réveillon 2027 — levou figuras icônicas do universo da série e uma mensagem de feliz 2027 para quem estava na areia. Na capa, Harry, Rony e Hermione em imagem de divulgação da série.",
+    "Nos registros que tomaram as redes, os drones formaram o brasão de Hogwarts, o Chapéu Seletor acompanhado da frase “Harry escolhe o Rio”, uma fênix, o Expresso de Hogwarts e o castelo, fechando com o logo da série e o convite “encontre sua magia”. Um dos vídeos mais compartilhados da noite, com dezenas de milhares de curtidas, foi o que @amandanaviagem postou no Instagram:",
+    "A magia não ficou só nos drones: a trilha da queima de fogos também teve dedo de Hogwarts. Segundo a Riotur, os 12 minutos de espetáculo — 24 mil disparos de 19 balsas, acompanhados por 2,6 milhões de pessoas em Copacabana — foram embalados por uma trilha instrumental que incluiu uma faixa exclusiva produzida pela HBO Max e inspirada na série, ao lado de nomes como Bad Bunny e Beth Carvalho. Abaixo, os professores de Hogwarts em imagem de divulgação.",
+    "Depois da meia-noite, Copacabana ainda teve um segundo show de drones, esse em homenagem ao Rio de Janeiro, com 2.027 drones formando figuras como o Cristo Redentor e sambistas — é desse espetáculo, e não do de Harry Potter, o número divulgado pela Riotur. A série que inspirou a ação estreou em 25 de dezembro na HBO Max, e a presença dela na maior virada do país mostra o tamanho da aposta da plataforma no bruxinho.",
+    "E aí, você estava na areia quando Hogwarts apareceu no céu do Rio — ou só viu pelos vídeos? Conta nos comentários. Feliz 2027!"
+  ],
+  "tags": [
+    "Harry Potter",
+    "HBO Max",
+    "Copacabana",
+    "Réveillon 2027",
+    "show de drones",
+    "Rio de Janeiro"
+  ],
+  "sources": [
+    {
+      "nome": "Riotur — Rio Réveillon 2027 reúne 5 milhões de pessoas nos 13 palcos",
+      "url": "https://www.riotur.rio/noticias/rio-reveillon-2027-reune-5-milhoes-de-pessoas-nos-13-palcos-distribuidos-por"
+    },
+    {
+      "nome": "UOL — virada do ano em Copacabana e na Paulista",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/virada-do-ano-copacabana-paulista.ghtm"
+    },
+    {
+      "nome": "@amandanaviagem — vídeo do show de drones no Instagram",
+      "url": "https://www.instagram.com/reel/Dho69rkNnFG/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "harry-potter-drones-copacabana-reveillon-2027",
+  "imageAlt": "Harry, Rony e Hermione em imagem de divulgação da série Harry Potter e a Pedra Filosofal, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T09:47:00-03:00",
+  "instagramUrl": "https://www.instagram.com/reel/Dho69rkNnFG/",
+  "instagramAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "harry-potter-serie-hbo-professores-hogwarts",
+      "caption": "Os professores de Hogwarts, com Dumbledore ao centro, em imagem de divulgação da série. Imagem: HBO/divulgação via Poptivo"
+    }
+  ]
+},
+{
   "categorySlug": "filmes",
   "slug": "minions-monstros-hbo-max-hoje-1-janeiro",
   "title": "Minions & Monstros chegou hoje à HBO Max: os amarelinhos invadem a Hollywood dos anos 1920",

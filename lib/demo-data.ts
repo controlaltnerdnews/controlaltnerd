@@ -1490,6 +1490,18 @@ export const DEMO_LAUNCHES: Launch[] = [
 
 export const LOCAL_EPISODES: Episode[] = [
   {
+    id: "ep-075",
+    slug: "075-o-melhor-de-2026",
+    title: "075 - O Melhor de 2026: Os Filmes e Séries Que Marcaram o Ano!",
+    number: "075",
+    description:
+      "Episódio especial de retrospectiva do Ctrl+Alt+Nerd: Bruno, Dani e Lufe relembram os melhores filmes e séries de 2026 e comentam as produções que marcaram o ano. Ouça no Spotify pelo player acima.",
+    participants: "Bruno, Dani e Lufe",
+    spotifyUrl: "https://open.spotify.com/episode/6dXrxfDp0AjlKciCZubjQz",
+    duration: "00:56:58",
+    publishedAt: "2027-01-01T10:00:00-03:00",
+  },
+  {
     id: "ep-071",
     slug: "071-vingadores-doutor-destino",
     title: "071 - Vingadores: Doutor Destino – Trailer Final! O Que Assistir Antes do Filme?",

@@ -2,6 +2,10 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano": "capas7",
+  "episodio-075-arte-oficial-programa": "capas7",
+  "harry-potter-drones-copacabana-reveillon-2027": "capas7",
+  "harry-potter-serie-hbo-professores-hogwarts": "capas7",
   "minions-monstros-hbo-max-hoje-1-janeiro": "capas7",
   "minions-monstros-trailer-final-universal": "capas7",
   "jennifers-body-2-amanda-seyfried-needy-roteiro-pronto": "capas7",
