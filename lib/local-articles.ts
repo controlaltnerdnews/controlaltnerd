@@ -85,6 +85,355 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "series",
+  "slug": "dexter-ressurreicao-final-2-temporada-hoje-paramount",
+  "title": "Dexter: Ressurreição fecha a 2ª temporada hoje no Paramount+ — sem spoilers, e ainda sem 3ª temporada confirmada",
+  "subtitle": "O episódio 10, “Agora Você Me Vê”, tem 53 minutos, amarra as caçadas da temporada e termina num gancho daqueles; Michael C. Hall diz que a porta ficou escancarada",
+  "excerpt": "O final da 2ª temporada de Dexter: Ressurreição chegou hoje (1º) ao Paramount+. São 53 minutos para fechar as pontas da temporada — e uma última cena que já está dando o que falar, sem 3ª temporada confirmada por enquanto.",
+  "paragraphs": [
+    "Começou 2027 e Dexter Morgan já está de volta à mesa: o episódio 10, “Agora Você Me Vê” (Now You See Me), final da 2ª temporada de Dexter: Ressurreição, estreou hoje (1º) no Paramount+ e completa a temporada no catálogo. São 53 minutos com direção de Marcos Siega e história de Clyde Phillips, o showrunner, ao lado de Marc Muszynski. Sem spoilers por aqui: o que dá para dizer é que o episódio encara de frente as duas grandes caçadas da temporada, a do Assassino dos Cinco Distritos e a do Estripador de Nova York. Abaixo, Harrison e Dexter em imagem de divulgação.",
+    "Quem volta para a conversa final é Charley, vivida por Uma Thurman, e a relação entre Dexter e Harrison ganha um novo acordo — daqueles que mudam a dinâmica da série daqui para frente. E tem um nome antigo ganhando peso no desfecho: Joey Quinn, de Desmond Harrington, volta ao centro da história e à pergunta que os fãs fazem há anos sobre o que ele realmente sabe a respeito de Dexter.",
+    "O episódio ainda vazou na internet dias antes da estreia oficial, o que esquentou o debate nas redes — mas agora a temporada inteira está oficialmente disponível para maratonar no feriado, inclusive no Brasil, pelo Paramount+ (no app ou nos canais do Prime Video e do Apple TV).",
+    "E a 3ª temporada? Até hoje, nada confirmado oficialmente. Michael C. Hall disse em dezembro que a 2ª temporada termina com “uma porta escancarada para mais”, e o gancho final deixa isso bem claro. E aí, você já assistiu ao final? Achou que amarrou bem ou correu demais? Conta nos comentários — com aviso de spoiler, por favor!"
+  ],
+  "tags": [
+    "Dexter: Ressurreição",
+    "Dexter",
+    "Paramount+",
+    "Michael C. Hall",
+    "final de temporada",
+    "séries"
+  ],
+  "sources": [
+    {
+      "nome": "Dexter Daily — final da 2ª temporada de Dexter: Ressurreição já está no Paramount+",
+      "url": "https://www.dexterdaily.com/2027/01/poll-dexter-resurrection-season-2-episode-10.html"
+    },
+    {
+      "nome": "Cinepoca — Dexter: Ressurreição, o final da 2ª temporada (com spoilers)",
+      "url": "https://cinepoca.com.br/dexter-ressurreicao-final-da-2a-temporada-explicado/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "dexter-ressurreicao-final-2-temporada-hoje-paramount",
+  "imageAlt": "Dexter Morgan ao lado de Charley em imagem de divulgação de Dexter: Ressurreição, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "dexter-ressurreicao-harrison-policia",
+      "caption": "Harrison de uniforme da polícia de Nova York conversando com Dexter. Imagem: Paramount+/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:14:00-03:00"
+},
+{
+  "categorySlug": "filmes",
+  "slug": "angry-birds-3-estreia-hoje-cinemas-brasil-adnet-porchat",
+  "title": "Angry Birds 3 estreou hoje nos cinemas do Brasil: Red virou pai, Adnet e Porchat voltam — e até o Sonic aparece",
+  "subtitle": "A animação da Paramount coloca Red e Silver cuidando de três filhotes no meio de uma nova missão para salvar a Ilha dos Pássaros; streaming ainda não tem data",
+  "excerpt": "Angry Birds 3: O Filme chegou hoje (1º) aos cinemas brasileiros, só nas telonas. Red agora é pai de três filhotes, Marcelo Adnet e Fábio Porchat retornam na dublagem e o trailer ainda guarda uma corrida com o Sonic.",
+  "paragraphs": [
+    "Programa de feriado para a família inteira: Angry Birds 3: O Filme estreou hoje (1º) nos cinemas do Brasil, com distribuição da Paramount Pictures e lançamento exclusivo nas telonas — nada de streaming por enquanto. Depois de salvar a Ilha dos Pássaros duas vezes, Red vive uma fase bem diferente: ele e Silver são pais de três filhotes, e a rotina de fraldas é interrompida por uma nova ameaça ao lar do bando. Confira o trailer oficial dublado da Paramount Brasil abaixo.",
+    "A direção é de John Rice, que comandou o primeiro filme da franquia, com roteiro de Thurop Van Orman, nome ligado a Hora da Aventura. Na versão original voltam Jason Sudeikis (Red), Josh Gad (Chuck), Rachel Bloom (Silver) e Danny McBride (Bomba), com Walker Scobell, Emma Myers e Psalm West dando voz aos filhotes. E o material de divulgação guarda uma participação que chamou atenção: Sonic, o ouriço da SEGA — hoje dona dos direitos de Angry Birds — aparece disputando uma corrida em alta velocidade com Chuck.",
+    "Na dublagem brasileira, Marcelo Adnet volta como Red e Fábio Porchat retorna como Chuck, os mesmos papéis dos dois filmes anteriores. A novidade é Julia Faria, que estreia na franquia e na dublagem de animação como a Professora Sheila Pernalta. Algumas redes exibiram pré-estreias nos dias 30 e 31 de dezembro, mas a estreia oficial nacional é hoje.",
+    "É a opção de sair de casa neste 1º de janeiro, enquanto os Minions jogam no streaming. E aí, sua família vai de Angry Birds 3 no cinema ou prefere o sofá? Conta nos comentários — e feliz Ano Novo!"
+  ],
+  "tags": [
+    "Angry Birds 3",
+    "Paramount",
+    "Marcelo Adnet",
+    "Fábio Porchat",
+    "animação",
+    "Sonic",
+    "cinema"
+  ],
+  "sources": [
+    {
+      "nome": "Decora Games — Angry Birds 3 estreia hoje nos cinemas do Brasil com Adnet e Porchat",
+      "url": "https://decoragames.com.br/angry-birds-3-estreia-cinemas-brasil/"
+    },
+    {
+      "nome": "Plateia 360 — Angry Birds 3 estreia nos cinemas do Brasil em 1º de janeiro",
+      "url": "https://plateia360.com.br/angry-birds-3-estreia-cinemas-brasil/"
+    },
+    {
+      "nome": "Paramount Pictures Brasil no YouTube — trailer oficial dublado de Angry Birds 3",
+      "url": "https://www.youtube.com/watch?v=WG1ltE2rryM"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "angry-birds-3-estreia-hoje-cinemas-brasil-adnet-porchat",
+  "imageAlt": "Thumbnail do trailer oficial dublado de Angry Birds 3: O Filme, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WG1ltE2rryM",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "angry-birds-3-red-filhote-trailer",
+      "caption": "Red segurando um dos filhotes no trailer oficial de Angry Birds 3. Imagem: Paramount Pictures Brasil/YouTube"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:13:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "zenless-zone-zero-3-5-13-janeiro-cecilia-hugie",
+  "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com Cecilia, Hugie e um bolo de 6,6 bilhões de Policromos",
+  "subtitle": "A versão “In Our Times” traz duas Agentes S novas, votação de traje grátis, o bônus de 1.600 Policromos liberado hoje e um teaser sombrio da Temporada 4",
+  "excerpt": "A HoYoverse confirmou: a versão 3.5 de Zenless Zone Zero, “In Our Times”, sai em 13 de janeiro com Cecilia e Hugie como Agentes S, eventos de aniversário e um evento de divisão de 6,6 bilhões de Policromos.",
+  "paragraphs": [
+    "O ano começou com data marcada em Nova Eridu: a HoYoverse confirmou que a versão 3.5 de Zenless Zone Zero, chamada “In Our Times”, chega em 13 de janeiro de 2027 para PS5, Xbox Series X|S, Xbox Cloud Gaming, PC (inclusive Steam), iOS e Android. O capítulo novo gira em torno do aniversário de conclusão de Roscaelifer, que volta a ser celebrado depois da crise, junto com o Dia da Cenoura Dourada. Confira o teaser oficial da versão abaixo.",
+    "Duas Agentes S estreiam na atualização. Cecilia, a antiga cantora Cersea e mentora das Angels of Delusion, é uma Agente de Suporte de Vento que fortalece o esquadrão inteiro com ataques coordenados — ela abre a primeira metade da versão, ao lado do retorno de Vivian. Na segunda metade chega Hugie Hermond, repórter do Ridu Times e Agente de Ruptura de Gelo que luta usando jornais como arma, com Remielle retornando no mesmo período. Cecilia ainda ganha o traje novo Tidestained Melody.",
+    "Nos eventos, o destaque é o “6.6 Billion: Speed Rush”: os jogadores dividem um bolo diário de 1 bilhão de Policromos, com mais 100 milhões para os vencedores repartirem. Também tem votação de traje grátis no “Ridu Fashion Project” — Lucia, Dialyn e Zhao disputam, e o vencedor vai para todo mundo de graça — e o bônus de 1.600 Policromos anunciado na 3.4, que ficou disponível a partir de hoje (1º) com login diário. A Robin, do crossover com Honkai: Star Rail, continua resgatável durante a 3.5.",
+    "E ainda sobrou um mistério: um lore teaser novo, “Old Capital Reconstruction Plan”, dá o primeiro vislumbre sombrio da Temporada 4. E aí, você vai guardar os giros para a Cecilia ou para a Hugie? Conta nos comentários!"
+  ],
+  "tags": [
+    "Zenless Zone Zero",
+    "HoYoverse",
+    "Cecilia",
+    "Hugie",
+    "versão 3.5",
+    "games"
+  ],
+  "sources": [
+    {
+      "nome": "Gematsu — versão 3.5 de Zenless Zone Zero chega em 13 de janeiro de 2027",
+      "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027"
+    },
+    {
+      "nome": "CBR — Zenless Zone Zero abre 2027 com divisão de 6,6 bilhões de Policromos",
+      "url": "https://www.cbr.com/zenless-zone-zero-2027-polychrome-giveaway/"
+    },
+    {
+      "nome": "Zenless Zone Zero no YouTube — teaser oficial da versão 3.5",
+      "url": "https://www.youtube.com/watch?v=M2vNqmd_R_Q"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "zenless-zone-zero-3-5-13-janeiro-cecilia-hugie",
+  "imageAlt": "Thumbnail do teaser oficial da versão 3.5 de Zenless Zone Zero, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=M2vNqmd_R_Q",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "zenless-zone-zero-lore-teaser-season-4",
+      "caption": "Thumbnail do lore teaser oficial que aponta para a Temporada 4 de Zenless Zone Zero. Imagem: Zenless Zone Zero/YouTube"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:12:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "rayearth-parte-2-6-janeiro-crunchyroll-sem-dublagem",
+  "title": "Guerreiras Mágicas de Rayearth volta em 6 de janeiro na Crunchyroll — legendado, e a falta de dublagem virou o debate",
+  "subtitle": "A parte 2 do remake do clássico da CLAMP chega no mesmo dia do Japão, às 12h15 de Brasília, com Lantis, três países invasores e músicas novas",
+  "excerpt": "A segunda parte do novo anime de Guerreiras Mágicas de Rayearth estreia em 6 de janeiro na Crunchyroll, às 12h15 no horário de Brasília, com legendas em português — e, por enquanto, sem dublagem brasileira anunciada.",
+  "paragraphs": [
+    "Lucy, Marine e Anne estão de volta — ou, nos nomes originais, Hikaru, Umi e Fuu. A parte 2 do novo anime de Guerreiras Mágicas de Rayearth, remake do clássico da CLAMP, estreia em 6 de janeiro de 2027 e chega ao Brasil no mesmo dia pela Crunchyroll, às 12h15 no horário de Brasília, com legendas em português. A primeira parte teve 10 episódios e terminou em 9 de dezembro, então a espera foi de menos de um mês. Confira o trailer oficial da parte 2 abaixo.",
+    "A história retoma logo depois do desfecho da primeira metade: sem a Princesa Emeraude, o posto de Pilar, que sustenta o mundo de Cefiro, ficou vazio — e três países vizinhos, Autozam, Fahren e Chizeta, marcham para disputar o trono. Entre os personagens novos está Lantis, o único espadachim mágico de Cefiro e irmão mais novo de Zagato, além de Eagle Vision, Aska, Tarta, Tatra e Primera. Abaixo, o pôster oficial da parte 2.",
+    "As músicas também são novas: a abertura “Enten”, da banda Polkadot Stingray, e o encerramento “Watashi ga Iru Yo”, do FictionJunction YUUKA, projeto da compositora Yuki Kajiura — primeira música inédita da dupla com esse nome em cerca de 20 anos. O que não veio, pelo menos por enquanto, é dublagem brasileira: na grade da Crunchyroll, a série aparece só como episódio legendado, sem anúncio de versão dublada.",
+    "Para quem conheceu Rayearth dublado na TV aberta dos anos 90, esse é o ponto que pega. E aí, você assiste legendado no dia 6 ou espera uma possível dublagem? Conta nos comentários!"
+  ],
+  "tags": [
+    "Guerreiras Mágicas de Rayearth",
+    "CLAMP",
+    "Crunchyroll",
+    "TMS Entertainment",
+    "anime",
+    "Lantis"
+  ],
+  "sources": [
+    {
+      "nome": "Cultureba — Guerreiras Mágicas de Rayearth ganha novos episódios em janeiro na Crunchyroll",
+      "url": "https://cultureba.com.br/2027/01/01/guerreiras-magicas-rayearth-novos-episodios-janeiro-2027/"
+    },
+    {
+      "nome": "Digital Clube — Rayearth parte 2 estreia em 6 de janeiro na Crunchyroll, sem dublagem anunciada",
+      "url": "https://digitalclube.com.br/entretenimento/animes/rayearth-2-parte-estreia-6-janeiro-crunchyroll-sem-dublagem/"
+    },
+    {
+      "nome": "Crunchyroll no YouTube — trailer oficial da parte 2 de Rayearth",
+      "url": "https://www.youtube.com/watch?v=2igS7yyeA8I"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "rayearth-parte-2-6-janeiro-crunchyroll-sem-dublagem",
+  "imageAlt": "Hikaru, Umi e Fuu em arte de divulgação da parte 2 de Guerreiras Mágicas de Rayearth, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2igS7yyeA8I",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "rayearth-parte-2-poster-oficial",
+      "caption": "Pôster oficial da parte 2 de Guerreiras Mágicas de Rayearth. Imagem: TMS Entertainment/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:11:00-03:00"
+},
+{
+  "categorySlug": "terror",
+  "slug": "sexta-feira-13-oito-filmes-paramount-plus-hoje",
+  "title": "Oito filmes de Sexta-Feira 13 entraram hoje no Paramount+ — do original de 1980 a Jason em Manhattan",
+  "subtitle": "A maratona completa da era clássica chegou de uma vez ao catálogo americano do streaming, no ano em que o 13º filme da franquia estreia nos cinemas",
+  "excerpt": "O Paramount+ abriu 2027 com presente para fã de slasher: os oito primeiros filmes de Sexta-Feira 13, de 1980 a 1989, entraram hoje no catálogo. Vale o aviso: a lista confirmada é a dos Estados Unidos.",
+  "paragraphs": [
+    "Jason Voorhees começou o ano trabalhando: os oito primeiros filmes de Sexta-Feira 13 entraram hoje (1º) no catálogo do Paramount+, do original de 1980 até Sexta-Feira 13 Parte VIII: Jason Ataca Nova York, de 1989. É a era clássica inteira da franquia num lugar só, pronta para maratona de feriado. Abaixo, Jason em primeira imagem oficial do novo filme da série.",
+    "A lista completa: Sexta-Feira 13 (1980), Parte II, Parte III — a que apresentou a máscara de hóquei —, Parte IV: O Capítulo Final, Parte V: Um Novo Começo, Parte VI: Jason Vive, Parte VII: A Matança Continua e Parte VIII: Jason Ataca Nova York. Junto com eles, o catálogo americano do Paramount+ também recebeu hoje outros clássicos do gênero, como Drácula de Bram Stoker, Entrevista com o Vampiro, Cemitério Maldito 1 e 2 e A Lenda do Cavaleiro Sem Cabeça.",
+    "O timing não é coincidência: 2027 é o ano de Jason, o 13º filme da franquia e o primeiro nos cinemas em 18 anos, marcado para 13 de agosto — uma sexta-feira 13, claro. A maratona dos clássicos funciona como aquecimento perfeito para a estreia.",
+    "Vale o aviso honesto: as listas confirmadas são do catálogo dos Estados Unidos, e o catálogo brasileiro pode variar — confira no aplicativo antes de montar a maratona. E aí, qual é o seu Sexta-Feira 13 favorito dos oito? Conta nos comentários!"
+  ],
+  "tags": [
+    "Sexta-Feira 13",
+    "Jason Voorhees",
+    "Paramount+",
+    "terror",
+    "slasher",
+    "maratona"
+  ],
+  "sources": [
+    {
+      "nome": "ComingSoon — oito filmes de Sexta-Feira 13 chegam ao Paramount+ em 1º de janeiro",
+      "url": "https://www.comingsoon.net/movies/news/2253803-horror-franchise-eight-movies-paramount-plus-january-2027"
+    },
+    {
+      "nome": "Bloody Disgusting — todo o terror que chega ao streaming em janeiro de 2027",
+      "url": "https://bloody-disgusting.com/movie/3979627/all-the-horror-heading-to-hulu-netflix-tubi-other-streaming-services-in-january-2027/"
+    },
+    {
+      "nome": "TheWrap — tudo o que chega ao Paramount+ em janeiro de 2027",
+      "url": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "sexta-feira-13-oito-filmes-paramount-plus-hoje",
+  "imageAlt": "Jason Voorhees em cena de Sexta-Feira 13 Parte VI: Jason Vive, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "jason-first-look-1",
+      "caption": "Schuyler White como Jason Voorhees em primeira imagem oficial de Jason, o novo filme da franquia. Imagem: Horror Inc./divulgação via Entertainment Weekly"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:10:00-03:00"
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "venom-noir-homem-aranha-noir-fevereiro-marvel",
+  "title": "Venom entrou para o universo Noir: nova HQ do Homem-Aranha Noir chega em fevereiro com o simbionte nos anos 1930",
+  "subtitle": "A Marvel confirmou de vez o Venom Noir na minissérie de Alex Segura e Farid Karami; a edição nº 1 sai em 10 de fevereiro nos Estados Unidos",
+  "excerpt": "Depois de idas e vindas nas divulgações, a Marvel oficializou: Venom faz parte da nova minissérie do Homem-Aranha Noir, que estreia em 10 de fevereiro com roteiro de Alex Segura e arte de Farid Karami.",
+  "paragraphs": [
+    "A Nova York dos anos 1930 vai ficar ainda mais escura. A Marvel confirmou oficialmente que Venom faz parte da nova minissérie do Homem-Aranha Noir — o anúncio original já trazia o simbionte, as divulgações seguintes suavizaram a informação, mas os anúncios da série agora cravaram: Venom entrou para o universo Noir. A edição nº 1 sai em 10 de fevereiro de 2027 nos Estados Unidos, abrindo uma minissérie de cinco edições. Abaixo, arte de divulgação da série com o simbionte.",
+    "O roteiro é de Alex Segura, romancista policial autor de Secret Identity, com arte de Farid Karami. Na história, a vida de Peter Parker finalmente parece andar nos trilhos — até ele se envolver na investigação do desaparecimento do ex-namorado da nova namorada, um artefato misterioso do submundo e uma escuridão que ameaça engolir tudo. A escolha que a Marvel promete: o fascínio de um poder infinito ou pegar um assassino, sabendo que a decisão pode custar tudo.",
+    "Na edição nº 2, Peter já aparece mudando — mais impulsivo, mais rápido para a raiva — enquanto uma misteriosa mulher chamada Silver Sable aponta o dedo para Eddie Brock, o repórter caído em desgraça. Ou seja, o Venom Noir tem endereço, e ele é conhecido dos fãs.",
+    "A HQ tem 32 páginas e custa US$ 4,99 nos Estados Unidos, ainda sem anúncio de publicação no Brasil. E aí, Venom nos anos 1930 combina ou é mistura demais? Conta nos comentários!"
+  ],
+  "tags": [
+    "Homem-Aranha Noir",
+    "Venom",
+    "Marvel Comics",
+    "Alex Segura",
+    "Farid Karami",
+    "quadrinhos"
+  ],
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Venom oficialmente entra para o universo do Homem-Aranha Noir",
+      "url": "https://bleedingcool.com/comics/venom-officially-again-joins-the-spider-man-noir-universe/"
+    },
+    {
+      "nome": "Mystery Tribune — prévia de Spider-Man Noir nº 1, o mistério do Venom Noir de Alex Segura",
+      "url": "https://mysterytribune.com/spider-man-noir-comic-preview/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "venom-noir-homem-aranha-noir-fevereiro-marvel",
+  "imageAlt": "Capa de Spider-Man Noir nº 1, da Marvel Comics, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "venom-noir-capa-variante-marvel",
+      "caption": "Arte de divulgação de Spider-Man Noir com o simbionte Venom. Imagem: Marvel Comics/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T20:09:00-03:00"
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "samsung-qd-oled-5200-nits-83-polegadas-ces-2027",
+  "title": "Samsung mostra na CES 2027 um QD-OLED de 83 polegadas com pico de 5.200 nits — o mais brilhante da linha",
+  "subtitle": "A nova geração de painéis usa a estrutura Nano Gap para ganhar 16% de brilho sobre a anterior; produção em massa começa agora em janeiro, sem modelos nem preços",
+  "excerpt": "A Samsung Display leva à CES 2027 a nova geração dos painéis QD-OLED: pico de 5.200 nits, o primeiro tamanho de 83 polegadas da linha e produção em massa começando em janeiro. TVs com o painel são esperadas no primeiro semestre.",
+  "paragraphs": [
+    "A CES 2027 nem abriu e a guerra do brilho já começou: a Samsung Display anunciou a nova geração dos painéis QD-OLED para TVs, com pico de brilho de até 5.200 nits — cerca de 16% acima dos 4.500 nits da geração de 2026. E tem tamanho novo na família: pela primeira vez, um painel de 83 polegadas, que se junta aos de 55, 65 e 77 polegadas. Na foto de divulgação dá para ler na plaquinha: o primeiro QD-OLED de 83 polegadas para TV, com 5.200 nits.",
+    "O truque tem nome: Nano Gap. A Samsung Display aproximou a camada emissora azul dos pontos quânticos que geram o vermelho e o verde, reduzindo a luz perdida no caminho e ganhando até 20% de eficiência luminosa. O processo de fabricação das camadas, antes separado, virou um fluxo contínuo só. Vale o pé no chão: 5.200 nits é pico do painel, medido numa porção pequena da tela — na TV pronta, o número real costuma ser bem menor.",
+    "A produção em massa dos painéis começa agora em janeiro, e as primeiras TVs com a nova geração são esperadas no primeiro semestre de 2027. Na CES, a Samsung Display vai demonstrar o modelo de 83 polegadas com obras de vídeo do artista Roman De Giuli, cheias de cor e textura — o tipo de imagem que mostra o que o painel sabe fazer. Modelos e preços, por enquanto, nada.",
+    "Para quem monta a sala de cinema em casa, é o tipo de anúncio que vale acompanhar: OLED grande e brilhante era justamente o ponto fraco contra as miniLED. E aí, 83 polegadas cabem na sua sala dos sonhos? Conta nos comentários!"
+  ],
+  "tags": [
+    "Samsung Display",
+    "QD-OLED",
+    "CES 2027",
+    "TV",
+    "Nano Gap",
+    "tecnologia"
+  ],
+  "sources": [
+    {
+      "nome": "Xataka Home — novas TVs QD-OLED de 2027 serão maiores e mais brilhantes, até 83 polegadas e 5.200 nits",
+      "url": "https://www.xatakahome.com/televisores/nuevas-teles-qd-oled-para-2027-seran-grandes-brillantes-samsung-apunta-a-83-pulgadas-brillos-5-000-nits/amp"
+    },
+    {
+      "nome": "Movie News — Samsung Display coloca 5.200 nits num painel QD-OLED e adiciona o tamanho de 83 polegadas",
+      "url": "https://www.movienews.news/2027/01/samsung-display-puts-5200-nits-in-qd.html"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "samsung-qd-oled-5200-nits-83-polegadas-ces-2027",
+  "imageAlt": "Painel QD-OLED de 83 polegadas da Samsung Display em imagem de divulgação, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T20:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "toond-in-especial-ano-novo-jim-cummings-podcast",
+  "title": "A voz do Ursinho Pooh abriu o ano: Toon'd In!, de Jim Cummings, solta especial de Ano Novo de 40 minutos",
+  "subtitle": "Sem convidado desta vez, Jim e o produtor Chris revisitam os bastidores do podcast de dublagem e contam o que vem em 2027",
+  "excerpt": "Jim Cummings, a voz original do Ursinho Pooh, do Tigrão e do Darkwing Duck, abriu 2027 com um especial do seu podcast Toon'd In!: 40 minutos de bastidores ao lado do produtor Chris, já disponível nas plataformas.",
+  "paragraphs": [
+    "Quem cresceu ouvindo desenho animado conhece essa voz: Jim Cummings, o Ursinho Pooh e o Tigrão originais, além de Darkwing Duck e do Bafo de Onça, soltou hoje (1º) o especial de Ano Novo do seu podcast, o Toon'd In! with Jim Cummings. São cerca de 40 minutos de conversa, já disponíveis no Spotify, no Apple Podcasts e nos principais agregadores — programa em inglês, vale avisar.",
+    "Desta vez não tem convidado: Jim senta com o produtor Chris, o nome por trás da produção do programa, para revisitar a trajetória do podcast — as conversas marcantes, os convidados lendários da dublagem e os bastidores que o público não vê. O episódio também olha para frente e conta o que a dupla prepara para 2027, outro ano de entrevistas com vozes da animação.",
+    "O Toon'd In! existe desde 2023 e já passa de 180 episódios semanais dedicados ao mundo da dublagem e da animação — nas últimas semanas, por exemplo, passaram por lá Bob West, a voz do Barney, e Patrick Warburton, o Kronk de A Nova Onda do Imperador. Para quem ama os bastidores das vozes que marcaram a infância, é um prato cheio para o feriado.",
+    "E aí, qual personagem do Jim Cummings mora na sua memória afetiva: Pooh, Tigrão ou Darkwing Duck? Conta nos comentários — e feliz Ano Novo!"
+  ],
+  "tags": [
+    "Toon'd In!",
+    "Jim Cummings",
+    "podcast",
+    "dublagem",
+    "animação",
+    "Ursinho Pooh"
+  ],
+  "sources": [
+    {
+      "nome": "PODash — Toon'd In! with Jim Cummings, especial de Ano Novo",
+      "url": "https://www.Podash.com/podcast/6400123/"
+    },
+    {
+      "nome": "radio.net — Toon'd In! with Jim Cummings, episódio de 1º de janeiro de 2027",
+      "url": "https://ca.radio.net/podcast/toond-in-with-jim-cummings"
+    },
+    {
+      "nome": "Spotify — Toon'd In! with Jim Cummings",
+      "url": "https://open.spotify.com/show/2KcL9s28avVHQVEjFLPfMG"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "toond-in-especial-ano-novo-jim-cummings-podcast",
+  "imageAlt": "Arte do podcast Toon'd In! with Jim Cummings, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T20:07:00-03:00"
+},
+{
   "categorySlug": "filmes",
   "slug": "frankenstein-reborn-cut-netflix-hoje-trailer",
   "title": "Frankenstein: The Reborn Cut chegou hoje à Netflix — com 8 minutos a mais, comentários de del Toro e trailer novo",

@@ -9,6 +9,54 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-angry-birds-3-cinemas-brasil",
+  "slug": "angry-birds-3-o-filme",
+  "title": "Angry Birds 3: O Filme",
+  "excerpt": "Red vira pai de três filhotes na animação que estreia nos cinemas do Brasil.",
+  "imageUrl": "/capas/angry-birds-3-estreia-hoje-cinemas-brasil-adnet-porchat.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Cinemas (Brasil)",
+  "category": "Filmes",
+  "articleSlug": "angry-birds-3-estreia-hoje-cinemas-brasil-adnet-porchat"
+},
+{
+  "id": "launch-rayearth-parte-2-crunchyroll",
+  "slug": "rayearth-parte-2",
+  "title": "Guerreiras Mágicas de Rayearth — Parte 2",
+  "excerpt": "A segunda parte do remake estreia na Crunchyroll, legendada em português.",
+  "imageUrl": "/capas/rayearth-parte-2-6-janeiro-crunchyroll-sem-dublagem.svg",
+  "date": "2027-01-06T12:15:00-03:00",
+  "type": "Anime",
+  "platform": "Crunchyroll",
+  "category": "Animes",
+  "articleSlug": "rayearth-parte-2-6-janeiro-crunchyroll-sem-dublagem"
+},
+{
+  "id": "launch-zenless-zone-zero-3-5",
+  "slug": "zenless-zone-zero-3-5",
+  "title": "Zenless Zone Zero — Versão 3.5 “In Our Times”",
+  "excerpt": "Cecilia e Hugie estreiam na atualização de aniversário do RPG da HoYoverse.",
+  "imageUrl": "/capas/zenless-zone-zero-3-5-13-janeiro-cecilia-hugie.svg",
+  "date": "2027-01-13T12:00:00-03:00",
+  "type": "Jogo",
+  "platform": "PS5, Xbox Series, PC, iOS e Android",
+  "category": "Games",
+  "articleSlug": "zenless-zone-zero-3-5-13-janeiro-cecilia-hugie"
+},
+{
+  "id": "launch-spider-man-noir-1-venom",
+  "slug": "spider-man-noir-1",
+  "title": "Spider-Man Noir #1",
+  "excerpt": "Venom entra para o universo Noir na minissérie de Alex Segura e Farid Karami.",
+  "imageUrl": "/capas/venom-noir-homem-aranha-noir-fevereiro-marvel.svg",
+  "date": "2027-02-10T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "venom-noir-homem-aranha-noir-fevereiro-marvel"
+},
+{
   "id": "launch-frankenstein-reborn-cut-netflix",
   "slug": "frankenstein-reborn-cut",
   "title": "Frankenstein: The Reborn Cut",
