@@ -2,6 +2,21 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "minions-monstros-hbo-max-hoje-1-janeiro": "capas7",
+  "minions-monstros-trailer-final-universal": "capas7",
+  "jennifers-body-2-amanda-seyfried-needy-roteiro-pronto": "capas7",
+  "jennifers-body-2-megan-fox-amanda-seyfried": "capas7",
+  "frisco-king-episodio-4-hoje-paramount-plus": "capas7",
+  "lona-wit-studio-primeiros-minutos-episodio-1": "capas7",
+  "massive-frontier-gratis-steam-hoje-13h": "capas7",
+  "massive-frontier-batalha-frotas-tide": "capas7",
+  "mattel-dc-legacy-ultimate-figuras-hoje-absolute-batman": "capas7",
+  "mattel-dc-legacy-absolute-batman-figura": "capas7",
+  "disney-remove-app-star-wars-11-anos": "capas7",
+  "star-wars-app-disney-aposentado": "capas7",
+  "new-rockstars-tudo-que-erramos-2026-podcast": "capas7",
+  "maratona-ano-novo-2027-8-titulos-feriado": "capas7",
+  "frankenstein-renascimento-versao-estendida-netflix": "capas7",
   "vingadores-doutor-destino-700-milhoes-eua-pantera-negra-avatar": "capas7",
   "ahsoka-2-temporada-trailer-virada-ano-thrawn": "capas7",
   "marvel-rivals-ano-novo-times-square-titulo-gratis": "capas7",

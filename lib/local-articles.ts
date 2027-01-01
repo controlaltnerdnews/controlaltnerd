@@ -86,6 +86,420 @@ interface LocalArticleSeed {
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
   "categorySlug": "filmes",
+  "slug": "minions-monstros-hbo-max-hoje-1-janeiro",
+  "title": "Minions & Monstros chegou hoje à HBO Max: os amarelinhos invadem a Hollywood dos anos 1920",
+  "subtitle": "Animação da Illumination entra no catálogo neste 1º de janeiro, incluída na assinatura; são 87 minutos de caos com monstros de verdade",
+  "excerpt": "Para começar 2027 sem sair do sofá, Minions & Monstros entrou hoje (1º) na HBO Max, incluído na assinatura. Na aventura, os Minions viram astros do cinema mudo — até o cinema falado acabar com a festa.",
+  "paragraphs": [
+    "O primeiro dia do ano ganhou programa para a família inteira: Minions & Monstros chegou nesta sexta-feira (1º) à HBO Max no Brasil, incluído na assinatura, segundo a programação de janeiro da plataforma. São cerca de 87 minutos — o filme curto ideal para caber antes do almoço de Ano Novo. Abaixo, os Minions em imagem de divulgação.",
+    "Na história, os amarelinhos vão parar na Hollywood dos anos 1920 e viram estrelas do cinema mudo. Quando o cinema falado chega, a carreira deles desaba — e James decide dirigir o próprio filme. O problema: os monstros que ele recruta para o elenco são de verdade. Confira o trailer final oficial da Universal Pictures Brasil abaixo.",
+    "Dirigido por Pierre Coffin, que também faz as vozes dos Minions, com roteiro dele e de Brian Lynch, o filme traz ainda Christoph Waltz, Jeff Bridges, Jesse Eisenberg, Zoey Deutch e Allison Janney no elenco original. A recepção foi boa: 89% das 183 avaliações da crítica são positivas no Rotten Tomatoes, com elogios à homenagem à história do cinema. Abaixo, a arte do trailer final.",
+    "É o duelo de animações do feriado: enquanto Angry Birds 3 estreia hoje nos cinemas, os Minions jogam em casa. E aí, qual vai ser o programa da sua família neste 1º de janeiro? Conta nos comentários — e feliz Ano Novo!"
+  ],
+  "tags": [
+    "Minions & Monstros",
+    "HBO Max",
+    "Illumination",
+    "animação",
+    "streaming"
+  ],
+  "sources": [
+    {
+      "nome": "O Vício — lançamentos de streaming de janeiro de 2027",
+      "url": "https://ovicio.com.br/netflix-prime-video-hbo-max-os-principais-lancamentos-em-streaming-de-janeiro-de-2027/"
+    },
+    {
+      "nome": "MeUGamer — o que assistir no primeiro dia do ano",
+      "url": "https://www.meugamer.com/entretenimento/feliz-ano-novo-2027-que-assistir-dia-1/"
+    },
+    {
+      "nome": "Maratona Pop — estreias da virada do ano",
+      "url": "https://maratonapop.com/en-au/articles/the-angry-birds-movie-3-in-theaters-or-minions-at-home-new-years-releases-3112-to-61"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "minions-monstros-hbo-max-hoje-1-janeiro",
+  "imageAlt": "Minions em cena de divulgação de Minions & Monstros, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:14:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=lt1HAxpAZn4",
+  "youtubeAfterParagraph": 1,
+  "inlineImages": [
+    {
+      "afterParagraph": 2,
+      "imageSlug": "minions-monstros-trailer-final-universal",
+      "caption": "Arte do trailer final de Minions & Monstros. Imagem: Universal Pictures Brasil/YouTube"
+    }
+  ]
+},
+{
+  "categorySlug": "terror",
+  "slug": "jennifers-body-2-amanda-seyfried-needy-roteiro-pronto",
+  "title": "Jennifer's Body 2: Amanda Seyfried já sabe onde Needy está — e o roteiro de Diablo Cody está pronto",
+  "subtitle": "Atriz diz que conhecer o destino da personagem é o que a faz querer voltar; Megan Fox também retorna e a sequência é tratada como iminente",
+  "excerpt": "A sequência de Jennifer's Body ganhou o empurrão que faltava: Amanda Seyfried revelou que já sabe o que aconteceu com Needy depois do filme de 2009 — e é isso que a convenceu a voltar.",
+  "paragraphs": [
+    "A virada do ano trouxe notícia boa para quem defende Jennifer's Body desde 2009. Em entrevista à Harper's BAZAAR repercutida nesta quinta-feira (31), Amanda Seyfried, a Needy do filme original, contou que não precisa mais imaginar o destino da personagem: ela já sabe onde Needy está. Nas palavras dela, é exatamente isso que a faz querer fazer a sequência. Abaixo, Megan Fox como Jennifer em imagem de divulgação.",
+    "O roteiro de Jennifer's Body 2 já está pronto, escrito por Diablo Cody, roteirista do original. Seyfried e Megan Fox estão confirmadas de volta; já o retorno da diretora Karyn Kusama segue como rumor, ainda sem confirmação oficial. Abaixo, as duas protagonistas em imagem de divulgação.",
+    "Em conversa anterior no podcast Petticoat Revolution, Cody adiantou o tom da continuação: explorar ainda mais por que Jennifer é uma personagem simpática — isolada, solitária e insegura, antes e depois da transformação. Ela chamou a sequência de iminente, mas ainda não há data de filmagem nem de estreia anunciada.",
+    "Lançado em 2009 e redescoberto como cult, o original falava de autonomia do corpo, sexualidade e de quem é o monstro de verdade — temas que envelheceram assustadoramente bem. E você, quer ver Jennifer e Needy de volta? Conta nos comentários."
+  ],
+  "tags": [
+    "Jennifer's Body 2",
+    "Amanda Seyfried",
+    "Megan Fox",
+    "Diablo Cody",
+    "terror"
+  ],
+  "sources": [
+    {
+      "nome": "ComicBook — Amanda Seyfried e a maior pergunta de Jennifer's Body 2",
+      "url": "https://comicbook.com/movies/news/amanda-seyfried-addresses-the-biggest-question-for-jennifers-body-2-and-its-a-perfect-tease/"
+    },
+    {
+      "nome": "12AM — Amanda Seyfried sabe a história de Needy em Jennifer's Body 2",
+      "url": "https://12am.live/updates/amanda-seyfried-knows-needy-s-story-in-jennifer-s-body-2"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "jennifers-body-2-amanda-seyfried-needy-roteiro-pronto",
+  "imageAlt": "Megan Fox como Jennifer em imagem de divulgação de Jennifer's Body, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:13:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "jennifers-body-2-megan-fox-amanda-seyfried",
+      "caption": "Megan Fox e Amanda Seyfried, Jennifer e Needy. Imagem: divulgação via 12AM"
+    }
+  ]
+},
+{
+  "categorySlug": "series",
+  "slug": "frisco-king-episodio-4-hoje-paramount-plus",
+  "title": "Frisco King chega à metade da temporada hoje: episódio 4 já está no Paramount+",
+  "subtitle": "Série de Taylor Sheridan com Samuel L. Jackson lança capítulo novo nesta sexta (1º); final da temporada é em 29 de janeiro",
+  "excerpt": "Quem acompanha Frisco King tem episódio novo neste feriado: o capítulo 4, que marca a metade da primeira temporada, chegou hoje (1º) ao Paramount+ no Brasil.",
+  "paragraphs": [
+    "Feriado com episódio novo: Frisco King lançou nesta sexta-feira (1º) o seu quarto capítulo no Paramount+, incluído na assinatura no Brasil. É a metade da primeira temporada da série protagonizada por Samuel L. Jackson, que estreou em 18 de dezembro e vem lançando um episódio por semana, sempre às sextas. Abaixo, cena de divulgação do episódio.",
+    "Criada por Taylor Sheridan, o nome por trás de Yellowstone e Tulsa King, a série acompanha Russell Lee Washington Jr., personagem de Jackson, construindo seu império do crime em Frisco, no Texas, depois de cruzar o caminho de Dwight Manfredi. São oito episódios no total, todos escritos por Sheridan. Abaixo, arte de divulgação da série.",
+    "O calendário segue semanal: episódio 5 em 8 de janeiro, 6 no dia 15, 7 no dia 22 e o final da temporada em 29 de janeiro. Para quem ainda não começou, são quatro episódios disponíveis — maratona que cabe no feriado sem tomar o fim de semana inteiro.",
+    "E aí, você já entrou no império de Lee Washington ou vai esperar a temporada fechar para maratonar de uma vez? Conta nos comentários."
+  ],
+  "tags": [
+    "Frisco King",
+    "Samuel L. Jackson",
+    "Paramount+",
+    "Taylor Sheridan",
+    "Tulsa King"
+  ],
+  "sources": [
+    {
+      "nome": "MeUGamer — Frisco King episódio 4 já está disponível",
+      "url": "https://www.meugamer.com/noticias-de-series/frisco-king-episodio-4-assistir1/"
+    },
+    {
+      "nome": "ScreenRant — séries do Paramount+ para maratonar no fim de semana",
+      "url": "https://screenrant.com/best-new-paramount-plus-series-binge-watch-weekend-january-1-3-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "frisco-king-episodio-4-hoje-paramount-plus",
+  "imageAlt": "Lee de costas, de chapéu azul, conversando ao ar livre em Frisco King, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:12:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "frisco-king-estreia-paramount-plus-samuel-l-jackson",
+      "caption": "Samuel L. Jackson como Russell Lee Washington Jr. em Frisco King. Imagem: Paramount+/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "animes",
+  "slug": "lona-wit-studio-primeiros-minutos-episodio-1",
+  "title": "LONA: WIT Studio libera os primeiros minutos do episódio 1 — abraços que estilhaçam avatares",
+  "subtitle": "Anime original de Akiko Nogi e Takashi Katagiri estreia em abril de 2027 no Japão; prévia oficial já está no YouTube do estúdio",
+  "excerpt": "O WIT Studio abriu 2027 mostrando o começo de LONA: cerca de três minutos do episódio 1 do anime original já estão no YouTube oficial do estúdio, antes da estreia em abril.",
+  "paragraphs": [
+    "Ano novo, anime novo na vitrine. Nesta sexta-feira (1º), o WIT Studio liberou cerca de três minutos da abertura do episódio 1 de LONA, seu anime original de ficção científica. A prévia oficial está no canal do estúdio no YouTube — confira abaixo.",
+    "A cena mostra a contagem regressiva para uma nova era de Mahora, o espaço de realidade virtual onde as pessoas vivem e trabalham. A novidade é o toque: pela primeira vez, avatares podem se encostar. No cruzamento de Shibuya, a multidão comemora com abraços e cumprimentos — até que as pessoas tocadas começam a se estilhaçar como vidro.",
+    "Na história, avatares de mortos, chamados LDoS, aparecem em Mahora, e quem tem o avatar destruído entra em coma no mundo real. O governo recorre ao laboratório LONA, onde a pesquisadora Ao e sua aprendiz Sango analisam o cérebro dos mortos para entender o fenômeno. O roteiro é de Akiko Nogi, a direção de Takashi Katagiri (Spy x Family: Code White) e o design original de personagens é de Posuka Demizu, de The Promised Neverland.",
+    "LONA estreia em abril de 2027 no Japão, nas 28 emissoras da rede MBS/TBS, e a HIDIVE transmite na primavera do hemisfério norte; exibição oficial no Brasil ainda não foi confirmada. E aí, o mistério dos abraços mortais te pegou? Conta nos comentários."
+  ],
+  "tags": [
+    "LONA",
+    "WIT Studio",
+    "anime",
+    "Akiko Nogi",
+    "Spy x Family"
+  ],
+  "sources": [
+    {
+      "nome": "Anime Trending — WIT Studio mostra os primeiros minutos de LONA",
+      "url": "https://www.animetrending.com/news/2026/12/31/wit-studio-previews-opening-minutes-of-original-anime-lona"
+    },
+    {
+      "nome": "Anime.com — LONA libera abertura do episódio 1",
+      "url": "https://www.anime.com/news/lona-episode-1-opening-footage-wit-studio-youtube"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lona-wit-studio-primeiros-minutos-episodio-1",
+  "imageAlt": "Thumbnail oficial dos primeiros minutos de LONA, do WIT Studio, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:11:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Ne7K61aXGmU",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "games",
+  "slug": "massive-frontier-gratis-steam-hoje-13h",
+  "title": "Massive Frontier abre hoje grátis no Steam: um MMO espacial com uma galáxia só para todo mundo",
+  "subtitle": "Jogo da Quantum Gaming Studio libera às 13h de Brasília para PC, Mac e Linux, em beta e sem reset para quem já testava",
+  "excerpt": "Quem quer começar 2027 comandando uma frota tem compromisso às 13h: Massive Frontier, MMO espacial gratuito, abre hoje (1º) no Steam para Windows, Mac e Linux.",
+  "paragraphs": [
+    "O feriado ganhou lançamento: Massive Frontier abre nesta sexta-feira (1º) no Steam, gratuito para Windows, macOS (Apple Silicon) e Linux. O horário previsto é 16h UTC — 13h no horário de Brasília — segundo o post oficial de lançamento. A proposta é simples: uma galáxia persistente compartilhada por todo mundo, sem escolher servidor e sem o risco de cair longe dos amigos. Abaixo, o mapa galáctico do jogo.",
+    "Você comanda uma frota, não uma nave só: escolhe uma entre onze facções, começa com uma ponte de comando e um caça e evolui até encouraçados e dreadnoughts — são dez classes e quase 900 modelos de nave. Dá para lutar contra outros jogadores ou contra a Tide, a enxame alienígena que destruiu o primeiro lar da humanidade, além de minerar, comerciar e construir sua base. Abaixo, uma batalha de frotas contra a Tide.",
+    "Vale o aviso honesto: apesar de o Steam listar 1º de janeiro como lançamento, o FAQ oficial diz que o jogo entra em beta — espere bugs e mudanças. Em compensação, não há reset: quem já jogava no alfa aberto mantém tudo. De 1º a 8 de janeiro, vitórias contra a Tide rendem XP em dobro, e o modelo de monetização ainda não foi definido pelo estúdio.",
+    "MMO espacial grátis, uma galáxia só e beta aberto no primeiro dia do ano: você vai entrar para qual facção? Conta nos comentários."
+  ],
+  "tags": [
+    "Massive Frontier",
+    "Steam",
+    "MMO",
+    "jogo grátis",
+    "Quantum Gaming Studio"
+  ],
+  "sources": [
+    {
+      "nome": "iGameMag — Massive Frontier: data e detalhes do lançamento",
+      "url": "https://igamemag.com/en-gb/massive-frontier-release-date/"
+    },
+    {
+      "nome": "Steam — anúncio oficial de lançamento de Massive Frontier",
+      "url": "https://store.steampowered.com/news/app/4578730/view/296838234821888867"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "massive-frontier-gratis-steam-hoje-13h",
+  "imageAlt": "Mapa galáctico de Massive Frontier, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:10:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "massive-frontier-batalha-frotas-tide",
+      "caption": "Batalha de frotas contra a Tide em Massive Frontier. Imagem: Quantum Gaming Studio/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "mattel-dc-legacy-ultimate-figuras-hoje-absolute-batman",
+  "title": "Mattel assume a DC hoje: linha Legacy estreia com Absolute Batman, Bane montável e pré-venda à tarde",
+  "subtitle": "Nova era de figuras de 6 polegadas tem live oficial às 15h de Brasília e pré-vendas a partir das 16h; Ultimate Edition traz Batman e Coringa de A Piada Mortal",
+  "excerpt": "A virada do ano marca a troca de guarda nos bonecos da DC: a Mattel lança hoje (1º) suas linhas Legacy Collection e Ultimate Edition, com Absolute Batman de estrela.",
+  "paragraphs": [
+    "2027 começa com troca de era para colecionador: a Mattel estreia hoje (1º) suas novas linhas de figuras da DC, a Legacy Collection e a Ultimate Edition, voltando à escala de 6 polegadas — menor que as 7 da era McFarlane. Tem live oficial de revelação às 15h de Brasília e pré-vendas abrindo às 16h, segundo a imprensa especializada. Abaixo, a wave Absolute com o Bane montável.",
+    "O destaque dos quadrinhos é o Universo Absolute: Absolute Batman, Absolute Mulher-Gato, Absolute Flash (Wally West) e Absolute Gavião Negro formam a wave que monta o Absolute Bane como figura Build-a-Figure. Completam a leva o Lanterna Verde John Stewart e o Flash da fase All-In. Abaixo, a figura do Absolute Batman com seu machado gigante em forma de morcego.",
+    "Do live-action vem a turma de Pacificador: Pacificador, Vigilante, Judomaster e Bloodsport montam o Pacificador de cueca, além da versão deluxe com a Peacecycle e o pack Superman vs. Ultraman. Já a Ultimate Edition, mais premium, traz Batman e Coringa de A Piada Mortal, Arlequina, Superman com Krypto e Pacificador com Eagly. Preços sugeridos nos EUA: US$ 25,99 nas Legacy comuns, US$ 28,99 nas com peça montável e US$ 34,99 nas Ultimate.",
+    "É o começo de uma nova coleção — e do velho dilema da prateleira. Qual figura entra primeiro na sua: o Absolute Batman ou o Batman de A Piada Mortal? Conta nos comentários."
+  ],
+  "tags": [
+    "Mattel",
+    "DC Comics",
+    "Absolute Batman",
+    "figuras de ação",
+    "colecionáveis"
+  ],
+  "sources": [
+    {
+      "nome": "ToyNewsI — imagens oficiais das figuras DC Legacy e Ultimate da Mattel",
+      "url": "https://toynewsi.com/241-67998?utm_source=dlvr.it&utm_medium=facebook"
+    },
+    {
+      "nome": "Mephitsu — Mattel lança DC Legacy Collection e Ultimate Edition",
+      "url": "https://www.mephitsu.co.uk/post/mattel-launches-its-dc-collector-legacy-collection-and-ultimate-edition-figures"
+    },
+    {
+      "nome": "Toy Habits — imagens oficiais das linhas DC da Mattel",
+      "url": "https://toyhabits.com/mattel-dc-legacy-collection-and-ultimate-edition-official-images-surface-on-mattel-creations/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "mattel-dc-legacy-ultimate-figuras-hoje-absolute-batman",
+  "imageAlt": "Figuras Absolute Batman, Mulher-Gato, Flash, Gavião Negro e Bane da Mattel, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:09:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "mattel-dc-legacy-absolute-batman-figura",
+      "caption": "Figura do Absolute Batman da linha DC Legacy. Imagem oficial: Mattel/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "disney-remove-app-star-wars-11-anos",
+  "title": "Disney aposenta o app oficial de Star Wars após 11 anos — e manda todo mundo para o site",
+  "subtitle": "Aplicativo saiu da App Store dos EUA e do Google Play na virada do ano; lançado em 2015, ele contava os dias para O Despertar da Força",
+  "excerpt": "Um pedaço da era Disney de Star Wars se despediu na virada: o app oficial da franquia foi removido das lojas após 11 anos, sem explicação pública da empresa.",
+  "paragraphs": [
+    "A Disney tirou do ar o aplicativo oficial de Star Wars: ele sumiu da App Store dos EUA para iPhone e iPad nesta quinta-feira (31), e a versão Android também saiu do Google Play, segundo o 9to5Mac. A empresa não explicou o motivo e está direcionando os fãs para o StarWars.com. Abaixo, o ícone do aplicativo em imagem de divulgação.",
+    "O fim já estava anunciado dentro do próprio app: em novembro, um aviso interno dizia que ele não seria mais atualizado depois de 14 de dezembro de 2026. A última atualização, a versão 3.12.0, saiu em 18 de novembro só com correções menores — e o app ainda ficou 17 dias na loja depois do prazo. Abaixo, imagem de divulgação da área Star Wars Launch Bay.",
+    "Lançado em 8 de julho de 2015, o app nasceu como contagem regressiva para Star Wars: O Despertar da Força e virou um hub de fãs: alertas de trailers e notícias, previsão do tempo temática comparando sua cidade com planetas da galáxia, selfies com personagens, interfaces do Lado da Luz e do Lado Sombrio e o Force Trainer, que transformava o iPhone em sabre de luz para desviar tiros de droide de treinamento.",
+    "A aposentadoria chega bem no ano dos 50 anos de Star Wars, com a versão restaurada do filme de 1977 voltando aos cinemas em 19 de fevereiro. Você ainda tinha o app instalado ou já tinha virado relíquia no celular? Conta nos comentários."
+  ],
+  "tags": [
+    "Star Wars",
+    "Disney",
+    "aplicativo",
+    "App Store",
+    "Lucasfilm"
+  ],
+  "sources": [
+    {
+      "nome": "9to5Mac — Disney retira app de Star Wars após 11 anos",
+      "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+    },
+    {
+      "nome": "WDW News Today — Disney aposenta app oficial de Star Wars",
+      "url": "https://wdwnt.com/2026/12/disney-retires-official-star-wars-app-after-11-years/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "disney-remove-app-star-wars-11-anos",
+  "imageAlt": "Aplicativo oficial de Star Wars em imagem de divulgação, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:08:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "star-wars-app-disney-aposentado",
+      "caption": "Área Star Wars Launch Bay. Imagem: divulgação via WDW News Today"
+    }
+  ]
+},
+{
+  "categorySlug": "podcast",
+  "slug": "new-rockstars-tudo-que-erramos-2026-podcast",
+  "title": "New Rockstars fecha 2026 confessando tudo o que errou — de Doutor Destino a Lanterns",
+  "subtitle": "Episódio de 1h32 revisa as teorias e previsões do ano, incluindo a nota de Vingadores: Doutor Destino e as apostas de bilheteria",
+  "excerpt": "Transparência rara no mundo das teorias: o New Rockstars encerrou 2026 com um episódio inteiro dedicado a tudo o que errou (e acertou) no ano.",
+  "paragraphs": [
+    "Quem vive de teoria também erra — e o New Rockstars resolveu admitir em público. O episódio Everything We Got Wrong in 2026!, lançado nesta quinta-feira (31), tem 1h32 e passa a limpo as previsões e leituras do canal ao longo do ano. Confira o episódio oficial abaixo.",
+    "A pauta é um tour pelo ano geek: Vingadores: Doutor Destino abre a conversa logo aos 5 minutos — incluindo a discussão sobre a nota do filme —, seguido de Homem-Aranha: Um Novo Dia, VisionQuest, Lanterns, Supergirl, Stranger Things e Demolidor: Renascido. Tem ainda um bloco só para as previsões de bilheteria de 2026 e outro para o futuro da indústria do cinema.",
+    "O formato é o antídoto perfeito para a temporada de retrospectivas: em vez de só celebrar os acertos, Erik Voss e a equipe encaram as teorias que não se confirmaram — bruxas latverianas e Homem-Aranha mutante entram na lista de perguntas do episódio. Para quem acompanhou cada breakdown de trailer em 2026, é o fechamento honesto do ano.",
+    "E você: qual foi a sua maior teoria errada de 2026? Conta nos comentários — sem vergonha, todo mundo errou alguma."
+  ],
+  "tags": [
+    "New Rockstars",
+    "podcast",
+    "Vingadores Doutor Destino",
+    "retrospectiva 2026",
+    "teorias"
+  ],
+  "sources": [
+    {
+      "nome": "New Rockstars — Everything We Got Wrong in 2026 (YouTube oficial)",
+      "url": "https://www.youtube.com/watch?v=u5Yxb6ixpZY"
+    },
+    {
+      "nome": "PodsDaily — episódio mais recente do New Rockstars Podcast",
+      "url": "https://podsdaily.com/podcast/new-rockstars"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "new-rockstars-tudo-que-erramos-2026-podcast",
+  "imageAlt": "Thumbnail do episódio Everything We Got Wrong in 2026 do New Rockstars, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:07:00-03:00",
+  "youtubeUrl": "https://www.youtube.com/watch?v=u5Yxb6ixpZY",
+  "youtubeAfterParagraph": 0
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "maratona-ano-novo-2027-8-titulos-feriado",
+  "title": "Maratona de Ano Novo: 8 filmes e séries para o feriado de 1º de janeiro",
+  "subtitle": "Do lançamento de hoje na HBO Max à minissérie para resolver numa tarde: o roteiro de tela do primeiro dia de 2027, com onde assistir",
+  "excerpt": "O primeiro dia de 2027 está bem servido de tela. Reunimos oito títulos para o feriado — estreias de hoje, maratonas curtas e o sucesso para rever — com onde assistir a cada um no Brasil.",
+  "paragraphs": [
+    "Feliz Ano Novo! O dia 1º costuma começar devagar, com a ceia ainda na geladeira e a família negociando o controle remoto. Para encerrar a negociação, separamos oito opções reais e disponíveis hoje no Brasil — tem estreia de streaming, cinema, minissérie fechada e até aquecimento para o episódio de domingo. Confira os catálogos no aplicativo antes de reunir a família, porque disponibilidade pode mudar.",
+    "1. Minions & Monstros (HBO Max) — A estreia do dia para a família: os Minions viram astros do cinema mudo na Hollywood dos anos 1920 e libertam monstros de verdade ao tentar fazer o próprio filme. Entrou hoje na HBO Max, incluído na assinatura, com 87 minutos que cabem antes do almoço.",
+    "2. O Gêmeo (Netflix) — Para quem quer começar e terminar uma história no feriado: a minissérie britânica de seis episódios, todos liberados de uma vez, traz Jamie Dornan em dose dupla como dois irmãos idênticos separados por um acidente e muitos segredos. Estreou hoje na Netflix.",
+    "3. Angry Birds 3: O Filme (cinemas) — O programa de sair de casa: Red agora lida com a paternidade enquanto parte em missão para salvar a Ilha dos Pássaros, com Marcelo Adnet e Fábio Porchat de volta na dublagem brasileira. Estreia hoje nos cinemas do Brasil.",
+    "4. Frankenstein: Renascimento — versão estendida (Netflix) — O cinema de verdade sem sair do sofá: a Netflix libera hoje a versão estendida do filme de Guillermo del Toro, com cerca de 2h38 e minutos a mais em relação à versão conhecida. Programa adulto para a noite, com calma.",
+    "5. Frisco King, episódio 4 (Paramount+) — A série em andamento para colocar em dia: o capítulo de hoje marca a metade da temporada de Samuel L. Jackson como o gângster Lee Washington no Texas. São quatro episódios disponíveis, maratona que cabe no feriado.",
+    "6. Harry Potter e a Pedra Filosofal, episódios 1 e 2 (HBO Max) — O aquecimento perfeito: os dois primeiros episódios da série da HBO preparam para o episódio 3, que chega neste domingo, às 22h. Para quem ainda não entrou em Hogwarts, o feriado é a hora.",
+    "7. Homem-Aranha: Um Novo Dia (HBO Max) — O sucesso para rever: o maior filme de bilheteria de 2026, com US$ 2,54 bilhões no mundo, está na HBO Max desde 27 de novembro. Vale para reparar nos detalhes ou finalmente assistir sem pressa.",
+    "8. Rick and Morty, 9ª temporada (Netflix) — A maratona animada adulta: os 10 episódios da nova temporada chegaram de uma vez à Netflix no Brasil na virada do ano. Para fechar o feriado no modo caos multiversal. E aí, qual vai ser o seu programa de hoje? Conta nos comentários e feliz 2027!"
+  ],
+  "tags": [
+    "Ano Novo",
+    "maratona",
+    "o que assistir",
+    "HBO Max",
+    "Netflix",
+    "feriado"
+  ],
+  "sources": [
+    {
+      "nome": "MeUGamer — o que assistir no primeiro dia do ano",
+      "url": "https://www.meugamer.com/entretenimento/feliz-ano-novo-2027-que-assistir-dia-1/"
+    },
+    {
+      "nome": "O Vício — lançamentos de streaming de janeiro de 2027",
+      "url": "https://ovicio.com.br/netflix-prime-video-hbo-max-os-principais-lancamentos-em-streaming-de-janeiro-de-2027/"
+    },
+    {
+      "nome": "Maratona Pop — estreias da virada do ano",
+      "url": "https://maratonapop.com/en-au/articles/the-angry-birds-movie-3-in-theaters-or-minions-at-home-new-years-releases-3112-to-61"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "maratona-ano-novo-2027-8-titulos-feriado",
+  "imageAlt": "Arte da série Harry Potter na HBO Max, imagem inteira sem corte",
+  "publishedAt": "2027-01-01T08:06:00-03:00",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "minions-monstros-hbo-max-hoje-1-janeiro",
+      "caption": "Minions & Monstros estreou hoje na HBO Max. Imagem: Illumination/Universal Pictures, divulgação"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "o-gemeo-netflix-jamie-dornan-estreia-1-janeiro",
+      "caption": "Jamie Dornan em dose dupla em O Gêmeo. Imagem: Netflix/divulgação"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "angry-birds-3-pre-estreia-hoje-estreia-1-janeiro-brasil",
+      "caption": "Angry Birds 3 estreia hoje nos cinemas brasileiros. Imagem: divulgação"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "frankenstein-renascimento-versao-estendida-netflix",
+      "caption": "Frankenstein, de Guillermo del Toro, em versão estendida na Netflix. Imagem: Netflix/divulgação"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "frisco-king-episodio-4-hoje-paramount-plus",
+      "caption": "Frisco King chega ao episódio 4 hoje. Imagem: Paramount+/divulgação"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
+      "caption": "Harry Potter na HBO: episódios 1 e 2 disponíveis, o 3 chega domingo. Imagem: HBO/divulgação"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "homem-aranha-um-novo-dia-estendido-netflix-eua-hbo-max-brasil",
+      "caption": "Homem-Aranha: Um Novo Dia segue na HBO Max. Imagem: Marvel Studios/divulgação"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "rick-and-morty-9-temporada-netflix-brasil-hoje",
+      "caption": "Rick and Morty: 9ª temporada completa na Netflix. Imagem: Adult Swim/divulgação"
+    }
+  ]
+},
+{
+  "categorySlug": "filmes",
   "slug": "vingadores-doutor-destino-700-milhoes-eua-pantera-negra-avatar",
   "title": "Vingadores: Doutor Destino passa Pantera Negra e Avatar 2 e vira a 7ª maior bilheteria da história nos EUA",
   "subtitle": "US$ 700,6 milhões em 13 dias no mercado doméstico empatam o recorde de velocidade de Homem-Aranha: Um Novo Dia; no mundo, já são US$ 1,68 bilhão",

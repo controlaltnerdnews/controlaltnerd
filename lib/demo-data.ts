@@ -9,6 +9,44 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-massive-frontier-steam",
+  "slug": "massive-frontier",
+  "title": "Massive Frontier",
+  "excerpt": "MMO espacial gratuito abre em beta no Steam para PC, Mac e Linux, com uma galáxia compartilhada.",
+  "imageUrl": "/capas/massive-frontier-gratis-steam-hoje-13h.svg",
+  "date": "2027-01-01T13:00:00-03:00",
+  "type": "Jogo",
+  "platform": "Steam (PC/Mac/Linux)",
+  "category": "Games",
+  "articleSlug": "massive-frontier-gratis-steam-hoje-13h"
+},
+{
+  "id": "launch-minions-monstros-hbo-max",
+  "slug": "minions-monstros-hbo-max",
+  "title": "Minions & Monstros",
+  "excerpt": "Animação da Illumination chega à HBO Max no Brasil, incluída na assinatura.",
+  "imageUrl": "/capas/minions-monstros-hbo-max-hoje-1-janeiro.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "HBO Max",
+  "category": "Filmes",
+  "articleSlug": "minions-monstros-hbo-max-hoje-1-janeiro"
+},
+{
+  "id": "launch-lona-anime-abril-2027",
+  "slug": "lona-anime",
+  "title": "LONA",
+  "excerpt": "Anime original do WIT Studio estreia em abril de 2027 no Japão; HIDIVE transmite na primavera, sem confirmação para o Brasil.",
+  "imageUrl": "/capas/lona-wit-studio-primeiros-minutos-episodio-1.svg",
+  "date": "2027-04-01T12:00:00-03:00",
+  "datePrecision": "month",
+  "dateLabel": "Abril de 2027 (sem dia exato)",
+  "type": "Anime",
+  "platform": "MBS/TBS (Japão) e HIDIVE",
+  "category": "Animes",
+  "articleSlug": "lona-wit-studio-primeiros-minutos-episodio-1"
+},
+{
   "id": "launch-ahsoka-2-temporada",
   "slug": "ahsoka-2-temporada",
   "title": "Ahsoka — 2ª temporada",
