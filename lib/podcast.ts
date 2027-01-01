@@ -100,7 +100,15 @@ export async function getPodcastEpisodes(): Promise<Episode[]> {
       })
       .filter((ep): ep is Episode => Boolean(ep))
       .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
-    return episodes.length ? episodes : LOCAL_EPISODES;
+    if (!episodes.length) return LOCAL_EPISODES;
+    // Feed/Apple podem atrasar na virada do episódio: completa com os
+    // episódios locais conhecidos que ainda não apareceram no RSS,
+    // sem duplicar quando o feed atualizar (mesmo número).
+    const feedNumbers = new Set(episodes.map((ep) => ep.number).filter(Boolean));
+    const missingLocal = LOCAL_EPISODES.filter((ep) => ep.number && !feedNumbers.has(ep.number));
+    return [...missingLocal, ...episodes].sort((a, b) =>
+      (b.publishedAt || "").localeCompare(a.publishedAt || ""),
+    );
   } catch {
     return LOCAL_EPISODES;
   }
