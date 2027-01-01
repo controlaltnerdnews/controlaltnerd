@@ -2,6 +2,20 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "frankenstein-reborn-cut-netflix-hoje-trailer": "capas7",
+  "mushoku-tensei-3-parte-2-julho-2027-orsted": "capas7",
+  "the-five-star-weekend-prime-video-hoje-jennifer-garner": "capas7",
+  "pendulum-estreia-hoje-eua-critica-17-rotten-tomatoes": "capas7",
+  "showa-american-story-arte-ano-novo-2027-outubro": "capas7",
+  "quarteto-fantastico-first-foes-mago-13-janeiro-marvel": "capas7",
+  "lg-onspire-ces-2027-carro-ia-agente": "capas7",
+  "badp-especial-ferias-2027-legacy-of-kain-soul-reaver-2": "capas7",
+  "mushoku-tensei-orsted-visual-teaser": "capas7",
+  "the-five-star-weekend-jennifer-garner-cena": "capas7",
+  "showa-american-story-capa-oficial": "capas7",
+  "quarteto-fantastico-primeiros-passos-familia": "capas7",
+  "lg-onspire-logo-oficial": "capas7",
+  "legacy-of-kain-soul-reaver-remaster-arte": "capas7",
   "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano": "capas7",
   "episodio-075-arte-oficial-programa": "capas7",
   "harry-potter-drones-copacabana-reveillon-2027": "capas7",

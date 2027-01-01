@@ -9,6 +9,68 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-frankenstein-reborn-cut-netflix",
+  "slug": "frankenstein-reborn-cut",
+  "title": "Frankenstein: The Reborn Cut",
+  "excerpt": "Versão estendida de Guillermo del Toro, com comentários do diretor, chega à Netflix.",
+  "imageUrl": "/capas/frankenstein-reborn-cut-netflix-hoje-trailer.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Filme",
+  "platform": "Netflix",
+  "category": "Filmes",
+  "articleSlug": "frankenstein-reborn-cut-netflix-hoje-trailer"
+},
+{
+  "id": "launch-five-star-weekend-prime-video",
+  "slug": "the-five-star-weekend",
+  "title": "The Five Star Weekend — 1ª temporada",
+  "excerpt": "Os 8 episódios com Jennifer Garner chegam ao Prime Video no Brasil.",
+  "imageUrl": "/capas/the-five-star-weekend-prime-video-hoje-jennifer-garner.svg",
+  "date": "2027-01-01T12:00:00-03:00",
+  "type": "Série",
+  "platform": "Prime Video (Brasil)",
+  "category": "Séries",
+  "articleSlug": "the-five-star-weekend-prime-video-hoje-jennifer-garner"
+},
+{
+  "id": "launch-quarteto-first-foes-mago",
+  "slug": "fantastic-four-first-foes-wizard-1",
+  "title": "Fantastic Four: First Foes – The Wizard #1",
+  "excerpt": "HQ final da série da Terra-828, contra o Mago e o Quarteto Terrível.",
+  "imageUrl": "/capas/quarteto-fantastico-first-foes-mago-13-janeiro-marvel.svg",
+  "date": "2027-01-13T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "quarteto-fantastico-first-foes-mago-13-janeiro-marvel"
+},
+{
+  "id": "launch-mushoku-tensei-3-parte-2",
+  "slug": "mushoku-tensei-3-parte-2",
+  "title": "Mushoku Tensei III — Parte 2",
+  "excerpt": "O segundo cour da 3ª temporada estreia em julho de 2027 no Japão.",
+  "imageUrl": "/capas/mushoku-tensei-3-parte-2-julho-2027-orsted.svg",
+  "date": "2027-07-01T12:00:00-03:00",
+  "datePrecision": "month",
+  "dateLabel": "Julho de 2027 (sem dia exato)",
+  "type": "Anime",
+  "platform": "TV japonesa (Crunchyroll a confirmar)",
+  "category": "Animes",
+  "articleSlug": "mushoku-tensei-3-parte-2-julho-2027-orsted"
+},
+{
+  "id": "launch-showa-american-story",
+  "slug": "showa-american-story",
+  "title": "Showa American Story",
+  "excerpt": "RPG de ação da NEKCOM chega ao PC e ao PS5.",
+  "imageUrl": "/capas/showa-american-story-arte-ano-novo-2027-outubro.svg",
+  "date": "2027-10-28T12:00:00-03:00",
+  "type": "Jogo",
+  "platform": "PC (Steam) e PS5",
+  "category": "Games",
+  "articleSlug": "showa-american-story-arte-ano-novo-2027-outubro"
+},
+{
   "id": "launch-massive-frontier-steam",
   "slug": "massive-frontier",
   "title": "Massive Frontier",

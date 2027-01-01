@@ -85,6 +85,354 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "slug": "frankenstein-reborn-cut-netflix-hoje-trailer",
+  "title": "Frankenstein: The Reborn Cut chegou hoje à Netflix — com 8 minutos a mais, comentários de del Toro e trailer novo",
+  "subtitle": "A versão estendida do filme de Guillermo del Toro tem 2h38, ganhou página própria no catálogo e pode ser vista com ou sem os comentários do diretor",
+  "excerpt": "Guillermo del Toro abriu 2027 com presente para os fãs: Frankenstein: The Reborn Cut, a versão estendida do seu Frankenstein, já está na Netflix com cerca de oito minutos a mais, comentários do diretor e trailer novo oficial.",
+  "paragraphs": [
+    "O ano mal começou e a Netflix já soltou uma das estreias mais comentadas do feriado: Frankenstein: The Reborn Cut, a versão estendida do Frankenstein de Guillermo del Toro, entrou hoje (1º) no catálogo, com página própria e um trailer novo oficial. São 2h38 de filme — cerca de oito minutos a mais em relação à versão conhecida — e dá para assistir com ou sem os comentários em áudio do próprio del Toro. Confira o trailer oficial da Netflix abaixo.",
+    "Até aqui, esse corte era privilégio de quem tinha a edição física da Criterion Collection. Agora ele estreia no streaming, e a Netflix trata a versão como um título separado: quem já viu o filme pode ir direto à montagem longa, e quem ainda não viu pode começar pela versão que o diretor considera a definitiva. Abaixo, Oscar Isaac em imagem de divulgação.",
+    "O elenco segue o mesmo que consagrou o filme: Oscar Isaac como Victor Frankenstein, Jacob Elordi como a Criatura e Mia Goth no papel de Elizabeth. A recepção da versão original foi forte — 85% de aprovação da crítica no Rotten Tomatoes, com centenas de avaliações —, o que torna a curiosidade sobre as cenas restauradas ainda maior.",
+    "É o programa adulto perfeito para a noite do feriado: quase três horas de cinema gótico com o diretor narrando as próprias escolhas. E aí, você vai encarar o corte estendido com comentários ou prefere a versão enxuta? Conta nos comentários — e feliz Ano Novo!"
+  ],
+  "tags": [
+    "Frankenstein",
+    "Guillermo del Toro",
+    "Netflix",
+    "The Reborn Cut",
+    "Jacob Elordi",
+    "Oscar Isaac"
+  ],
+  "sources": [
+    {
+      "nome": "Screen Rant — Frankenstein: The Reborn Cut ganha trailer na Netflix",
+      "url": "https://screenrant.com/guillermo-del-toro-frankenstein-reborn-cut-netflix-trailer/"
+    },
+    {
+      "nome": "Daily Dead — novo trailer de Frankenstein: The Reborn Cut",
+      "url": "https://dailydead.com/new-trailer-for-guillermo-del-toros-frankenstein-the-reborn-cut/"
+    },
+    {
+      "nome": "Netflix no YouTube — trailer oficial de The Reborn Cut",
+      "url": "https://www.youtube.com/watch?v=vRdrL3M4D4A"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "frankenstein-reborn-cut-netflix-hoje-trailer",
+  "imageAlt": "Thumbnail do trailer oficial de Frankenstein: The Reborn Cut, da Netflix, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vRdrL3M4D4A",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "frankenstein-renascimento-versao-estendida-netflix",
+      "caption": "Oscar Isaac em imagem de divulgação de Frankenstein, de Guillermo del Toro. Imagem: Netflix/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:14:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "mushoku-tensei-3-parte-2-julho-2027-orsted",
+  "title": "Mushoku Tensei III volta em julho de 2027: parte 2 é anunciada com visual teaser de Orsted",
+  "subtitle": "O anúncio de Ano Novo colocou o Deus Dragão sozinho no cartaz — e sem Rudeus; dia exato e número de episódios ainda não foram revelados",
+  "excerpt": "A equipe de Mushoku Tensei abriu 2027 com a notícia que os fãs esperavam: a parte 2 da 3ª temporada estreia em julho de 2027, anunciada com um visual teaser dominado por Orsted.",
+  "paragraphs": [
+    "Feliz Ano Novo com data marcada: a equipe de Mushoku Tensei: Jobless Reincarnation III anunciou nesta sexta-feira (1º) que a parte 2 da 3ª temporada — o segundo cour do ano — estreia em julho de 2027. O anúncio veio acompanhado de um visual teaser novo, e a escolha do rosto diz tudo: é Orsted, o Deus Dragão, sozinho no cartaz, sem sinal de Rudeus. Abaixo, o visual oficial divulgado pela produção.",
+    "O close mostra metade do rosto de Orsted, com o cabelo prateado e o olho dourado em destaque sobre o logo da temporada e a data de julho de 2027. Quem dá voz ao personagem é Kenjiro Tsuda. Por enquanto, a produção não revelou o dia exato da estreia nem quantos episódios terá essa metade final da temporada — só o mês está confirmado.",
+    "A 3ª temporada, animada pelo Studio Bind com direção de Ryosuke Shibuya, estreou em 5 de julho no Japão, nos canais Tokyo MX e BS11, com transmissão simultânea pela Crunchyroll. A parte 2 promete o confronto que a história vem preparando: Rudeus decidindo enfrentar Orsted para proteger a família.",
+    "Julho ainda está longe, mas agora dá para marcar no calendário. E aí, você acha que Rudeus tem alguma chance contra o Deus Dragão? Conta nos comentários — sem spoilers das light novels, por favor!"
+  ],
+  "tags": [
+    "Mushoku Tensei",
+    "Orsted",
+    "Studio Bind",
+    "Crunchyroll",
+    "anime",
+    "julho de 2027"
+  ],
+  "sources": [
+    {
+      "nome": "Anime News Network — parte 2 de Mushoku Tensei III estreia em julho de 2027",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375"
+    },
+    {
+      "nome": "Anime.com — Mushoku Tensei III, parte 2, em julho de 2027 com visual de Orsted",
+      "url": "https://www.anime.com/news/mushoku-tensei-season-3-cour-2-july-2027"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "mushoku-tensei-3-parte-2-julho-2027-orsted",
+  "imageAlt": "Close de Orsted no visual teaser oficial da parte 2 de Mushoku Tensei III, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "mushoku-tensei-orsted-visual-teaser",
+      "caption": "Rudeus Greyrat, o protagonista que vai encarar Orsted. Imagem: Studio Bind/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:13:00-03:00"
+},
+{
+  "categorySlug": "series",
+  "slug": "the-five-star-weekend-prime-video-hoje-jennifer-garner",
+  "title": "The Five Star Weekend chegou hoje ao Prime Video: Jennifer Garner reúne as amigas de cada fase da vida",
+  "subtitle": "A 1ª temporada tem 8 episódios, adapta o romance de Elin Hilderbrand e traz Chloë Sevigny, Regina Hall, D'Arcy Carden e Gemma Chan no elenco",
+  "excerpt": "O Prime Video abriu 2027 com série nova no Brasil: The Five Star Weekend, com Jennifer Garner reunindo em Nantucket uma melhor amiga de cada fase da vida. São 8 episódios para maratonar no feriado.",
+  "paragraphs": [
+    "Programa de feriado garantido para quem assina o Prime Video: The Five Star Weekend chegou hoje (1º) ao catálogo brasileiro, com a 1ª temporada completa. São oito episódios adaptando o romance de Elin Hilderbrand, a mesma autora de O Casal Perfeito. Abaixo, Jennifer Garner em cena da série.",
+    "Garner vive Hollis Shaw, uma autora de livros de culinária que, após a morte do marido, decide reunir em Nantucket uma melhor amiga de cada fase da vida para um fim de semana que deveria ser perfeito. As amigas são interpretadas por Chloë Sevigny, Regina Hall, D'Arcy Carden e Gemma Chan — e, como manda o gênero, o encontro traz à tona segredos, mágoas antigas e perguntas incômodas sobre o casamento de Hollis.",
+    "A série foi criada por Bekah Brunstetter, e a própria Jennifer Garner também assina a produção executiva. Nos Estados Unidos, a temporada estreou antes no Peacock; a chegada de hoje é a estreia oficial no Brasil, incluída na assinatura do Prime Video.",
+    "É aquela maratona curta e elegante para fechar o primeiro dia do ano sem pensar muito. E aí, qual amiga de cada fase da sua vida você chamaria para um fim de semana desses? Conta nos comentários!"
+  ],
+  "tags": [
+    "The Five Star Weekend",
+    "Jennifer Garner",
+    "Prime Video",
+    "Elin Hilderbrand",
+    "séries"
+  ],
+  "sources": [
+    {
+      "nome": "Na Frente da TV — The Five Star Weekend: estreia e elenco no Prime Video",
+      "url": "https://nafrentedatv.com.br/series-de-tv/the-five-star-weekend-estreia-prime-video/"
+    },
+    {
+      "nome": "Omelete — estreias do Prime Video em janeiro de 2027",
+      "url": "https://www.omelete.com.br/series-tv/baywatch-nossa-culpa-londres-e-mais-o-que-estreia-no-prime-video-em-janeiro-de-2027"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "the-five-star-weekend-prime-video-hoje-jennifer-garner",
+  "imageAlt": "Jennifer Garner e as amigas em imagem de divulgação de The Five Star Weekend, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "the-five-star-weekend-jennifer-garner-cena",
+      "caption": "Jennifer Garner como Hollis Shaw em cena de The Five Star Weekend. Imagem: divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:12:00-03:00"
+},
+{
+  "categorySlug": "terror",
+  "slug": "pendulum-estreia-hoje-eua-critica-17-rotten-tomatoes",
+  "title": "Pendulum estreou hoje nos EUA e a crítica não perdoou: 17% no Rotten Tomatoes nas primeiras avaliações",
+  "subtitle": "O terror de culto produzido por Darren Aronofsky, com Joseph Gordon-Levitt e Phoebe Dynevor, é a única estreia ampla do fim de semana de Ano Novo — sem data no Brasil",
+  "excerpt": "Pendulum, o terror psicológico produzido por Darren Aronofsky, estreou hoje (1º) nos cinemas dos EUA como a única estreia ampla do feriado — e abriu com apenas 17% de aprovação da crítica no Rotten Tomatoes.",
+  "paragraphs": [
+    "O primeiro filme de terror de 2027 já chegou — e tropeçando. Pendulum estreou nesta sexta-feira (1º) nos cinemas dos Estados Unidos, como a única estreia ampla do fim de semana de Ano Novo, e as primeiras avaliações foram duras: 17% de aprovação no Rotten Tomatoes nas 23 primeiras críticas contadas, número que ainda pode mudar conforme novas resenhas entram. Relembre o trailer oficial da Vertical abaixo.",
+    "O filme marca a estreia na direção de Mark Heyman, roteirista de Cisne Negro, e tem produção de Darren Aronofsky. Joseph Gordon-Levitt e Phoebe Dynevor vivem Patrick e Abigail, um casal em luto que busca cura num retiro new age isolado no Novo México. Quando Abigail cai sob o encanto da líder do grupo, vivida por Jacki Weaver, o marido passa a desconfiar de que há algo bem mais sinistro por trás da promessa de cura. Norman Reedus e Jena Malone completam o elenco.",
+    "As críticas apontam um filme sincero, mas que não transforma as boas intenções em sustos de verdade — o TheWrap chamou a estreia de um balanço que erra o alvo, e a nota média das avaliações ficou na casa dos 4 de 10. Para um lançamento de 1º de janeiro, data famosa por receber os filmes que os estúdios preferem esconder, o resultado não surpreendeu muita gente.",
+    "Por enquanto, Pendulum não tem data de estreia confirmada no Brasil, nem planos anunciados de streaming. E aí, você encara um terror com 17% da crítica pela curiosidade, ou passa longe? Conta nos comentários!"
+  ],
+  "tags": [
+    "Pendulum",
+    "terror",
+    "Joseph Gordon-Levitt",
+    "Phoebe Dynevor",
+    "Darren Aronofsky",
+    "Rotten Tomatoes"
+  ],
+  "sources": [
+    {
+      "nome": "MovieWeb — Pendulum estreia com nota baixa no Rotten Tomatoes",
+      "url": "https://movieweb.com/pendulum-joseph-gordon-levitt-rotten-tomatoes/"
+    },
+    {
+      "nome": "Bloody Disgusting — prévia dos filmes de terror de 2027",
+      "url": "https://bloody-disgusting.com/movie/3979653/2027-horror-movie-preview-guide/"
+    },
+    {
+      "nome": "Vertical no YouTube — trailer oficial de Pendulum",
+      "url": "https://www.youtube.com/watch?v=0z9o6EP6wvw"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "pendulum-estreia-hoje-eua-critica-17-rotten-tomatoes",
+  "imageAlt": "Thumbnail do trailer oficial de Pendulum, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0z9o6EP6wvw",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "pendulum-trailer-cena-casal",
+      "caption": "Joseph Gordon-Levitt e Phoebe Dynevor no trailer oficial de Pendulum. Imagem: Vertical/YouTube"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:11:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "showa-american-story-arte-ano-novo-2027-outubro",
+  "title": "Showa American Story abre 2027 com arte nova e reforça: o RPG do Japão que comprou os EUA chega em outubro",
+  "subtitle": "A NEKCOM celebrou o Ano Novo com visual inédito do jogo, marcado para 28 de outubro de 2027 no PC e no PS5; preço ainda não foi anunciado",
+  "excerpt": "Showa American Story começou o ano do seu lançamento com arte nova: o RPG de ação da NEKCOM, em que o Japão comprou os Estados Unidos, segue marcado para 28 de outubro de 2027 no PC e no PS5.",
+  "paragraphs": [
+    "O ano do lançamento começou com presente para os fãs: a NEKCOM Entertainment e as publicadoras 4Divinity e 2P Games marcaram este 1º de janeiro com uma arte nova de Showa American Story e o lembrete de que o RPG de ação chega em 28 de outubro de 2027 para PC, via Steam, e PlayStation 5. Na Steam, a data aparece como 27 de outubro por diferença de fuso. Abaixo, a capa oficial do jogo.",
+    "A premissa continua sendo uma das mais malucas dos próximos lançamentos: numa linha do tempo alternativa dos anos 1980, o Japão ficou tão rico que comprou a maior parte dos Estados Unidos e remodelou a vida americana com cultura pop japonesa — Hollywood virou Neo Yokohama. A protagonista, Chigusa Choko, é uma dublê de 19 anos que volta dos mortos e atravessa esse país estranho, cheio de zumbis e monstros, em busca da irmã.",
+    "O jogo já pode ser adicionado à lista de desejos na Steam, mas o preço ainda não foi anunciado. Depois de adiamentos, a equipe afirma que o conteúdo principal está pronto e que o tempo até outubro é para polimento e otimização — ou seja, a espera longa é para entregar o jogo redondo, não para terminar de fazê-lo.",
+    "Faltam dez meses, mas a arte de Ano Novo mostra que a NEKCOM quer manter o jogo na conversa até lá. E aí, Showa American Story está na sua lista de mais aguardados de 2027? Conta nos comentários!"
+  ],
+  "tags": [
+    "Showa American Story",
+    "NEKCOM",
+    "RPG",
+    "PS5",
+    "Steam",
+    "outubro de 2027"
+  ],
+  "sources": [
+    {
+      "nome": "MainGamers — Showa American Story ganha arte de Ano Novo e reforça outubro de 2027",
+      "url": "https://www.maingamers.com/news/cmycl05h10000h4wrqvva1jtp?from=/"
+    },
+    {
+      "nome": "Push Square — Showa American Story no PS5 em 28 de outubro de 2027",
+      "url": "https://www.pushsquare.com/games/ps5/showa_american_story"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "showa-american-story-arte-ano-novo-2027-outubro",
+  "imageAlt": "Arte oficial de Showa American Story com a protagonista e sua moto ao pôr do sol, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "showa-american-story-capa-oficial",
+      "caption": "Capa oficial de Showa American Story. Imagem: NEKCOM/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:10:00-03:00"
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "quarteto-fantastico-first-foes-mago-13-janeiro-marvel",
+  "title": "Quarteto Fantástico volta aos quadrinhos do filme: HQ contra o Mago sai em 13 de janeiro",
+  "subtitle": "Fantastic Four: First Foes – The Wizard #1 fecha a série de histórias únicas da Terra-828, com roteiro de Fabian Nicieza e arte de Mark Buckingham",
+  "excerpt": "A Marvel marcou para 13 de janeiro a última HQ da série First Foes: o Quarteto Fantástico do filme enfrenta o Mago, que monta o Quarteto Terrível para roubar o Edifício Baxter inteiro.",
+  "paragraphs": [
+    "Quem ficou com saudade da família mais famosa da Marvel já tem data para matar a vontade nos quadrinhos: Fantastic Four: First Foes – The Wizard #1 sai em 13 de janeiro de 2027 nos Estados Unidos, segundo a listagem da Penguin Random House. A edição se passa na Terra-828, o universo do filme Quarteto Fantástico: Primeiros Passos, e fecha a série de histórias únicas que mostra o que a família fazia antes da chegada de Galactus. Na capa, a família em imagem de divulgação do filme.",
+    "O vilão da vez é Bentley Wittman, o Mago, cansado de ver Reed Richards e família levarem todo o crédito pelas conquistas científicas. A resposta dele é proporcional ao ego: roubar o Edifício Baxter inteiro. Para isso, ele monta o Quarteto Terrível, apresentando o grupo clássico de vilões ao universo cinematográfico da Marvel.",
+    "A HQ tem 32 páginas, custa US$ 4,99 e traz roteiro de Fabian Nicieza, co-criador do Deadpool, com arte de Mark Buckingham e capa de Phil Noto. Ela estava originalmente prevista para 9 de dezembro e foi remarcada para janeiro — ainda sem anúncio de publicação no Brasil.",
+    "Com Vingadores: Guerras Secretas marcado para dezembro de 2027, a edição funciona como um aperitivo do retorno da família às telas. E aí, você quer o Mago e o Quarteto Terrível no cinema também? Conta nos comentários!"
+  ],
+  "tags": [
+    "Quarteto Fantástico",
+    "Marvel Comics",
+    "Fabian Nicieza",
+    "Mark Buckingham",
+    "Mago",
+    "Terra-828"
+  ],
+  "sources": [
+    {
+      "nome": "Critical Hits — Marvel lança HQ do Quarteto Fantástico sobre o Mago em janeiro de 2027",
+      "url": "https://criticalhits.com.br/quadrinhos/marvel-lanca-hq-do-quarteto-fantastico-sobre-o-mago-em-janeiro-de-2027/"
+    },
+    {
+      "nome": "Collider — o retorno do Quarteto Fantástico antes de Guerras Secretas",
+      "url": "https://collider.com/fantastic-four-first-steps-spin-off-the-wizard-release-date/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "quarteto-fantastico-first-foes-mago-13-janeiro-marvel",
+  "imageAlt": "A família do Quarteto Fantástico em imagem de divulgação do filme Primeiros Passos, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "quarteto-fantastico-primeiros-passos-familia",
+      "caption": "O símbolo da família em arte de divulgação da nova HQ. Imagem: Marvel Comics/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:09:00-03:00"
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "lg-onspire-ces-2027-carro-ia-agente",
+  "title": "LG Onspire: a LG quer um agente de IA comandando o carro inteiro — e mostra na CES 2027",
+  "subtitle": "A plataforma junta telas, sensores, computação e conectividade sob um agente mestre, com parcerias de NVIDIA, Qualcomm e Google; demonstração será só para convidados",
+  "excerpt": "A LG anunciou o Onspire, plataforma que coloca um agente mestre de IA no comando de telas, sensores e sistemas do carro. A estreia é na CES 2027, em demonstração restrita a clientes convidados.",
+  "paragraphs": [
+    "A CES 2027 nem começou e a LG já mostrou suas cartas: a empresa anunciou o LG Onspire, uma plataforma de inteligência artificial para carros que coordena telas, sensores e sistemas do veículo para antecipar o que o motorista precisa — sem que ele precise fuçar menus. A demonstração acontece na feira de Las Vegas, mas restrita a clientes convidados da indústria automotiva. Abaixo, o logo oficial da plataforma.",
+    "A ideia é trocar o carro com IA adicionada pelo carro construído em volta da IA. O Onspire junta cinco áreas — sensores e monitoramento do motorista, computação de alto desempenho, conectividade, telas inteligentes e software — sob o comando de um agente mestre, que entende o contexto dentro e fora do veículo e coordena os demais agentes. O nome mistura “On”, a inteligência sempre pronta para responder, com “Inspire”.",
+    "A LG não está sozinha: a plataforma tem colaborações com a NVIDIA, na computação e nos sensores de assistência ao motorista, com a Qualcomm, num chip único para entretenimento e assistência, e com o Google, cujos agentes baseados no Gemini participam do desenvolvimento. É a aposta da empresa para sair da era do carro definido por software e entrar na do carro definido por IA.",
+    "O que ainda não existe é carro para comprar: a LG não anunciou quais montadoras vão adotar o Onspire nem quando ele chega às ruas. E aí, você confiaria num agente de IA comandando o seu carro inteiro? Conta nos comentários!"
+  ],
+  "tags": [
+    "LG Onspire",
+    "CES 2027",
+    "inteligência artificial",
+    "carros",
+    "NVIDIA",
+    "Qualcomm",
+    "Google Gemini"
+  ],
+  "sources": [
+    {
+      "nome": "LG (oficial) — LG Onspire estreia na CES 2027",
+      "url": "https://www.lgcorp.com/media/release/30951"
+    },
+    {
+      "nome": "Neowin — LG Onspire quer reconstruir o carro em volta da IA",
+      "url": "https://www.neowin.net/news/lgs-onspire-wants-to-rebuild-the-car-around-ai-starting-at-ces-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "lg-onspire-ces-2027-carro-ia-agente",
+  "imageAlt": "Imagem de divulgação do LG Onspire, plataforma de IA para carros, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "lg-onspire-logo-oficial",
+      "caption": "Logo oficial do LG Onspire. Imagem: LG/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "badp-especial-ferias-2027-legacy-of-kain-soul-reaver-2",
+  "title": "Buraco Atrás do Pôster abre as férias de 2027 com quase 3 horas de Legacy of Kain: Soul Reaver 2",
+  "subtitle": "O primeiro especial de férias do ano reúne Waly, Jojo Galvão, Luco Borgs e Iara Vilela para destrinchar a sequência do episódio 11, de Nosgoth aos remasters",
+  "excerpt": "O Buraco Atrás do Pôster abriu 2027 em modo férias: o primeiro especial do ano mergulha por quase três horas em Legacy of Kain: Soul Reaver 2, com história, jogabilidade e os remasters na pauta.",
+  "paragraphs": [
+    "Feriado combina com episódio longo, e o Buraco Atrás do Pôster entendeu o recado: o primeiro especial de férias de 2027, lançado hoje (1º) no Spotify, é dedicado a Legacy of Kain: Soul Reaver 2. São 2 horas e 44 minutos de conversa com Waly, Jojo Galvão, Luco Borgs e Iara Vilela visitando os confins de Nosgoth — na aguardada sequência do episódio 11 do programa. Abaixo, arte de divulgação dos remasters da série.",
+    "O episódio é organizado em capítulos para quem quer ir direto ao ponto: histórico, produção e impressões logo no começo, depois a produção dos remasters, a jogabilidade e um mergulho completo na história — início e pano de fundo, desenvolvimento e conclusão — fechando com as impressões finais da mesa.",
+    "Soul Reaver 2 é o clássico de 2001 da Crystal Dynamics que continua a saga de Raziel, e voltou aos holofotes com o pacote remasterizado Legacy of Kain: Soul Reaver 1 & 2 Remastered, lançado em dezembro de 2024. É material de sobra para um especial de férias: lore densa, viagem no tempo e um dos universos mais sombrios dos games.",
+    "É o play perfeito para acompanhar a viagem de volta do feriado ou a tarde no sofá. E aí, qual clássico você quer ver ganhando um especial desses nas férias? Conta nos comentários!"
+  ],
+  "tags": [
+    "Buraco Atrás do Pôster",
+    "Legacy of Kain",
+    "Soul Reaver 2",
+    "podcast",
+    "Spotify",
+    "especial de férias"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — BadP Especial de Férias 2027: Legacy of Kain: Soul Reaver 2",
+      "url": "https://open.spotify.com/episode/6AJQeqIwsSFZdO0GbbjrPt"
+    },
+    {
+      "nome": "PlayStation Blog — materiais bônus de Legacy of Kain: Soul Reaver 1 & 2 Remastered",
+      "url": "https://blog.playstation.com/2024/12/04/legacy-of-kain-soul-reaver-1-2-remastered-lost-levels-and-other-bonus-materials-detailed/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "badp-especial-ferias-2027-legacy-of-kain-soul-reaver-2",
+  "imageAlt": "Arte do episódio especial de férias 2027 do Buraco Atrás do Pôster sobre Soul Reaver 2, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "legacy-of-kain-soul-reaver-remaster-arte",
+      "caption": "Arte de divulgação de Legacy of Kain: Soul Reaver 1 & 2 Remastered. Imagem: Crystal Dynamics/Aspyr, divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-01T15:07:00-03:00"
+},
+{
   "categorySlug": "podcast",
   "slug": "episodio-075-o-melhor-de-2026-filmes-series-marcaram-ano",
   "title": "Episódio 075: O Melhor de 2026 — os filmes e séries que marcaram o ano",
