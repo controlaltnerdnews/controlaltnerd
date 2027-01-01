@@ -101,6 +101,18 @@ export async function getPodcastEpisodes(): Promise<Episode[]> {
       .filter((ep): ep is Episode => Boolean(ep))
       .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
     if (!episodes.length) return LOCAL_EPISODES;
+    // O feed pode trazer o mesmo episódio duas vezes (ex.: item agendado
+    // com data errada e republicado na data certa, como o 075 em
+    // 01/12/2026 e 01/01/2027): mantém só o mais recente de cada número.
+    const seenNumbers = new Set<string>();
+    const dedupedEpisodes = episodes.filter((ep) => {
+      if (!ep.number) return true;
+      if (seenNumbers.has(ep.number)) return false;
+      seenNumbers.add(ep.number);
+      return true;
+    });
+    episodes.length = 0;
+    episodes.push(...dedupedEpisodes);
     // Feed/Apple podem atrasar na virada do episódio: completa com os
     // episódios locais conhecidos que ainda não apareceram no RSS,
     // sem duplicar quando o feed atualizar (mesmo número).
