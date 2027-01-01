@@ -2,6 +2,19 @@
  * segue no máximo 3 redirecionamentos, e a cadeia /api/capas -> capas2 -> ...
  * -> capas6 tem 5. Capas novas em cover-images-150+ precisam de entrada aqui. */
 export const COVER_ROUTES: Record<string, string> = {
+  "dexter-ressurreicao-final-2-temporada-hoje-paramount": "capas7",
+  "angry-birds-3-estreia-hoje-cinemas-brasil-adnet-porchat": "capas7",
+  "zenless-zone-zero-3-5-13-janeiro-cecilia-hugie": "capas7",
+  "rayearth-parte-2-6-janeiro-crunchyroll-sem-dublagem": "capas7",
+  "sexta-feira-13-oito-filmes-paramount-plus-hoje": "capas7",
+  "venom-noir-homem-aranha-noir-fevereiro-marvel": "capas7",
+  "samsung-qd-oled-5200-nits-83-polegadas-ces-2027": "capas7",
+  "toond-in-especial-ano-novo-jim-cummings-podcast": "capas7",
+  "dexter-ressurreicao-harrison-policia": "capas7",
+  "angry-birds-3-red-filhote-trailer": "capas7",
+  "zenless-zone-zero-lore-teaser-season-4": "capas7",
+  "rayearth-parte-2-poster-oficial": "capas7",
+  "venom-noir-capa-variante-marvel": "capas7",
   "frankenstein-reborn-cut-netflix-hoje-trailer": "capas7",
   "mushoku-tensei-3-parte-2-julho-2027-orsted": "capas7",
   "the-five-star-weekend-prime-video-hoje-jennifer-garner": "capas7",
