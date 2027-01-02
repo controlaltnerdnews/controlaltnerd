@@ -26,85 +26,163 @@ export type Quiz = {
 };
 
 export const CURRENT_QUIZ: Quiz = {
-  id: "qual-lado-da-forca-voce-e-20261230",
-  title: "Qual lado da Força você é? Descubra seu personagem de Star Wars",
-  imageSlug: "kotor-remake-trailer-switch-2-nintendo",
-  imageAlt: "Arte de divulgação de Star Wars: Knights of the Old Republic Remake",
-  imageCredit: "Imagem: arte de divulgação de Star Wars: Knights of the Old Republic Remake",
+  id: "qual-membro-da-sociedade-do-anel-voce-e-20270102",
+  title: "Qual membro da Sociedade do Anel você é?",
+  imageSlug: "senhor-dos-aneis-cacada-por-gollum-teaser-aragorn",
+  imageAlt: "Close do rosto de Sméagol/Gollum sorrindo em O Senhor dos Anéis: A Caçada por Gollum",
+  imageCredit: "Imagem: divulgação/Warner Bros. via Particle",
   intro:
-    "Numa galáxia muito, muito distante... Responda 5 perguntas e descubra se você é o esperançoso Luke, a líder Leia, o malandro Han Solo ou o temido Darth Vader. Que a Força esteja com você! Quiz novo a cada 3 dias!",
+    "Um Anel para a todos governar... e um quiz para te revelar! Responda 5 perguntas e descubra se você é o corajoso Frodo, o sábio Gandalf, o nobre Aragorn ou o fiel Sam. Quiz novo a cada 3 dias!",
   questions: [
     {
-      question: "A rebelião chamou você pra uma missão impossível. Sua resposta:",
+      question: "A jornada começou e o caminho é perigoso. Seu papel no grupo:",
       options: [
-        { label: "Aceito na hora: alguém precisa ter esperança", resultId: "luke" },
-        { label: "Organizo o plano, distribuo as tarefas e lidero a equipe", resultId: "leia" },
-        { label: "Pergunto quanto pagam... mas no fundo já topei", resultId: "han-solo" },
-        { label: "Impossível é só uma palavra pra quem não tem poder", resultId: "darth-vader" },
+        { label: "Carrego a missão nas costas, mesmo com medo", resultId: "frodo" },
+        { label: "Guio todo mundo com sabedoria (e umas frases misteriosas)", resultId: "gandalf" },
+        { label: "Protejo o grupo e tomo a frente quando aperta", resultId: "aragorn" },
+        { label: "Cuido de quem eu amo e não deixo ninguém pra trás", resultId: "sam" },
       ],
     },
     {
-      question: "Na sua nave, você é quem...",
+      question: "Escolha um lugar da Terra-média pra chamar de lar:",
       options: [
-        { label: "Mantém todo mundo calmo e acredita até o fim", resultId: "luke" },
-        { label: "Resolve a negociação difícil sem baixar a cabeça", resultId: "leia" },
-        { label: "Pilota no improviso e sai de qualquer encrenca", resultId: "han-solo" },
-        { label: "Entra na sala e o silêncio faz o resto", resultId: "darth-vader" },
+        { label: "Uma torre antiga, cheia de livros e segredos", resultId: "gandalf" },
+        { label: "As florestas e estradas, sempre de passagem", resultId: "aragorn" },
+        { label: "Um jardim bem cuidado, com cheiro de terra molhada", resultId: "sam" },
+        { label: "Uma toca aconchegante no Condado, com chá e um bom livro", resultId: "frodo" },
       ],
     },
     {
-      question: "Escolha um destino pra passar uns dias:",
+      question: "Um inimigo poderoso bloqueia a ponte. Você...",
       options: [
-        { label: "Um planeta tranquilo pra treinar e meditar", resultId: "luke" },
-        { label: "A capital da galáxia, onde as decisões acontecem", resultId: "leia" },
-        { label: "Uma cantina movimentada, com jogo e histórias pra contar", resultId: "han-solo" },
-        { label: "Minha fortaleza, longe de qualquer distração", resultId: "darth-vader" },
+        { label: "Empunho a espada e enfrento de frente, sem recuar", resultId: "aragorn" },
+        { label: "Fico do lado do meu amigo, custe o que custar", resultId: "sam" },
+        { label: "Encaro o perigo mesmo sabendo que sou o menor da sala", resultId: "frodo" },
+        { label: "Você não passará! — e resolvo com magia e presença", resultId: "gandalf" },
       ],
     },
     {
-      question: "Um amigo está em perigo do outro lado da galáxia. Você...",
+      question: "Na hora do descanso, o que não pode faltar?",
       options: [
-        { label: "Vou resgatar, nem que precise enfrentar o Império inteiro", resultId: "luke" },
-        { label: "Monto a operação de resgate com estratégia e coragem", resultId: "leia" },
-        { label: "Reclamo o caminho todo, mas chego atirando pra ajudar", resultId: "han-solo" },
-        { label: "Uso a situação a meu favor: todo mundo tem um preço", resultId: "darth-vader" },
+        { label: "Uma refeição caprichada feita pra todo mundo", resultId: "sam" },
+        { label: "Um momento quieto pra pensar no que vem pela frente", resultId: "frodo" },
+        { label: "Um cachimbo, uma história antiga e um conselho certeiro", resultId: "gandalf" },
+        { label: "Vigiar o acampamento enquanto os outros dormem", resultId: "aragorn" },
       ],
     },
     {
       question: "Qual frase combina mais com você?",
       options: [
-        { label: "\"Eu sou um Jedi, como meu pai antes de mim\"", resultId: "luke" },
-        { label: "\"Alguém tem que salvar a nossa pele!\"", resultId: "leia" },
-        { label: "\"Nunca me diga as probabilidades\"", resultId: "han-solo" },
-        { label: "\"Eu acho sua falta de fé perturbadora\"", resultId: "darth-vader" },
+        { label: "\"Eu vou levar o Anel, embora eu não conheça o caminho\"", resultId: "frodo" },
+        { label: "\"Um mago nunca se atrasa, nem se adianta: ele chega exatamente quando pretende\"", resultId: "gandalf" },
+        { label: "\"Se com minha vida ou morte eu puder protegê-lo, eu o farei\"", resultId: "aragorn" },
+        { label: "\"Eu não posso carregar o Anel por você, mas posso carregar você!\"", resultId: "sam" },
       ],
     },
   ],
   results: [
     {
-      id: "luke",
-      name: "Luke Skywalker",
-      text: "Esperança é o seu superpoder! Você acredita nas pessoas mesmo quando todo mundo desistiu, encara o lado sombrio de frente e nunca perde a fé de que dá pra virar o jogo. A galáxia precisa de mais gente assim. Compartilhe e que a Força esteja com você!",
+      id: "frodo",
+      name: "Frodo Bolseiro",
+      text: "Pequeno no tamanho, gigante na coragem! Você aceita missões que ninguém mais quer, aguenta o peso do mundo nas costas e segue em frente mesmo quando tudo parece perdido. A Terra-média inteira deve uma pra você. Compartilhe e mostre seu resultado!",
     },
     {
-      id: "leia",
-      name: "Leia Organa",
-      text: "Liderança, coragem e zero paciência pra bobagem. Você organiza a rebelião, negocia com o Senado e ainda pega no blaster quando precisa. Princesa, general e a pessoa mais competente da sala — sempre. Compartilhe e assuma o comando!",
+      id: "gandalf",
+      name: "Gandalf",
+      text: "Sabedoria, presença e aquele timing perfeito de quem sempre chega na hora certa. Você é o conselheiro que todo grupo precisa — e quando a situação aperta, é você quem fica na ponte dizendo: você não passará! Compartilhe, mago cinzento!",
     },
     {
-      id: "han-solo",
-      name: "Han Solo",
-      text: "Malandro com coração de ouro! Você finge que só pensa em si (e nos créditos), mas na hora do aperto aparece pra salvar todo mundo — reclamando, claro. Improviso é seu nome do meio e sorte, sua copilota. Compartilhe e faça a corrida de Kessel!",
+      id: "aragorn",
+      name: "Aragorn",
+      text: "Nobreza sem precisar de coroa! Você lidera pelo exemplo, protege os seus com a espada e com o coração, e todo mundo confia em você de olhos fechados. Rei por direito, amigo por escolha. Compartilhe e assuma o trono!",
     },
     {
-      id: "darth-vader",
-      name: "Darth Vader",
-      text: "Presença que impõe respeito (e um certo medo) só de entrar na sala. Você é intenso, determinado e não aceita perder — cuidado só pra não deixar o lado sombrio mandar em você. A Força é forte neste aqui. Compartilhe... se tiver coragem!",
+      id: "sam",
+      name: "Samwise Gamgee",
+      text: "O verdadeiro herói da história! Leal até o fim, dono do coração mais puro da Terra-média e da melhor comida da jornada. Sem você, ninguém chegava a Mordor — e todo mundo sabe disso. Compartilhe e celebre o Sam que existe em você!",
     },
   ],
 };
 
 export const PAST_QUIZZES: Quiz[] = [
+  {
+    id: "qual-lado-da-forca-voce-e-20261230",
+    title: "Qual lado da Força você é? Descubra seu personagem de Star Wars",
+    imageSlug: "kotor-remake-trailer-switch-2-nintendo",
+    imageAlt: "Arte de divulgação de Star Wars: Knights of the Old Republic Remake",
+    imageCredit: "Imagem: arte de divulgação de Star Wars: Knights of the Old Republic Remake",
+    intro:
+      "Numa galáxia muito, muito distante... Responda 5 perguntas e descubra se você é o esperançoso Luke, a líder Leia, o malandro Han Solo ou o temido Darth Vader. Que a Força esteja com você! Quiz novo a cada 3 dias!",
+    questions: [
+      {
+        question: "A rebelião chamou você pra uma missão impossível. Sua resposta:",
+        options: [
+          { label: "Aceito na hora: alguém precisa ter esperança", resultId: "luke" },
+          { label: "Organizo o plano, distribuo as tarefas e lidero a equipe", resultId: "leia" },
+          { label: "Pergunto quanto pagam... mas no fundo já topei", resultId: "han-solo" },
+          { label: "Impossível é só uma palavra pra quem não tem poder", resultId: "darth-vader" },
+        ],
+      },
+      {
+        question: "Na sua nave, você é quem...",
+        options: [
+          { label: "Mantém todo mundo calmo e acredita até o fim", resultId: "luke" },
+          { label: "Resolve a negociação difícil sem baixar a cabeça", resultId: "leia" },
+          { label: "Pilota no improviso e sai de qualquer encrenca", resultId: "han-solo" },
+          { label: "Entra na sala e o silêncio faz o resto", resultId: "darth-vader" },
+        ],
+      },
+      {
+        question: "Escolha um destino pra passar uns dias:",
+        options: [
+          { label: "Um planeta tranquilo pra treinar e meditar", resultId: "luke" },
+          { label: "A capital da galáxia, onde as decisões acontecem", resultId: "leia" },
+          { label: "Uma cantina movimentada, com jogo e histórias pra contar", resultId: "han-solo" },
+          { label: "Minha fortaleza, longe de qualquer distração", resultId: "darth-vader" },
+        ],
+      },
+      {
+        question: "Um amigo está em perigo do outro lado da galáxia. Você...",
+        options: [
+          { label: "Vou resgatar, nem que precise enfrentar o Império inteiro", resultId: "luke" },
+          { label: "Monto a operação de resgate com estratégia e coragem", resultId: "leia" },
+          { label: "Reclamo o caminho todo, mas chego atirando pra ajudar", resultId: "han-solo" },
+          { label: "Uso a situação a meu favor: todo mundo tem um preço", resultId: "darth-vader" },
+        ],
+      },
+      {
+        question: "Qual frase combina mais com você?",
+        options: [
+          { label: "\"Eu sou um Jedi, como meu pai antes de mim\"", resultId: "luke" },
+          { label: "\"Alguém tem que salvar a nossa pele!\"", resultId: "leia" },
+          { label: "\"Nunca me diga as probabilidades\"", resultId: "han-solo" },
+          { label: "\"Eu acho sua falta de fé perturbadora\"", resultId: "darth-vader" },
+        ],
+      },
+    ],
+    results: [
+      {
+        id: "luke",
+        name: "Luke Skywalker",
+        text: "Esperança é o seu superpoder! Você acredita nas pessoas mesmo quando todo mundo desistiu, encara o lado sombrio de frente e nunca perde a fé de que dá pra virar o jogo. A galáxia precisa de mais gente assim. Compartilhe e que a Força esteja com você!",
+      },
+      {
+        id: "leia",
+        name: "Leia Organa",
+        text: "Liderança, coragem e zero paciência pra bobagem. Você organiza a rebelião, negocia com o Senado e ainda pega no blaster quando precisa. Princesa, general e a pessoa mais competente da sala — sempre. Compartilhe e assuma o comando!",
+      },
+      {
+        id: "han-solo",
+        name: "Han Solo",
+        text: "Malandro com coração de ouro! Você finge que só pensa em si (e nos créditos), mas na hora do aperto aparece pra salvar todo mundo — reclamando, claro. Improviso é seu nome do meio e sorte, sua copilota. Compartilhe e faça a corrida de Kessel!",
+      },
+      {
+        id: "darth-vader",
+        name: "Darth Vader",
+        text: "Presença que impõe respeito (e um certo medo) só de entrar na sala. Você é intenso, determinado e não aceita perder — cuidado só pra não deixar o lado sombrio mandar em você. A Força é forte neste aqui. Compartilhe... se tiver coragem!",
+      },
+    ],
+  },
   {
     id: "qual-pokemon-inicial-parceiro-ideal-20261227",
     title: "Qual Pokémon inicial é o seu parceiro ideal?",
