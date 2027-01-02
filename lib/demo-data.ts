@@ -9,6 +9,42 @@ import type { Episode, Launch } from "./types";
 
 export const DEMO_LAUNCHES: Launch[] = [
 {
+  "id": "launch-cat-and-dragon-2-crunchyroll",
+  "slug": "the-cat-and-the-dragon-2-temporada",
+  "title": "The Cat and the Dragon — 2ª temporada",
+  "excerpt": "O dragão criado por gatos mágicos volta, legendado na Crunchyroll.",
+  "imageUrl": "/capas/the-cat-and-the-dragon-2-temporada-hoje-crunchyroll.svg",
+  "date": "2027-01-02T12:00:00-03:00",
+  "type": "Anime",
+  "platform": "Crunchyroll",
+  "category": "Animes",
+  "articleSlug": "the-cat-and-the-dragon-2-temporada-hoje-crunchyroll"
+},
+{
+  "id": "launch-agdq-2027",
+  "slug": "agdq-2027",
+  "title": "AGDQ 2027 — Awesome Games Done Quick",
+  "excerpt": "Uma semana de speedruns beneficentes, ao vivo e de graça no Twitch e no YouTube.",
+  "imageUrl": "/capas/agdq-2027-comeca-amanha-atlanta-speedrun-beneficente.svg",
+  "date": "2027-01-03T13:30:00-03:00",
+  "type": "Evento",
+  "platform": "Twitch e YouTube",
+  "category": "Games",
+  "articleSlug": "agdq-2027-comeca-amanha-atlanta-speedrun-beneficente"
+},
+{
+  "id": "launch-indiana-jones-cult-of-the-impaler-1",
+  "slug": "indiana-jones-cult-of-the-impaler-1",
+  "title": "Indiana Jones and the Cult of the Impaler #1",
+  "excerpt": "Indy volta à Marvel depois de 40 anos, na trilha de Vlad Drácula.",
+  "imageUrl": "/capas/indiana-jones-cult-of-the-impaler-marvel-marco-dracula.svg",
+  "date": "2027-03-03T12:00:00-03:00",
+  "type": "Quadrinho",
+  "platform": "Lojas americanas",
+  "category": "Quadrinhos",
+  "articleSlug": "indiana-jones-cult-of-the-impaler-marvel-marco-dracula"
+},
+{
   "id": "launch-angry-birds-3-cinemas-brasil",
   "slug": "angry-birds-3-o-filme",
   "title": "Angry Birds 3: O Filme",

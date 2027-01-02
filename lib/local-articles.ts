@@ -85,6 +85,462 @@ interface LocalArticleSeed {
 
 const LOCAL_ARTICLE_SEEDS: LocalArticleSeed[] = [
 {
+  "categorySlug": "filmes",
+  "slug": "vingadores-doutor-destino-vaza-4k-internet-marvel-derruba-posts",
+  "title": "Vingadores: Doutor Destino vazou em alta definição na internet — e a Marvel está derrubando os posts",
+  "subtitle": "Cópia completa do filme, com relatos de versão em 4K, começou a circular no dia 1º, duas semanas após a estreia; origem segue desconhecida e Disney ainda não se pronunciou",
+  "excerpt": "O ano começou com dor de cabeça para a Marvel: uma cópia completa de Vingadores: Doutor Destino em alta definição vazou na internet em 1º de janeiro, com links e trechos circulando nas redes sociais e posts sendo derrubados. Sem spoilers e sem link de pirataria por aqui.",
+  "paragraphs": [
+    "O ano mal começou e a Marvel já tem um problema grande nas mãos: uma cópia completa de Vingadores: Doutor Destino em alta definição vazou na internet em 1º de janeiro de 2027, cerca de duas semanas depois da estreia nos cinemas (16 de dezembro no Brasil). Links e trechos do filme passaram a circular nas redes sociais, e o Omelete afirma ter verificado a veracidade da cópia. Há relatos de uma versão em 4K e de versões menores derivadas dela, embora a resolução original do arquivo não tenha sido confirmada tecnicamente. Abaixo, outro pôster oficial do filme.",
+    "De onde saiu a cópia? Ninguém sabe oficialmente. A teoria mais citada pelos veículos que cobriram o caso é a de um DCP comprometido — o pacote digital que os estúdios enviam aos cinemas para exibição, o que explicaria a qualidade limpa de imagem e som, bem diferente de uma gravação de celular dentro da sala. É teoria, não confirmação: a origem do vazamento segue não identificada, e especulações sobre o país de origem também não passam disso, especulação.",
+    "Até a manhã de hoje (2), nem a Disney nem a Marvel tinham publicado um pronunciamento sobre o caso. O que se vê na prática é a contenção: posts com o filme completo em redes como o X vêm sendo derrubados, e há relatos de contas que compartilham a cópia sendo alvo de remoção. A remoção, por si só, não confirma quem está coordenando as medidas, já que o estúdio não comentou o assunto.",
+    "O vazamento chega com o filme ainda em cartaz e em plena corrida de bilheteria: Doutor Destino já passou de US$ 1,6 bilhão no mundo — o Deadline, citado por veículos internacionais, apontava US$ 1,709 bilhão até 31 de dezembro. A continuação, Vingadores: Guerras Secretas, está marcada para dezembro de 2027, e ainda não há data oficial de chegada ao Disney+. Por aqui, nada de spoiler e nada de link pirata: a experiência é na telona. E aí, você acha que um vazamento desse tamanho ainda abala a bilheteria de um fenômeno desses? Conta nos comentários!"
+  ],
+  "tags": [
+    "Vingadores: Doutor Destino",
+    "Marvel Studios",
+    "Disney",
+    "vazamento",
+    "bilheteria",
+    "cinema"
+  ],
+  "sources": [
+    {
+      "nome": "Omelete — Vingadores: Doutor Destino vaza em 4K na internet, Marvel derruba posts",
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-vaza-em-4k-na-internet-marvel-derruba-posts"
+    },
+    {
+      "nome": "Critical Hits — Vingadores: Doutor Destino vaza em alta definição duas semanas após a estreia",
+      "url": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-vaza-em-alta-definicao-duas-semanas-apos-estreia/"
+    },
+    {
+      "nome": "Geek Ninja — Vingadores: Doutor Destino vaza em cópia de alta qualidade duas semanas após a estreia",
+      "url": "https://geekninja.com.br/vingadores-doutor-destino-vaza-copia-alta-qualidade-duas-semanas-estreia/"
+    },
+    {
+      "nome": "High on Films — cópia completa de Avengers: Doomsday vaza online (em inglês)",
+      "url": "https://www.highonfilms.com/avengers-doomsday-reportedly-leaks-online-two-weeks-into-theaters/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "vingadores-doutor-destino-vaza-4k-internet-marvel-derruba-posts",
+  "imageAlt": "Pôster oficial de Vingadores: Doutor Destino com o Doutor Destino de capuz e máscara, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "vingadores-doutor-destino-poster-oficial-tapete",
+      "caption": "Outro pôster oficial de Vingadores: Doutor Destino. Imagem: Marvel Studios/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:14:00-03:00"
+},
+{
+  "categorySlug": "series",
+  "slug": "line-of-duty-7-temporada-final-trailer-bbc-robert-carlyle",
+  "title": "Line of Duty ganhou trailer da temporada final: a AC-12 acabou, Robert Carlyle entra — e ainda não tem data",
+  "subtitle": "A BBC soltou o trailer completo da 7ª e última temporada no dia 1º, com o trio de volta para o caso mais sensível da série; estreia é só “em breve” na BBC One e no iPlayer",
+  "excerpt": "Quase seis anos depois, Line of Duty está de volta para se despedir: a BBC lançou no dia 1º o trailer da 7ª e final temporada, com Martin Compston, Vicky McClure e Adrian Dunbar de volta e Robert Carlyle como o novo rosto do caso.",
+  "paragraphs": [
+    "A BBC abriu 2027 com um presente para quem ama série policial: no dia 1º, saiu o trailer completo da 7ª e última temporada de Line of Duty, o drama de Jed Mercurio que virou fenômeno no Reino Unido. Martin Compston, Vicky McClure e Adrian Dunbar voltam como Steve Arnott, Kate Fleming e Ted Hastings — mas a unidade anticorrupção que eles comandavam não existe mais: a AC-12 foi desfeita e rebatizada de Inspectorate of Professional Standards. Confira o trailer oficial da BBC abaixo.",
+    "O caso final é o mais sensível da série: a investigação mira a Unidade de Operações Táticas 7 (TO-7), especializada em derrubar o crime organizado. Laura Aikman entra como a detetive Paula “Becky” Beckman, que acusa o comandante da unidade, Dominic Gough (Tom Weston-Jones), de abuso de poder — e a BBC sugere que alguém pode estar usando a denúncia para desviar a atenção de uma ameaça bem maior. Abaixo, Robert Carlyle em imagem de divulgação da temporada.",
+    "O convidado de honra é Robert Carlyle, de Trainspotting e Once Upon a Time, como o policial Shaun Massie, atirador de elite veterano da TO-7. Jed Mercurio, criador da série, escreveu os seis episódios e dirigiu os três finais; Jennie Darnell comanda os três primeiros. Mercurio confirmou em dezembro que esta é mesmo a última temporada.",
+    "O que ainda não existe é data: a BBC fala apenas em “em breve” na BBC One e no BBC iPlayer, em 2027, e a distribuição internacional fica com a ITV Studios — ou seja, a chegada ao Brasil ainda não foi anunciada. E aí, Line of Duty merece entrar na sua lista de maratonas policiais? Conta nos comentários!"
+  ],
+  "tags": [
+    "Line of Duty",
+    "BBC",
+    "Robert Carlyle",
+    "Jed Mercurio",
+    "série policial",
+    "trailer"
+  ],
+  "sources": [
+    {
+      "nome": "Geektown — BBC lança trailer da temporada final de Line of Duty (em inglês)",
+      "url": "https://www.geektown.co.uk/2027/01/01/bbc-releases-line-of-duty-season-7-trailer-as-hastings-arnott-and-fleming-return-for-one-last-case/"
+    },
+    {
+      "nome": "The Custard TV — BBC lança trailer e foto da temporada final de Line of Duty (em inglês)",
+      "url": "https://thecustardtv.com/bbc-releases-trailer-for-the-final-series-of-line-of-duty/"
+    },
+    {
+      "nome": "BBC Trailers no YouTube — trailer oficial da 7ª temporada de Line of Duty",
+      "url": "https://www.youtube.com/watch?v=PUViZAfiQZw"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "line-of-duty-7-temporada-final-trailer-bbc-robert-carlyle",
+  "imageAlt": "Robert Carlyle como Shaun Massie em imagem de divulgação da 7ª temporada de Line of Duty, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=PUViZAfiQZw",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "line-of-duty-robert-carlyle-anuncio-bbc",
+      "caption": "Robert Carlyle, o Shaun Massie da temporada final. Imagem: BBC/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:13:00-03:00"
+},
+{
+  "categorySlug": "games",
+  "slug": "agdq-2027-comeca-amanha-atlanta-speedrun-beneficente",
+  "title": "AGDQ 2027 começa amanhã: uma semana de speedruns sem parar, pela primeira vez em Atlanta, por uma boa causa",
+  "subtitle": "A maratona beneficente Awesome Games Done Quick vai de 3 a 9 de janeiro, com transmissão gratuita no Twitch e no YouTube e arrecadação para a Prevent Cancer Foundation",
+  "excerpt": "Amanhã (3) começa a AGDQ 2027, a maratona de speedruns mais famosa do mundo: sete dias de jogos zerados em tempo recorde, ao vivo e de graça, arrecadando para a prevenção do câncer. O pré-show começa às 13h30 de Brasília.",
+  "paragraphs": [
+    "Se a sua meta de Ano Novo é zerar mais jogos, prepare-se para passar vergonha: a Awesome Games Done Quick 2027 começa amanhã, domingo (3), e segue sem parar até 9 de janeiro, pela primeira vez em Atlanta, no Hilton Atlanta. O pré-show abre às 11h30 no horário da costa leste dos EUA — 13h30 em Brasília — e a primeira run começa meia hora depois, às 14h no nosso horário. A transmissão é gratuita, nos canais oficiais da Games Done Quick no Twitch e no YouTube. Abaixo, a árvore de recados dos participantes da edição de 2026.",
+    "A abertura já mostra o espírito da coisa: SpongeBob SquarePants: Battle for Bikini Bottom zerado 100%. Ao longo da semana tem de tudo um pouco — Big Walk com 12 jogadores ao mesmo tempo, Club Penguin completando todas as missões, um desafio de Sekiro: Shadows Die Twice jogado no tapete de dança, The Legend of Zelda: Ocarina of Time (2026) em Any% na quinta à noite e um revezamento de Mario Kart 8 Deluxe com 48 pistas no sábado. O encerramento fica com Kingdom Hearts III. Os horários são estimativas e podem deslizar conforme as runs adiantam ou atrasam, então vale acompanhar a agenda ao vivo.",
+    "E o melhor: é tudo por uma boa causa. A AGDQ arrecada para a Prevent Cancer Foundation, que trabalha com prevenção, detecção precoce e acesso a exames. Na edição de 2026, foram mais de US$ 2,4 milhões doados pela comunidade, em mais de 34 mil doações. Quem quiser contribuir, o caminho é o site oficial do evento durante a maratona; quem não puder, assistir e compartilhar também ajuda.",
+    "É o programa perfeito para deixar rolando no fundo do feriado prolongado. E aí, qual run você não perde de jeito nenhum? Conta nos comentários!"
+  ],
+  "tags": [
+    "AGDQ 2027",
+    "Games Done Quick",
+    "speedrun",
+    "maratona beneficente",
+    "Twitch",
+    "games"
+  ],
+  "sources": [
+    {
+      "nome": "Level Up — AGDQ 2027: agenda e como assistir (em inglês)",
+      "url": "https://thisislevelup.net/awesome-games-done-quick-2027-schedule-how-to-watch/"
+    },
+    {
+      "nome": "NexusArc — AGDQ 2027: horários de início por fuso (em inglês)",
+      "url": "https://nxarc.net/news/2027/agdq-2027-schedule-start-times/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "agdq-2027-comeca-amanha-atlanta-speedrun-beneficente",
+  "imageAlt": "Participantes aplaudindo no palco na final da AGDQ 2026, foto oficial do evento, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "agdq-arvore-why-i-agdq-2026",
+      "caption": "A árvore Why I AGDQ, decorada pelos participantes em 2026. Foto: Games Done Quick/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:12:00-03:00"
+},
+{
+  "categorySlug": "animes",
+  "slug": "the-cat-and-the-dragon-2-temporada-hoje-crunchyroll",
+  "title": "The Cat and the Dragon volta hoje na Crunchyroll: o dragão criado por gatos ganhou 2ª temporada",
+  "subtitle": "A nova temporada estreia hoje (2) legendada na Crunchyroll, uma semana antes da TV japonesa — e, por enquanto, sem dublagem em português anunciada",
+  "excerpt": "O anime mais aconchegante da temporada está de volta: a 2ª temporada de The Cat and the Dragon estreia hoje (2) na Crunchyroll, legendada. É a história do dragão órfão criado por uma família de gatos mágicos.",
+  "paragraphs": [
+    "Janeiro está cheio de retorno barulhento, mas o de hoje é do tipo que abraça: a 2ª temporada de The Cat and the Dragon (Neko to Ryuu) estreia hoje, sábado (2), na Crunchyroll, com episódio legendado em português. A data vale para o streaming internacional, que inclui a América do Sul; o horário exato de entrada do episódio ainda não foi divulgado. No Japão, a TV só exibe a partir de 9 de janeiro — o streaming de lá também antecipa para hoje. Confira o PV oficial da nova temporada abaixo.",
+    "Para quem não conhece: Nekoryuu é um dragão que perdeu os pais ainda no ovo e foi acolhido por uma família de gatos capazes de usar magia, que o criou como um deles. Adulto, ele vira o protetor da vila felina — os gatos o chamam de Tio Asas, os humanos, de dragão-gato. A 1ª temporada tem 12 episódios completos na Crunchyroll e funciona como aquecimento perfeito: são histórias curtas e gentis, sem batalha de poder. Abaixo, Nekoryuu em frame do PV oficial.",
+    "A nova temporada traz cinco vozes novas ao elenco — Miharu Hanai como Mirara, Anji Iwata como Gartz, Kujira como Hire, Rikako Aikawa como Kora e Ken Narita como Torklaus — ao lado dos retornos de Takehito Koyasu como Nekoryuu e Kikuko Inoue como Mama-nyan, a gata mãe. A abertura é “Natsume”, de Harutya, e o encerramento, “Mezame”, de KI_EN. A produção continua no estúdio OLM.",
+    "O aviso honesto: dublagem em português ainda não foi anunciada para esta temporada — a estreia é legendada. E aí, esse é o seu anime de conforto para começar 2027? Conta nos comentários!"
+  ],
+  "tags": [
+    "The Cat and the Dragon",
+    "Neko to Ryuu",
+    "Crunchyroll",
+    "anime",
+    "OLM",
+    "estreia"
+  ],
+  "sources": [
+    {
+      "nome": "NerdAnimes — The Cat and the Dragon 2ª temporada: estreia em 2 de janeiro na Crunchyroll",
+      "url": "https://nerdanimes.com/the-cat-and-the-dragon-2-temporada-onde-assistir/"
+    },
+    {
+      "nome": "BySpeed — The Cat and the Dragon 2ª temporada estreia em 2 de janeiro na Crunchyroll",
+      "url": "https://byspeed.com.br/the-cat-and-the-dragon-2a-temporada-estreia-amanha-2-de-janeiro-na-crunchyroll-onde-assistir-no-brasil/"
+    },
+    {
+      "nome": "Takarajimasha no YouTube — PV oficial da 2ª temporada de Neko to Ryuu",
+      "url": "https://www.youtube.com/watch?v=PPBZK_tA8C0"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "the-cat-and-the-dragon-2-temporada-hoje-crunchyroll",
+  "imageAlt": "Arte oficial da 2ª temporada de The Cat and the Dragon com o dragão e os gatos da vila, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=PPBZK_tA8C0",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "the-cat-and-the-dragon-2-pv-nekoryuu-gato",
+      "caption": "Nekoryuu ao lado de um gato da vila no PV oficial. Imagem: Takarajimasha/YouTube"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:11:00-03:00"
+},
+{
+  "categorySlug": "quadrinhos",
+  "slug": "indiana-jones-cult-of-the-impaler-marvel-marco-dracula",
+  "title": "Indiana Jones volta aos quadrinhos da Marvel depois de 40 anos — e o primeiro vilão é o Drácula",
+  "subtitle": "Indiana Jones and the Cult of the Impaler, de Benjamin Percy e Federico Vicentini, estreia em 3 de março nos EUA em minissérie de cinco edições",
+  "excerpt": "O homem do chapéu está de volta à Marvel: depois de mais de 40 anos, Indiana Jones ganha uma série nova de quadrinhos, e a primeira aventura coloca Indy na trilha de Vlad Drácula, o Empalador.",
+  "paragraphs": [
+    "O arqueólogo mais famoso do cinema vai voltar a cavar nas páginas da Marvel. Indiana Jones and the Cult of the Impaler nº 1 chega às lojas americanas em 3 de março de 2027, abrindo uma minissérie de cinco edições — a primeira série inédita do personagem na Marvel Comics em mais de 40 anos. O roteiro é de Benjamin Percy e a arte, de Federico Vicentini, com capa principal de Lee Bermejo. Abaixo, as capas variantes da edição de estreia.",
+    "A história se passa na época dos filmes clássicos, com o Indy da era Harrison Ford. A busca por uma relíquia egípcia lendária arrasta o arqueólogo para um mistério mortal envolvendo Vlad Drácula — o Vlad, o Empalador da história —, uma lança mítica e um segredo que sobreviveu à queda do Terceiro Reich. Tumbas perdidas, cemitérios assombrados e bibliotecas ocultas: o cardápio é o clássico, com uma camada de terror por cima, como o próprio Percy descreveu ao anunciar a série.",
+    "A edição de estreia é caprichada: 40 páginas, classificação Teen e preço de US$ 5,99 nos Estados Unidos, com uma penca de capas variantes de nomes como Alex Ross, Luke Ross e Giuseppe Camuncoli. E não para por aí: uma segunda minissérie, Indiana Jones and the Sword of Pandemonium, de Jason Aaron e Aaron Kuder, vem depois — ela estava prevista para antes, mas foi adiada e agora segue Cult of the Impaler, ainda sem data nova.",
+    "Publicação no Brasil ainda não foi anunciada. E aí, Indy contra o Drácula: combinação perfeita de pulp ou mistura demais? Conta nos comentários!"
+  ],
+  "tags": [
+    "Indiana Jones",
+    "Marvel Comics",
+    "Benjamin Percy",
+    "Federico Vicentini",
+    "Drácula",
+    "quadrinhos"
+  ],
+  "sources": [
+    {
+      "nome": "Bleeding Cool — Indiana Jones contra Drácula na Marvel em março de 2027 (em inglês)",
+      "url": "https://bleedingcool.com/comics/indiana-jones-vs-dracula-from-lucasfilm-in-march-2027/"
+    },
+    {
+      "nome": "Screen Rant — o grande retorno de Indiana Jones está a dois meses (em inglês)",
+      "url": "https://screenrant.com/indiana-jones-cult-of-the-impaler/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "indiana-jones-cult-of-the-impaler-marvel-marco-dracula",
+  "imageAlt": "Capa de Indiana Jones and the Cult of the Impaler nº 1, arte de Lee Bermejo, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "indiana-jones-cult-of-the-impaler-capas-variantes",
+      "caption": "Capas variantes da edição de estreia de Cult of the Impaler. Artes: Marvel Comics/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:10:00-03:00"
+},
+{
+  "categorySlug": "terror",
+  "slug": "terror-2027-previa-bloody-disgusting-30-filmes-janeiro",
+  "title": "O terror de 2027 já tem mais de 30 filmes no calendário — e janeiro sozinho vem lotado",
+  "subtitle": "A prévia anual do Bloody Disgusting lista os destaques do ano: em janeiro tem slasher da Blumhouse, creepypasta no cinema e vizinho psicopata; datas são dos EUA e podem mudar",
+  "excerpt": "Se 2026 foi o ano em que o terror dominou as bilheterias, 2027 quer repetir a dose: são mais de 30 filmes de horror já anunciados, e só janeiro concentra uma fila de estreias nos cinemas americanos.",
+  "paragraphs": [
+    "O ano mal começou e o calendário do terror já está assustador — no bom sentido. A prévia anual do Bloody Disgusting, um dos sites de horror mais respeitados do mundo, reúne mais de 30 filmes de terror previstos para 2027, entre estreias de estúdio, continuações de franquia e histórias originais. E janeiro, que costuma ser mês morto para o cinema, vem lotado. Abaixo, imagem de River, o slasher da Blumhouse que estreia no dia 15.",
+    "No dia 15 de janeiro, dois títulos dividem a data nos EUA: American Dollhouse, em que uma mulher herda a casa da mãe e cai na mira de um vizinho perturbado, em clima de proto-slasher; e River, da Blumhouse, com Jane Levy e Jessica Rothe como irmãos que voltam para espalhar as cinzas do pai e acabam perseguidos por um assassino mascarado. No dia 22, o cardápio traz The Third Parent, adaptação da creepypasta de Elias Witherow com Crispin Glover, Roselyn Sanchez e Rob Lowe; Imposters, sobre um bebê que some numa festa e uma caverna misteriosa; e The Red Mask, duelo mortal num retiro de roteiristas de slasher. Fecha o mês, no dia 29, um trio: Drag, Slayground e Visitation, novo filme de Nicolas Pesce, de O Olho que Tudo Vê.",
+    "E isso é só o aquecimento. Ao longo do ano, a lista promete The Exorcist: Martyrs, de Mike Flanagan com Scarlett Johansson, em 12 de março; Wolf Cre3k, com o retorno do Mick Taylor, em 19 de março; Godzilla x Kong: Supernova em 26 de março; Um Lugar Silencioso: Parte III em 30 de julho; Jason, o novo filme da franquia Sexta-Feira 13, em 13 de agosto — uma sexta-feira 13; e a prequela de Invocação do Mal em 10 de setembro.",
+    "Vale o aviso: as datas são dos Estados Unidos, podem mudar, e a chegada ao Brasil de cada título ainda depende de anúncio das distribuidoras por aqui. E aí, qual desses já entrou na sua lista de 2027? Conta nos comentários!"
+  ],
+  "tags": [
+    "terror",
+    "Bloody Disgusting",
+    "River",
+    "American Dollhouse",
+    "The Third Parent",
+    "cinema 2027"
+  ],
+  "sources": [
+    {
+      "nome": "Bloody Disgusting — prévia do terror de 2027: mais de 30 filmes (em inglês)",
+      "url": "https://bloody-disgusting.com/movie/3979653/2027-horror-movie-preview-guide/"
+    },
+    {
+      "nome": "Bloody Disgusting — 10 filmes de terror que estreiam em janeiro de 2027 (em inglês)",
+      "url": "https://bloody-disgusting.com/movie/3979757/10-new-horror-movies-releasing-in-january-2027/"
+    },
+    {
+      "nome": "Dread Central — calendário de estreias de terror de 2027 (em inglês)",
+      "url": "https://www.dreadcentral.com/editorials/600629/every-horror-movie-coming-in-2027/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "terror-2027-previa-bloody-disgusting-30-filmes-janeiro",
+  "imageAlt": "Imagem de divulgação de American Dollhouse, terror que estreia em janeiro de 2027, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "river-terror-janeiro-2027-blumhouse",
+      "caption": "River, slasher da Blumhouse que estreia em 15 de janeiro nos EUA. Imagem: divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:09:00-03:00"
+},
+{
+  "categorySlug": "tecnologia",
+  "slug": "samsung-odyssey-2027-monitores-720hz-ces",
+  "title": "Samsung leva à CES 2027 um monitor gamer de 720 Hz — com uma pegadinha na resolução",
+  "subtitle": "A linha Odyssey 2027 tem seis modelos, incluindo um ultrawide de 57 polegadas e um OLED de 49 que só bate 720 Hz em resolução bem menor; preços e datas ainda não saíram",
+  "excerpt": "A Samsung apresentou a linha Odyssey 2027 que vai mostrar na CES: são seis monitores gamers, e o número que chama atenção é 720 Hz — mas ele só aparece quando a resolução cai para 2.560 x 720.",
+  "paragraphs": [
+    "A CES 2027, que acontece de 6 a 9 de janeiro em Las Vegas, ainda nem abriu e a Samsung já soltou a ficha da sua linha gamer do ano: seis monitores Odyssey novos, cobrindo de 32 a 57 polegadas. O modelo que virou manchete é o Odyssey OLED G9 de 49 polegadas (49G95SJ): segundo a Samsung, é o primeiro monitor gamer desse tamanho a juntar resolução Dual QHD (5.120 x 1.440) com 360 Hz. Abaixo, o Odyssey OLED G8 de 32 polegadas da mesma linha.",
+    "E os 720 Hz? Eles existem, mas com condição: no modo Dual Mode, ao baixar a resolução para Dual HD (2.560 x 720) — um quarto dos pixels —, a taxa de atualização sobe para até 720 Hz. Na resolução cheia, o teto é 360 Hz, com tempo de resposta de 0,03 ms. É o tipo de número feito para shooter competitivo, em que cada quadro conta mais que o detalhe da imagem; para o resto do mundo, os 360 Hz em Dual QHD já são exagero suficiente.",
+    "O resto da família: o Odyssey Neo G9 de 57 polegadas, ultrawide 32:9 que estreia o recurso Clear Motion Pro contra borrão de movimento; dois Odyssey OLED G9 de 45 polegadas desenvolvidos em parceria com a Razer, com detalhes prometidos para a CES; o Odyssey OLED G8 de 32 polegadas, com três modos — 4K a 360 Hz, QHD a 520 Hz e Full HD a 680 Hz; e o Odyssey OLED G7 de 42 polegadas, 4K curvo a 165 Hz com caixas de som JBL. Todos suportam AMD FreeSync Premium Pro, e os OLED, também o NVIDIA G-SYNC.",
+    "Preço e data de lançamento, por enquanto, nada: a Samsung diz que a disponibilidade varia por mercado e que os detalhes vêm depois. E aí, 720 Hz é o futuro do competitivo ou número para impressionar na feira? Conta nos comentários!"
+  ],
+  "tags": [
+    "Samsung",
+    "Odyssey",
+    "CES 2027",
+    "monitor gamer",
+    "720 Hz",
+    "tecnologia"
+  ],
+  "sources": [
+    {
+      "nome": "YugaTech — Samsung anuncia linha Odyssey 2027 com até 720 Hz (em inglês)",
+      "url": "https://www.yugatech.com/news/samsung-announces-2027-odyssey-gaming-monitor-lineup-with-up-to-720hz-refresh-rates/"
+    },
+    {
+      "nome": "Gizmochina — Samsung leva Neo G9 de 57 polegadas e cinco OLED Odyssey à CES 2027 (em inglês)",
+      "url": "https://www.gizmochina.com/2027/01/01/samsung-odyssey-ces-2027-57-inch-neo-g9/"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "samsung-odyssey-2027-monitores-720hz-ces",
+  "imageAlt": "Monitor Odyssey OLED G9 de 49 polegadas da Samsung em imagem de divulgação, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 0,
+      "imageSlug": "samsung-odyssey-oled-g8-32-polegadas",
+      "caption": "O Odyssey OLED G8 de 32 polegadas, com modos de até 680 Hz. Imagem: Samsung/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:08:00-03:00"
+},
+{
+  "categorySlug": "podcast",
+  "slug": "podcast-filmes-classicos-267-enigma-outro-mundo-13-temporada",
+  "title": "Podcast Filmes Clássicos abre a 13ª temporada com O Enigma de Outro Mundo, escolhido pelo público",
+  "subtitle": "O episódio #267, de 1h14, saiu no dia 1º e mantém a tradição do programa: quem escolhe o primeiro filme do ano é a audiência — e ela foi de John Carpenter",
+  "excerpt": "Tradição é tradição: o Podcast Filmes Clássicos abriu 2027 e a sua 13ª temporada com o filme escolhido pelo público, O Enigma de Outro Mundo, o clássico de terror e ficção científica de John Carpenter com Kurt Russell.",
+  "paragraphs": [
+    "Quem decide o primeiro filme do ano no Podcast Filmes Clássicos é o público — e em 2027 a audiência escolheu um monstro sagrado: O Enigma de Outro Mundo (The Thing, 1982), de John Carpenter. O episódio #267 saiu no dia 1º de janeiro, tem 1h14 de duração e abre oficialmente a 13ª temporada do programa. Confira o episódio no canal oficial do podcast no YouTube abaixo.",
+    "A escolha tem timing perfeito: o clássico de Carpenter, com Kurt Russell liderando uma equipe isolada na Antártida diante de uma criatura que imita qualquer ser vivo, acabou de voltar ao catálogo da Netflix no Brasil, também no dia 1º. Dá para assistir ao filme e emendar com o episódio, ou o contrário — a ordem é sua, o frio na espinha é garantido dos dois jeitos. Abaixo, outra arte de divulgação do filme.",
+    "O episódio revisita a trajetória curiosa da obra: adaptação do conto de John W. Campbell, já filmado em 1951 por Howard Hawks, o filme de Carpenter foi esnobado pela crítica e teve recepção morna do público em 1982 — só virou clássico anos depois, graças à TV e ao home video. Hoje é considerado uma das grandes obras do diretor, e os efeitos práticos da criatura seguem impressionando mais de quatro décadas depois.",
+    "E aí, O Enigma de Outro Mundo é o melhor filme do Carpenter ou você defende outro? Conta nos comentários!"
+  ],
+  "tags": [
+    "Podcast Filmes Clássicos",
+    "O Enigma de Outro Mundo",
+    "John Carpenter",
+    "Kurt Russell",
+    "podcast",
+    "cinema clássico"
+  ],
+  "sources": [
+    {
+      "nome": "Spotify — Podcast Filmes Clássicos, episódio #267: O Enigma de Outro Mundo",
+      "url": "https://open.spotify.com/episode/14Tzg7u95JiWw9ybNuSQbv"
+    },
+    {
+      "nome": "Podcast Filmes Clássicos no YouTube — episódio #267",
+      "url": "https://www.youtube.com/watch?v=EMTOVIK0aMU"
+    },
+    {
+      "nome": "Máquina Nerd — O Enigma de Outro Mundo chega ao catálogo da Netflix em 2027",
+      "url": "https://www.maquinanerd.com.br/cinema/o-enigma-de-outro-mundo-chega-ao-catalogo-da-netflix-em-2027"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "podcast-filmes-classicos-267-enigma-outro-mundo-13-temporada",
+  "imageAlt": "Cartaz oficial de O Enigma de Outro Mundo, de John Carpenter, imagem inteira sem corte",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EMTOVIK0aMU",
+  "youtubeAfterParagraph": 0,
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "o-enigma-de-outro-mundo-cartaz-alternativo",
+      "caption": "Kurt Russell como MacReady em O Enigma de Outro Mundo. Imagem: Universal Pictures/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:07:00-03:00"
+},
+{
+  "categorySlug": "curiosidades",
+  "slug": "agenda-geek-janeiro-2027-8-estreias-marcar",
+  "title": "Agenda geek de janeiro: 8 estreias para marcar no calendário e não perder nenhuma",
+  "subtitle": "Do episódio novo de Harry Potter neste domingo à volta de Ahsoka e Sakamoto Days: o roteiro de telas do primeiro mês de 2027, com datas e onde assistir",
+  "excerpt": "Janeiro de 2027 está lotado de estreia boa — e é fácil perder alguma no meio do caminho. Reunimos oito datas para marcar na agenda, do anime de hoje ao retorno de Ahsoka no Disney+.",
+  "paragraphs": [
+    "O ano começou e o calendário geek já está pegando fogo. Para você não descobrir uma estreia só depois que todo mundo já comentou, separamos oito datas de janeiro de 2027 que valem o alarme no celular — tem anime, série, game e cinema, com onde assistir a cada um. Confira os catálogos no aplicativo na véspera, porque data de streaming pode mudar.",
+    "1. The Cat and the Dragon, 2ª temporada (hoje, 2, na Crunchyroll) — O dragão criado por gatos mágicos volta hoje, legendado, uma semana antes da TV japonesa. O anime mais aconchegante do mês, para começar o ano sem tensão.",
+    "2. Harry Potter e a Pedra Filosofal, episódio 3 (domingo, 3, às 22h, na HBO Max) — A série da HBO segue o ritual dos domingos à noite: o terceiro episódio chega amanhã, e os seguintes saem sempre no mesmo horário, até 7 de fevereiro.",
+    "3. Guerreiras Mágicas de Rayearth, parte 2 (6 de janeiro, na Crunchyroll) — Hikaru, Umi e Fuu voltam às 12h15 de Brasília, no mesmo dia do Japão, legendadas em português e com Lantis entrando na história.",
+    "4. Zenless Zone Zero, versão 3.5 (13 de janeiro) — A atualização “In Our Times”, da HoYoverse, traz Cecilia e Hugie como Agentes S novas e um evento de divisão de 6,6 bilhões de Policromos para PS5, Xbox, PC e celular.",
+    "5. Children of Blood and Bone (15 de janeiro, nos cinemas e IMAX dos EUA) — A adaptação do best-seller de Tomi Adeyemi, dirigida por Gina Prince-Bythewood e estrelada por Thuso Mbedu, chega às telonas americanas; a data brasileira ainda não foi confirmada.",
+    "6. Sakamoto Days, 2ª temporada (18 de janeiro, na Netflix) — O ex-assassino mais família do anime volta para a segunda temporada no streaming, no mundo todo, no mesmo dia.",
+    "7. Ahsoka, 2ª temporada (20 de janeiro, no Disney+) — Rosario Dawson volta como Ahsoka Tano, com Hayden Christensen de Anakin e o Grão-Almirante Thrawn tentando reconstruir o Império. A estreia vem com dois episódios de uma vez.",
+    "8. Bloodaxe (20 de janeiro, no Prime Video) — Do criador de Vikings, a série viking sobre dois irmãos disputando o trono da Noruega estreia com os oito episódios de uma vez. E aí, qual dessas datas você já marcou? Conta nos comentários!"
+  ],
+  "tags": [
+    "agenda geek",
+    "janeiro 2027",
+    "estreias",
+    "Harry Potter",
+    "Ahsoka",
+    "Sakamoto Days"
+  ],
+  "sources": [
+    {
+      "nome": "Guia de Seriados — o que ver no fim de semana e as estreias da semana",
+      "url": "https://guiadeseriados.com.br/2027/01/02/o-que-ver-no-fim-de-semana-o-gemeo-como-perder-tudo-minions-e-monstros-harry/"
+    },
+    {
+      "nome": "Caravela Nerd — animes de janeiro de 2027: datas e onde assistir no Brasil",
+      "url": "https://caravelanerd.com/artigos/animes-janeiro-2027-datas-onde-assistir-brasil-crunchyroll-netflix/"
+    },
+    {
+      "nome": "Pop Cine Now — estreias nos streamings em janeiro de 2027, com datas",
+      "url": "https://popcinenow.com/estreias-streaming-janeiro-2027/"
+    },
+    {
+      "nome": "Minuto Hype — as estreias do Prime Video em janeiro de 2027",
+      "url": "http://minutohype.com.br/noticia/prime-video-janeiro-2027-estreias-baywatch-nossa-culpa"
+    }
+  ],
+  "isRumor": false,
+  "imageSlug": "agenda-geek-janeiro-2027-8-estreias-marcar",
+  "imageAlt": "Harry e Ron caminhando em imagem de divulgação da série Harry Potter da HBO, imagem inteira sem corte",
+  "inlineImages": [
+    {
+      "afterParagraph": 1,
+      "imageSlug": "the-cat-and-the-dragon-2-temporada-hoje-crunchyroll",
+      "caption": "The Cat and the Dragon volta hoje na Crunchyroll. Arte oficial: Comitê de Produção de Neko to Ryuu/divulgação"
+    },
+    {
+      "afterParagraph": 2,
+      "imageSlug": "harry-potter-maior-estreia-hbo-46-milhoes-tres-dias",
+      "caption": "Harry Potter na HBO: o episódio 3 chega neste domingo, às 22h. Imagem: HBO/divulgação"
+    },
+    {
+      "afterParagraph": 3,
+      "imageSlug": "rayearth-parte-2-poster-oficial",
+      "caption": "Pôster oficial da parte 2 de Guerreiras Mágicas de Rayearth. Imagem: TMS Entertainment/divulgação"
+    },
+    {
+      "afterParagraph": 4,
+      "imageSlug": "zenless-zone-zero-3-5-13-janeiro-cecilia-hugie",
+      "caption": "Zenless Zone Zero 3.5 chega em 13 de janeiro. Imagem: HoYoverse/divulgação"
+    },
+    {
+      "afterParagraph": 5,
+      "imageSlug": "children-of-blood-and-bone-poster-paramount",
+      "caption": "Pôster oficial de Children of Blood and Bone. Imagem: Paramount Pictures/divulgação"
+    },
+    {
+      "afterParagraph": 6,
+      "imageSlug": "sakamoto-days-2-temporada-netflix-janeiro-2027",
+      "caption": "Pôster da 2ª temporada de Sakamoto Days. Imagem: Netflix/divulgação"
+    },
+    {
+      "afterParagraph": 7,
+      "imageSlug": "ahsoka-2-temporada-trailer-virada-ano-thrawn",
+      "caption": "Ahsoka volta em 20 de janeiro no Disney+. Imagem: Lucasfilm/Disney+, divulgação"
+    },
+    {
+      "afterParagraph": 8,
+      "imageSlug": "bloodaxe-prime-video-poster-vikings",
+      "caption": "Pôster oficial de Bloodaxe. Imagem: Prime Video/divulgação"
+    }
+  ],
+  "publishedAt": "2027-01-02T08:06:00-03:00"
+},
+{
   "categorySlug": "series",
   "slug": "dexter-ressurreicao-final-2-temporada-hoje-paramount",
   "title": "Dexter: Ressurreição fecha a 2ª temporada hoje no Paramount+ — sem spoilers, e ainda sem 3ª temporada confirmada",
